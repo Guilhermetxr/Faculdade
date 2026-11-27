@@ -1,0 +1,55 @@
+{
+ "duracao": 125.47,
+ "cenas": [
+  {
+   "titulo": "Strings",
+   "corpo": "Módulo 4 · Aula 8\n\n- O terminador `'\\0'`\n- Ler e escrever texto\n- `string.h`\n- `ctype.h`",
+   "fala": "Olá! Hoje vamos trabalhar com texto. Em C não existe um tipo string: uma string é um vetor de caracteres com um marcador especial no fim. Vamos ver como isso funciona e as funções que facilitam a vida.",
+   "inicio": 0.0,
+   "fim": 11.59
+  },
+  {
+   "titulo": "Vetor de char + '\\0'",
+   "corpo": "```c\nchar nome[10] = \"Ana\";\n```\n\n| 0 | 1 | 2 | 3 | 4 … 9 |\n|---|---|---|---|---|\n| `A` | `n` | `a` | `\\0` | lixo |\n\n10 posições → **9** caracteres úteis",
+   "fala": "A string Ana ocupa quatro posições: a, n, a, e o carácter nulo, barra zero, que marca o fim do texto. Por isso, um vetor de dez caracteres guarda no máximo nove letras: uma posição fica sempre para o terminador. Atenção também às aspas: aspas simples são um carácter, aspas duplas são uma string.",
+   "inicio": 11.59,
+   "fim": 29.09
+  },
+  {
+   "titulo": "Ler texto",
+   "corpo": "```c\nchar nome[50];\nscanf(\"%49s\", nome);   /* sem & */\n\nfgets(nome, sizeof(nome), stdin);\nnome[strcspn(nome, \"\\n\")] = '\\0';\n```\n\n`scanf` pára no espaço · `fgets` lê a linha toda",
+   "fala": "Para ler uma palavra, usas scan f com percentagem s, e sem e comercial, porque o nome do vetor já é um endereço. O quarenta e nove limita a leitura e protege o vetor. Mas o scan f pára no primeiro espaço: Ana Silva fica só Ana. Para ler uma linha inteira, usa f gets, e depois retira a mudança de linha que ele guarda.",
+   "inicio": 29.09,
+   "fim": 47.19
+  },
+  {
+   "titulo": "Não uses = nem ==",
+   "corpo": "```c\nchar a[20] = \"porto\", b[20];\n\nb = a;          /* ERRO */\nif (a == b)     /* compara endereços */\n\nstrcpy(b, a);\nif (strcmp(a, b) == 0) printf(\"Iguais\\n\");\n```",
+   "fala": "Como as strings são vetores, não as podes atribuir com igual nem comparar com igual igual. Comparar com igual igual compara endereços de memória, não o texto. Para copiar, usas s t r c p y. Para comparar, usas s t r c m p, que devolve zero quando as strings são iguais.",
+   "inicio": 47.19,
+   "fim": 63.47
+  },
+  {
+   "titulo": "A biblioteca string.h",
+   "corpo": "| Função | Faz |\n|---|---|\n| `strlen(s)` | comprimento (sem `'\\0'`) |\n| `strcpy(d, o)` | copia |\n| `strcat(d, o)` | acrescenta ao fim |\n| `strcmp(a, b)` | 0 se iguais |\n| `strstr(s, sub)` | procura texto |",
+   "fala": "Estas são as funções que mais vais usar. S t r l e n dá o comprimento, sem contar o terminador. S t r c p y copia. S t r c a t acrescenta uma string ao fim de outra. S t r c m p compara. E s t r s t r procura um texto dentro de outro. Atenção: copiar e concatenar não verificam o espaço do destino; garante que o vetor é grande o suficiente.",
+   "inicio": 63.47,
+   "fim": 89.45
+  },
+  {
+   "titulo": "Percorrer caracteres",
+   "corpo": "```c\n#include <ctype.h>\n\nint vogais = 0;\nfor (int i = 0; s[i] != '\\0'; i++) {\n    char c = tolower(s[i]);\n    if (c == 'a' || c == 'e' || c == 'i'\n        || c == 'o' || c == 'u') vogais++;\n}\n```",
+   "fala": "Para percorrer uma string, o ciclo pára no terminador. Aqui contamos as vogais. Usamos to lower, da biblioteca c type, para converter para minúscula e não ter de testar a maiúscula e a minúscula. Essa biblioteca tem também is digit, is alpha, to upper, e outras.",
+   "inicio": 89.45,
+   "fim": 104.92
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- String = vetor de `char` + `'\\0'`\n- `fgets` para linhas com espaços\n- `strcpy` e `strcmp`, nunca `=` e `==`\n- `strlen` não conta o `'\\0'`",
+   "fala": "Resumindo: uma string é um vetor de caracteres terminado por barra zero. Usa f gets para ler linhas completas. Copia com s t r c p y e compara com s t r c m p. E lembra-te que s t r l e n não conta o terminador. Nos exercícios tens o palíndromo e a contagem de palavras. Até à próxima!",
+   "inicio": 104.92,
+   "fim": 125.47
+  }
+ ],
+ "origem": "dea29d24ff788eb39446677509296462e3a126ba"
+}

@@ -1,0 +1,49 @@
+{
+ "cenas": [
+  {
+   "titulo": "Do código ao executável",
+   "corpo": "Módulo 2 · Aula 3\n\n- O primeiro programa em C\n- As fases até ao executável\n- Tipos de erro",
+   "fala": "Olá! Hoje começamos a programar a sério, em linguagem C. Vamos escrever o primeiro programa, perceber cada linha, e ver o caminho que o código faz até se tornar um programa que o computador executa."
+  },
+  {
+   "titulo": "Porquê C?",
+   "corpo": "- Criado por Dennis Ritchie, anos 70, para o Unix\n- Sistemas operativos, Arduino, bases de dados\n- Obriga a perceber a **memória**\n- Depois do C, as outras linguagens ficam fáceis",
+   "fala": "O C foi criado por Dennis Ritchie no início dos anos setenta, para escrever o sistema operativo Unix. Ainda hoje está em sistemas operativos, em microcontroladores como o Arduino e em bases de dados. Aprender C obriga-te a perceber o que o computador faz com a memória, e isso facilita qualquer linguagem que aprendas depois."
+  },
+  {
+   "titulo": "O primeiro programa",
+   "corpo": "```c\n#include <stdio.h>\n\nint main(void) {\n    printf(\"Olá, Mirandela!\\n\");\n    return 0;\n}\n```",
+   "fala": "Este é o primeiro programa. Ele escreve uma frase no ecrã. Parece pouco, mas tem tudo o que um programa em C precisa. Vamos ver linha a linha."
+  },
+  {
+   "titulo": "Linha a linha",
+   "corpo": "- `#include <stdio.h>` → biblioteca de entrada e saída\n- `int main(void)` → onde o programa começa\n- `{ }` → o bloco de instruções\n- `printf(...)` → escreve no ecrã; `\\n` muda de linha\n- `;` → fim de cada instrução\n- `return 0;` → terminou sem erros",
+   "fala": "O include traz a biblioteca de entrada e saída, onde está o print f. A função main é o ponto de entrada: todo o programa em C começa aqui. As chavetas delimitam o bloco. O print f escreve no ecrã, e a barra n muda de linha. O ponto e vírgula termina cada instrução; esquecê-lo é o erro mais comum de quem começa. E o return zero diz ao sistema que tudo correu bem."
+  },
+  {
+   "titulo": "As fases",
+   "corpo": "1. **Edição** → escreves o ficheiro `.c`\n2. **Pré-processamento** → trata as linhas com `#`\n3. **Compilação** → C para código máquina (`.o`)\n4. **Ligação** → junta as bibliotecas → executável\n5. **Execução** → o sistema corre o programa",
+   "fala": "O ficheiro que escreves é código-fonte. Até ser executado, passa por várias fases. Na edição, escreves o código. No pré-processamento, são tratadas as linhas que começam por cardinal, como o include. Na compilação, o C é traduzido para código máquina. Na ligação, o linker junta o teu código com o das bibliotecas e produz o executável. Por fim, a execução."
+  },
+  {
+   "titulo": "Compilar com o GCC",
+   "corpo": "```bash\ngcc -Wall ola.c -o ola\n./ola\n```\n\n- `-Wall` → mostra todos os avisos\n- `-o ola` → nome do executável",
+   "fala": "Na prática, com o compilador GCC, fazes tudo de uma vez: g c c, menos Wall, ola ponto c, menos o, ola. O menos Wall liga todos os avisos, e recomendo usá-lo sempre. O menos o define o nome do executável. Depois corres o programa com ponto barra ola."
+  },
+  {
+   "titulo": "Tipos de erro",
+   "corpo": "| Tipo | Quando | Exemplo |\n|---|---|---|\n| Sintaxe | Compilação | falta um `;` |\n| Ligação | Ligação | `prinft` em vez de `printf` |\n| Execução | Execução | dividir por zero |\n| Lógico | Nunca é detetado | `+` em vez de `*` |",
+   "fala": "Os erros também têm fases. Os erros de sintaxe, como a falta de um ponto e vírgula, aparecem na compilação. Os erros de ligação aparecem quando usas uma função que não existe, por exemplo prinft mal escrito. Os erros de execução surgem com o programa a correr, como uma divisão por zero. E os erros lógicos são os mais traiçoeiros: o programa corre, mas o resultado está errado."
+  },
+  {
+   "titulo": "Estrutura típica",
+   "corpo": "```c\n#include <stdio.h>     /* bibliotecas */\n#define IVA 0.23        /* constantes */\n\nint main(void) {\n    float preco, total; /* variáveis */\n    scanf(\"%f\", &preco);\n    total = preco * (1 + IVA);\n    printf(\"%.2f\\n\", total);\n    return 0;\n}\n```",
+   "fala": "Um programa típico segue sempre esta ordem. Primeiro as bibliotecas. Depois as constantes, com define. Dentro do main, primeiro declaras as variáveis, e depois vêm as instruções: ler o preço, calcular o total com IVA e mostrar o resultado com duas casas decimais."
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- `main` é o ponto de entrada\n- Edição → pré-processamento → compilação → ligação → execução\n- Compila sempre com `-Wall`\n- Sintaxe, ligação, execução e lógica",
+   "fala": "Resumindo: o programa começa sempre no main. O código passa por pré-processamento, compilação e ligação até ser um executável. Compila sempre com menos Wall. E aprende a reconhecer em que fase aparece cada tipo de erro, porque isso sai nas provas. Até à próxima!"
+  }
+ ]
+}

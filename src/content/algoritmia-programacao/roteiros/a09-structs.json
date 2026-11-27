@@ -1,0 +1,39 @@
+{
+ "cenas": [
+  {
+   "titulo": "Estruturas (struct)",
+   "corpo": "Módulo 4 · Aula 9\n\n- Agrupar dados diferentes\n- `typedef`\n- Vetores de estruturas",
+   "fala": "Olá! Um vetor junta dados do mesmo tipo. Mas um aluno tem um número, que é inteiro, um nome, que é texto, e uma média, que é real. Para juntar tudo isso numa só variável, usamos estruturas."
+  },
+  {
+   "titulo": "Definir uma struct",
+   "corpo": "```c\nstruct Aluno {\n    int numero;\n    char nome[50];\n    float media;\n};\n\nstruct Aluno a;\na.numero = 1234;\nstrcpy(a.nome, \"Guilherme\");\na.media = 15.3;\n```",
+   "fala": "Uma struct define um novo tipo, com vários campos. Aqui, o aluno tem número, nome e média. Para aceder a um campo, usas o ponto: a ponto número, a ponto média. Para o nome, como é uma string, usas s t r c p y."
+  },
+  {
+   "titulo": "typedef",
+   "corpo": "```c\ntypedef struct {\n    int numero;\n    char nome[50];\n    float media;\n} Aluno;\n\nAluno a, b;\nAluno c = {5678, \"Marta\", 17.0};\n```",
+   "fala": "Escrever struct Aluno sempre é cansativo. O typedef cria um nome curto para o tipo, e passas a escrever só Aluno. Podes também inicializar todos os campos de uma vez, entre chavetas, pela ordem em que foram declarados."
+  },
+  {
+   "titulo": "Copiar sim, comparar não",
+   "corpo": "```c\nb = a;       /* ✓ copia todos os campos */\n\nif (a == b)  /* ✗ não compila */\n\nif (a.numero == b.numero) ...  /* campo a campo */\n```",
+   "fala": "Ao contrário dos vetores, as estruturas podem ser copiadas com um sinal de igual: todos os campos são copiados, incluindo o nome. Mas não podem ser comparadas com igual igual. Para comparar, tens de o fazer campo a campo."
+  },
+  {
+   "titulo": "Vetores de estruturas",
+   "corpo": "```c\nAluno turma[100];\n\nfor (int i = 0; i < n; i++)\n    scanf(\"%d %49s %f\", &turma[i].numero,\n          turma[i].nome, &turma[i].media);\n\nint m = 0;\nfor (int i = 1; i < n; i++)\n    if (turma[i].media > turma[m].media) m = i;\n```",
+   "fala": "O caso mais comum é um vetor de estruturas, como uma tabela. Turma de i ponto média é a média do aluno na posição i. Aqui lemos todos os alunos, e depois procuramos o de melhor média, com o mesmo padrão do máximo que já conheces."
+  },
+  {
+   "titulo": "Estruturas dentro de estruturas",
+   "corpo": "```c\ntypedef struct { int dia, mes, ano; } Data;\n\ntypedef struct {\n    char titulo[100];\n    Data entrega;\n} Trabalho;\n\nt.entrega.dia = 15;\n```",
+   "fala": "Uma estrutura pode ter outra lá dentro. Um trabalho tem um título e uma data de entrega, e a data tem dia, mês e ano. Para chegar ao dia, encadeias pontos: t ponto entrega ponto dia."
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- `struct` junta campos de tipos diferentes\n- Acesso com `.`\n- `typedef` simplifica\n- `=` copia; comparar campo a campo\n- Vetor de structs = tabela",
+   "fala": "Resumindo: a struct junta dados de tipos diferentes, acedes com o ponto, e o typedef simplifica o nome. Podes copiar com igual, mas comparas campo a campo. E um vetor de estruturas funciona como uma tabela de registos, que vais usar no trabalho prático. Até à próxima!"
+  }
+ ]
+}

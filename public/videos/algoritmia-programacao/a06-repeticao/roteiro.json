@@ -1,0 +1,69 @@
+{
+ "duracao": 135.07,
+ "cenas": [
+  {
+   "titulo": "Estruturas de repetição",
+   "corpo": "Módulo 3 · Aula 6\n\n- `while`\n- `do … while`\n- `for`\n- `break` e `continue`\n- Padrões comuns",
+   "fala": "Olá! Hoje vamos aprender a repetir. O C tem três ciclos, while, do while e for, e escolher o certo torna o código mais claro. No fim vamos ver os padrões que vais usar em quase todos os exercícios.",
+   "inicio": 0.0,
+   "fim": 12.02
+  },
+  {
+   "titulo": "while",
+   "corpo": "```c\nint n = 1;\nwhile (n <= 5) {\n    printf(\"%d \", n);\n    n++;\n}\n/* 1 2 3 4 5 */\n```\n\nTesta **antes**. Pode não executar nenhuma vez.",
+   "fala": "O while testa a condição antes de cada iteração. Enquanto n for menor ou igual a cinco, escreve n e incrementa. Se a condição for falsa logo de início, o bloco nunca executa. Usa-se quando não sabes à partida quantas vezes vais repetir.",
+   "inicio": 12.02,
+   "fim": 25.94
+  },
+  {
+   "titulo": "do … while",
+   "corpo": "```c\nint nota;\ndo {\n    printf(\"Nota (0-20): \");\n    scanf(\"%d\", &nota);\n} while (nota < 0 || nota > 20);\n```\n\nTesta **depois**. Executa pelo menos uma vez.",
+   "fala": "O do while testa a condição depois. Por isso executa sempre pelo menos uma vez. É o ciclo perfeito para validar entradas: pedes a nota, e enquanto ela estiver fora do intervalo, voltas a pedir. Atenção ao ponto e vírgula no fim, depois do while: é obrigatório.",
+   "inicio": 25.94,
+   "fim": 41.35
+  },
+  {
+   "titulo": "for",
+   "corpo": "```c\nfor (int i = 0; i < 10; i++) {\n    printf(\"%d \", i);\n}\n```\n\n1. inicialização (uma vez)\n2. teste\n3. corpo\n4. atualização → volta ao 2",
+   "fala": "O for junta tudo numa linha: inicialização, condição e atualização. A ordem é esta: inicializa uma vez, testa a condição, executa o corpo, atualiza, e volta a testar. Usa-se quando sabes quantas vezes queres repetir. Este exemplo escreve os números de zero a nove.",
+   "inicio": 41.35,
+   "fim": 57.26
+  },
+  {
+   "titulo": "break e continue",
+   "corpo": "```c\nfor (int i = 1; i <= 10; i++) {\n    if (i % 3 == 0) continue;\n    if (i > 8) break;\n    printf(\"%d \", i);\n}\n/* 1 2 4 5 7 8 */\n```",
+   "fala": "Dois comandos alteram o fluxo de um ciclo. O continue salta o resto da iteração atual e passa à seguinte. O break sai do ciclo de imediato. Neste exemplo, os múltiplos de três são saltados, e quando i passa de oito, o ciclo termina. O resultado é um, dois, quatro, cinco, sete, oito.",
+   "inicio": 57.26,
+   "fim": 74.16
+  },
+  {
+   "titulo": "Ciclos encaixados",
+   "corpo": "```c\nfor (int i = 1; i <= 3; i++) {\n    for (int j = 1; j <= 3; j++)\n        printf(\"%3d\", i * j);\n    printf(\"\\n\");\n}\n```\n```\n  1  2  3\n  2  4  6\n  3  6  9\n```",
+   "fala": "Um ciclo pode estar dentro de outro. O interior completa todas as suas voltas por cada volta do exterior. Aqui, para cada linha i, percorremos as colunas j e escrevemos o produto. O resultado é uma pequena tabuada em forma de tabela.",
+   "inicio": 74.16,
+   "fim": 87.4
+  },
+  {
+   "titulo": "Padrões que vais usar sempre",
+   "corpo": "- **Acumulador** → `soma = 0;` … `soma += x;`\n- **Contador** → `conta = 0;` … `conta++;`\n- **Máximo** → começa com o primeiro valor\n- **Sentinela** → um valor especial termina a leitura",
+   "fala": "Há quatro padrões que aparecem em quase todos os exercícios. O acumulador: começa em zero e vai somando. O contador: começa em zero e soma um quando a condição se verifica. O máximo: inicializas com o primeiro valor lido e comparas os seguintes. E a sentinela: um valor especial, como o zero, indica o fim dos dados.",
+   "inicio": 87.4,
+   "fim": 106.79
+  },
+  {
+   "titulo": "Cuidado com ciclos infinitos",
+   "corpo": "```c\nint i = 0;\nwhile (i < 10) {\n    printf(\"%d\", i);\n    /* falta i++ */\n}\n```\n\nNo terminal: **Ctrl + C** interrompe.",
+   "fala": "O erro mais comum com ciclos: esquecer de atualizar a variável da condição. Aqui falta i mais mais, por isso i fica sempre zero, e o ciclo nunca termina. Se isso te acontecer, carrega em control C no terminal para interromper o programa.",
+   "inicio": 106.79,
+   "fim": 119.82
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- `while`: testa antes\n- `do while`: executa pelo menos uma vez\n- `for`: número de repetições conhecido\n- Acumulador, contador, máximo, sentinela",
+   "fala": "Resumindo: o while testa antes, o do while executa pelo menos uma vez, e o for é para quando sabes quantas repetições fazer. Domina os quatro padrões e resolves a maioria dos problemas. Nos exercícios abaixo tens o fatorial, a média com sentinela e o teste de número primo. Até à próxima!",
+   "inicio": 119.82,
+   "fim": 135.07
+  }
+ ],
+ "origem": "3b14b0299a689b1abac63aa5b4c57b133716f905"
+}

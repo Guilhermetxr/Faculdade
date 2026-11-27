@@ -1,0 +1,49 @@
+{
+ "cenas": [
+  {
+   "titulo": "Variáveis, tipos e operadores",
+   "corpo": "Módulo 2 · Aula 4\n\n- Identificadores\n- Tipos de dados\n- `printf` e `scanf`\n- Operadores",
+   "fala": "Olá! Nesta aula vamos ver como o C guarda dados: variáveis, tipos, como ler e escrever valores, e os operadores. É uma aula com muitos pormenores que saem em prova, por isso presta atenção aos avisos."
+  },
+  {
+   "titulo": "Identificadores",
+   "corpo": "✓ `idade`, `nota_final`, `_temp`, `x2`\n\n✗ `2x`, `nota final`, `média`, `int`\n\n- Começam por letra ou `_`\n- Sem espaços, acentos ou símbolos\n- `nota` ≠ `Nota` ≠ `NOTA`",
+   "fala": "Os nomes que dás às variáveis chamam-se identificadores. Começam por uma letra ou por um traço baixo, e não podem ter espaços, acentos nem símbolos. Média com acento não é válido. Dois x também não, porque começa por um número. E não podes usar palavras reservadas, como int. Atenção: o C distingue maiúsculas de minúsculas."
+  },
+  {
+   "titulo": "Tipos elementares",
+   "corpo": "| Tipo | Guarda | Bytes | Formato |\n|---|---|---|---|\n| `char` | um carácter | 1 | `%c` |\n| `int` | inteiro | 4 | `%d` |\n| `float` | real | 4 | `%f` |\n| `double` | real (mais precisão) | 8 | `%lf` |",
+   "fala": "O C tem quatro tipos elementares. O char guarda um carácter e ocupa um byte. O int guarda inteiros. O float guarda números reais. E o double guarda reais com mais precisão. Cada um tem o seu especificador de formato para o print f e o scan f: percentagem c, percentagem d, percentagem f, e percentagem l f para ler doubles."
+  },
+  {
+   "titulo": "Ler e escrever",
+   "corpo": "```c\nint n;\nfloat preco;\nscanf(\"%d\", &n);\nscanf(\"%f\", &preco);\nprintf(\"Total: %.2f\\n\", n * preco);\n```\n\nO `&` passa o **endereço** da variável.",
+   "fala": "Para ler usas o scan f, e para escrever o print f. Repara no e comercial antes da variável no scan f: é obrigatório. Ele passa o endereço da variável, para a função lá escrever o valor lido. Vais perceber isto a fundo na aula de apontadores. No print f, percentagem ponto dois f mostra duas casas decimais."
+  },
+  {
+   "titulo": "A armadilha da divisão",
+   "corpo": "| Expressão | Resultado |\n|---|---|\n| `7 / 2` | **3** |\n| `7.0 / 2` | 3.5 |\n| `(float) 7 / 2` | 3.5 |\n| `7 % 2` | 1 |",
+   "fala": "Agora a armadilha mais famosa do C. Sete a dividir por dois dá três, e não três vírgula cinco! Se os dois operandos forem inteiros, a divisão é inteira e a parte decimal desaparece. Para obter três vírgula cinco, um dos operandos tem de ser real, ou fazes uma conversão com float entre parênteses. E o operador percentagem dá o resto da divisão inteira: sete a dividir por dois dá resto um."
+  },
+  {
+   "titulo": "Incremento",
+   "corpo": "```c\nx += 5;   /* x = x + 5 */\nx++;      /* x = x + 1 */\n\nint x = 5;\nint y = x++;   /* y = 5, x = 6 */\nint z = ++x;   /* z = 7, x = 7 */\n```",
+   "fala": "Há atalhos para alterar uma variável. Mais igual cinco soma cinco. Mais mais soma um. Mas cuidado: x mais mais usa o valor primeiro e só depois incrementa. Mais mais x incrementa primeiro. Por isso, com x igual a cinco, y igual a x mais mais dá y cinco e x seis."
+  },
+  {
+   "titulo": "Relacionais e lógicos",
+   "corpo": "- `==` igual · `!=` diferente · `<` `<=` `>` `>=`\n- `&&` E · `||` OU · `!` NÃO\n- **0 é falso**, tudo o resto é verdadeiro\n\n```c\nif (x = 5)   /* ERRO: atribui! */\nif (x == 5)  /* compara */\n```",
+   "fala": "Para comparar, usas igual igual, diferente, menor, maior. Para combinar condições, e e comercial duplo para o E, duas barras para o OU, e o ponto de exclamação para o NÃO. Em C, zero é falso e qualquer outro valor é verdadeiro. E o erro clássico: escrever x igual cinco, com um só sinal, dentro de um if. Isso atribui cinco a x, e a condição é sempre verdadeira."
+  },
+  {
+   "titulo": "Precedência",
+   "corpo": "| Ordem | Operadores |\n|---|---|\n| 1 | `( )` |\n| 2 | `!` `++` `--` cast |\n| 3 | `*` `/` `%` → `+` `-` |\n| 4 | `<` `<=` `>` `>=` → `==` `!=` |\n| 5 | `&&` → `\\|\\|` |\n| 6 | `=` `+=` … |\n\nNa dúvida, usa parênteses.",
+   "fala": "Quando há vários operadores, o C segue uma ordem de precedência. Primeiro os parênteses, depois os unários, depois multiplicação e divisão, soma e subtração, comparações, igualdade, o E, o OU, e por fim as atribuições. Não precisas de decorar tudo: na dúvida, usa parênteses. O código fica mais claro e evitas erros."
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Identificadores: letra ou `_`, sem acentos\n- `char` `int` `float` `double`\n- `scanf` precisa de `&`\n- `7 / 2` é **3**\n- `=` atribui, `==` compara",
+   "fala": "Resumindo: os identificadores seguem regras rígidas. Há quatro tipos elementares. O scan f precisa do e comercial. A divisão entre inteiros é inteira. E um sinal de igual atribui, dois comparam. No texto abaixo tens exercícios resolvidos, incluindo um conversor de segundos em horas, minutos e segundos. Até à próxima!"
+  }
+ ]
+}

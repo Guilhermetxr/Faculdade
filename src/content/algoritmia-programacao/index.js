@@ -3,19 +3,19 @@
 
 const aulas = [
   { id: 'a01-algoritmo', m: 1, titulo: 'O que é um algoritmo', min: 12, video: true },
-  { id: 'a02-pseudocodigo-fluxogramas', m: 1, titulo: 'Pseudocódigo e fluxogramas', min: 15 },
-  { id: 'a03-do-codigo-ao-executavel', m: 2, titulo: 'Do código ao executável', min: 14 },
-  { id: 'a04-variaveis-tipos-operadores', m: 2, titulo: 'Variáveis, tipos e operadores', min: 20 },
-  { id: 'a05-decisao', m: 3, titulo: 'Estruturas de decisão: if e switch', min: 16 },
-  { id: 'a06-repeticao', m: 3, titulo: 'Estruturas de repetição: for, while e do while', min: 20 },
-  { id: 'a07-vetores', m: 4, titulo: 'Vetores', min: 15 },
-  { id: 'a08-strings', m: 4, titulo: 'Strings', min: 16 },
-  { id: 'a09-structs', m: 4, titulo: 'Estruturas (struct)', min: 13 },
-  { id: 'a10-pesquisa-ordenacao', m: 5, titulo: 'Pesquisa linear e ordenação bolha', min: 16 },
-  { id: 'a11-apontadores', m: 6, titulo: 'Apontadores', min: 20 },
-  { id: 'a12-funcoes', m: 7, titulo: 'Funções: parâmetros e escopo', min: 20 },
-  { id: 'a13-bibliotecas', m: 7, titulo: 'Bibliotecas standard e customizadas', min: 15 },
-  { id: 'a14-ficheiros', m: 8, titulo: 'Ficheiros: leitura e escrita', min: 18 },
+  { id: 'a02-pseudocodigo-fluxogramas', m: 1, titulo: 'Pseudocódigo e fluxogramas', min: 15, video: true },
+  { id: 'a03-do-codigo-ao-executavel', m: 2, titulo: 'Do código ao executável', min: 14, video: true },
+  { id: 'a04-variaveis-tipos-operadores', m: 2, titulo: 'Variáveis, tipos e operadores', min: 20, video: true },
+  { id: 'a05-decisao', m: 3, titulo: 'Estruturas de decisão: if e switch', min: 16, video: true },
+  { id: 'a06-repeticao', m: 3, titulo: 'Estruturas de repetição: for, while e do while', min: 20, video: true },
+  { id: 'a07-vetores', m: 4, titulo: 'Vetores', min: 15, video: true },
+  { id: 'a08-strings', m: 4, titulo: 'Strings', min: 16, video: true },
+  { id: 'a09-structs', m: 4, titulo: 'Estruturas (struct)', min: 13, video: true },
+  { id: 'a10-pesquisa-ordenacao', m: 5, titulo: 'Pesquisa linear e ordenação bolha', min: 16, video: true },
+  { id: 'a11-apontadores', m: 6, titulo: 'Apontadores', min: 20, video: true },
+  { id: 'a12-funcoes', m: 7, titulo: 'Funções: parâmetros e escopo', min: 20, video: true },
+  { id: 'a13-bibliotecas', m: 7, titulo: 'Bibliotecas standard e customizadas', min: 15, video: true },
+  { id: 'a14-ficheiros', m: 8, titulo: 'Ficheiros: leitura e escrita', min: 18, video: true },
 ]
 
 const questoes = [

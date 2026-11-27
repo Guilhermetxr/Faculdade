@@ -1,0 +1,44 @@
+{
+ "cenas": [
+  {
+   "titulo": "Ficheiros",
+   "corpo": "Módulo 8 · Aula 14\n\n- Abrir, usar, fechar\n- Modos de abertura\n- Ler e escrever texto\n- Detetar o fim do ficheiro",
+   "fala": "Olá! Esta é a última aula de Algoritmia e Programação. As variáveis desaparecem quando o programa termina. Para guardar dados de forma permanente, escrevemos em ficheiros. Vamos ver como."
+  },
+  {
+   "titulo": "Três passos",
+   "corpo": "```c\nFILE *f = fopen(\"dados.txt\", \"w\");\nif (f == NULL) {\n    printf(\"Não foi possível abrir\\n\");\n    return 1;\n}\nfprintf(f, \"Olá ficheiro\\n\");\nfclose(f);\n```",
+   "fala": "Trabalhar com ficheiros tem sempre três passos. Abrir com f open, que devolve um apontador para FILE. Ler ou escrever. E fechar com f close. Testa sempre se o f open devolveu NULL: acontece quando o ficheiro não existe, quando não tens permissões, ou quando o caminho está errado."
+  },
+  {
+   "titulo": "Modos de abertura",
+   "corpo": "| Modo | Faz | Se existir |\n|---|---|---|\n| `\"r\"` | ler | lê do início |\n| `\"w\"` | escrever | **apaga tudo** |\n| `\"a\"` | acrescentar | escreve no fim |\n| `\"r+\"` | ler e escrever | mantém |",
+   "fala": "O segundo argumento do f open é o modo. R para ler. W para escrever, e atenção, se o ficheiro já existir, apaga o conteúdo. A para acrescentar ao fim, sem perder nada. E r mais para ler e escrever. Escolher w quando querias a é um erro que apaga dados."
+  },
+  {
+   "titulo": "Escrever e ler",
+   "corpo": "```c\nfprintf(f, \"%d;%s;%.1f\\n\", num, nome, media);\nfputs(\"uma linha\\n\", f);\n\nfscanf(f, \"%d\", &n);\nfgets(linha, sizeof(linha), f);\nint c = fgetc(f);\n```",
+   "fala": "As funções são as que já conheces, com um f à frente e o ficheiro como argumento. F print f escreve texto formatado. F puts escreve uma linha. Para ler, f scan f com formato, f gets para uma linha inteira, e f get c para um carácter."
+  },
+  {
+   "titulo": "Ler até ao fim",
+   "corpo": "```c\nchar linha[200];\nwhile (fgets(linha, sizeof(linha), f) != NULL)\n    printf(\"%s\", linha);\n\n/* ✗ evita: while (!feof(f)) */\n```",
+   "fala": "Para ler um ficheiro até ao fim, usa o valor que a própria função de leitura devolve. O f gets devolve NULL quando acaba. Evita o padrão while não feof: o feof só fica verdadeiro depois de uma leitura falhar, e acabas por processar a última linha duas vezes."
+  },
+  {
+   "titulo": "Guardar e carregar uma turma",
+   "corpo": "```c\nfor (int i = 0; i < n; i++)\n    fprintf(f, \"%d %s %.2f\\n\",\n            t[i].numero, t[i].nome, t[i].media);\n\nwhile (n < max && fscanf(f, \"%d %49s %f\",\n        &t[n].numero, t[n].nome, &t[n].media) == 3)\n    n++;\n```",
+   "fala": "Um exemplo completo, que vais usar no trabalho. Para guardar a turma, escreves uma linha por aluno. Para carregar, lês enquanto o f scan f conseguir ler os três campos. O igual igual três garante que a linha estava completa; uma linha mal formada termina a leitura, em vez de criar dados errados."
+  },
+  {
+   "titulo": "Ficheiros binários",
+   "corpo": "```c\nfwrite(t, sizeof(Aluno), n, f);\nfread(t, sizeof(Aluno), n, f);\n```\n\n- Mais rápidos\n- Não legíveis num editor de texto\n- Modos `\"rb\"` / `\"wb\"`",
+   "fala": "Por fim, os ficheiros binários. F write e f read copiam blocos de memória diretamente, por exemplo um vetor de estruturas inteiro de uma vez. São mais rápidos, mas o ficheiro não se lê num editor de texto. Usam os modos r b e w b."
+  },
+  {
+   "titulo": "Resumo e fim da UC",
+   "corpo": "- `fopen` → testar `NULL` → usar → `fclose`\n- `\"w\"` apaga, `\"a\"` acrescenta\n- Ler enquanto a leitura tiver sucesso\n- Próximo passo: **quiz do módulo 8**, **Prova Intercalar 2** e o **trabalho prático**",
+   "fala": "Resumindo: abres, testas o NULL, usas e fechas. O modo w apaga, o a acrescenta. E lês enquanto a leitura tiver sucesso. Com esta aula terminas o programa de Algoritmia e Programação! Agora faz o quiz do módulo oito, a Prova Intercalar dois, e o trabalho prático, que junta tudo o que aprendeste. Bom trabalho!"
+  }
+ ]
+}

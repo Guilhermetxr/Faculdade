@@ -1,0 +1,69 @@
+{
+ "duracao": 135.28,
+ "cenas": [
+  {
+   "titulo": "Pesquisa e ordenação",
+   "corpo": "Módulo 5 · Aula 10\n\n- Pesquisa linear\n- Ordenação bolha\n- Eficiência",
+   "fala": "Olá! Dois problemas aparecem em quase todos os programas: encontrar um valor numa coleção, e pôr essa coleção por ordem. Hoje vamos ver a pesquisa linear e a ordenação bolha, e perceber quanto custam.",
+   "inicio": 0.0,
+   "fim": 11.68
+  },
+  {
+   "titulo": "Pesquisa linear",
+   "corpo": "```c\nint pos = -1;\nfor (int i = 0; i < n; i++) {\n    if (v[i] == procurado) {\n        pos = i;\n        break;\n    }\n}\n```\n\n`pos == -1` → não encontrado",
+   "fala": "A pesquisa linear percorre o vetor do início ao fim, e compara cada elemento com o valor procurado. Quando o encontra, guarda a posição e pára com o break. Se no fim a posição continuar a menos um, o valor não existe.",
+   "inicio": 11.68,
+   "fim": 23.64
+  },
+  {
+   "titulo": "Quanto custa?",
+   "corpo": "| Caso | Comparações |\n|---|---|\n| Melhor (1.ª posição) | 1 |\n| Pior (última / não existe) | **n** |\n| Média | n / 2 |\n\nComplexidade **O(n)** · funciona com vetor desordenado",
+   "fala": "No melhor caso, o elemento está logo na primeira posição: uma comparação. No pior caso, está no fim ou não existe: n comparações. Diz-se que a pesquisa linear é de ordem n: o tempo cresce proporcionalmente ao tamanho do vetor. A vantagem é que funciona com qualquer vetor, mesmo desordenado.",
+   "inicio": 23.64,
+   "fim": 40.1
+  },
+  {
+   "titulo": "A ideia da bolha",
+   "corpo": "Comparar **vizinhos** e trocar se estiverem fora de ordem.\n\nNo fim de cada passagem, o **maior** sobe até ao fim.\n\n`[5, 3, 8, 1]`",
+   "fala": "A ordenação bolha tem uma ideia simples. Percorres o vetor comparando pares de vizinhos, e trocas-os se estiverem fora de ordem. No fim da primeira passagem, o maior elemento subiu como uma bolha até à última posição. Depois repetes para o resto do vetor.",
+   "inicio": 40.1,
+   "fim": 53.83
+  },
+  {
+   "titulo": "Passo a passo",
+   "corpo": "Passagem 1: `[5,3,8,1]` → `[3,5,8,1]` → `[3,5,8,1]` → `[3,5,1,8]`\n\nPassagem 2: `[3,5,1,8]` → `[3,1,5,8]`\n\nPassagem 3: `[3,1,5,8]` → `[1,3,5,8]` ✓",
+   "fala": "Vamos ver com cinco, três, oito, um. Na primeira passagem: cinco e três trocam, cinco e oito ficam, oito e um trocam. O oito já está no lugar. Na segunda passagem, cinco e um trocam, e o cinco fica no lugar. Na terceira, três e um trocam. Está ordenado: um, três, cinco, oito.",
+   "inicio": 53.83,
+   "fim": 72.11
+  },
+  {
+   "titulo": "O código",
+   "corpo": "```c\nfor (int i = 0; i < n - 1; i++)\n    for (int j = 0; j < n - 1 - i; j++)\n        if (v[j] > v[j + 1]) {\n            int aux = v[j];\n            v[j] = v[j + 1];\n            v[j + 1] = aux;\n        }\n```",
+   "fala": "Em código são dois ciclos. O exterior conta as passagens. O interior compara os vizinhos. Repara que o interior vai até n menos um menos i: depois de i passagens, os últimos i elementos já estão no sítio, e não vale a pena voltar a compará-los. A troca usa a variável auxiliar.",
+   "inicio": 72.11,
+   "fim": 87.99
+  },
+  {
+   "titulo": "Versão otimizada",
+   "corpo": "```c\nfor (int i = 0; i < n - 1; i++) {\n    int trocou = 0;\n    for (int j = 0; j < n - 1 - i; j++)\n        if (v[j] > v[j + 1]) { /* troca */ trocou = 1; }\n    if (!trocou) break;\n}\n```",
+   "fala": "Há uma otimização simples. Se numa passagem completa não houver nenhuma troca, o vetor já está ordenado e podes parar. Guardas numa variável se houve trocas, e no fim da passagem, se não houve, fazes break.",
+   "inicio": 87.99,
+   "fim": 100.36
+  },
+  {
+   "titulo": "Eficiência e variações",
+   "corpo": "- Cerca de **n² / 2** comparações → **O(n²)**\n- n = 1000 → ~500 000 comparações\n- Decrescente: `<` em vez de `>`\n- Strings: `strcmp(a[j], a[j+1]) > 0`\n- Structs: `t[j].media < t[j+1].media`",
+   "fala": "A ordenação bolha faz cerca de n ao quadrado sobre dois comparações. Com mil elementos, são perto de meio milhão. É simples, mas lenta para muitos dados; mais à frente no curso vais encontrar algoritmos melhores. E adapta-se facilmente: para ordem decrescente trocas o sinal; para strings usas s t r c m p; para estruturas comparas o campo que te interessa.",
+   "inicio": 100.36,
+   "fim": 119.51
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Pesquisa linear: **O(n)**, qualquer vetor\n- Bolha: vizinhos, o maior sobe, **O(n²)**\n- Para cedo se não houver trocas\n- n(n−1)/2 comparações sem otimização",
+   "fala": "Resumindo: a pesquisa linear é de ordem n e funciona com qualquer vetor. A ordenação bolha compara vizinhos, o maior sobe em cada passagem, e é de ordem n ao quadrado. Sem otimização faz n vezes n menos um sobre dois comparações: com seis elementos, quinze. Até à próxima!",
+   "inicio": 119.51,
+   "fim": 135.28
+  }
+ ],
+ "origem": "4e382b5b42ebdfbf7ca1a1861968bcc2fd37019e"
+}

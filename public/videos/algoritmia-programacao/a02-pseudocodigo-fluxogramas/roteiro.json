@@ -1,0 +1,69 @@
+{
+ "duracao": 146.22,
+ "cenas": [
+  {
+   "titulo": "Pseudocódigo e fluxogramas",
+   "corpo": "Módulo 1 · Aula 2\n\n- Porque não basta o português\n- Pseudocódigo\n- Fluxogramas\n- Teste de mesa",
+   "fala": "Olá! Na aula anterior vimos o que é um algoritmo. Hoje vamos aprender duas formas de o escrever com rigor: o pseudocódigo e o fluxograma. E no fim vais aprender o teste de mesa, uma técnica que aparece em quase todas as provas.",
+   "inicio": 0.0,
+   "fim": 13.55
+  },
+  {
+   "titulo": "O problema da linguagem natural",
+   "corpo": "«Se o valor for grande, divide-o.»\n\n- O que é «grande»?\n- Divide por quanto?\n\nPrecisamos de uma notação **sem ambiguidade**.",
+   "fala": "A linguagem natural é ambígua. Se eu disser: se o valor for grande, divide-o, ficam duas perguntas por responder. O que é grande? E divide por quanto? Por isso usamos notações intermédias, entre o português e o código, que obrigam a ser preciso.",
+   "inicio": 13.55,
+   "fim": 28.59
+  },
+  {
+   "titulo": "Pseudocódigo",
+   "corpo": "```\nINÍCIO\n    LER n1, n2, n3\n    media ← (n1 + n2 + n3) / 3\n    SE media >= 9.5 ENTÃO\n        ESCREVER \"Aprovado\"\n    SENÃO\n        ESCREVER \"Reprovado\"\n    FIM SE\nFIM\n```",
+   "fala": "O pseudocódigo é texto estruturado, com palavras-chave fixas, mas sem as regras rígidas de uma linguagem real. Repara neste exemplo: primeiro declaramos as variáveis e o tipo delas. Depois lemos as três notas, calculamos a média e decidimos se o aluno está aprovado. A indentação mostra o que está dentro de cada bloco.",
+   "inicio": 28.59,
+   "fim": 45.7
+  },
+  {
+   "titulo": "A seta de atribuição",
+   "corpo": "`media ← (n1 + n2 + n3) / 3`\n\nLê-se: **media recebe** a soma a dividir por 3\n\n- `←` atribui um valor\n- `=` compara dois valores",
+   "fala": "Atenção à seta. Lê-se: media recebe o resultado da soma a dividir por três. É uma atribuição, guarda um valor na variável. Não confundas com o sinal de igual, que no pseudocódigo serve para comparar. Esta confusão vai voltar a aparecer no C, por isso convém ficar já clara.",
+   "inicio": 45.7,
+   "fim": 61.56
+  },
+  {
+   "titulo": "Estruturas em pseudocódigo",
+   "corpo": "```\nSE condição ENTÃO ... SENÃO ... FIM SE\n\nENQUANTO condição FAZER ... FIM ENQUANTO\n\nPARA i DE 1 ATÉ 10 FAZER ... FIM PARA\n\nREPETIR ... ATÉ condição\n```",
+   "fala": "Estas são as estruturas que vais usar. Se, então, senão, para decisões. Enquanto, para repetir enquanto uma condição for verdadeira. Para, quando sabes quantas vezes queres repetir. E repetir até, que executa pelo menos uma vez antes de testar a condição.",
+   "inicio": 61.56,
+   "fim": 76.07
+  },
+  {
+   "titulo": "Fluxogramas",
+   "corpo": "| Símbolo | Uso |\n|---|---|\n| Oval | Início e fim |\n| Retângulo | Cálculo ou atribuição |\n| Paralelogramo | Ler ou escrever |\n| Losango | Decisão (Sim / Não) |\n| Seta | Sentido do fluxo |",
+   "fala": "O fluxograma representa o mesmo algoritmo com desenhos. A oval marca o início e o fim. O retângulo é um cálculo. O paralelogramo é ler ou escrever dados. O losango é uma decisão, com duas saídas, sim e não. E as setas mostram o caminho. Um ciclo aparece como uma seta que volta atrás até um losango.",
+   "inicio": 76.07,
+   "fim": 93.69
+  },
+  {
+   "titulo": "Teste de mesa",
+   "corpo": "`soma ← 0` · `PARA i DE 1 ATÉ 4: soma ← soma + i`\n\n| i | — | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|---|\n| soma | 0 | 1 | 3 | 6 | **10** |",
+   "fala": "Antes de programar, verifica o algoritmo à mão com um teste de mesa. Fazes uma tabela com uma coluna por variável e vais registando os valores, passo a passo. Aqui, a soma começa em zero. Com i igual a um, passa a um. Com dois, passa a três. Com três, a seis. Com quatro, a dez. O resultado final é dez.",
+   "inicio": 93.69,
+   "fim": 112.97
+  },
+  {
+   "titulo": "Treina o teste de mesa",
+   "corpo": "```\nx ← 1\nENQUANTO x < 20 FAZER\n    x ← x * 3\nFIM ENQUANTO\nESCREVER x\n```\n\nQual é a saída? Pausa e pensa.",
+   "fala": "Agora tenta tu. O x começa em um e, enquanto for menor que vinte, é multiplicado por três. Qual é o valor escrito no fim? Pausa o vídeo e faz a tabela. A resposta: um, três, nove, vinte e sete. Com vinte e sete a condição falha, por isso a saída é vinte e sete.",
+   "inicio": 112.97,
+   "fim": 129.98
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Pseudocódigo: texto estruturado, preciso\n- `←` atribui; `=` compara\n- Fluxograma: oval, retângulo, paralelogramo, losango\n- Teste de mesa: tabela com os valores passo a passo",
+   "fala": "Resumindo. O pseudocódigo é texto estruturado e preciso. A seta atribui, o igual compara. O fluxograma usa quatro símbolos principais. E o teste de mesa permite verificar um algoritmo sem computador. No texto abaixo tens mais exercícios com resolução. Até à próxima!",
+   "inicio": 129.98,
+   "fim": 146.22
+  }
+ ],
+ "origem": "1bf6cedb619386afef89862e631e35541d7057d2"
+}

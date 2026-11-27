@@ -93,12 +93,13 @@ export default function VideoAula({ base }) {
           {cena.titulo && <h2>{cena.titulo}</h2>}
           {cena.corpo && <div className="diap-corpo" dangerouslySetInnerHTML={{ __html: marked.parse(cena.corpo) }} />}
         </div>
-        {!aTocar && (
+        {!aTocar && t === 0 && (
           <div className="sobreposicao">
             <span className="botao-play" aria-hidden>▶</span>
-            <span>{t === 0 ? `Ver videoaula · ${mmss(roteiro.duracao)}` : 'Continuar'}</span>
+            <span>Ver videoaula · {mmss(roteiro.duracao)}</span>
           </div>
         )}
+        {!aTocar && t > 0 && <span className="pausado">Em pausa · clica para continuar</span>}
         {legendas && aTocar && (
           <div className="legendas">
             {(() => {

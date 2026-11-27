@@ -369,6 +369,7 @@ table.pauta { width: 100%; border-collapse: collapse; font-size: var(--t-sm); }
   background: var(--uc); color: var(--sobre-uc); font-size: 4cqw; padding-left: 0.6cqw;
   box-shadow: 0 0 0 1.2cqw color-mix(in oklch, var(--uc) 25%, transparent);
 }
+.pausado { position: absolute; left: 50%; transform: translateX(-50%); bottom: 3cqw; font-size: max(12px, 1.6cqw); font-weight: 600; color: var(--sobre-uc); background: var(--uc); padding: 0.3cqw 1cqw; border-radius: 999px; }
 .legendas { position: absolute; left: 5cqw; right: 5cqw; bottom: 2.4cqw; text-align: center; pointer-events: none; }
 .legendas p { display: inline; font-size: max(13px, 2.4cqw); line-height: 1.6; color: #fff; background: oklch(0 0 0 / 0.78); padding: 0.3cqw 1cqw; box-decoration-break: clone; -webkit-box-decoration-break: clone; border-radius: 0.4cqw; }
 .legendas p.traducao { display: block; width: fit-content; margin: 0.8cqw auto 0; color: oklch(0.88 0.12 90); font-size: 1.9cqw; }
