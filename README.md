@@ -1,0 +1,59 @@
+# Plataforma de estudo · CTeSP em Informática (EsACT Mirandela)
+
+Plataforma pessoal com o plano de estudos do CTeSP em Informática (2026/2027): aulas por módulo, quizzes, provas cronometradas, trabalhos com grelha de avaliação e pauta com notas de 0 a 20. O progresso fica guardado no Firebase (Auth + Firestore).
+
+## Correr no computador
+
+```bash
+npm install
+npm run dev            # abre em http://localhost:5173
+```
+
+Modo de demonstração sem Firebase (dados em memória, só em desenvolvimento):
+
+```bash
+VITE_DEMO=1 npm run dev
+```
+
+## Publicar no Firebase
+
+Uma única vez:
+
+```bash
+npx firebase-tools login
+```
+
+Publicar as regras do Firestore (obrigatório antes do primeiro uso) e o site:
+
+```bash
+npx firebase-tools deploy --only firestore:rules
+npm run build && npx firebase-tools deploy --only hosting
+```
+
+O site fica em https://faculdade-c1515.web.app
+
+Depois de criares a tua conta na plataforma, desativa a criação de novas contas em
+Firebase Console → Authentication → Settings → User actions → desmarcar "Enable create (sign-up)".
+
+## Estrutura
+
+| Caminho | Conteúdo |
+|---|---|
+| `src/data/curso.js` | Plano de estudos: UCs, módulos, avaliação (a partir das fichas ECTS) |
+| `src/content/<uc>/index.js` | Lista de aulas, banco de questões e enunciados de trabalhos de cada UC |
+| `src/content/<uc>/aulas/*.md` | Texto das aulas (Markdown) |
+| `public/fichas/` | Fichas ECTS oficiais em PDF |
+| `firestore.rules` | Cada utilizador só acede ao seu próprio progresso |
+| `docs/design.md` | Decisões visuais |
+
+### Acrescentar conteúdos a uma UC
+
+1. Criar `src/content/<id-da-uc>/index.js` (ver o de `algoritmia-programacao` como modelo).
+2. Escrever cada aula em `src/content/<id-da-uc>/aulas/<id-da-aula>.md`.
+3. Cada questão: `{ m: módulo, p: 'pergunta', o: ['certa', 'errada', …], c: 0, e: 'explicação' }`. A ordem das opções é baralhada em cada tentativa.
+
+## Avaliação
+
+- Provas: questões sorteadas do banco dos módulos indicados; 1,5 min por questão; fica registada a melhor nota.
+- Trabalhos: autoavaliação por critérios (0–5), convertida em valores.
+- Aprovação: nota final ≥ 9,5 e todas as componentes ≥ 7, como nas fichas.
