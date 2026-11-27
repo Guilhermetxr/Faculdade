@@ -2,7 +2,7 @@
 // Gerado a partir da ficha ECTS (conteúdo detalhado); rever com o material das aulas.
 
 const aulas = [
-  { id: 'a01-algoritmo', m: 1, titulo: 'O que é um algoritmo', min: 12 },
+  { id: 'a01-algoritmo', m: 1, titulo: 'O que é um algoritmo', min: 12, video: true },
   { id: 'a02-pseudocodigo-fluxogramas', m: 1, titulo: 'Pseudocódigo e fluxogramas', min: 15 },
   { id: 'a03-do-codigo-ao-executavel', m: 2, titulo: 'Do código ao executável', min: 14 },
   { id: 'a04-variaveis-tipos-operadores', m: 2, titulo: 'Variáveis, tipos e operadores', min: 20 },

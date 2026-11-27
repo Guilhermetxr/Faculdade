@@ -1,4 +1,4 @@
-import { CURSO, UCS } from '../data/curso'
+import { CURSO, SEMESTRES, UCS } from '../data/curso'
 
 // Formatação portuguesa: vírgula decimal.
 export const fmt = (n, casas = 1) =>
@@ -50,3 +50,7 @@ export const ROTULO_ESTADO = {
   'em-curso': 'Em curso',
   'por-iniciar': 'Por iniciar',
 }
+
+// Semestre corrente: o primeiro com alguma UC ainda não aprovada.
+export const semestreAtual = (dados) =>
+  SEMESTRES.find((s) => s.ucs.some((uc) => resultadoUC(uc, dados).estado !== 'aprovado')) || SEMESTRES[0]

@@ -1,0 +1,54 @@
+{
+  "cenas": [
+    {
+      "titulo": "O que é um algoritmo",
+      "corpo": "Algoritmia e Programação · Módulo 1\n\n- O que é um algoritmo\n- As cinco propriedades\n- Decompor problemas\n- Programação estruturada",
+      "fala": "Olá! Bem-vindo à primeira aula de Algoritmia e Programação. Hoje vamos perceber o que é um algoritmo, que propriedades tem de cumprir, e como se parte um problema grande em problemas pequenos. É a base de tudo o que vais programar em C ao longo do semestre."
+    },
+    {
+      "titulo": "Um algoritmo é uma receita",
+      "corpo": "Uma **sequência finita de passos**, sem ambiguidade, que resolve um problema.\n\n- Uma receita de bacalhau à Brás\n- As instruções para montar um móvel\n- Levantar dinheiro no multibanco",
+      "fala": "Um algoritmo é uma sequência finita de passos, sem ambiguidade, que resolve um problema. Já usas algoritmos todos os dias, sem dar por isso. Uma receita de bacalhau à Brás é um algoritmo. As instruções para montar um móvel também. E levantar dinheiro no multibanco segue sempre os mesmos passos: inserir o cartão, marcar o código, escolher o valor, retirar o dinheiro."
+    },
+    {
+      "titulo": "Algoritmo e programa",
+      "corpo": "**Algoritmo** → a ideia, os passos\n\n**Programa** → essa ideia escrita numa linguagem que o computador executa\n\nO mesmo algoritmo pode ser escrito em C, Python ou Java.",
+      "fala": "Repara numa distinção importante. O algoritmo é a ideia, os passos para resolver o problema. O programa é essa ideia escrita numa linguagem que o computador consegue executar. O mesmo algoritmo pode ser escrito em C, em Python ou em Java. Primeiro pensas no algoritmo; só depois escreves o código."
+    },
+    {
+      "titulo": "As cinco propriedades",
+      "corpo": "| Propriedade | Significa |\n|---|---|\n| **Finitude** | termina sempre |\n| **Definição** | cada passo é preciso |\n| **Entrada** | zero ou mais dados |\n| **Saída** | pelo menos um resultado |\n| **Eficácia** | cada passo é executável |",
+      "fala": "Para ser um algoritmo, uma sequência de passos tem de cumprir cinco propriedades. Finitude: termina sempre, ao fim de um número limitado de passos. Definição: cada passo é preciso e só tem uma interpretação. Entrada: recebe zero ou mais dados. Saída: produz pelo menos um resultado. E eficácia: cada passo é simples o suficiente para ser executado."
+    },
+    {
+      "titulo": "Definição: sem ambiguidade",
+      "corpo": "❌ «Mexer até ficar bom»\n\n✅ «Mexer durante 2 minutos em lume médio»",
+      "fala": "A propriedade da definição é a que mais falha quando escrevemos em português corrente. Mexer até ficar bom não é um passo bem definido: o que é ficar bom? Já mexer durante dois minutos em lume médio é preciso. Qualquer pessoa, ou qualquer máquina, faz exatamente o mesmo."
+    },
+    {
+      "titulo": "Decompor o problema",
+      "corpo": "Calcular a média final de um aluno:\n\n1. Obter as três notas\n2. Calcular a soma\n3. Dividir a soma por 3\n4. Mostrar o resultado",
+      "fala": "Raramente um problema se resolve de uma vez. A técnica fundamental chama-se decomposição, ou abordagem de cima para baixo: divides o problema em subproblemas mais pequenos, até cada parte ser trivial. Por exemplo, para calcular a média final de um aluno: primeiro obténs as três notas, depois calculas a soma, divides por três e mostras o resultado. Cada passo, sozinho, é fácil."
+    },
+    {
+      "titulo": "Acrescentar uma decisão",
+      "corpo": "5. **Se** a média for ≥ 9,5 → mostrar «Aprovado»\n\n   **Senão** → mostrar «Reprovado»",
+      "fala": "E se o enunciado pedisse também para dizer se o aluno ficou aprovado? Basta acrescentar um passo: se a média for maior ou igual a nove vírgula cinco, mostrar aprovado; caso contrário, mostrar reprovado. Acabaste de usar uma estrutura de decisão, que vamos ver a fundo no módulo três."
+    },
+    {
+      "titulo": "Programação estruturada",
+      "corpo": "Qualquer algoritmo escreve-se só com:\n\n- **Sequência** → um passo após o outro\n- **Decisão** → se… então… senão\n- **Repetição** → enquanto…\n\nTeorema de Böhm-Jacopini (1966)",
+      "fala": "A programação estruturada defende que qualquer algoritmo pode ser escrito usando apenas três estruturas. Sequência: os passos executam-se um após o outro. Decisão: escolher um caminho conforme uma condição. E repetição: repetir um bloco enquanto uma condição se verificar. Este resultado, de mil novecentos e sessenta e seis, é a base de linguagens como o C."
+    },
+    {
+      "titulo": "Entrada, processamento e saída",
+      "corpo": "**Entrada** → dados que o programa recebe\n\n**Processamento** → cálculos e decisões\n\n**Saída** → o resultado apresentado\n\nMédia: três notas → soma e divisão → média",
+      "fala": "Quase todos os programas seguem o modelo entrada, processamento e saída. A entrada são os dados que o programa recebe, do teclado ou de um ficheiro. O processamento são os cálculos e as decisões. A saída é o resultado que aparece no ecrã. Quando leres um enunciado, o primeiro exercício é sempre identificar estas três partes."
+    },
+    {
+      "titulo": "Para praticar",
+      "corpo": "1. Escreve um algoritmo para trocar um pneu furado\n2. Identifica entrada, processamento e saída de um conversor Celsius → Fahrenheit\n3. «Repetir até a água ferver» respeita a finitude?\n\nResoluções no texto da aula, logo abaixo.",
+      "fala": "Para terminar, três exercícios. Escreve em linguagem natural um algoritmo para trocar um pneu furado. Identifica a entrada, o processamento e a saída de um conversor de graus Celsius para Fahrenheit. E pensa nisto: repetir até a água ferver respeita a propriedade da finitude? As resoluções estão no texto da aula, logo abaixo deste vídeo. Até à próxima!"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom'
-import { CURSO, SEMESTRES, nomeSemestre } from '../data/curso'
+import { CURSO, SEMESTRES, corUC, nomeSemestre } from '../data/curso'
 import { useProgresso } from '../lib/progresso'
 import { resultadoUC, resumoCurso, fmt } from '../lib/notas'
 import { Estado, Nota } from '../components/comum'
@@ -43,7 +43,7 @@ export default function Pauta() {
                     const r = resultadoUC(uc, dados)
                     return (
                       <tr key={uc.id} className={realce === uc.id ? 'realce' : undefined}>
-                        <td className="uc-nome"><Link to={`/uc/${uc.id}`}>{uc.nome}</Link></td>
+                        <td className="uc-nome"><Link to={`/uc/${uc.id}`} style={corUC(uc)}><span className="ponto" aria-hidden />{uc.nome}</Link></td>
                         <td className="ter">
                           {r.comps.map((c, i) => (
                             <span key={c.id}>

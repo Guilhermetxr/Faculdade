@@ -3,7 +3,8 @@ import { NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { signOut } from 'firebase/auth'
 import { auth } from './firebase'
 import { useProgresso } from './lib/progresso'
-import { CURSO, SEMESTRES, nomeSemestre } from './data/curso'
+import { CURSO, SEMESTRES, corUC, nomeSemestre, ucPorId } from './data/curso'
+import { semestreAtual } from './lib/notas'
 import Entrar from './pages/Entrar'
 import Painel from './pages/Painel'
 import Plano from './pages/Plano'
@@ -15,9 +16,11 @@ import Pauta from './pages/Pauta'
 import NaoEncontrado from './pages/NaoEncontrado'
 
 export default function App() {
-  const { user, erro } = useProgresso()
+  const { user, erro, dados } = useProgresso()
   const [menu, setMenu] = useState(false)
   const local = useLocation()
+  // Nas páginas de uma UC, toda a área principal assume a cor dessa UC.
+  const ucDaRota = ucPorId(local.pathname.match(/^\/uc\/([^/]+)/)?.[1])
 
   useEffect(() => {
     setMenu(false)
@@ -38,17 +41,27 @@ export default function App() {
           <NavLink to="/" end>Painel</NavLink>
           <NavLink to="/plano">Plano de estudos</NavLink>
           <NavLink to="/pauta">Pauta</NavLink>
-          {SEMESTRES.map((s) => (
-            <div key={`${s.ano}-${s.semestre}`}>
-              <span className="rotulo-nav">{nomeSemestre(s.ano, s.semestre)}</span>
-              {s.ucs.map((uc) => (
-                <NavLink key={uc.id} to={`/uc/${uc.id}`} className="uc-nav">
-                  <span className="mono">{uc.sigla}</span>
-                  <span>{uc.nome}</span>
-                </NavLink>
-              ))}
-            </div>
-          ))}
+          {(() => {
+            const atual = semestreAtual(dados)
+            const link = (uc) => (
+              <NavLink key={uc.id} to={`/uc/${uc.id}`} style={corUC(uc)}>
+                <span className="ponto" aria-hidden />
+                <span>{uc.nome}</span>
+              </NavLink>
+            )
+            return (
+              <>
+                <span className="grupo">Este semestre</span>
+                {atual.ucs.map(link)}
+                {SEMESTRES.filter((s) => s !== atual).map((s) => (
+                  <details key={`${s.ano}-${s.semestre}`}>
+                    <summary>{nomeSemestre(s.ano, s.semestre)}</summary>
+                    {s.ucs.map(link)}
+                  </details>
+                ))}
+              </>
+            )
+          })()}
         </nav>
         <div className="lateral-rodape">
           <div>{user.email}</div>
@@ -62,7 +75,7 @@ export default function App() {
           <strong>{CURSO.nome}</strong>
         </header>
         {menu && <button className="visualmente-oculto" onClick={() => setMenu(false)}>Fechar menu</button>}
-        <main className="principal" onClick={() => menu && setMenu(false)}>
+        <main className="principal" style={ucDaRota ? corUC(ucDaRota) : undefined} onClick={() => menu && setMenu(false)}>
           {erro && (
             <p className="aviso mau" style={{ marginBottom: 24 }}>
               Não foi possível ler o teu progresso no Firebase ({erro.code}). Confirma que as regras do Firestore estão publicadas

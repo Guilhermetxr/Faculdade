@@ -52,6 +52,21 @@ Firebase Console → Authentication → Settings → User actions → desmarcar 
 2. Escrever cada aula em `src/content/<id-da-uc>/aulas/<id-da-aula>.md`.
 3. Cada questão: `{ m: módulo, p: 'pergunta', o: ['certa', 'errada', …], c: 0, e: 'explicação' }`. A ordem das opções é baralhada em cada tentativa.
 
+## Videoaulas
+
+Cada videoaula é um roteiro (`src/content/<uc>/roteiros/<aula>.json`: diapositivos + texto narrado). A narração é gerada localmente com o Piper (voz portuguesa):
+
+```bash
+python -m venv .venv && .venv/bin/pip install piper-tts
+mkdir -p vozes && cd vozes
+U=https://huggingface.co/rhasspy/piper-voices/resolve/main
+curl -L "$U/pt/pt_PT/tug%C3%A3o/medium/pt_PT-tug%C3%A3o-medium.onnx" -o pt_PT-tugao-medium.onnx
+curl -L "$U/pt/pt_PT/tug%C3%A3o/medium/pt_PT-tug%C3%A3o-medium.onnx.json" -o pt_PT-tugao-medium.onnx.json
+cd .. && .venv/bin/python scripts/gerar-narracao.py --vozes vozes
+```
+
+Só os roteiros alterados são regerados. Na lista de aulas do `index.js`, a aula leva `video: true`.
+
 ## Avaliação
 
 - Provas: questões sorteadas do banco dos módulos indicados; 1,5 min por questão; fica registada a melhor nota.

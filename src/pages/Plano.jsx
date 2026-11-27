@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { CURSO, SEMESTRES, nomeSemestre } from '../data/curso'
+import { CURSO, SEMESTRES, corUC, nomeSemestre } from '../data/curso'
 import { temConteudo } from '../content'
 
 export default function Plano() {
@@ -35,7 +35,7 @@ export default function Plano() {
                     {s.ucs.map((uc) => (
                       <tr key={uc.id}>
                         <td className="mono ter">{uc.codigo}</td>
-                        <td className="uc-nome"><Link to={`/uc/${uc.id}`}>{uc.nome}</Link></td>
+                        <td className="uc-nome"><Link to={`/uc/${uc.id}`} style={corUC(uc)}><span className="ponto" aria-hidden />{uc.nome}</Link></td>
                         <td className="sec">{uc.area}</td>
                         <td className="n">{uc.horas}</td>
                         <td className="n">{uc.ects}</td>

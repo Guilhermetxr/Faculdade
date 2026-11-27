@@ -6,6 +6,7 @@ import { carregarAula } from '../content'
 import { useProgresso } from '../lib/progresso'
 import { useConteudo } from '../lib/useUC'
 import { Carregando, Migalhas } from '../components/comum'
+import VideoAula from '../components/VideoAula'
 import NaoEncontrado from './NaoEncontrado'
 
 marked.setOptions({ gfm: true })
@@ -58,8 +59,10 @@ export default function Aula() {
     <article>
       <header className="cabecalho" style={{ marginBottom: 24 }}>
         <Migalhas itens={[{ t: uc.nome, to: `/uc/${uc.id}` }, { t: `Módulo ${modulo?.n}: ${modulo?.titulo}` }]} />
-        <p className="ter">Aula {i + 1} de {conteudo.aulas.length} · {aula?.min} min de leitura</p>
+        <p className="ter">Aula {i + 1} de {conteudo.aulas.length} · {aula?.video ? 'videoaula + ' : ''}{aula?.min} min de leitura</p>
       </header>
+
+      {aula?.video && <VideoAula base={`/videos/${uc.id}/${aulaId}`} />}
 
       <div className="sebenta" dangerouslySetInnerHTML={{ __html: html }} />
 

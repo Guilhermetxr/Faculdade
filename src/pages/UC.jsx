@@ -2,8 +2,9 @@ import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { CURSO, nomeSemestre, ucPorId } from '../data/curso'
 import { useProgresso } from '../lib/progresso'
 import { resultadoUC, fmt } from '../lib/notas'
-import { aulasFeitas, useConteudo } from '../lib/useUC'
-import { Carregando, Estado, Fracao, Migalhas, Nota } from '../components/comum'
+import { useConteudo } from '../lib/useUC'
+import { progressoUC, proximoPasso } from '../lib/passos'
+import { Carregando, Estado, Migalhas, Nota } from '../components/comum'
 import NaoEncontrado from './NaoEncontrado'
 
 export const configProva = (comp, questoes) => {
@@ -29,21 +30,35 @@ export default function UC() {
   const sep = params.get('s') || (uc.estagio ? 'avaliacao' : 'aulas')
   const r = resultadoUC(uc, dados)
 
+  const pr = progressoUC(uc, conteudo, dados)
+  const passo = proximoPasso(uc, conteudo, dados)
+
   return (
     <div>
-      <header className="cabecalho">
+      <div style={{ marginBottom: 16 }}>
         <Migalhas itens={[{ t: 'Plano de estudos', to: '/plano' }, { t: nomeSemestre(uc.ano, uc.semestre) }]} />
+      </div>
+      <header className="faixa-uc">
+        <span className="sigla">{uc.sigla}</span>
         <h1>{uc.nome}</h1>
-        <div className="linha">
+        <div className="meta">
           <Estado estado={r.estado} />
-          <span className="ter">
-            {uc.ects} ECTS · {uc.horas} h de trabalho · <span className="mono">{uc.codigo}</span>
-          </span>
-          {conteudo && conteudo.aulas.length > 0 && (
-            <span className="ter"><Fracao feitas={aulasFeitas(uc.id, conteudo.aulas, dados)} total={conteudo.aulas.length} /> aulas</span>
-          )}
+          <span>{uc.ects} ECTS</span>
+          <span>{uc.horas} h de trabalho</span>
+          {pr.total > 0 && <span className="num">{pr.feitas} de {pr.total} aulas · {pr.pct}%</span>}
         </div>
+        {pr.total > 0 && <div className="barra" style={{ marginTop: 16, maxWidth: 420 }}><i style={{ width: `${pr.pct}%` }} /></div>}
       </header>
+
+      {passo && (
+        <section className="proximo" style={{ marginBottom: 32 }} aria-label="Próximo passo">
+          <div>
+            <p className="rot">{passo.rotulo}</p>
+            <h2>{passo.titulo}</h2>
+          </div>
+          <Link className="btn primario" to={passo.to}>{passo.acao}</Link>
+        </section>
+      )}
 
       <div className="separadores" role="tablist">
         {SEPARADORES.filter(([id]) => !(uc.estagio && id === 'aulas')).map(([id, t]) => (
@@ -87,31 +102,40 @@ function Aulas({ uc, conteudo, dados }) {
         const aulas = conteudo.aulas.filter((a) => a.m === m.n)
         const nq = conteudo.questoes.filter((q) => q.m === m.n).length
         const quiz = dados.quizzes[`${uc.id}/m${m.n}`]
+        const feitas = aulas.filter((a) => dados.aulas[`${uc.id}/${a.id}`]).length
+        const completo = aulas.length > 0 && feitas === aulas.length
+        const primeiraPorFazer = aulas.find((a) => !dados.aulas[`${uc.id}/${a.id}`])
         return (
-          <section key={m.n} className="modulo">
+          <section key={m.n} className={`modulo${completo ? ' completo' : ''}`}>
             <div className="modulo-cab">
               <span className="n">{m.n}</span>
               <div><h3>{m.titulo}</h3><p className="topicos">{m.topicos.join(' · ')}</p></div>
+              {aulas.length > 0 && <span className="contagem">{feitas}/{aulas.length}</span>}
             </div>
             <ul className="lista-aulas">
               {aulas.map((a) => {
                 const feita = !!dados.aulas[`${uc.id}/${a.id}`]
+                const atual = a === primeiraPorFazer
                 return (
-                  <li key={a.id}>
-                    <span className={`visto${feita ? ' feito' : ''}`} aria-label={feita ? 'Concluída' : 'Por fazer'} role="img" />
-                    <Link to={`/uc/${uc.id}/aula/${a.id}`}>{a.titulo}</Link>
-                    <span className="ter num">{a.min} min</span>
+                  <li key={a.id} className={feita ? 'feita' : atual ? 'atual' : undefined}>
+                    <Link to={`/uc/${uc.id}/aula/${a.id}`}>
+                      <span className={`visto${feita ? ' feito' : ''}`} aria-label={feita ? 'Concluída' : 'Por fazer'} role="img" />
+                      <span className="t">{a.titulo}</span>
+                      {atual && <span className="etiqueta uc">A seguir</span>}
+                      {a.video && <span className="etiqueta">Vídeo</span>}
+                      <span className="ter num">{a.min} min</span>
+                    </Link>
                   </li>
                 )
               })}
-              {aulas.length === 0 && <li className="ter">Aulas deste módulo em preparação.</li>}
+              {aulas.length === 0 && <li className="ter" style={{ padding: 12 }}>Aulas deste módulo em preparação.</li>}
             </ul>
             {nq > 0 && (
               <div className="modulo-rodape">
                 <span className="sec">Quiz do módulo · {nq} questões</span>
-                {quiz && <span className="ter num">melhor {quiz.melhor}%</span>}
+                {quiz && <span className={`etiqueta`}>Melhor: {quiz.melhor}%</span>}
                 <span className="espaco" />
-                <Link className="btn pequeno" to={`/uc/${uc.id}/quiz/${m.n}`}>{quiz ? 'Repetir quiz' : 'Fazer quiz'}</Link>
+                <Link className={`btn pequeno${completo && !quiz ? ' primario' : ''}`} to={`/uc/${uc.id}/quiz/${m.n}`}>{quiz ? 'Repetir quiz' : 'Fazer quiz'}</Link>
               </div>
             )}
           </section>

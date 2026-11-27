@@ -569,3 +569,27 @@ export const SEMESTRES = [
 ].map((s) => ({ ...s, ucs: UCS.filter((u) => u.ano === s.ano && u.semestre === s.semestre) }))
 
 export const nomeSemestre = (ano, semestre) => `${ano}.º ano · ${semestre}.º semestre`
+
+// Cor de cada UC (matiz OKLCH). Usada em barras, marcadores e cabeçalhos.
+const MATIZ = {
+  'algoritmia-programacao': 250,
+  'estrutura-comportamento-organizacional': 25,
+  'ferramentas-informaticas': 150,
+  'ingles-tecnico': 305,
+  'tecnicas-expressao-comunicacao': 70,
+  'arquitetura-computadores': 205,
+  'bases-dados-1': 340,
+  'desenvolvimento-web-1': 105,
+  'metodos-quantitativos': 280,
+  'programacao-orientada-objetos': 175,
+  'administracao-sistemas-servicos': 45,
+  'bases-dados-2': 355,
+  'desenvolvimento-aplicacoes-moveis': 130,
+  'desenvolvimento-web-2': 85,
+  'redes-comunicacao': 230,
+  estagio: 265,
+}
+for (const uc of UCS) uc.matiz = MATIZ[uc.id] ?? 250
+
+// Variáveis CSS com a cor da UC, para usar em style={corUC(uc)}.
+export const corUC = (uc) => ({ '--uc-h': uc.matiz })
