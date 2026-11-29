@@ -1,0 +1,180 @@
+{
+ "duracao": 97.63,
+ "cenas": [
+  {
+   "titulo": "Teorias da motivação",
+   "corpo": "Módulo 4 · Aula 7\n\n- Teorias de conteúdo: Maslow, Herzberg, McClelland\n- Teorias de processo: Vroom, Adams, Locke",
+   "fala": "Olá! Hoje vamos perceber o que leva as pessoas a esforçar-se no trabalho. As teorias da motivação dividem-se em dois grupos: as de conteúdo, que explicam o que motiva, e as de processo, que explicam como se motiva.",
+   "inicio": 0.0,
+   "fim": 12.84,
+   "frases": [
+    [
+     0.0,
+     0.85
+    ],
+    [
+     1.1,
+     4.02
+    ],
+    [
+     4.27,
+     6.92
+    ],
+    [
+     7.17,
+     12.14
+    ]
+   ]
+  },
+  {
+   "titulo": "Pirâmide de Maslow",
+   "corpo": "5. Autorrealização\n4. Estima\n3. Sociais\n2. Segurança\n1. Fisiológicas",
+   "fala": "Abraham Maslow organizou as necessidades numa pirâmide. Na base, as fisiológicas, como um salário que chegue para viver. Depois a segurança, as necessidades sociais, a estima, e no topo a autorrealização. Só quando um nível está razoavelmente satisfeito é que o seguinte passa a motivar.",
+   "inicio": 12.84,
+   "fim": 29.23,
+   "frases": [
+    [
+     12.84,
+     15.63
+    ],
+    [
+     15.88,
+     19.29
+    ],
+    [
+     19.54,
+     24.31
+    ],
+    [
+     24.56,
+     28.53
+    ]
+   ]
+  },
+  {
+   "titulo": "Os dois fatores de Herzberg",
+   "corpo": "| Higiénicos | Motivadores |\n|---|---|\n| salário, condições, chefia | realização, reconhecimento |\n| se faltam → **insatisfação** | se existem → **satisfação** |",
+   "fala": "Frederick Herzberg separou dois tipos de fatores. Os higiénicos, como o salário e as condições, só evitam a insatisfação. Os motivadores, como o reconhecimento e a responsabilidade, é que criam satisfação. Ou seja: aumentar o salário reduz as queixas, mas não chega para motivar.",
+   "inicio": 29.23,
+   "fim": 46.88,
+   "frases": [
+    [
+     29.23,
+     31.91
+    ],
+    [
+     32.16,
+     36.31
+    ],
+    [
+     36.56,
+     41.17
+    ],
+    [
+     41.42,
+     42.51
+    ],
+    [
+     42.76,
+     46.18
+    ]
+   ]
+  },
+  {
+   "titulo": "McClelland",
+   "corpo": "Três necessidades, em doses diferentes:\n\n- **Realização**\n- **Afiliação**\n- **Poder**",
+   "fala": "David McClelland diz que cada pessoa tem uma mistura de três necessidades: realização, que é a vontade de fazer melhor; afiliação, a vontade de ter boas relações; e poder, a vontade de influenciar. O bom gestor percebe qual pesa mais em cada pessoa.",
+   "inicio": 46.88,
+   "fim": 62.31,
+   "frases": [
+    [
+     46.88,
+     50.38
+    ],
+    [
+     50.63,
+     53.11
+    ],
+    [
+     53.36,
+     56.22
+    ],
+    [
+     56.47,
+     58.64
+    ],
+    [
+     58.89,
+     61.61
+    ]
+   ]
+  },
+  {
+   "titulo": "Expectativa de Vroom",
+   "corpo": "**Motivação = E × I × V**\n\n- **E**xpectativa: consigo?\n- **I**nstrumentalidade: serei recompensado?\n- **V**alência: quero a recompensa?",
+   "fala": "Passamos às teorias de processo. Para Victor Vroom, a motivação é o produto de três crenças: consigo atingir o resultado? Se atingir, recebo a recompensa? E essa recompensa interessa-me? Como é uma multiplicação, se uma delas for zero, a motivação é zero. Um prémio impossível não motiva ninguém.",
+   "inicio": 62.31,
+   "fim": 81.25,
+   "frases": [
+    [
+     62.31,
+     64.26
+    ],
+    [
+     64.51,
+     67.84
+    ],
+    [
+     68.09,
+     69.83
+    ],
+    [
+     70.08,
+     72.08
+    ],
+    [
+     72.33,
+     73.99
+    ],
+    [
+     74.24,
+     78.15
+    ],
+    [
+     78.4,
+     80.55
+    ]
+   ]
+  },
+  {
+   "titulo": "Equidade e objetivos",
+   "corpo": "- **Adams**: comparo o que dou e recebo com os outros\n- **Locke**: objetivos específicos e desafiantes + feedback",
+   "fala": "John Stacy Adams mostrou que as pessoas comparam o que dão e o que recebem com os colegas. Se sentirem injustiça, esforçam-se menos ou saem. E Edwin Locke provou que objetivos específicos e desafiantes, com feedback, motivam mais do que um simples faz o teu melhor. Lembra-te dos objetivos SMART. Bom estudo!",
+   "inicio": 81.25,
+   "fim": 97.63,
+   "frases": [
+    [
+     81.25,
+     85.17
+    ],
+    [
+     85.42,
+     88.36
+    ],
+    [
+     88.61,
+     94.33
+    ],
+    [
+     94.58,
+     96.35
+    ],
+    [
+     96.6,
+     97.63
+    ]
+   ]
+  }
+ ],
+ "origem": "cd25c1aeb1a0abe78e653e531d4ec6383cdfbe22"
+}

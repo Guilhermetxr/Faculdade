@@ -1,0 +1,39 @@
+{
+ "cenas": [
+  {
+   "titulo": "Estratégia e tomada de decisão",
+   "corpo": "Módulo 2 · Aula 4\n\n- Análise SWOT\n- Estratégias de Porter\n- Modelo racional de decisão",
+   "fala": "Olá! Hoje vamos falar de estratégia: como uma organização escolhe o caminho para ganhar aos concorrentes. Vamos usar a análise SWOT, as estratégias de Porter e o modelo racional de decisão."
+  },
+  {
+   "titulo": "Análise SWOT",
+   "corpo": "| | Favorável | Desfavorável |\n|---|---|---|\n| **Interno** | Forças | Fraquezas |\n| **Externo** | Oportunidades | Ameaças |",
+   "fala": "A análise SWOT cruza o interno com o externo. Do lado interno temos forças e fraquezas. Do lado externo, oportunidades e ameaças. É talvez a ferramenta de gestão mais usada no mundo."
+  },
+  {
+   "titulo": "SWOT de uma PME de informática",
+   "corpo": "- **Força**: proximidade com os clientes\n- **Fraqueza**: equipa pequena, pouco conhecida\n- **Oportunidade**: apoios à digitalização\n- **Ameaça**: gigantes da nuvem\n\nCruzar → **estratégias**",
+   "fala": "Imagina uma pequena empresa de informática no interior. Força: está perto dos clientes. Fraqueza: é pequena e pouco conhecida. Oportunidade: há apoios públicos à digitalização. Ameaça: os grandes serviços na nuvem. O valor da SWOT está em cruzar os quadrantes, por exemplo usar a proximidade para aproveitar os apoios."
+  },
+  {
+   "titulo": "Estratégias genéricas de Porter",
+   "corpo": "1. **Liderança pelo custo**: o mais barato\n2. **Diferenciação**: algo único\n3. **Foco**: um segmento estreito\n\nFicar \"no meio\" é arriscado",
+   "fala": "Michael Porter diz que há três caminhos para ganhar vantagem. Ser o mais barato, que é a liderança pelo custo. Oferecer algo único, a diferenciação. Ou concentrar-se num segmento estreito, o foco, como um software só para clínicas veterinárias. Quem não escolhe nenhum fica no meio, e isso é perigoso."
+  },
+  {
+   "titulo": "Modelo racional de decisão",
+   "corpo": "1. Identificar o problema\n2. Definir critérios e pesos\n3. Gerar alternativas\n4. Avaliar\n5. Escolher e implementar\n6. Avaliar resultados",
+   "fala": "Decidir é escolher entre alternativas. O modelo racional tem seis etapas: identificar o problema, definir os critérios e o seu peso, gerar alternativas, avaliá-las, escolher e implementar, e no fim avaliar os resultados."
+  },
+  {
+   "titulo": "Avaliar com pesos",
+   "corpo": "| | Preço ×3 | Desemp. ×2 | Suporte ×1 | Total |\n|---|---|---|---|---|\n| Local | 6 | 8 | 3 | **17** |\n| Nuvem | 12 | 6 | 4 | **22** |",
+   "fala": "Aqui está um exemplo: escolher entre um servidor local e um serviço na nuvem. Dá-se uma pontuação a cada alternativa em cada critério, multiplica-se pelo peso e soma-se. A nuvem ganha com vinte e dois pontos."
+  },
+  {
+   "titulo": "Racionalidade limitada",
+   "corpo": "Herbert Simon:\n\n- Pouco tempo, informação incompleta\n- Escolhe-se o **satisfatório**, não o ótimo\n\nDefinir critérios **antes** de ver as opções",
+   "fala": "Na prática, Herbert Simon notou que os gestores têm racionalidade limitada. Com pouco tempo e informação incompleta, escolhem a primeira solução satisfatória. A dica é definir os critérios antes de olhar para as alternativas. Assim decides melhor. Bom estudo!"
+  }
+ ]
+}

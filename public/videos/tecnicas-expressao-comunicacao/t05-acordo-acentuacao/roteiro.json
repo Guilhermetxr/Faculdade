@@ -1,0 +1,201 @@
+{
+ "duracao": 114.19,
+ "cenas": [
+  {
+   "titulo": "Acordo Ortográfico e português de Portugal",
+   "corpo": "Módulo 4 · Aula 5\n\n- O que mudou com o Acordo\n- Regras de acentuação\n- Portugal e Brasil",
+   "fala": "Olá! Esta aula é especial, sobretudo se aprendeste a escrever no Brasil. Vamos ver o Acordo Ortográfico, as regras de acentuação, e as diferenças entre o português de Portugal e o do Brasil.",
+   "inicio": 0.0,
+   "fim": 11.41,
+   "frases": [
+    [
+     0.0,
+     0.85
+    ],
+    [
+     1.1,
+     4.46
+    ],
+    [
+     4.71,
+     10.71
+    ]
+   ]
+  },
+  {
+   "titulo": "Consoantes mudas",
+   "corpo": "| Antes | Agora |\n|---|---|\n| acção · director | **ação · diretor** |\n| óptimo · exacto | **ótimo · exato** |\n| recepção · aspecto | **receção · aspeto** |\n\nMantêm-se: **facto · contacto**",
+   "fala": "Com o Acordo de mil novecentos e noventa, caem as consoantes que não se pronunciam. Acção passa a ação, óptimo a ótimo, recepção a receção. Mas atenção: em Portugal o c de facto e de contacto pronuncia-se, por isso mantém-se. No Brasil escreve-se fato e contato.",
+   "inicio": 11.41,
+   "fim": 27.22,
+   "frases": [
+    [
+     11.41,
+     15.14
+    ],
+    [
+     15.39,
+     18.64
+    ],
+    [
+     18.89,
+     20.08
+    ],
+    [
+     20.33,
+     24.02
+    ],
+    [
+     24.27,
+     26.52
+    ]
+   ]
+  },
+  {
+   "titulo": "Outras mudanças",
+   "corpo": "- **janeiro**, **primavera** com minúscula\n- **fim de semana**, **dia a dia** sem hífen\n- **hei de**, **há de** sem hífen\n- **micro-ondas**, **autoestrada**, **contrarregra**",
+   "fala": "Os meses e as estações passam a escrever-se com minúscula. As locuções como fim de semana e dia a dia perdem o hífen, e o mesmo acontece a hei de e há de. Nos prefixos, junta-se, como em autoestrada, ou duplica-se o r, como em contrarregra. Mas se as vogais forem iguais, há hífen: micro-ondas.",
+   "inicio": 27.22,
+   "fim": 45.14,
+   "frases": [
+    [
+     27.22,
+     30.38
+    ],
+    [
+     30.63,
+     35.41
+    ],
+    [
+     35.66,
+     40.38
+    ],
+    [
+     40.63,
+     42.97
+    ],
+    [
+     43.22,
+     44.44
+    ]
+   ]
+  },
+  {
+   "titulo": "Acentuação",
+   "corpo": "- **Esdrúxulas**: sempre · *página, código*\n- **Graves**: em -l, -r, -x, -i, -us, -ão… · *fácil, vírus*\n- **Agudas**: em -a, -e, -o, -em · *café, também*\n\n*imagem* ✗ acento",
+   "fala": "A sílaba tónica decide o acento. As esdrúxulas, com a força na antepenúltima, levam sempre acento: página, código. As graves só em certas terminações, como fácil e vírus. As agudas, quando terminam em a, e, o, ou em, como café e também. Por isso, imagem, que é grave, não tem acento.",
+   "inicio": 45.14,
+   "fim": 65.12,
+   "frases": [
+    [
+     45.14,
+     47.28
+    ],
+    [
+     47.53,
+     51.19
+    ],
+    [
+     51.44,
+     52.84
+    ],
+    [
+     53.09,
+     56.53
+    ],
+    [
+     56.78,
+     61.04
+    ],
+    [
+     61.29,
+     64.42
+    ]
+   ]
+  },
+  {
+   "titulo": "Portugal e Brasil: acentos",
+   "corpo": "| Portugal | Brasil |\n|---|---|\n| António | Antônio |\n| económico | econômico |\n| ténis · bebé | tênis · bebê |\n\nhoje fal**a**mos · ontem fal**á**mos",
+   "fala": "Em Portugal, estas vogais são abertas, e por isso levam acento agudo: António, económico, ténis, bebé. No Brasil, levam circunflexo. E no passado, em Portugal escreve-se falámos com acento, para distinguir do presente, falamos.",
+   "inicio": 65.12,
+   "fim": 80.56,
+   "frases": [
+    [
+     65.12,
+     69.3
+    ],
+    [
+     69.55,
+     71.78
+    ],
+    [
+     72.03,
+     74.4
+    ],
+    [
+     74.65,
+     79.86
+    ]
+   ]
+  },
+  {
+   "titulo": "Vocabulário",
+   "corpo": "| Portugal | Brasil |\n|---|---|\n| ecrã · rato | tela · mouse |\n| ficheiro · utilizador | arquivo · usuário |\n| telemóvel · equipa | celular · time |\n| propinas · cadeira | mensalidade · disciplina |",
+   "fala": "No vocabulário, usa sempre os termos europeus nos trabalhos: ecrã, rato, ficheiro, utilizador, telemóvel, equipa. E na faculdade vais ouvir falar de propinas, que é o valor que se paga pelo curso, e de cadeiras, que são as disciplinas.",
+   "inicio": 80.56,
+   "fim": 95.25,
+   "frases": [
+    [
+     80.56,
+     83.91
+    ],
+    [
+     84.16,
+     87.94
+    ],
+    [
+     88.19,
+     94.55
+    ]
+   ]
+  },
+  {
+   "titulo": "A frase",
+   "corpo": "- **Estou a estudar** (não *estudando*)\n- **Envia-me** · **Chamo-me** (pronome depois)\n- **Não me** diz · **já se** sabe\n- Formal: **o senhor / a senhora**",
+   "fala": "Na construção da frase, em Portugal diz-se estou a estudar. O pronome vai normalmente depois do verbo, com hífen: envia-me, chamo-me. Só vai antes depois de palavras como não ou já. E em contexto formal, em vez de você, usa o nome ou o senhor, a senhora. Com prática, vai sair naturalmente. Até à próxima!",
+   "inicio": 95.25,
+   "fim": 114.19,
+   "frases": [
+    [
+     95.25,
+     98.1
+    ],
+    [
+     98.35,
+     101.31
+    ],
+    [
+     101.56,
+     102.9
+    ],
+    [
+     103.15,
+     105.55
+    ],
+    [
+     105.8,
+     110.08
+    ],
+    [
+     110.33,
+     112.63
+    ],
+    [
+     112.88,
+     114.19
+    ]
+   ]
+  }
+ ],
+ "origem": "fa4b282ea504ee99f4446d7c3330ba24aeb18e67"
+}

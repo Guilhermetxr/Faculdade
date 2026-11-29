@@ -1,0 +1,29 @@
+{
+ "cenas": [
+  {
+   "titulo": "Currículo, relatório e regulamento",
+   "corpo": "Módulo 5 · Aula 8\n\n- O curriculum vitae\n- O relatório\n- O regulamento",
+   "fala": "Olá! Hoje vamos ver três textos que vais usar muito: o currículo, para te candidatares a estágios, o relatório, que vais escrever no fim do curso, e o regulamento, que vais ter de ler logo que chegares."
+  },
+  {
+   "titulo": "O currículo",
+   "corpo": "1. Dados pessoais · e-mail profissional\n2. Perfil\n3. Experiência: **mais recente primeiro**\n4. Formação\n5. Competências · línguas (A1–C2)\n6. **Projetos**",
+   "fala": "O currículo tem os teus dados, com um e-mail profissional, um perfil curto, a experiência e a formação, sempre da mais recente para a mais antiga, as competências e as línguas. Em informática, uma secção de projetos com ligações para o teu trabalho vale muito."
+  },
+  {
+   "titulo": "Regras do CV",
+   "corpo": "- Máximo **2 páginas**\n- Verbos de ação: *desenvolvi, configurei*\n- Adaptado a cada vaga\n- Em **PDF**: `CV_Nome_Apelido.pdf`\n- \\+ carta de apresentação",
+   "fala": "No máximo duas páginas, com verbos de ação, sem erros, e adaptado a cada candidatura. Envia em PDF, com um nome de ficheiro claro. E junta uma carta de apresentação a explicar porque queres aquela vaga. Em Portugal é muito usado o modelo Europass."
+  },
+  {
+   "titulo": "O relatório",
+   "corpo": "1. Capa\n2. Índice\n3. Introdução\n4. Desenvolvimento\n5. Conclusão\n6. Referências · Anexos",
+   "fala": "O relatório apresenta e analisa uma atividade. Tem capa, índice automático, introdução com o objetivo, desenvolvimento em capítulos, conclusão com uma reflexão crítica, referências e anexos. No fim do curso vais escrever o relatório de estágio, por isso vale a pena treinar já."
+  },
+  {
+   "titulo": "O regulamento",
+   "corpo": "**Artigo 4.º — Assiduidade**\n\n1 — A frequência é obrigatória.\n2 — Considera-se que…\na) …\nb) …",
+   "fala": "O regulamento é um conjunto de normas, organizado em capítulos e artigos numerados, que se dividem em números e alíneas. A linguagem é objetiva: os estudantes devem, a avaliação compreende. Quando chegares à escola, lê o regulamento de avaliação: lá estão as regras das frequências, dos exames e da época de recurso. Bom estudo!"
+  }
+ ]
+}

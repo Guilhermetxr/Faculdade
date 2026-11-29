@@ -1,68 +1,278 @@
 {
- "duracao": 134.42,
+ "duracao": 145.61,
  "cenas": [
   {
    "titulo": "Apontadores",
    "corpo": "Módulo 6 · Aula 11\n\n- Endereços: `&` e `*`\n- `NULL`\n- Passagem por referência\n- Apontadores e vetores",
    "fala": "Olá! Hoje é a aula que mais distingue o C das outras linguagens: apontadores. Parece difícil, mas a ideia é simples, e no fim vais perceber finalmente o porquê do e comercial no scan f.",
    "inicio": 0.0,
-   "fim": 11.5
+   "fim": 12.49,
+   "frases": [
+    [
+     0.0,
+     0.86
+    ],
+    [
+     1.11,
+     3.9
+    ],
+    [
+     4.15,
+     5.45
+    ],
+    [
+     5.7,
+     11.79
+    ]
+   ]
   },
   {
    "titulo": "Tudo tem um endereço",
    "corpo": "Cada variável vive num **endereço** de memória.\n\nUm **apontador** é uma variável que guarda um endereço.\n\n```c\nint x = 10;\nint *p = &x;   /* p aponta para x */\n```",
    "fala": "Cada variável vive num sítio da memória, que tem um endereço, como uma casa tem uma morada. Um apontador é uma variável que guarda uma morada. Aqui, x vale dez, e p guarda o endereço de x. Dizemos que p aponta para x.",
-   "inicio": 11.5,
-   "fim": 24.85
+   "inicio": 12.49,
+   "fim": 26.61,
+   "frases": [
+    [
+     12.49,
+     17.25
+    ],
+    [
+     17.5,
+     20.46
+    ],
+    [
+     20.71,
+     23.72
+    ],
+    [
+     23.97,
+     25.91
+    ]
+   ]
   },
   {
    "titulo": "& e *",
    "corpo": "| Expressão | Significa | Valor |\n|---|---|---|\n| `x` | valor de x | 10 |\n| `&x` | endereço de x | 0x7ffd… |\n| `p` | o endereço guardado | 0x7ffd… |\n| `*p` | o valor apontado | 10 |\n\n`*p = 25;` → x passa a 25",
    "fala": "Dois operadores. O e comercial dá o endereço de uma variável. O asterisco, numa expressão, dá o valor que está no endereço apontado. Por isso, asterisco p vale dez. E se escreveres asterisco p igual a vinte e cinco, alteras x através do apontador: x passa a valer vinte e cinco.",
-   "inicio": 24.85,
-   "fim": 42.1
+   "inicio": 26.61,
+   "fim": 45.3,
+   "frases": [
+    [
+     26.61,
+     27.97
+    ],
+    [
+     28.22,
+     30.6
+    ],
+    [
+     30.85,
+     34.78
+    ],
+    [
+     35.03,
+     37.56
+    ],
+    [
+     37.81,
+     42.48
+    ],
+    [
+     42.73,
+     44.6
+    ]
+   ]
   },
   {
    "titulo": "O duplo papel do *",
    "corpo": "```c\nint *p;     /* declaração: p é um apontador */\n*p = 25;    /* expressão: o conteúdo de p */\n\nint *q = NULL;\nif (q != NULL) printf(\"%d\", *q);\n```",
    "fala": "Cuidado, o asterisco tem dois papéis. Na declaração, diz que a variável é um apontador. Numa expressão, significa o conteúdo apontado. E um apontador que ainda não aponta para nada deve ser inicializado com NULL. Usar um apontador nulo, ou não inicializado, é um erro grave.",
-   "inicio": 42.1,
-   "fim": 58.71
+   "inicio": 45.3,
+   "fim": 63.0,
+   "frases": [
+    [
+     45.3,
+     48.07
+    ],
+    [
+     48.32,
+     51.41
+    ],
+    [
+     51.66,
+     54.4
+    ],
+    [
+     54.65,
+     58.41
+    ],
+    [
+     58.66,
+     62.3
+    ]
+   ]
   },
   {
    "titulo": "Porque precisamos disto",
    "corpo": "```c\nvoid trocar(int a, int b) {     /* ✗ troca cópias */\n    int aux = a; a = b; b = aux;\n}\n\nvoid trocar(int *a, int *b) {   /* ✓ */\n    int aux = *a; *a = *b; *b = aux;\n}\n\ntrocar(&x, &y);\n```",
    "fala": "Para que servem? Em C, as funções recebem cópias dos argumentos. A primeira versão de trocar troca as cópias, e os originais ficam iguais. Passando os endereços, a função consegue mexer nas variáveis originais. É exatamente isto que o scan f faz: recebe o endereço da variável para lá escrever o valor lido.",
-   "inicio": 58.71,
-   "fim": 76.29
+   "inicio": 63.0,
+   "fim": 82.18,
+   "frases": [
+    [
+     63.0,
+     64.05
+    ],
+    [
+     64.3,
+     67.31
+    ],
+    [
+     67.56,
+     71.66
+    ],
+    [
+     71.91,
+     75.76
+    ],
+    [
+     76.01,
+     78.12
+    ],
+    [
+     78.37,
+     81.48
+    ]
+   ]
   },
   {
    "titulo": "Apontadores e vetores",
    "corpo": "```c\nint v[5] = {10, 20, 30, 40, 50};\nint *p = v;          /* = &v[0] */\n\n*(p + 2)   /* 30, igual a v[2] */\np++;       /* avança um elemento */\n```\n\n`v[i]` ≡ `*(v + i)`",
    "fala": "O nome de um vetor é o endereço do primeiro elemento. Por isso não se usa e comercial ao ler strings. E somar um a um apontador avança um elemento inteiro, não um byte. Daí que v de i e asterisco de v mais i sejam exatamente a mesma coisa.",
-   "inicio": 76.29,
-   "fim": 89.41
+   "inicio": 82.18,
+   "fim": 95.96,
+   "frases": [
+    [
+     82.18,
+     84.92
+    ],
+    [
+     85.17,
+     87.86
+    ],
+    [
+     88.11,
+     91.56
+    ],
+    [
+     91.81,
+     95.26
+    ]
+   ]
   },
   {
    "titulo": "Apontadores para structs",
    "corpo": "```c\nAluno a = {1234, \"Rui\", 14.0};\nAluno *pa = &a;\n\n(*pa).nome    /* forma longa */\npa->nome      /* forma habitual */\npa->media = 15.5;\n```",
    "fala": "Com estruturas, há um atalho. Em vez de escrever asterisco pa entre parênteses, ponto nome, escreves pa seta nome. A seta é só uma forma mais legível. Vais usá-la muito no trabalho prático, em funções que alteram alunos.",
-   "inicio": 89.41,
-   "fim": 102.17
+   "inicio": 95.96,
+   "fim": 109.66,
+   "frases": [
+    [
+     95.96,
+     97.79
+    ],
+    [
+     98.04,
+     102.48
+    ],
+    [
+     102.73,
+     104.84
+    ],
+    [
+     105.09,
+     108.96
+    ]
+   ]
   },
   {
    "titulo": "Treina",
    "corpo": "```c\nint a = 5, b = 7;\nint *p = &a, *q = &b;\n*p = *q + 1;\nq = p;\n*q = *q * 2;\nprintf(\"%d %d\", a, b);\n```\n\nQual é a saída?",
    "fala": "Agora tu. Pausa o vídeo e segue o código com calma. Resposta: asterisco p igual a asterisco q mais um põe a em oito. Depois q passa a apontar para a. Asterisco q vezes dois põe a em dezasseis. O b nunca mudou. A saída é dezasseis, sete.",
-   "inicio": 102.17,
-   "fim": 117.95
+   "inicio": 109.66,
+   "fim": 127.47,
+   "frases": [
+    [
+     109.66,
+     110.71
+    ],
+    [
+     110.96,
+     113.32
+    ],
+    [
+     113.57,
+     114.43
+    ],
+    [
+     114.68,
+     117.94
+    ],
+    [
+     118.19,
+     120.06
+    ],
+    [
+     120.31,
+     123.05
+    ],
+    [
+     123.3,
+     124.62
+    ],
+    [
+     124.87,
+     126.77
+    ]
+   ]
   },
   {
    "titulo": "Resumo",
    "corpo": "- `&x` → endereço · `*p` → valor apontado\n- Inicializa com `NULL`\n- Passar endereços permite alterar originais\n- `v[i]` ≡ `*(v + i)`\n- `pa->campo` ≡ `(*pa).campo`",
    "fala": "Resumindo: o e comercial dá o endereço, o asterisco dá o valor apontado. Inicializa apontadores com NULL. Passar endereços a uma função permite-lhe alterar as variáveis originais. Vetores e apontadores estão ligados. E a seta acede a campos de uma estrutura através de um apontador. Até à próxima!",
-   "inicio": 117.95,
-   "fim": 134.42
+   "inicio": 127.47,
+   "fim": 145.61,
+   "frases": [
+    [
+     127.47,
+     128.5
+    ],
+    [
+     128.75,
+     132.17
+    ],
+    [
+     132.42,
+     134.33
+    ],
+    [
+     134.58,
+     138.14
+    ],
+    [
+     138.39,
+     140.78
+    ],
+    [
+     141.03,
+     144.1
+    ],
+    [
+     144.35,
+     145.61
+    ]
+   ]
   }
  ],
  "origem": "94e410947a837861eb93681dbf01a1cc8e464ef1"

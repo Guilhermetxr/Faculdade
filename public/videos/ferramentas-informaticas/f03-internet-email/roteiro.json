@@ -1,0 +1,172 @@
+{
+ "duracao": 88.39,
+ "cenas": [
+  {
+   "titulo": "Internet, pesquisa e e-mail",
+   "corpo": "Módulo 3 · Aula 3\n\n- URL e browser\n- Pesquisar como um profissional\n- Correio eletrónico\n- Segurança",
+   "fala": "Olá! Nesta aula vamos usar a internet como deve ser: perceber um URL, pesquisar com operadores, escrever e-mails corretos e defender-nos de fraudes.",
+   "inicio": 0.0,
+   "fim": 9.41,
+   "frases": [
+    [
+     0.0,
+     0.87
+    ],
+    [
+     1.12,
+     3.67
+    ],
+    [
+     3.92,
+     8.71
+    ]
+   ]
+  },
+  {
+   "titulo": "Anatomia de um URL",
+   "corpo": "`https://www.ipb.pt/esact/cursos?ano=2026`\n\n- **https**: protocolo cifrado\n- **www.ipb.pt**: domínio\n- **/esact/cursos**: caminho\n- **?ano=2026**: parâmetros",
+   "fala": "A internet é a rede de redes, e a web é um dos serviços que funcionam sobre ela. Cada página tem um URL. Primeiro o protocolo, https, que cifra a comunicação. Depois o domínio, o caminho dentro do site, e por vezes parâmetros.",
+   "inicio": 9.41,
+   "fim": 23.86,
+   "frases": [
+    [
+     9.41,
+     13.67
+    ],
+    [
+     13.92,
+     15.63
+    ],
+    [
+     15.88,
+     19.3
+    ],
+    [
+     19.55,
+     23.16
+    ]
+   ]
+  },
+  {
+   "titulo": "Operadores de pesquisa",
+   "corpo": "| | |\n|---|---|\n| `\"frase exata\"` | aspas |\n| `-palavra` | excluir |\n| `site:ipb.pt` | só num site |\n| `filetype:pdf` | só PDFs |",
+   "fala": "Para pesquisar melhor, usa operadores. Aspas procuram a frase exata. O sinal menos exclui uma palavra. Site dois pontos limita a um site. E filetype dois pontos procura só um tipo de ficheiro, como PDF. E avalia sempre quem escreveu e quando.",
+   "inicio": 23.86,
+   "fim": 40.07,
+   "frases": [
+    [
+     23.86,
+     26.04
+    ],
+    [
+     26.29,
+     28.36
+    ],
+    [
+     28.61,
+     30.56
+    ],
+    [
+     30.81,
+     32.84
+    ],
+    [
+     33.09,
+     36.69
+    ],
+    [
+     36.94,
+     39.37
+    ]
+   ]
+  },
+  {
+   "titulo": "Campos do e-mail",
+   "corpo": "- **Para**: destinatários principais\n- **Cc**: cópia, todos veem\n- **Bcc**: cópia oculta\n- **Assunto** claro · anexos",
+   "fala": "Num e-mail, no campo Para vão os destinatários principais. Em Cc vão os que recebem uma cópia, e todos se veem. Em Bcc a cópia é oculta. Se enviares para muita gente que não se conhece, usa Bcc, para proteger os endereços. E escreve sempre um assunto claro.",
+   "inicio": 40.07,
+   "fim": 55.96,
+   "frases": [
+    [
+     40.07,
+     43.23
+    ],
+    [
+     43.48,
+     46.36
+    ],
+    [
+     46.61,
+     48.46
+    ],
+    [
+     48.71,
+     53.13
+    ],
+    [
+     53.38,
+     55.26
+    ]
+   ]
+  },
+  {
+   "titulo": "Responder e protocolos",
+   "corpo": "- **Responder** · **Responder a todos** · **Reencaminhar**\n- Webmail no browser · cliente instalado\n- **SMTP** envia · **IMAP** sincroniza",
+   "fala": "Responder vai só para quem te escreveu. Responder a todos vai para toda a gente, por isso usa com cuidado. O webmail usa-se no browser, e um cliente é um programa instalado. Por baixo, o SMTP envia as mensagens, e o IMAP mantém tudo sincronizado entre os teus dispositivos.",
+   "inicio": 55.96,
+   "fim": 71.7,
+   "frases": [
+    [
+     55.96,
+     57.88
+    ],
+    [
+     58.13,
+     61.57
+    ],
+    [
+     61.82,
+     65.4
+    ],
+    [
+     65.65,
+     71.0
+    ]
+   ]
+  },
+  {
+   "titulo": "Phishing",
+   "corpo": "Sinais de alerta:\n\n- Urgência e ameaças\n- Remetente estranho\n- Link que não bate certo\n- Anexo inesperado",
+   "fala": "Por fim, o phishing: mensagens falsas que imitam bancos ou serviços para te roubar dados. Desconfia da urgência, de remetentes estranhos e de anexos inesperados. Antes de clicar num link, passa o rato por cima para ver para onde vai. E ativa a autenticação em dois passos. Até à próxima!",
+   "inicio": 71.7,
+   "fim": 88.39,
+   "frases": [
+    [
+     71.7,
+     73.11
+    ],
+    [
+     73.36,
+     76.7
+    ],
+    [
+     76.95,
+     80.66
+    ],
+    [
+     80.91,
+     84.31
+    ],
+    [
+     84.56,
+     86.86
+    ],
+    [
+     87.11,
+     88.39
+    ]
+   ]
+  }
+ ],
+ "origem": "c6ff601857493f423cab0f353ccb2df4a0f5ab8f"
+}

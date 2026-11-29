@@ -1,0 +1,34 @@
+{
+ "cenas": [
+  {
+   "titulo": "Pontuação e problemas críticos",
+   "corpo": "Módulo 4 · Aula 6\n\n- A vírgula\n- Outros sinais\n- Os erros mais frequentes",
+   "fala": "Olá! Hoje vamos ver a pontuação e os erros que aparecem em quase todos os relatórios e e-mails. Se os evitares, a tua escrita melhora logo muito."
+  },
+  {
+   "titulo": "A vírgula",
+   "corpo": "Sim:\n\n- enumerações · vocativo · intercaladas\n- antes de **mas**\n\n**Nunca** entre sujeito e verbo:\n\n✗ *O diretor do departamento, aprovou.*",
+   "fala": "A vírgula usa-se nas enumerações, para isolar o vocativo, como em Ana, envia-me o ficheiro, e para isolar expressões intercaladas. Também antes de mas. Mas há uma regra que nunca podes quebrar: não se põe vírgula entre o sujeito e o verbo, mesmo que o sujeito seja comprido."
+  },
+  {
+   "titulo": "Outros sinais",
+   "corpo": "- **;** partes longas de uma enumeração\n- **:** antes de lista, explicação, citação\n- **\"…\"** citações, títulos\n- **( )** informação acessória",
+   "fala": "O ponto e vírgula separa partes longas. Os dois pontos anunciam uma lista, uma explicação ou uma citação. As aspas marcam citações e títulos. E os parênteses guardam informação acessória."
+  },
+  {
+   "titulo": "Há, à, a",
+   "corpo": "- **há** = existe · tempo passado: *há duas horas*\n- **à** = a + a: *vou à reunião*\n- **a** = tempo futuro: *daqui a duas horas*",
+   "fala": "Agora os erros mais comuns. Há é o verbo haver: há três erros, cheguei há duas horas. À, com acento grave, é a preposição mais o artigo: vou à reunião. E a, sem nada, usa-se para o futuro: daqui a duas horas."
+  },
+  {
+   "titulo": "Porque, porquê, por que",
+   "corpo": "- **Porque** é que não vieste? **Porque** estava doente.\n- Não vieste **porquê**?\n- O motivo **por que** saiu · **Por que** razão?",
+   "fala": "Em Portugal, porque, junto, usa-se na pergunta e na resposta: porque é que não vieste? Porque estava doente. Porquê, com acento, aparece no fim da frase. E por que, separado, quando quer dizer pelo qual, ou antes de razão e motivo."
+  },
+  {
+   "titulo": "O verbo haver e outros",
+   "corpo": "✗ Houveram · ✓ **Houve** problemas\n\n✗ Fazem dois anos · ✓ **Faz** dois anos\n\n✗ tu fizestes · ✓ **tu fizeste**\n\n-**ram** passado · -**rão** futuro",
+   "fala": "O verbo haver, quando quer dizer existir, não vai para o plural: houve problemas, nunca houveram. O mesmo com fazer, no sentido de tempo: faz dois anos. Tu fizeste, sem s no fim. E cuidado com ram, que é passado, e rão, que é futuro. Faz os exercícios para treinar. Até já!"
+  }
+ ]
+}

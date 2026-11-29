@@ -8,8 +8,13 @@ import { marked } from 'marked'
 // "legenda" é opcional: tradução mostrada por baixo (usada nas aulas de inglês).
 
 const VELOCIDADES = [0.75, 1, 1.25, 1.5, 1.75]
-// Divide a fala em frases e estima quando cada uma é dita (proporcional ao número de caracteres).
+// Usa os tempos de cada frase (cena.frases) ou, em roteiros antigos, divide a fala e estima quando cada uma é dita (proporcional ao número de caracteres).
 function fraseAtual(cena, t) {
+  if (cena.frases) {
+    // tempos exatos de cada frase, gravados pelo gerador
+    const k = cena.frases.findIndex(([, fim]) => t < fim)
+    return k === -1 ? cena.frases.length - 1 : k
+  }
   const frases = cena.fala.split(/(?<=[.!?:;])\s+/)
   const total = cena.fala.length
   const fimFala = cena.fim - 0.7 // o roteiro inclui a pausa entre cenas

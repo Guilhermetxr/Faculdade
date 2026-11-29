@@ -2,10 +2,10 @@
 """Gera a narração das videoaulas a partir dos roteiros.
 
 Entrada:  src/content/<uc>/roteiros/<aula>.json
-          { "voz": "pt_PT-tugao-medium" (opcional),
-            "cenas": [{ "titulo", "corpo" (markdown), "fala", "legenda"? , "voz"? }] }
+          { "voz": "pt_PT-tugao-medium" (opcional), "ritmo": 1.0 (opcional, >1 fala mais devagar),
+            "cenas": [{ "titulo", "corpo" (markdown), "fala", "legenda"?, "voz"?, "ritmo"? }] }
 Saída:    public/videos/<uc>/<aula>/narracao.mp3
-          public/videos/<uc>/<aula>/roteiro.json  (as cenas com "inicio" e "fim" em segundos)
+          public/videos/<uc>/<aula>/roteiro.json  (cenas com "inicio"/"fim" e "frases": [[inicio, fim], ...])
 
 Uso:
     python scripts/gerar-narracao.py --vozes <pasta com .onnx> [uc/aula ...]
@@ -16,6 +16,7 @@ Requisitos: pip install piper-tts ; ffmpeg no PATH ; vozes Piper (.onnx + .onnx.
 import argparse
 import hashlib
 import io
+import re
 import json
 import subprocess
 import sys
@@ -26,6 +27,8 @@ RAIZ = Path(__file__).resolve().parent.parent
 CONTEUDO = RAIZ / 'src' / 'content'
 SAIDA = RAIZ / 'public' / 'videos'
 PAUSA_ENTRE_CENAS = 0.7  # segundos de silêncio entre diapositivos
+PAUSA_ENTRE_FRASES = 0.25
+FRASE = re.compile(r'(?<=[.!?:;])\s+')  # igual ao do VideoAula.jsx
 VOZ_PADRAO = 'pt_PT-tugao-medium'
 
 _vozes = {}
@@ -38,11 +41,12 @@ def carregar_voz(nome, pasta):
     return _vozes[nome]
 
 
-def sintetizar(texto, voz):
+def sintetizar(texto, voz, ritmo=1.0):
     """Devolve (frames PCM 16-bit, taxa de amostragem)."""
+    from piper import SynthesisConfig
     buf = io.BytesIO()
     with wave.open(buf, 'wb') as w:
-        voz.synthesize_wav(texto, w)
+        voz.synthesize_wav(texto, w, syn_config=SynthesisConfig(length_scale=ritmo))
     buf.seek(0)
     with wave.open(buf, 'rb') as r:
         return r.readframes(r.getnframes()), r.getframerate()
@@ -60,17 +64,26 @@ def gerar(fonte, pasta_vozes):
     cenas = []
     for i, cena in enumerate(roteiro['cenas']):
         voz = carregar_voz(cena.get('voz') or roteiro.get('voz') or VOZ_PADRAO, pasta_vozes)
-        frames, taxa_cena = sintetizar(cena['fala'], voz)
-        if taxa is None:
-            taxa = taxa_cena
-        elif taxa != taxa_cena:
-            sys.exit(f'{fonte}: vozes com taxas de amostragem diferentes ({taxa} e {taxa_cena})')
-        dur = len(frames) / 2 / taxa
-        silencio = int(PAUSA_ENTRE_CENAS * taxa) * 2 if i < len(roteiro['cenas']) - 1 else 0
-        pcm += frames + bytes(silencio)
-        fim = t + dur + silencio / 2 / taxa
-        cenas.append({**{k: v for k, v in cena.items() if k != 'voz'}, 'inicio': round(t, 2), 'fim': round(fim, 2)})
-        t = fim
+        ritmo = cena.get('ritmo') or roteiro.get('ritmo') or 1.0
+        inicio = t
+        frases = []
+        for k, frase in enumerate(FRASE.split(cena['fala'].strip())):
+            frames, taxa_frase = sintetizar(frase, voz, ritmo)
+            if taxa is None:
+                taxa = taxa_frase
+            elif taxa != taxa_frase:
+                sys.exit(f'{fonte}: vozes com taxas de amostragem diferentes ({taxa} e {taxa_frase})')
+            if k:
+                pcm += bytes(int(PAUSA_ENTRE_FRASES * taxa) * 2)
+                t += PAUSA_ENTRE_FRASES
+            pcm += frames
+            frases.append([round(t, 2), round(t + len(frames) / 2 / taxa, 2)])
+            t += len(frames) / 2 / taxa
+        if i < len(roteiro['cenas']) - 1:
+            pcm += bytes(int(PAUSA_ENTRE_CENAS * taxa) * 2)
+            t += PAUSA_ENTRE_CENAS
+        cenas.append({**{k: v for k, v in cena.items() if k not in ('voz', 'ritmo')},
+                      'inicio': round(inicio, 2), 'fim': round(t, 2), 'frases': frases})
 
     # WAV em memória → MP3 mono 40 kbps (voz: bom equilíbrio entre qualidade e tamanho)
     wav = io.BytesIO()

@@ -1,0 +1,39 @@
+{
+ "cenas": [
+  {
+   "titulo": "A organização e o meio envolvente",
+   "corpo": "Módulo 1 · Aula 1\n\n- O que é uma organização\n- Sistema aberto\n- Ambiente interno e externo\n- Eficácia e eficiência",
+   "fala": "Olá! Bem-vindo a Estrutura e Comportamento Organizacional. Nesta primeira aula vamos perceber o que é uma organização, porque se diz que é um sistema aberto, e como se analisa o ambiente à sua volta."
+  },
+  {
+   "titulo": "O que é uma organização",
+   "corpo": "Pessoas **+** objetivos **+** estrutura\n\n- Empresa de software\n- Hospital, câmara municipal\n- Associação desportiva\n- O politécnico",
+   "fala": "Uma organização é um grupo de pessoas que trabalham de forma coordenada para atingir objetivos comuns. Repara que há sempre três ingredientes: pessoas, objetivos e uma estrutura que diz quem faz o quê. Uma empresa, um hospital ou o próprio politécnico são organizações."
+  },
+  {
+   "titulo": "Um sistema aberto",
+   "corpo": "**Entradas** → transformação → **Saídas**\n\n| Entradas | Saídas |\n|---|---|\n| Pessoas, capital | Produtos e serviços |\n| Matérias-primas | Salários e impostos |\n| Informação | Resíduos |",
+   "fala": "Nenhuma organização vive isolada. Recebe entradas do exterior, como pessoas, dinheiro e informação, transforma-as, e devolve saídas: produtos, serviços, salários, impostos. Por isso é um sistema aberto. O que acontece lá fora afeta-a, e ela afeta o que está à sua volta."
+  },
+  {
+   "titulo": "Ambiente interno",
+   "corpo": "O que a organização **controla**\n\n- Recursos: humanos, financeiros, tecnológicos\n- Estrutura e processos\n- Cultura\n\n→ **pontos fortes** e **pontos fracos**",
+   "fala": "O ambiente interno é tudo o que está dentro da organização e que ela controla: os recursos, a estrutura, os processos e a cultura. Analisá-lo revela os pontos fortes e os pontos fracos."
+  },
+  {
+   "titulo": "Ambiente contextual: PESTAL",
+   "corpo": "| | Exemplo |\n|---|---|\n| **P**olítico | apoios à digitalização |\n| **E**conómico | inflação, juros |\n| **S**ociocultural | teletrabalho |\n| **T**ecnológico | inteligência artificial |\n| **A**mbiental | energia dos centros de dados |\n| **L**egal | RGPD |",
+   "fala": "O ambiente externo tem dois níveis. O contextual afeta todas as organizações e analisa-se com o modelo PESTAL: fatores políticos, económicos, socioculturais, tecnológicos, ambientais e legais. Para uma empresa de software, a lei de proteção de dados, o RGPD, é um fator legal; a inteligência artificial é um fator tecnológico."
+  },
+  {
+   "titulo": "Ambiente transacional",
+   "corpo": "Agentes com quem há **relação direta**\n\n- Clientes e fornecedores\n- Concorrentes e parceiros\n- Reguladores e comunidade\n\nTodos são **stakeholders**",
+   "fala": "O ambiente transacional são os agentes com quem a organização lida diretamente: clientes, fornecedores, concorrentes, parceiros, reguladores e a comunidade. A estes grupos, junto com trabalhadores e acionistas, chamamos stakeholders, ou partes interessadas. Do ambiente externo saem as oportunidades e as ameaças."
+  },
+  {
+   "titulo": "Eficácia e eficiência",
+   "corpo": "- **Eficácia**: atingir o objetivo\n- **Eficiência**: usar bem os recursos\n\nProjeto a tempo, mas com o dobro do orçamento → eficaz, **não** eficiente",
+   "fala": "Para terminar, duas palavras que vais ouvir muitas vezes. Eficácia é atingir o objetivo. Eficiência é usar bem os recursos para lá chegar. Uma equipa que entrega a tempo mas gasta o dobro do orçamento foi eficaz, mas não foi eficiente. Agora lê o texto da aula e faz os exercícios. Até já!"
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "duracao": 88.02,
+ "cenas": [
+  {
+   "titulo": "Expressão não verbal",
+   "corpo": "Módulo 3 · Aula 4\n\n- Os canais não verbais\n- Sinais de insegurança\n- Preparar uma apresentação oral",
+   "fala": "Olá! Quando falas, as pessoas não ouvem só as palavras: veem o teu corpo e ouvem a tua voz. Hoje vamos ver como usar isso a teu favor, sobretudo numa apresentação oral.",
+   "inicio": 0.0,
+   "fim": 11.64,
+   "frases": [
+    [
+     0.0,
+     0.86
+    ],
+    [
+     1.11,
+     3.95
+    ],
+    [
+     4.2,
+     6.86
+    ],
+    [
+     7.11,
+     10.94
+    ]
+   ]
+  },
+  {
+   "titulo": "O corpo fala",
+   "corpo": "- **Postura**: direito, peso nos dois pés\n- **Gestos**: abertos, à altura da cintura\n- **Olhar**: 3 a 5 segundos por pessoa\n- **Voz**: devagar, com pausas",
+   "fala": "A postura deve ser direita, com o peso nos dois pés. Os gestos, abertos e à altura da cintura. O olhar passa por várias pessoas da sala, três a cinco segundos cada. E a voz um pouco mais lenta do que o normal, com pausas antes das ideias importantes.",
+   "inicio": 11.64,
+   "fim": 27.25,
+   "frases": [
+    [
+     11.64,
+     14.73
+    ],
+    [
+     14.98,
+     18.01
+    ],
+    [
+     18.26,
+     22.16
+    ],
+    [
+     22.41,
+     26.55
+    ]
+   ]
+  },
+  {
+   "titulo": "Distâncias",
+   "corpo": "| | |\n|---|---|\n| íntima | até 45 cm |\n| pessoal | até 1,2 m |\n| social | até 3,5 m |\n| pública | mais de 3,5 m |",
+   "fala": "A proxémia estuda a distância entre as pessoas. Edward Hall definiu quatro zonas: íntima, pessoal, social e pública. No contexto profissional, respeita pelo menos a distância de um braço.",
+   "inicio": 27.25,
+   "fim": 39.4,
+   "frases": [
+    [
+     27.25,
+     29.71
+    ],
+    [
+     29.96,
+     32.0
+    ],
+    [
+     32.25,
+     34.75
+    ],
+    [
+     35.0,
+     38.7
+    ]
+   ]
+  },
+  {
+   "titulo": "Sinais de insegurança",
+   "corpo": "- balançar o corpo\n- mexer no cabelo, na cara\n- ler os diapositivos de costas\n- \"pronto\", \"tipo\", \"ééé\"\n- falar depressa demais",
+   "fala": "Há sinais que transmitem insegurança: balançar o corpo, mexer no cabelo, ler os diapositivos de costas para o público, muletas como pronto e tipo, e falar depressa para despachar. Se o corpo contradiz as palavras, o público acredita no corpo.",
+   "inicio": 39.4,
+   "fim": 54.27,
+   "frases": [
+    [
+     39.4,
+     41.49
+    ],
+    [
+     41.74,
+     49.69
+    ],
+    [
+     49.94,
+     53.57
+    ]
+   ]
+  },
+  {
+   "titulo": "Preparar",
+   "corpo": "1. Público e tempo\n2. Abertura · 3 ideias · conclusão\n3. Ensaiar **de pé**, com cronómetro\n4. Gravar-se em vídeo\n5. Preparar as perguntas",
+   "fala": "Para preparar uma apresentação, conhece o público e o tempo. Estrutura-a com uma abertura que prenda, três ideias e uma conclusão. Ensaia de pé, em voz alta, com cronómetro. Grava-te e vê o vídeo. E prepara respostas para as perguntas prováveis.",
+   "inicio": 54.27,
+   "fim": 70.34,
+   "frases": [
+    [
+     54.27,
+     57.64
+    ],
+    [
+     57.89,
+     61.5
+    ],
+    [
+     61.75,
+     64.46
+    ],
+    [
+     64.71,
+     66.61
+    ],
+    [
+     66.86,
+     69.64
+    ]
+   ]
+  },
+  {
+   "titulo": "Durante",
+   "corpo": "- Esperar pelo silêncio\n- Respirar fundo\n- Olhar para o público, não para o ecrã\n- Não sabes? **\"Posso confirmar e enviar depois.\"**",
+   "fala": "No momento, espera que a sala fique em silêncio antes de começar, e respira fundo. Olha para as pessoas, não para o ecrã. E se não souberes responder a uma pergunta, não inventes: diz que vais confirmar e envias a resposta depois. O nervosismo é normal e passa no primeiro minuto. Força!",
+   "inicio": 70.34,
+   "fim": 88.02,
+   "frases": [
+    [
+     70.34,
+     74.7
+    ],
+    [
+     74.95,
+     77.09
+    ],
+    [
+     77.34,
+     80.2
+    ],
+    [
+     80.45,
+     83.59
+    ],
+    [
+     83.84,
+     86.75
+    ],
+    [
+     87.0,
+     88.02
+    ]
+   ]
+  }
+ ],
+ "origem": "fcef29e0bcf167d0ac7c128ee58d63cff3cdc8da"
+}

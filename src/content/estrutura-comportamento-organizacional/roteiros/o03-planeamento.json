@@ -1,0 +1,34 @@
+{
+ "cenas": [
+  {
+   "titulo": "Missão, visão, objetivos e planos",
+   "corpo": "Módulo 2 · Aula 3\n\n- Missão, visão e valores\n- Objetivos SMART\n- Tipos de planos",
+   "fala": "Olá! Entramos no módulo do planeamento, a primeira função da gestão. Vamos ver a diferença entre missão e visão, como escrever bons objetivos, e que tipos de planos existem."
+  },
+  {
+   "titulo": "Missão e visão",
+   "corpo": "- **Missão**: o que fazemos, para quem, porquê\n- **Visão**: o que queremos ser\n- **Valores**: como nos comportamos\n\n> Ser a referência em software para PME do Norte até 2030",
+   "fala": "A missão é a razão de ser da organização: o que faz, para quem e porquê. A visão é o futuro que quer alcançar, ambicioso e inspirador. E os valores são os princípios que guiam o comportamento. A frase no ecrã, ser a referência em software para PME do Norte até dois mil e trinta, é uma visão."
+  },
+  {
+   "titulo": "Objetivos SMART",
+   "corpo": "| | |\n|---|---|\n| **S** | Específico |\n| **M** | Mensurável |\n| **A** | Atingível |\n| **R** | Relevante |\n| **T** | Temporal |",
+   "fala": "Os objetivos concretizam a missão e a visão. E um bom objetivo é SMART: específico, mensurável, atingível, relevante e com prazo."
+  },
+  {
+   "titulo": "Exemplo",
+   "corpo": "✗ Melhorar o apoio ao cliente\n\n✓ Reduzir o tempo médio de resposta de **48 h** para **24 h** até ao **fim de junho**",
+   "fala": "Repara na diferença. Melhorar o apoio ao cliente é uma intenção, não um objetivo. Reduzir o tempo médio de resposta de quarenta e oito para vinte e quatro horas até ao fim de junho já é SMART: diz o quê, quanto e até quando."
+  },
+  {
+   "titulo": "Tipos de planos",
+   "corpo": "| Plano | Nível | Horizonte |\n|---|---|---|\n| **Estratégico** | Topo | 3 a 5 anos |\n| **Tático** | Intermédio | 1 ano |\n| **Operacional** | Equipas | dias a meses |",
+   "fala": "Os planos acompanham os níveis de gestão. O estratégico é do topo e olha a três a cinco anos. O tático é dos departamentos, normalmente a um ano. E o operacional é das equipas, para dias ou meses."
+  },
+  {
+   "titulo": "Permanentes ou de uso único",
+   "corpo": "- **Permanentes**: políticas, procedimentos, regras\n- **De uso único**: projetos, programas, orçamentos\n- **Contingência**: e se correr mal?",
+   "fala": "Os planos podem ainda ser permanentes, como as regras e os procedimentos usados sempre que surge a situação, ou de uso único, como um projeto ou um orçamento. E como o ambiente muda, convém ter planos de contingência para os cenários mais prováveis. Faz agora os exercícios da aula. Até já!"
+  }
+ ]
+}

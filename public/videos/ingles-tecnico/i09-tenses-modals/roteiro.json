@@ -1,0 +1,210 @@
+{
+ "duracao": 84.15,
+ "cenas": [
+  {
+   "titulo": "Verb tenses and modals",
+   "corpo": "Module 5 · Lesson 9\n\n- Present simple and continuous\n- Past simple and present perfect\n- Future\n- Modal verbs",
+   "fala": "Olá! Hoje é dia de gramática: os tempos verbais que mais aparecem em textos de informática, e os verbos modais. Calma, vamos com muitos exemplos.",
+   "inicio": 0.0,
+   "fim": 10.45,
+   "frases": [
+    [
+     0.0,
+     0.86
+    ],
+    [
+     1.11,
+     2.75
+    ],
+    [
+     3.0,
+     7.25
+    ],
+    [
+     7.5,
+     9.75
+    ]
+   ]
+  },
+  {
+   "titulo": "Present simple and continuous",
+   "corpo": "The CPU **processes** instructions.\n\nIt **doesn't** work. · **Does** it work?\n\nThe system **is updating** now.",
+   "fala": "The present simple describes facts and how things work. The CPU processes instructions. With he, she, or it, add an s. The present continuous describes what is happening now. The system is updating.",
+   "legenda": "O present simple descreve factos e como as coisas funcionam. O processador processa instruções. Com he, she ou it, junta um s. O present continuous descreve o que está a acontecer agora. O sistema está a atualizar.",
+   "inicio": 10.45,
+   "fim": 24.66,
+   "frases": [
+    [
+     10.45,
+     13.58
+    ],
+    [
+     13.83,
+     16.28
+    ],
+    [
+     16.53,
+     18.73
+    ],
+    [
+     18.98,
+     22.26
+    ],
+    [
+     22.51,
+     23.96
+    ]
+   ]
+  },
+  {
+   "titulo": "Past simple or present perfect?",
+   "corpo": "I **installed** it **yesterday**.\n\nI **have installed** it. (já está)\n\nalready · yet · just · ever · never",
+   "fala": "If you say when, use the past simple. I installed it yesterday. If the time is not important, use the present perfect. I have installed the update. It is installed now.",
+   "legenda": "Se dizes quando, usa o past simple. Instalei-o ontem. Se o momento não é importante, usa o present perfect. Já instalei a atualização. Agora está instalada.",
+   "inicio": 24.66,
+   "fim": 37.45,
+   "frases": [
+    [
+     24.66,
+     27.48
+    ],
+    [
+     27.73,
+     29.35
+    ],
+    [
+     29.6,
+     33.06
+    ],
+    [
+     33.31,
+     35.06
+    ],
+    [
+     35.31,
+     36.75
+    ]
+   ]
+  },
+  {
+   "titulo": "The future",
+   "corpo": "The new version **will be** faster.\n\nWe **are going to** buy new laptops.",
+   "fala": "For predictions, use will. The new version will be faster. For plans, use going to. We are going to buy new laptops next month.",
+   "legenda": "Para previsões, usa will. A nova versão vai ser mais rápida. Para planos, usa going to. Vamos comprar portáteis novos no próximo mês.",
+   "inicio": 37.45,
+   "fim": 47.36,
+   "frases": [
+    [
+     37.45,
+     39.22
+    ],
+    [
+     39.47,
+     41.58
+    ],
+    [
+     41.83,
+     43.69
+    ],
+    [
+     43.94,
+     46.66
+    ]
+   ]
+  },
+  {
+   "titulo": "Modal verbs",
+   "corpo": "| | |\n|---|---|\n| **can** | conseguir, poder |\n| **must** | ter de (forte) |\n| **should** | dever (conselho) |\n| **may · might** | talvez |",
+   "fala": "Modal verbs go with another verb, with no to and no s. She can code in Python. You must change your password. You should back up your files. The update may take ten minutes.",
+   "legenda": "Os verbos modais vão com outro verbo, sem to e sem s. Ela sabe programar em Python. Tens de mudar a tua palavra-passe. Devias fazer cópias dos teus ficheiros. A atualização pode demorar dez minutos.",
+   "inicio": 47.36,
+   "fim": 59.53,
+   "frases": [
+    [
+     47.36,
+     50.92
+    ],
+    [
+     51.17,
+     52.57
+    ],
+    [
+     52.82,
+     54.67
+    ],
+    [
+     54.92,
+     56.52
+    ],
+    [
+     56.77,
+     58.83
+    ]
+   ]
+  },
+  {
+   "titulo": "Mustn't or don't have to?",
+   "corpo": "You **mustn't** share it. → é **proibido**\n\nYou **don't have to** restart. → **não é preciso**",
+   "fala": "Be careful with these two. You mustn't share your password means it is forbidden. You don't have to restart means it is not necessary.",
+   "legenda": "Cuidado com estes dois. You mustn't share your password significa que é proibido. You don't have to restart significa que não é necessário.",
+   "inicio": 59.53,
+   "fim": 67.98,
+   "frases": [
+    [
+     59.53,
+     61.15
+    ],
+    [
+     61.4,
+     64.14
+    ],
+    [
+     64.39,
+     67.28
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Factos → **present simple**\n- Agora → **present continuous**\n- Com data → **past simple**\n- Sem data → **present perfect**\n- Modais: sem *to*, sem *-s*",
+   "fala": "Resumindo: para factos, present simple. Para o que acontece agora, present continuous. Com uma data no passado, past simple. Sem data, present perfect. E os modais nunca levam to nem s. Faz os exercícios da aula. Até já!",
+   "inicio": 67.98,
+   "fim": 84.15,
+   "frases": [
+    [
+     67.98,
+     69.01
+    ],
+    [
+     69.26,
+     70.89
+    ],
+    [
+     71.14,
+     73.55
+    ],
+    [
+     73.8,
+     76.0
+    ],
+    [
+     76.25,
+     78.12
+    ],
+    [
+     78.37,
+     80.81
+    ],
+    [
+     81.06,
+     82.84
+    ],
+    [
+     83.09,
+     84.15
+    ]
+   ]
+  }
+ ],
+ "origem": "dba1926e79a619d2f3187e0adfba2ed1f1e99f37"
+}

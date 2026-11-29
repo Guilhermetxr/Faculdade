@@ -1,0 +1,225 @@
+{
+ "duracao": 113.69,
+ "cenas": [
+  {
+   "titulo": "As funções do gestor",
+   "corpo": "Módulo 1 · Aula 2\n\n- Planear, organizar, dirigir, controlar\n- Níveis de gestão\n- Competências de Katz\n- Papéis de Mintzberg",
+   "fala": "Olá! Nesta aula vamos ver o que faz, afinal, um gestor. Vamos estudar as quatro funções da gestão, os níveis de gestão, as competências de Katz e os papéis de Mintzberg.",
+   "inicio": 0.0,
+   "fim": 10.65,
+   "frases": [
+    [
+     0.0,
+     0.87
+    ],
+    [
+     1.12,
+     4.14
+    ],
+    [
+     4.39,
+     9.95
+    ]
+   ]
+  },
+  {
+   "titulo": "Gerir",
+   "corpo": "Conseguir que as coisas sejam feitas **através de outras pessoas**\n\ncom eficácia **e** eficiência",
+   "fala": "Gerir é conseguir que as coisas sejam feitas através de outras pessoas, de forma eficaz e eficiente. E atenção: o gestor não é só o diretor-geral. O chefe da equipa de suporte informático também gere.",
+   "inicio": 10.65,
+   "fim": 23.32,
+   "frases": [
+    [
+     10.65,
+     16.21
+    ],
+    [
+     16.46,
+     17.61
+    ],
+    [
+     17.86,
+     19.64
+    ],
+    [
+     19.89,
+     22.62
+    ]
+   ]
+  },
+  {
+   "titulo": "O ciclo POCD",
+   "corpo": "| Função | Pergunta |\n|---|---|\n| **P**laneamento | Onde queremos chegar? |\n| **O**rganização | Quem faz o quê? |\n| **D**ireção | Como mobilizar as pessoas? |\n| **C**ontrolo | Estamos a conseguir? |",
+   "fala": "Desde Henri Fayol que a gestão se descreve como quatro funções. Planear: decidir onde queremos chegar. Organizar: dividir o trabalho e os recursos. Dirigir: motivar e comunicar. E controlar: verificar se estamos a conseguir. Se houver desvios, volta-se a planear, e o ciclo recomeça.",
+   "inicio": 23.32,
+   "fim": 45.34,
+   "frases": [
+    [
+     23.32,
+     26.67
+    ],
+    [
+     26.92,
+     28.01
+    ],
+    [
+     28.26,
+     29.93
+    ],
+    [
+     30.18,
+     31.33
+    ],
+    [
+     31.58,
+     33.8
+    ],
+    [
+     34.05,
+     35.12
+    ],
+    [
+     35.37,
+     36.89
+    ],
+    [
+     37.14,
+     38.42
+    ],
+    [
+     38.67,
+     40.58
+    ],
+    [
+     40.83,
+     44.64
+    ]
+   ]
+  },
+  {
+   "titulo": "Níveis de gestão",
+   "corpo": "- **Topo**: estratégia, longo prazo\n- **Intermédio**: planos táticos\n- **Operacional**: o dia a dia das equipas",
+   "fala": "Há três níveis de gestão. A gestão de topo toma as decisões estratégicas, de longo prazo. A gestão intermédia traduz essa estratégia em planos para cada departamento. E a gestão operacional acompanha o trabalho do dia a dia.",
+   "inicio": 45.34,
+   "fim": 58.42,
+   "frases": [
+    [
+     45.34,
+     46.98
+    ],
+    [
+     47.23,
+     50.69
+    ],
+    [
+     50.94,
+     54.68
+    ],
+    [
+     54.93,
+     57.72
+    ]
+   ]
+  },
+  {
+   "titulo": "Competências de Katz",
+   "corpo": "- **Técnicas**: saber fazer\n- **Humanas**: trabalhar com pessoas\n- **Conceptuais**: ver o todo\n\nQuanto mais alto o nível, mais pesam as **conceptuais**",
+   "fala": "Robert Katz identificou três competências. As técnicas: saber fazer o trabalho. As humanas: comunicar e motivar. E as conceptuais: ver a organização como um todo. Quanto mais alto o nível, mais pesam as conceptuais. É por isso que um ótimo programador, quando é promovido a chefe, tem de aprender muito mais do que programar.",
+   "inicio": 58.42,
+   "fim": 80.5,
+   "frases": [
+    [
+     58.42,
+     60.97
+    ],
+    [
+     61.22,
+     62.46
+    ],
+    [
+     62.71,
+     64.22
+    ],
+    [
+     64.47,
+     65.7
+    ],
+    [
+     65.95,
+     67.39
+    ],
+    [
+     67.64,
+     69.07
+    ],
+    [
+     69.32,
+     71.16
+    ],
+    [
+     71.41,
+     74.33
+    ],
+    [
+     74.58,
+     79.8
+    ]
+   ]
+  },
+  {
+   "titulo": "Os papéis de Mintzberg",
+   "corpo": "| Família | Papéis |\n|---|---|\n| Interpessoais | figura de proa, líder, ligação |\n| Informacionais | monitor, disseminador, porta-voz |\n| Decisórios | empreendedor, perturbações, recursos, negociador |",
+   "fala": "Henry Mintzberg observou gestores reais e viu que passam o dia a saltar entre dez papéis, em três famílias. Interpessoais, como representar a empresa. Informacionais, como recolher e passar informação. E decisórios, como negociar ou resolver uma crise. Quando o servidor vai abaixo e o chefe reorganiza tudo para o repor, está no papel de gestor de perturbações.",
+   "inicio": 80.5,
+   "fim": 101.74,
+   "frases": [
+    [
+     80.5,
+     86.22
+    ],
+    [
+     86.47,
+     88.91
+    ],
+    [
+     89.16,
+     92.36
+    ],
+    [
+     92.61,
+     95.57
+    ],
+    [
+     95.82,
+     101.04
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Gestão = **POCD**\n- Topo · intermédio · operacional\n- Técnicas · humanas · conceptuais\n- 10 papéis em 3 famílias",
+   "fala": "Resumindo: a gestão são quatro funções em ciclo, exercidas em três níveis, com três tipos de competências e dez papéis. Lê o texto e testa-te com os exercícios. Até à próxima!",
+   "inicio": 101.74,
+   "fim": 113.69,
+   "frases": [
+    [
+     101.74,
+     102.83
+    ],
+    [
+     103.08,
+     109.31
+    ],
+    [
+     109.56,
+     112.14
+    ],
+    [
+     112.39,
+     113.69
+    ]
+   ]
+  }
+ ],
+ "origem": "fde87cbb6a313d48ba00a52a9ba45c6dac7d319f"
+}

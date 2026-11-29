@@ -1,0 +1,29 @@
+{
+ "cenas": [
+  {
+   "titulo": "Ata, carta, circular e comunicado",
+   "corpo": "Módulo 5 · Aula 7\n\n- A ata\n- A carta formal\n- Circular e comunicado",
+   "fala": "Olá! Os textos administrativos seguem modelos fixos. Não se espera criatividade, espera-se rigor. Hoje vamos ver a ata, a carta formal, a circular e o comunicado."
+  },
+  {
+   "titulo": "A ata",
+   "corpo": "1. Número da ata\n2. Data, hora e local\n3. Presenças\n4. **Ordem de trabalhos**\n5. **Deliberações**\n6. Encerramento e assinaturas",
+   "fala": "A ata é o registo oficial de uma reunião. Tem um número, a data, a hora e o local, quem esteve presente, a ordem de trabalhos, e, sobretudo, as deliberações, ou seja, o que se decidiu. Termina com o encerramento e as assinaturas."
+  },
+  {
+   "titulo": "Regras da ata",
+   "corpo": "- Texto **seguido**, sem parágrafos\n- Números e datas **por extenso**\n- Verbos no **pretérito**\n\n> Aos doze dias do mês de março de dois mil e vinte e seis…",
+   "fala": "A ata escreve-se em texto seguido, sem parágrafos nem espaços, para que ninguém possa acrescentar nada depois. Os números e as datas vão por extenso, e os verbos no passado. Começa muitas vezes assim: aos doze dias do mês de março."
+  },
+  {
+   "titulo": "A carta formal",
+   "corpo": "Remetente · Destinatário · Local e data\n\n**Assunto**: Pedido de estágio\n\n**Exmo. Senhor Diretor,**\n\nVenho por este meio solicitar…\n\n**Com os melhores cumprimentos,**",
+   "fala": "A carta formal tem o remetente, o destinatário, o local e a data, e um assunto claro. Começa com um vocativo, como Excelentíssimo Senhor Diretor. No corpo, diz logo o motivo: venho por este meio solicitar. E termina com uma despedida, como com os melhores cumprimentos, e a assinatura."
+  },
+  {
+   "titulo": "Circular e comunicado",
+   "corpo": "| | Para quem | Para quê |\n|---|---|---|\n| **Circular** | vários destinatários | informar, instruir |\n| **Comunicado** | o público, a imprensa | tornar público |",
+   "fala": "A circular é o mesmo texto enviado a vários destinatários, para os informar ou dar instruções, como uma circular da direção a todos os professores. O comunicado dirige-se ao público ou à imprensa, para tornar pública uma informação, como uma falha nos serviços de uma empresa. Até à próxima!"
+  }
+ ]
+}

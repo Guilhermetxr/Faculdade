@@ -1,0 +1,209 @@
+{
+ "duracao": 105.54,
+ "cenas": [
+  {
+   "titulo": "Estratégia e tomada de decisão",
+   "corpo": "Módulo 2 · Aula 4\n\n- Análise SWOT\n- Estratégias de Porter\n- Modelo racional de decisão",
+   "fala": "Olá! Hoje vamos falar de estratégia: como uma organização escolhe o caminho para ganhar aos concorrentes. Vamos usar a análise SWOT, as estratégias de Porter e o modelo racional de decisão.",
+   "inicio": 0.0,
+   "fim": 11.07,
+   "frases": [
+    [
+     0.0,
+     0.88
+    ],
+    [
+     1.13,
+     2.85
+    ],
+    [
+     3.1,
+     6.21
+    ],
+    [
+     6.46,
+     10.37
+    ]
+   ]
+  },
+  {
+   "titulo": "Análise SWOT",
+   "corpo": "| | Favorável | Desfavorável |\n|---|---|---|\n| **Interno** | Forças | Fraquezas |\n| **Externo** | Oportunidades | Ameaças |",
+   "fala": "A análise SWOT cruza o interno com o externo. Do lado interno temos forças e fraquezas. Do lado externo, oportunidades e ameaças. É talvez a ferramenta de gestão mais usada no mundo.",
+   "inicio": 11.07,
+   "fim": 23.01,
+   "frases": [
+    [
+     11.07,
+     13.43
+    ],
+    [
+     13.68,
+     16.34
+    ],
+    [
+     16.59,
+     19.41
+    ],
+    [
+     19.66,
+     22.31
+    ]
+   ]
+  },
+  {
+   "titulo": "SWOT de uma PME de informática",
+   "corpo": "- **Força**: proximidade com os clientes\n- **Fraqueza**: equipa pequena, pouco conhecida\n- **Oportunidade**: apoios à digitalização\n- **Ameaça**: gigantes da nuvem\n\nCruzar → **estratégias**",
+   "fala": "Imagina uma pequena empresa de informática no interior. Força: está perto dos clientes. Fraqueza: é pequena e pouco conhecida. Oportunidade: há apoios públicos à digitalização. Ameaça: os grandes serviços na nuvem. O valor da SWOT está em cruzar os quadrantes, por exemplo usar a proximidade para aproveitar os apoios.",
+   "inicio": 23.01,
+   "fim": 45.25,
+   "frases": [
+    [
+     23.01,
+     25.82
+    ],
+    [
+     26.07,
+     27.05
+    ],
+    [
+     27.3,
+     28.88
+    ],
+    [
+     29.13,
+     30.23
+    ],
+    [
+     30.48,
+     32.17
+    ],
+    [
+     32.42,
+     33.66
+    ],
+    [
+     33.91,
+     36.01
+    ],
+    [
+     36.26,
+     37.34
+    ],
+    [
+     37.59,
+     39.42
+    ],
+    [
+     39.67,
+     44.55
+    ]
+   ]
+  },
+  {
+   "titulo": "Estratégias genéricas de Porter",
+   "corpo": "1. **Liderança pelo custo**: o mais barato\n2. **Diferenciação**: algo único\n3. **Foco**: um segmento estreito\n\nFicar \"no meio\" é arriscado",
+   "fala": "Michael Porter diz que há três caminhos para ganhar vantagem. Ser o mais barato, que é a liderança pelo custo. Oferecer algo único, a diferenciação. Ou concentrar-se num segmento estreito, o foco, como um software só para clínicas veterinárias. Quem não escolhe nenhum fica no meio, e isso é perigoso.",
+   "inicio": 45.25,
+   "fim": 62.88,
+   "frases": [
+    [
+     45.25,
+     48.19
+    ],
+    [
+     48.44,
+     51.11
+    ],
+    [
+     51.36,
+     53.95
+    ],
+    [
+     54.2,
+     59.12
+    ],
+    [
+     59.37,
+     62.18
+    ]
+   ]
+  },
+  {
+   "titulo": "Modelo racional de decisão",
+   "corpo": "1. Identificar o problema\n2. Definir critérios e pesos\n3. Gerar alternativas\n4. Avaliar\n5. Escolher e implementar\n6. Avaliar resultados",
+   "fala": "Decidir é escolher entre alternativas. O modelo racional tem seis etapas: identificar o problema, definir os critérios e o seu peso, gerar alternativas, avaliá-las, escolher e implementar, e no fim avaliar os resultados.",
+   "inicio": 62.88,
+   "fim": 77.17,
+   "frases": [
+    [
+     62.88,
+     65.53
+    ],
+    [
+     65.78,
+     68.14
+    ],
+    [
+     68.39,
+     76.47
+    ]
+   ]
+  },
+  {
+   "titulo": "Avaliar com pesos",
+   "corpo": "| | Preço ×3 | Desemp. ×2 | Suporte ×1 | Total |\n|---|---|---|---|---|\n| Local | 6 | 8 | 3 | **17** |\n| Nuvem | 12 | 6 | 4 | **22** |",
+   "fala": "Aqui está um exemplo: escolher entre um servidor local e um serviço na nuvem. Dá-se uma pontuação a cada alternativa em cada critério, multiplica-se pelo peso e soma-se. A nuvem ganha com vinte e dois pontos.",
+   "inicio": 77.17,
+   "fim": 90.18,
+   "frases": [
+    [
+     77.17,
+     78.62
+    ],
+    [
+     78.87,
+     81.66
+    ],
+    [
+     81.91,
+     86.92
+    ],
+    [
+     87.17,
+     89.48
+    ]
+   ]
+  },
+  {
+   "titulo": "Racionalidade limitada",
+   "corpo": "Herbert Simon:\n\n- Pouco tempo, informação incompleta\n- Escolhe-se o **satisfatório**, não o ótimo\n\nDefinir critérios **antes** de ver as opções",
+   "fala": "Na prática, Herbert Simon notou que os gestores têm racionalidade limitada. Com pouco tempo e informação incompleta, escolhem a primeira solução satisfatória. A dica é definir os critérios antes de olhar para as alternativas. Assim decides melhor. Bom estudo!",
+   "inicio": 90.18,
+   "fim": 105.54,
+   "frases": [
+    [
+     90.18,
+     94.26
+    ],
+    [
+     94.51,
+     98.85
+    ],
+    [
+     99.1,
+     102.56
+    ],
+    [
+     102.81,
+     104.22
+    ],
+    [
+     104.47,
+     105.54
+    ]
+   ]
+  }
+ ],
+ "origem": "f9d84184b032067a253907b5f6921e907bc55e51"
+}

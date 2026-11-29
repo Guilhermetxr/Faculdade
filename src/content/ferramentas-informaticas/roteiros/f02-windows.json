@@ -1,0 +1,34 @@
+{
+ "cenas": [
+  {
+   "titulo": "O sistema operativo Windows",
+   "corpo": "Módulo 2 · Aula 2\n\n- Ficheiros, pastas e caminhos\n- Atalhos essenciais\n- Compactação\n- Definições",
+   "fala": "Olá! Hoje vamos dominar o Windows: gerir ficheiros e pastas, os atalhos que te poupam horas, compactar ficheiros e configurar o sistema."
+  },
+  {
+   "titulo": "Ficheiros e caminhos",
+   "corpo": "`relatorio.docx` · `foto.jpg` · `dados.xlsx`\n\n`C:\\Users\\Ana\\Documents\\EsACT\\relatorio.docx`\n\nProibidos: `\\ / : * ? \" < > |`",
+   "fala": "Um ficheiro tem um nome e uma extensão, que indica o tipo: docx para texto, jpg para imagem, xlsx para folha de cálculo. As pastas organizam os ficheiros numa árvore, e o caminho diz onde está cada um. Nos nomes, há alguns caracteres proibidos, como o ponto de interrogação e o asterisco."
+  },
+  {
+   "titulo": "Atalhos essenciais",
+   "corpo": "| Ação | Atalho |\n|---|---|\n| Copiar · cortar · colar | Ctrl+C · X · V |\n| Desfazer | Ctrl+Z |\n| Mudar o nome | F2 |\n| Explorador | Windows+E |\n| Eliminar de vez | Shift+Delete |",
+   "fala": "Estes atalhos vais usar todos os dias. Control C, X e V para copiar, cortar e colar. Control Z para desfazer. F2 para mudar o nome. Windows E abre o Explorador. E Shift Delete elimina sem passar pela Reciclagem, por isso cuidado."
+  },
+  {
+   "titulo": "Selecionar e arrastar",
+   "corpo": "- **Shift**+clique: intervalo seguido\n- **Ctrl**+clique: vários soltos\n- Arrastar na mesma unidade → **move**\n- Arrastar para outra unidade → **copia**",
+   "fala": "Para selecionar vários ficheiros seguidos, clica no primeiro e faz Shift clique no último. Para ficheiros soltos, usa Control clique. E repara: arrastar dentro da mesma unidade move o ficheiro, mas arrastar para uma pen copia-o."
+  },
+  {
+   "titulo": "Compactação",
+   "corpo": "Botão direito → **Comprimir para ZIP**\n\nBotão direito → **Extrair tudo**\n\nTexto comprime muito · JPG e MP4 quase nada",
+   "fala": "Compactar junta vários ficheiros num só arquivo ZIP, ótimo para enviar por e-mail. É só clicar com o botão direito e escolher comprimir. Para abrir, extrair tudo. Documentos de texto ficam muito mais pequenos, mas fotografias e vídeos quase não mudam, porque já vêm comprimidos."
+  },
+  {
+   "titulo": "Definições",
+   "corpo": "**Windows+I**\n\n- Personalização · Sistema\n- Aplicações predefinidas\n- Contas · Windows Update\n\n**Ctrl+Shift+Esc** → Gestor de Tarefas",
+   "fala": "As Definições abrem-se com Windows I. Aí personalizas o aspeto, escolhes as aplicações predefinidas, geres contas e manténs o Windows Update em dia. E se um programa bloquear, Control Shift Escape abre o Gestor de Tarefas, onde o podes terminar. Bom trabalho!"
+  }
+ ]
+}

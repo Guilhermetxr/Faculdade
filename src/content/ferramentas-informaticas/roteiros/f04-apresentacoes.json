@@ -1,0 +1,34 @@
+{
+ "cenas": [
+  {
+   "titulo": "Apresentações",
+   "corpo": "Módulo 4 · Aula 4\n\n- Storyboarding\n- Modelo global\n- Objetos, transições e animações\n- Hiperligações",
+   "fala": "Olá! Hoje vamos aprender a fazer apresentações que ajudam quem fala, em vez de o atrapalhar. Funciona igual no PowerPoint, no Impress e no Google Slides."
+  },
+  {
+   "titulo": "Primeiro o storyboard",
+   "corpo": "1. Mensagem principal numa frase\n2. Público e tempo\n3. Sequência das ideias\n4. Uma imagem por ideia\n\n≈ **1 diapositivo por minuto**",
+   "fala": "Antes de abrir o programa, faz um storyboard em papel. Qual é a mensagem principal? Quem é o público, e quanto tempo tens? Que sequência de ideias leva à conclusão? Conta com um diapositivo por minuto, e uma ideia por diapositivo."
+  },
+  {
+   "titulo": "O modelo global",
+   "corpo": "Define **uma vez**, aplica a **todos**:\n\n- tipos de letra e cores\n- logótipo\n- posição dos títulos\n- numeração",
+   "fala": "O modelo global de diapositivos define a aparência de todos de uma só vez: letras, cores, logótipo e numeração. O erro mais comum é pôr o logótipo à mão em cada diapositivo. Põe-no no modelo global, e pronto."
+  },
+  {
+   "titulo": "Transições e animações",
+   "corpo": "- **Transição**: entre diapositivos\n- **Animação**: num objeto\n\nPoucas, sempre do mesmo tipo",
+   "fala": "Uma transição é o efeito na passagem de um diapositivo para o seguinte. Uma animação é o efeito num objeto dentro do diapositivo. Usa-as com moderação, e sempre do mesmo tipo. Mostrar pontos um a um ajuda. Dez efeitos diferentes distraem."
+  },
+  {
+   "titulo": "Hiperligações",
+   "corpo": "**Ctrl+K** para:\n\n- um site\n- outro diapositivo\n- um ficheiro ou e-mail",
+   "fala": "Com Control K crias uma hiperligação. Pode apontar para um site, para um ficheiro, ou para outro diapositivo da mesma apresentação, o que permite fazer menus e apresentações não lineares."
+  },
+  {
+   "titulo": "Apresentar",
+   "corpo": "- **F5**: do início\n- **Shift+F5**: do diapositivo atual\n- **Vista do orador**: notas só para ti\n- Exportar para **PDF**",
+   "fala": "Na hora de apresentar, F5 começa do início, e Shift F5 do diapositivo atual. A vista do orador mostra-te as notas e o diapositivo seguinte, só no teu ecrã. E para enviar, exporta para PDF, que abre igual em qualquer computador. Boas apresentações!"
+  }
+ ]
+}

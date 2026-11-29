@@ -1,0 +1,50 @@
+{
+ "voz": "en_US-lessac-medium",
+ "ritmo": 1.15,
+ "cenas": [
+  {
+   "titulo": "Verb tenses and modals",
+   "corpo": "Module 5 · Lesson 9\n\n- Present simple and continuous\n- Past simple and present perfect\n- Future\n- Modal verbs",
+   "fala": "Olá! Hoje é dia de gramática: os tempos verbais que mais aparecem em textos de informática, e os verbos modais. Calma, vamos com muitos exemplos.",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  },
+  {
+   "titulo": "Present simple and continuous",
+   "corpo": "The CPU **processes** instructions.\n\nIt **doesn't** work. · **Does** it work?\n\nThe system **is updating** now.",
+   "fala": "The present simple describes facts and how things work. The CPU processes instructions. With he, she, or it, add an s. The present continuous describes what is happening now. The system is updating.",
+   "legenda": "O present simple descreve factos e como as coisas funcionam. O processador processa instruções. Com he, she ou it, junta um s. O present continuous descreve o que está a acontecer agora. O sistema está a atualizar."
+  },
+  {
+   "titulo": "Past simple or present perfect?",
+   "corpo": "I **installed** it **yesterday**.\n\nI **have installed** it. (já está)\n\nalready · yet · just · ever · never",
+   "fala": "If you say when, use the past simple. I installed it yesterday. If the time is not important, use the present perfect. I have installed the update. It is installed now.",
+   "legenda": "Se dizes quando, usa o past simple. Instalei-o ontem. Se o momento não é importante, usa o present perfect. Já instalei a atualização. Agora está instalada."
+  },
+  {
+   "titulo": "The future",
+   "corpo": "The new version **will be** faster.\n\nWe **are going to** buy new laptops.",
+   "fala": "For predictions, use will. The new version will be faster. For plans, use going to. We are going to buy new laptops next month.",
+   "legenda": "Para previsões, usa will. A nova versão vai ser mais rápida. Para planos, usa going to. Vamos comprar portáteis novos no próximo mês."
+  },
+  {
+   "titulo": "Modal verbs",
+   "corpo": "| | |\n|---|---|\n| **can** | conseguir, poder |\n| **must** | ter de (forte) |\n| **should** | dever (conselho) |\n| **may · might** | talvez |",
+   "fala": "Modal verbs go with another verb, with no to and no s. She can code in Python. You must change your password. You should back up your files. The update may take ten minutes.",
+   "legenda": "Os verbos modais vão com outro verbo, sem to e sem s. Ela sabe programar em Python. Tens de mudar a tua palavra-passe. Devias fazer cópias dos teus ficheiros. A atualização pode demorar dez minutos."
+  },
+  {
+   "titulo": "Mustn't or don't have to?",
+   "corpo": "You **mustn't** share it. → é **proibido**\n\nYou **don't have to** restart. → **não é preciso**",
+   "fala": "Be careful with these two. You mustn't share your password means it is forbidden. You don't have to restart means it is not necessary.",
+   "legenda": "Cuidado com estes dois. You mustn't share your password significa que é proibido. You don't have to restart significa que não é necessário."
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Factos → **present simple**\n- Agora → **present continuous**\n- Com data → **past simple**\n- Sem data → **present perfect**\n- Modais: sem *to*, sem *-s*",
+   "fala": "Resumindo: para factos, present simple. Para o que acontece agora, present continuous. Com uma data no passado, past simple. Sem data, present perfect. E os modais nunca levam to nem s. Faz os exercícios da aula. Até já!",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  }
+ ]
+}

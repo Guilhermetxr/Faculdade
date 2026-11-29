@@ -1,0 +1,50 @@
+{
+ "voz": "en_US-lessac-medium",
+ "ritmo": 1.15,
+ "cenas": [
+  {
+   "titulo": "Determiners, relatives, comparatives",
+   "corpo": "Module 5 · Lesson 10\n\n- some · any · much · many\n- who · which · where\n- faster · the fastest\n- however · therefore",
+   "fala": "Olá! Esta é a última aula de Inglês Técnico. Vamos ver as palavras pequenas que fazem muita diferença: determinantes, pronomes relativos, comparativos e conectores.",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  },
+  {
+   "titulo": "Some, any, much, many",
+   "corpo": "- I have **some** files.\n- Are there **any** errors?\n- **much** memory · **many** users\n- **some information** ✗ an information",
+   "fala": "Use some in positive sentences, and any in negatives and questions. Use much with things you can't count, like memory. Use many with things you can count, like users. Information and data are uncountable, so we never say an information.",
+   "legenda": "Usa some em frases afirmativas, e any em negativas e perguntas. Usa much com coisas que não se contam, como memória. Usa many com coisas que se contam, como utilizadores. Information e data são incontáveis, por isso nunca dizemos an information."
+  },
+  {
+   "titulo": "Relative clauses",
+   "corpo": "- the technician **who** fixed it\n- the laptop **which** I bought\n- the office **where** I work\n- the user **whose** password expired",
+   "fala": "Relative clauses join two ideas. Use who for people: the technician who fixed the network. Use which for things: the laptop which I bought. Use where for places: the office where I work.",
+   "legenda": "As orações relativas juntam duas ideias. Usa who para pessoas: o técnico que arranjou a rede. Usa which para coisas: o portátil que comprei. Usa where para lugares: o escritório onde trabalho."
+  },
+  {
+   "titulo": "Comparatives",
+   "corpo": "| | | |\n|---|---|---|\n| fast | fast**er than** | **the** fast**est** |\n| expensive | **more** expensive | **the most** expensive |\n| good | **better** | **the best** |\n| bad | **worse** | **the worst** |",
+   "fala": "To compare short adjectives, add e, r, and use than. An SSD is faster than a hard drive. For long adjectives, use more. And remember the irregular ones: good, better, the best.",
+   "legenda": "Para comparar adjetivos curtos, junta er e usa than. Um SSD é mais rápido do que um disco rígido. Para adjetivos longos, usa more. E lembra-te dos irregulares: bom, melhor, o melhor."
+  },
+  {
+   "titulo": "Connectors",
+   "corpo": "| | |\n|---|---|\n| **and, also, moreover** | acrescentar |\n| **but, however, although** | contrastar |\n| **because, since** | causa |\n| **so, therefore** | consequência |",
+   "fala": "Connectors link your ideas. To add, use and, also, or moreover. To contrast, use but, however, or although. For a cause, use because. For a result, use so or therefore. The cloud is flexible. However, it depends on the internet.",
+   "legenda": "Os conectores ligam as ideias. Para acrescentar, usa and, also ou moreover. Para contrastar, usa but, however ou although. Para uma causa, usa because. Para um resultado, usa so ou therefore. A nuvem é flexível. No entanto, depende da internet."
+  },
+  {
+   "titulo": "Goodbye",
+   "corpo": "**Well done!** Muito bem!\n\nKeep practising · Continua a praticar",
+   "fala": "Well done! You have finished the lessons of Technical English. Keep reading, keep listening, and keep practising every day. Good luck with your presentation!",
+   "legenda": "Muito bem! Terminaste as aulas de Inglês Técnico. Continua a ler, a ouvir e a praticar todos os dias. Boa sorte com a tua apresentação!"
+  },
+  {
+   "titulo": "Próximos passos",
+   "corpo": "- Prova 1: leitura, gramática, vocabulário\n- Apresentação oral\n- Prova 2: compreensão e escrita",
+   "fala": "Para terminar, em português: agora tens a primeira prova, sobre leitura, gramática e vocabulário, a apresentação oral, e a segunda prova, sobre funções da linguagem e escrita profissional. Revê as aulas e vê de novo os vídeos com a velocidade mais baixa. Cada vez vais perceber mais. Força!",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  }
+ ]
+}

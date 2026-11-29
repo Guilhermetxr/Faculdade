@@ -1,0 +1,50 @@
+{
+ "voz": "en_US-lessac-medium",
+ "ritmo": 1.15,
+ "cenas": [
+  {
+   "titulo": "Reading technical texts",
+   "corpo": "Module 1 · Lesson 1\n\n- Skimming · Scanning\n- Cognates · palavras transparentes\n- False friends · falsos amigos",
+   "fala": "Olá! Bem-vindo a Inglês Técnico. Nestas videoaulas a narração é em inglês, falada devagar, e a tradução aparece sempre em baixo, frase a frase. Não te preocupes se não perceberes tudo à primeira. Podes pausar, voltar atrás e baixar a velocidade no controlo do vídeo. Vamos começar!",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  },
+  {
+   "titulo": "Welcome",
+   "corpo": "**Hello!** Olá!\n\nYou don't need to understand every word.\n\nNão precisas de perceber todas as palavras.",
+   "fala": "Hello, and welcome to Technical English. In this lesson, you will learn how to read technical texts. You don't need to understand every word. You only need the right strategy.",
+   "legenda": "Olá, e bem-vindo ao Inglês Técnico. Nesta aula vais aprender a ler textos técnicos. Não precisas de perceber todas as palavras. Só precisas da estratégia certa."
+  },
+  {
+   "titulo": "Skimming",
+   "corpo": "**Skimming** = ler na diagonal\n\n- title · título\n- headings · subtítulos\n- first sentences · primeiras frases\n- pictures · imagens",
+   "fala": "The first strategy is skimming. You read the title, the headings, and the first sentence of each paragraph. You also look at the pictures. In ten seconds, you know what the text is about.",
+   "legenda": "A primeira estratégia é o skimming. Lês o título, os subtítulos e a primeira frase de cada parágrafo. Também olhas para as imagens. Em dez segundos, sabes de que trata o texto."
+  },
+  {
+   "titulo": "Scanning",
+   "corpo": "**Scanning** = procurar uma informação\n\n- a number · um número\n- a name · um nome\n- a keyword · uma palavra-chave",
+   "fala": "The second strategy is scanning. You look for one piece of information, like a number or a name. Your eyes move quickly over the text. You stop only when you find it.",
+   "legenda": "A segunda estratégia é o scanning. Procuras uma informação concreta, como um número ou um nome. Os teus olhos passam rapidamente pelo texto. Só paras quando a encontras."
+  },
+  {
+   "titulo": "Cognates",
+   "corpo": "| English | Português |\n|---|---|\n| computer | computador |\n| information | informação |\n| security | segurança |\n| automatically | automaticamente |",
+   "fala": "Many technical words are similar in Portuguese. Computer, information, system, memory. Words ending in t, i, o, n are often words ending in ção. Words ending in l, y are often words ending in mente. These are called cognates.",
+   "legenda": "Muitas palavras técnicas são parecidas em português. Computer, information, system, memory. Palavras terminadas em tion são muitas vezes palavras terminadas em ção. Palavras terminadas em ly são muitas vezes palavras terminadas em mente. Chamam-se palavras transparentes."
+  },
+  {
+   "titulo": "False friends",
+   "corpo": "| English | ≠ | = |\n|---|---|---|\n| actually | atualmente | **na verdade** |\n| library | livraria | **biblioteca** |\n| data | data | **dados** |\n| to realize | realizar | **perceber** |",
+   "fala": "But be careful with false friends. These words look Portuguese, but they mean something different. Actually, library, data, and to realize are good examples. Look at the table to see the real meaning. In programming, a library is a collection of code.",
+   "legenda": "Mas cuidado com os falsos amigos. Estas palavras parecem portuguesas, mas significam outra coisa. Actually, library, data e to realize são bons exemplos. Olha para a tabela para veres o significado real. Em programação, uma library é uma coleção de código."
+  },
+  {
+   "titulo": "Dica final",
+   "corpo": "Palavra desconhecida?\n\n1. Que tipo de palavra é?\n2. O que diz o contexto?\n3. Tem partes que conheces?\n4. Só depois, o dicionário",
+   "fala": "Uma dica final, em português. Quando encontrares uma palavra que não conheces, não vás logo ao dicionário. Primeiro, vê se é um verbo ou um nome. Depois, lê as frases à volta. E procura partes que já conheces. Muitas vezes, adivinhas o significado. Agora lê o texto da aula sobre a computação na nuvem e faz os exercícios.",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  }
+ ]
+}

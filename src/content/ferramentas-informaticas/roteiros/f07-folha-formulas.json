@@ -1,0 +1,34 @@
+{
+ "cenas": [
+  {
+   "titulo": "Fórmulas, funções e referências",
+   "corpo": "Módulo 6 · Aula 7\n\n- Células e fórmulas\n- Funções essenciais\n- Referências relativas e absolutas\n- Erros comuns",
+   "fala": "Olá! Chegámos à folha de cálculo, provavelmente a ferramenta mais útil desta cadeira. Hoje vamos ver fórmulas, funções e o tema que mais confunde toda a gente: referências relativas e absolutas."
+  },
+  {
+   "titulo": "Fórmulas",
+   "corpo": "Começam sempre por **=**\n\n- `=B2+C2`\n- `=B2*1,23`\n- `=(B2+C2+D2)/3`\n\n`=2+3*4` → **14**",
+   "fala": "Uma célula identifica-se pela coluna e pela linha, como B três. Uma fórmula começa sempre por igual. Atenção à prioridade: a multiplicação vem antes da soma. Dois mais três vezes quatro dá catorze, não vinte. Para mudar a ordem, usa parênteses."
+  },
+  {
+   "titulo": "Funções essenciais",
+   "corpo": "`SOMA` · `MÉDIA` · `MÁXIMO` · `MÍNIMO`\n\n`CONTAR.SE(E2:E30;\">=9,5\")`\n\n`SE(E2>=9,5;\"Aprovado\";\"Reprovado\")`",
+   "fala": "As funções fazem o trabalho pesado. Soma, média, máximo e mínimo. Contar ponto se conta as células que cumprem uma condição, como as notas maiores ou iguais a nove vírgula cinco. E a função se decide: se a nota for positiva, escreve aprovado, senão, reprovado. Repara que na versão portuguesa os argumentos se separam com ponto e vírgula."
+  },
+  {
+   "titulo": "Referências relativas",
+   "corpo": "`=B2*C2` em D2\n\ncopiada para D3 →\n\n`=B3*C3`",
+   "fala": "Quando copias uma fórmula para baixo, as referências ajustam-se sozinhas. B dois vezes C dois, na linha de baixo, passa a B três vezes C três. Isto chama-se referência relativa, e é quase sempre o que queres."
+  },
+  {
+   "titulo": "Referências absolutas",
+   "corpo": "IVA em **F1**\n\n`=B2*$F$1` → `=B3*$F$1`\n\n**F4** alterna: `A1` · `$A$1` · `A$1` · `$A1`",
+   "fala": "Mas às vezes uma célula tem de ficar fixa, como a taxa de IVA em F um. Aí usas cifrões: B dois vezes cifrão F cifrão um. Ao copiar, o B dois muda, mas o F um não. A tecla F4 alterna entre os quatro tipos de referência enquanto escreves a fórmula."
+  },
+  {
+   "titulo": "Erros comuns",
+   "corpo": "| | |\n|---|---|\n| `#DIV/0!` | divisão por zero |\n| `#NOME?` | função mal escrita |\n| `#VALOR!` | tipo errado |\n| `#REF!` | célula eliminada |\n| `####` | coluna estreita |",
+   "fala": "Por fim, os erros. Cardinal div zero é divisão por zero. Cardinal nome, uma função mal escrita. Cardinal valor, o tipo de dados errado. Cardinal ref, uma célula que foi eliminada. E vários cardinais seguidos só querem dizer que a coluna é estreita demais. Agora abre a folha de cálculo e pratica!"
+  }
+ ]
+}

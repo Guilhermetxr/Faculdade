@@ -1,61 +1,253 @@
 {
- "duracao": 121.91,
+ "duracao": 134.01,
  "cenas": [
   {
    "titulo": "Estruturas de decisão",
    "corpo": "Módulo 3 · Aula 5\n\n- `if` e `else`\n- `else if` encadeado\n- Operador ternário\n- `switch`",
    "fala": "Olá! Até agora os nossos programas faziam sempre a mesma coisa. Hoje vamos ensiná-los a decidir: seguir caminhos diferentes conforme os dados. Vamos ver o if, o else, o operador ternário e o switch.",
    "inicio": 0.0,
-   "fim": 12.23
+   "fim": 13.6,
+   "frases": [
+    [
+     0.0,
+     0.86
+    ],
+    [
+     1.11,
+     4.12
+    ],
+    [
+     4.37,
+     6.22
+    ],
+    [
+     6.47,
+     8.87
+    ],
+    [
+     9.12,
+     12.9
+    ]
+   ]
   },
   {
    "titulo": "if … else",
    "corpo": "```c\nif (nota >= 9.5) {\n    printf(\"Aprovado\\n\");\n} else {\n    printf(\"Reprovado\\n\");\n}\n```",
    "fala": "A estrutura mais simples é o if. Se a condição entre parênteses for verdadeira, executa o primeiro bloco. Caso contrário, executa o bloco do else. Neste exemplo, se a nota for maior ou igual a nove vírgula cinco, aparece aprovado; senão, reprovado.",
-   "inicio": 12.23,
-   "fim": 27.39
+   "inicio": 13.6,
+   "fim": 30.03,
+   "frases": [
+    [
+     13.6,
+     15.76
+    ],
+    [
+     16.01,
+     19.61
+    ],
+    [
+     19.86,
+     22.15
+    ],
+    [
+     22.4,
+     27.55
+    ],
+    [
+     27.8,
+     29.33
+    ]
+   ]
   },
   {
    "titulo": "Vários casos: else if",
    "corpo": "```c\nif (nota < 0 || nota > 20)\n    printf(\"Inválida\\n\");\nelse if (nota < 9.5)\n    printf(\"Reprovado\\n\");\nelse if (nota < 14)\n    printf(\"Suficiente/Bom\\n\");\nelse if (nota < 18)\n    printf(\"Muito bom\\n\");\nelse\n    printf(\"Excelente\\n\");\n```",
    "fala": "Quando há mais de dois casos, encadeias else if. As condições são avaliadas por ordem, e só o primeiro bloco verdadeiro é executado. Repara num pormenor elegante: no segundo else if não é preciso escrever nota maior ou igual a nove vírgula cinco, porque se chegámos lá, isso já é verdade.",
-   "inicio": 27.39,
-   "fim": 43.55
+   "inicio": 30.03,
+   "fim": 47.3,
+   "frases": [
+    [
+     30.03,
+     32.83
+    ],
+    [
+     33.08,
+     37.71
+    ],
+    [
+     37.96,
+     39.81
+    ],
+    [
+     40.06,
+     46.6
+    ]
+   ]
   },
   {
    "titulo": "Usa sempre chavetas",
    "corpo": "```c\nif (saldo < 0)\n    printf(\"Saldo negativo\\n\");\n    bloquear();   /* executa SEMPRE */\n```\n\nA indentação engana. O compilador só vê a primeira instrução.",
    "fala": "Com uma só instrução, as chavetas são opcionais. Mas usa-as sempre. Neste exemplo, a indentação sugere que bloquear faz parte do if, mas não faz: o compilador só considera a primeira instrução. Bloquear é executado sempre, mesmo com saldo positivo. Este erro já causou problemas sérios em software real.",
-   "inicio": 43.55,
-   "fim": 61.2
+   "inicio": 47.3,
+   "fim": 66.43,
+   "frases": [
+    [
+     47.3,
+     50.2
+    ],
+    [
+     50.45,
+     51.71
+    ],
+    [
+     51.96,
+     56.22
+    ],
+    [
+     56.47,
+     58.85
+    ],
+    [
+     59.1,
+     62.36
+    ],
+    [
+     62.61,
+     65.73
+    ]
+   ]
   },
   {
    "titulo": "Operador ternário",
    "corpo": "```c\nmaior = (a > b) ? a : b;\n\nprintf(\"%s\\n\", (n % 2 == 0) ? \"Par\" : \"Ímpar\");\n```\n\n`condição ? valor_se_verdadeiro : valor_se_falso`",
    "fala": "O operador ternário é um if compacto que produz um valor. Lê-se assim: condição, ponto de interrogação, valor se for verdadeira, dois pontos, valor se for falsa. Maior recebe a se a for maior que b, senão recebe b. É útil para escolhas simples numa só linha.",
-   "inicio": 61.2,
-   "fim": 76.09
+   "inicio": 66.43,
+   "fim": 82.84,
+   "frases": [
+    [
+     66.43,
+     69.39
+    ],
+    [
+     69.64,
+     70.77
+    ],
+    [
+     71.02,
+     76.41
+    ],
+    [
+     76.66,
+     79.51
+    ],
+    [
+     79.76,
+     82.14
+    ]
+   ]
   },
   {
    "titulo": "switch",
    "corpo": "```c\nswitch (opcao) {\n    case 1: printf(\"Somar\\n\");    break;\n    case 2: printf(\"Subtrair\\n\"); break;\n    case 3: printf(\"Sair\\n\");     break;\n    default: printf(\"Inválida\\n\");\n}\n```",
    "fala": "O switch compara uma expressão inteira com vários valores. É ideal para menus. Cada case trata um valor, e o default trata todos os outros. Atenção ao break: termina o switch. Sem ele, a execução continua para o case seguinte.",
-   "inicio": 76.09,
-   "fim": 89.87
+   "inicio": 82.84,
+   "fim": 98.37,
+   "frases": [
+    [
+     82.84,
+     85.72
+    ],
+    [
+     85.97,
+     87.51
+    ],
+    [
+     87.76,
+     91.48
+    ],
+    [
+     91.73,
+     93.0
+    ],
+    [
+     93.25,
+     94.59
+    ],
+    [
+     94.84,
+     97.67
+    ]
+   ]
   },
   {
    "titulo": "Fall-through e limites",
    "corpo": "```c\nswitch (letra) {\n    case 'a': case 'e': case 'i':\n    case 'o': case 'u':\n        printf(\"Vogal\\n\"); break;\n    default:\n        printf(\"Consoante\\n\");\n}\n```\n\n✗ `float`, `double`, intervalos (`case nota > 10`)",
    "fala": "Às vezes a falta de break é intencional, para agrupar casos. Aqui, todas as vogais caem no mesmo bloco. Mas o switch tem limites: só funciona com inteiros e caracteres. Não aceita floats, nem intervalos como case nota maior que dez. Para isso, usa if.",
-   "inicio": 89.87,
-   "fim": 105.59
+   "inicio": 98.37,
+   "fim": 115.44,
+   "frases": [
+    [
+     98.37,
+     101.73
+    ],
+    [
+     101.98,
+     104.44
+    ],
+    [
+     104.69,
+     106.35
+    ],
+    [
+     106.6,
+     109.06
+    ],
+    [
+     109.31,
+     112.97
+    ],
+    [
+     113.22,
+     114.74
+    ]
+   ]
   },
   {
    "titulo": "Resumo",
    "corpo": "- `if` / `else if` / `else`: por ordem, só um executa\n- Usa sempre chavetas\n- `? :` para escolhas simples\n- `switch` para valores inteiros fixos, com `break`",
    "fala": "Resumindo: o if decide, e numa cadeia de else if só um bloco é executado. Usa sempre chavetas. O ternário serve para escolhas numa linha. E o switch é ideal para menus com valores inteiros, sem esquecer o break. Nos exercícios abaixo tens o ano bissexto e uma calculadora. Até à próxima!",
-   "inicio": 105.59,
-   "fim": 121.91
+   "inicio": 115.44,
+   "fim": 134.01,
+   "frases": [
+    [
+     115.44,
+     116.56
+    ],
+    [
+     116.81,
+     120.48
+    ],
+    [
+     120.73,
+     122.49
+    ],
+    [
+     122.74,
+     125.15
+    ],
+    [
+     125.4,
+     129.08
+    ],
+    [
+     129.33,
+     132.5
+    ],
+    [
+     132.75,
+     134.01
+    ]
+   ]
   }
  ],
  "origem": "cf28c1e38d5a4f0d64055cb24112a7a6c5777e74"

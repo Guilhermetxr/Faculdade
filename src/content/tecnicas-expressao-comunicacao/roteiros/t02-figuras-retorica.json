@@ -1,0 +1,29 @@
+{
+ "cenas": [
+  {
+   "titulo": "Figuras de retórica",
+   "corpo": "Módulo 1 · Aula 2\n\n- Figuras de significado\n- Figuras de construção e de som\n- Como usá-las numa apresentação",
+   "fala": "Olá! As figuras de retórica não são só coisa de poetas. Estão nos slogans, nos discursos e nas apresentações. Hoje vamos conhecê-las e ver como as podes usar."
+  },
+  {
+   "titulo": "Comparação e metáfora",
+   "corpo": "**Comparação**: leve **como** uma pena\n\n**Metáfora**: a firewall **é** o porteiro da rede",
+   "fala": "A comparação aproxima duas coisas com um conector, como o como: leve como uma pena. A metáfora faz o mesmo, mas sem conector: a firewall é o porteiro da rede. Uma boa metáfora torna uma ideia técnica fácil de perceber."
+  },
+  {
+   "titulo": "Exagerar, suavizar, ironizar",
+   "corpo": "- **Hipérbole**: um milhão de vezes\n- **Eufemismo**: reajustar a equipa\n- **Ironia**: que bela altura para o servidor falhar!\n- **Personificação**: o computador recusou-se",
+   "fala": "A hipérbole exagera: já te disse um milhão de vezes. O eufemismo suaviza uma ideia desagradável: a empresa vai reajustar a equipa, que quer dizer despedir pessoas. A ironia diz o contrário do que pensa. E a personificação dá vida às coisas: o computador recusou-se a arrancar."
+  },
+  {
+   "titulo": "Construção e som",
+   "corpo": "- **Anáfora**: **Mais** velocidade. **Mais** memória.\n- **Enumeração** e **gradação**\n- **Pergunta retórica**: quem nunca perdeu um ficheiro?\n- **Aliteração**: pouco preço, potência pura",
+   "fala": "A anáfora repete uma palavra no início das frases. A enumeração junta vários elementos, e a gradação põe-nos em crescendo. A pergunta retórica não espera resposta. E a aliteração repete sons, como em pouco preço, potência pura."
+  },
+  {
+   "titulo": "Na tua apresentação",
+   "corpo": "- Abrir com uma **pergunta retórica**\n- Explicar com uma **metáfora**\n- Fechar com uma **enumeração de três**\n\nNos relatórios e atas: **clareza**",
+   "fala": "Numa apresentação, abre com uma pergunta retórica para prender a atenção. Explica o difícil com uma metáfora. E fecha com três ideias, que ficam na memória. Mas nos relatórios e nas atas, deixa as figuras de lado: aí o que conta é a clareza. Até à próxima!"
+  }
+ ]
+}

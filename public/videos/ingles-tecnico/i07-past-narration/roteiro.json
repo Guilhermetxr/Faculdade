@@ -1,0 +1,222 @@
+{
+ "duracao": 97.45,
+ "cenas": [
+  {
+   "titulo": "Narrating past events",
+   "corpo": "Module 2 · Lesson 7\n\n- Past simple\n- Irregular verbs\n- Past continuous\n- An incident report",
+   "fala": "Olá! Hoje vais aprender a contar o que aconteceu: no relatório de um problema técnico, num e-mail a um cliente, ou numa entrevista. Vamos ver o past simple e o past continuous.",
+   "inicio": 0.0,
+   "fim": 11.04,
+   "frases": [
+    [
+     0.0,
+     0.86
+    ],
+    [
+     1.11,
+     3.43
+    ],
+    [
+     3.68,
+     7.61
+    ],
+    [
+     7.86,
+     10.34
+    ]
+   ]
+  },
+  {
+   "titulo": "Past simple",
+   "corpo": "Regular: **+ed**\n\n- install → install**ed**\n- stop → stop**ped**\n- try → tri**ed**\n\nyesterday · last week · two days ago",
+   "fala": "We use the past simple for finished actions. Regular verbs add e, d. Install becomes installed. Stop becomes stopped. We use it with words like yesterday, last week, and two days ago.",
+   "legenda": "Usamos o past simple para ações terminadas. Os verbos regulares juntam ed. Install passa a installed. Stop passa a stopped. Usamo-lo com palavras como ontem, na semana passada e há dois dias.",
+   "inicio": 11.04,
+   "fim": 25.08,
+   "frases": [
+    [
+     11.04,
+     13.94
+    ],
+    [
+     14.19,
+     16.28
+    ],
+    [
+     16.53,
+     18.42
+    ],
+    [
+     18.67,
+     19.94
+    ],
+    [
+     20.19,
+     24.38
+    ]
+   ]
+  },
+  {
+   "titulo": "Irregular verbs",
+   "corpo": "| | |\n|---|---|\n| send → **sent** | write → **wrote** |\n| find → **found** | lose → **lost** |\n| make → **made** | take → **took** |\n| go → **went** | build → **built** |",
+   "fala": "Many common verbs are irregular. You need to learn them. Send, sent. Find, found. Make, made. Go, went. Write, wrote. Lose, lost. Take, took. Build, built.",
+   "legenda": "Muitos verbos comuns são irregulares. Tens de os decorar. Enviar, enviei. Encontrar, encontrei. Fazer, fiz. Ir, fui. Escrever, escrevi. Perder, perdi. Levar, levei. Construir, construí.",
+   "inicio": 25.08,
+   "fim": 40.37,
+   "frases": [
+    [
+     25.08,
+     27.33
+    ],
+    [
+     27.58,
+     28.79
+    ],
+    [
+     29.04,
+     30.24
+    ],
+    [
+     30.49,
+     31.71
+    ],
+    [
+     31.96,
+     32.99
+    ],
+    [
+     33.24,
+     34.04
+    ],
+    [
+     34.29,
+     35.34
+    ],
+    [
+     35.59,
+     37.04
+    ],
+    [
+     37.29,
+     38.33
+    ],
+    [
+     38.58,
+     39.67
+    ]
+   ]
+  },
+  {
+   "titulo": "Negatives and questions",
+   "corpo": "The backup **didn't work**.\n\n**Did** you **restart** the server?\n\n✗ didn't worked · ✗ did you found",
+   "fala": "For negatives and questions, use did. After did, the verb goes back to its base form. The backup didn't work. Did you restart the server? Yes, I did.",
+   "legenda": "Para negativas e perguntas, usa did. Depois de did, o verbo volta à forma base. A cópia de segurança não funcionou. Reiniciaste o servidor? Sim, reiniciei.",
+   "inicio": 40.37,
+   "fim": 51.99,
+   "frases": [
+    [
+     40.37,
+     42.81
+    ],
+    [
+     43.06,
+     46.32
+    ],
+    [
+     46.57,
+     47.98
+    ],
+    [
+     48.23,
+     49.74
+    ],
+    [
+     49.99,
+     51.29
+    ]
+   ]
+  },
+  {
+   "titulo": "Past continuous",
+   "corpo": "I **was updating** the system\n\nwhen the power **went** off.",
+   "fala": "The past continuous is was or were, plus a verb with i, n, g. It describes an action in progress in the past. Often, another action interrupts it. I was updating the system when the power went off.",
+   "legenda": "O past continuous é was ou were, mais um verbo com ing. Descreve uma ação a decorrer no passado. Muitas vezes, outra ação interrompe-a. Estava a atualizar o sistema quando a luz foi abaixo.",
+   "inicio": 51.99,
+   "fim": 65.91,
+   "frases": [
+    [
+     51.99,
+     56.39
+    ],
+    [
+     56.64,
+     59.39
+    ],
+    [
+     59.64,
+     61.97
+    ],
+    [
+     62.22,
+     65.21
+    ]
+   ]
+  },
+  {
+   "titulo": "An incident report",
+   "corpo": "**Monday, 9:15** · users **reported** a problem\n\n**While** the technician **was checking**…\n\nhe **found** the disk **was** full.\n\n**10:00** · the problem **was** solved",
+   "fala": "Listen to this incident report. On Monday at nine fifteen, users reported that they could not send emails. While the technician was checking the server, he found that the disk was full. He deleted old files and restarted the service. The problem was solved at ten.",
+   "legenda": "Ouve este relatório de incidente. Na segunda-feira às nove e quinze, os utilizadores comunicaram que não conseguiam enviar e-mails. Enquanto o técnico verificava o servidor, descobriu que o disco estava cheio. Apagou ficheiros antigos e reiniciou o serviço. O problema ficou resolvido às dez.",
+   "inicio": 65.91,
+   "fim": 83.23,
+   "frases": [
+    [
+     65.91,
+     67.85
+    ],
+    [
+     68.1,
+     72.9
+    ],
+    [
+     73.15,
+     77.37
+    ],
+    [
+     77.62,
+     80.47
+    ],
+    [
+     80.72,
+     82.53
+    ]
+   ]
+  },
+  {
+   "titulo": "Dica",
+   "corpo": "Escreve um relatório de 5 frases:\n\no que aconteceu, quando, o que fizeste, como ficou",
+   "fala": "Para treinar, pensa num problema que tiveste com um computador ou telemóvel e escreve um pequeno relatório em inglês, com cinco frases: o que aconteceu, quando, o que fizeste e como ficou. Usa a tabela de verbos irregulares do texto da aula. Bom trabalho!",
+   "inicio": 83.23,
+   "fim": 97.45,
+   "frases": [
+    [
+     83.23,
+     89.65
+    ],
+    [
+     89.9,
+     93.15
+    ],
+    [
+     93.4,
+     96.02
+    ],
+    [
+     96.27,
+     97.45
+    ]
+   ]
+  }
+ ],
+ "origem": "ff2d84821b37247c3ee447b8f01a12955c42e303"
+}

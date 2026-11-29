@@ -1,61 +1,241 @@
 {
- "duracao": 107.62,
+ "duracao": 118.86,
  "cenas": [
   {
    "titulo": "Vetores",
    "corpo": "Módulo 4 · Aula 7\n\n- Declarar e aceder\n- Percorrer com `for`\n- Operações típicas\n- Matrizes",
    "fala": "Olá! Imagina guardar as notas de trinta alunos. Trinta variáveis, de n um a n trinta? Impraticável. Hoje vamos aprender os vetores, que guardam muitos valores do mesmo tipo com um só nome.",
    "inicio": 0.0,
-   "fim": 11.78
+   "fim": 12.92,
+   "frases": [
+    [
+     0.0,
+     0.87
+    ],
+    [
+     1.12,
+     3.81
+    ],
+    [
+     4.06,
+     6.37
+    ],
+    [
+     6.62,
+     7.88
+    ],
+    [
+     8.13,
+     12.22
+    ]
+   ]
   },
   {
    "titulo": "O que é um vetor",
    "corpo": "```c\nfloat notas[30];        /* índices 0 a 29 */\nint dias[7] = {1, 2, 3, 4, 5, 6, 7};\nint zeros[100] = {0};\n```\n\nMesmo tipo · posições **contíguas** · acesso por **índice**",
    "fala": "Um vetor é uma coleção de elementos do mesmo tipo, guardados lado a lado na memória, e acedidos por um índice. Declara-se com o tamanho entre parêntesis retos. Podes inicializar com valores entre chavetas, ou pôr tudo a zero escrevendo chaveta zero chaveta.",
-   "inicio": 11.78,
-   "fim": 25.01
+   "inicio": 12.92,
+   "fim": 26.72,
+   "frases": [
+    [
+     12.92,
+     18.58
+    ],
+    [
+     18.83,
+     21.23
+    ],
+    [
+     21.48,
+     26.02
+    ]
+   ]
   },
   {
    "titulo": "Os índices começam em 0",
    "corpo": "```c\nnotas[0]  = 14.5;  /* primeiro */\nnotas[29] = 12;    /* último */\nnotas[30] = 10;    /* ERRO */\n```\n\nTamanho N → índices de **0** a **N − 1**",
    "fala": "Regra de ouro: os índices começam em zero. Um vetor de trinta elementos vai de zero a vinte e nove. Escrever na posição trinta é um erro grave, e o C não te avisa. Não dá erro de compilação: o programa corrompe outras variáveis ou termina abruptamente. Por isso, verifica sempre os limites.",
-   "inicio": 25.01,
-   "fim": 40.92
+   "inicio": 26.72,
+   "fim": 45.34,
+   "frases": [
+    [
+     26.72,
+     27.94
+    ],
+    [
+     28.19,
+     30.15
+    ],
+    [
+     30.4,
+     32.99
+    ],
+    [
+     33.24,
+     36.59
+    ],
+    [
+     36.84,
+     38.52
+    ],
+    [
+     38.77,
+     42.04
+    ],
+    [
+     42.29,
+     44.64
+    ]
+   ]
   },
   {
    "titulo": "Percorrer um vetor",
    "corpo": "```c\n#define N 5\nfloat notas[N], soma = 0;\n\nfor (int i = 0; i < N; i++)\n    scanf(\"%f\", &notas[i]);\n\nfor (int i = 0; i < N; i++)\n    soma += notas[i];\n\nprintf(\"Média: %.2f\\n\", soma / N);\n```",
    "fala": "O for é o parceiro natural dos vetores. Com i de zero até menor que N, percorres todas as posições. Aqui, o primeiro ciclo lê as notas e o segundo soma-as. Repara no define N cinco: se quiseres mudar o tamanho, mudas num só sítio.",
-   "inicio": 40.92,
-   "fim": 54.59
+   "inicio": 45.34,
+   "fim": 60.5,
+   "frases": [
+    [
+     45.34,
+     48.03
+    ],
+    [
+     48.28,
+     51.51
+    ],
+    [
+     51.76,
+     54.84
+    ],
+    [
+     55.09,
+     56.75
+    ],
+    [
+     57.0,
+     59.8
+    ]
+   ]
   },
   {
    "titulo": "Máximo e posição",
    "corpo": "```c\nint pos = 0;\nfor (int i = 1; i < N; i++)\n    if (v[i] > v[pos])\n        pos = i;\n\nprintf(\"Maior: %d na posição %d\\n\", v[pos], pos);\n```",
    "fala": "Uma operação muito comum: encontrar o maior elemento e onde está. Guardamos a posição do maior até agora, começando na zero. Depois comparamos cada elemento com ele, e se for maior, atualizamos a posição. No fim, sabemos o valor e o índice.",
-   "inicio": 54.59,
-   "fim": 68.52
+   "inicio": 60.5,
+   "fim": 75.47,
+   "frases": [
+    [
+     60.5,
+     62.14
+    ],
+    [
+     62.39,
+     64.36
+    ],
+    [
+     64.61,
+     67.51
+    ],
+    [
+     67.76,
+     71.97
+    ],
+    [
+     72.22,
+     74.77
+    ]
+   ]
   },
   {
    "titulo": "Inverter e copiar",
    "corpo": "```c\nfor (int i = 0; i < N / 2; i++) {\n    int aux = v[i];\n    v[i] = v[N - 1 - i];\n    v[N - 1 - i] = aux;\n}\n\n/* b = a; não funciona com vetores */\nfor (int i = 0; i < N; i++) b[i] = a[i];\n```",
    "fala": "Para inverter um vetor, trocas o primeiro com o último, o segundo com o penúltimo, até ao meio. Cada troca precisa de uma variável auxiliar. E atenção: não podes copiar um vetor com um sinal de igual. Tens de copiar elemento a elemento, com um ciclo.",
-   "inicio": 68.52,
-   "fim": 82.09
+   "inicio": 75.47,
+   "fim": 90.47,
+   "frases": [
+    [
+     75.47,
+     80.33
+    ],
+    [
+     80.58,
+     83.09
+    ],
+    [
+     83.34,
+     84.5
+    ],
+    [
+     84.75,
+     87.21
+    ],
+    [
+     87.46,
+     89.77
+    ]
+   ]
   },
   {
    "titulo": "Matrizes",
    "corpo": "```c\nint m[3][4];   /* 3 linhas, 4 colunas */\n\nfor (int i = 0; i < 3; i++)\n    for (int j = 0; j < 4; j++)\n        m[i][j] = i * j;\n```\n\nDiagonal principal: `m[i][i]`",
    "fala": "Uma matriz é um vetor com duas dimensões: linhas e colunas. O primeiro índice é a linha, o segundo a coluna. Percorre-se com dois ciclos encaixados. Os elementos da diagonal principal são aqueles em que a linha é igual à coluna.",
-   "inicio": 82.09,
-   "fim": 95.35
+   "inicio": 90.47,
+   "fim": 105.04,
+   "frases": [
+    [
+     90.47,
+     93.0
+    ],
+    [
+     93.25,
+     94.76
+    ],
+    [
+     95.01,
+     97.73
+    ],
+    [
+     97.98,
+     100.17
+    ],
+    [
+     100.42,
+     104.34
+    ]
+   ]
   },
   {
    "titulo": "Resumo",
    "corpo": "- Mesmo tipo, acesso por índice\n- Índices de **0** a **N − 1**\n- O C **não** verifica limites\n- Copiar elemento a elemento\n- Matriz: `m[linha][coluna]`",
    "fala": "Resumindo: um vetor guarda vários valores do mesmo tipo. Os índices vão de zero a N menos um, e o C não verifica limites, por isso o cuidado é teu. Copias elemento a elemento. E as matrizes têm linha e coluna. Até à próxima!",
-   "inicio": 95.35,
-   "fim": 107.62
+   "inicio": 105.04,
+   "fim": 118.86,
+   "frases": [
+    [
+     105.04,
+     106.07
+    ],
+    [
+     106.32,
+     108.73
+    ],
+    [
+     108.98,
+     113.34
+    ],
+    [
+     113.59,
+     115.15
+    ],
+    [
+     115.4,
+     117.33
+    ],
+    [
+     117.58,
+     118.86
+    ]
+   ]
   }
  ],
  "origem": "50ea9dd4da5140e7d06d88389bcefdfeb1d5a909"

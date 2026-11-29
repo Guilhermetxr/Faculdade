@@ -1,0 +1,50 @@
+{
+ "voz": "en_US-lessac-medium",
+ "ritmo": 1.15,
+ "cenas": [
+  {
+   "titulo": "Building vocabulary",
+   "corpo": "Module 1 · Lesson 2\n\n- Prefixes · prefixos\n- Suffixes · sufixos\n- Compound words · palavras compostas\n- Acronyms · siglas",
+   "fala": "Olá! Nesta aula vais aprender a desmontar palavras inglesas em peças. Se conheceres as peças, consegues adivinhar o significado de centenas de palavras novas.",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  },
+  {
+   "titulo": "Prefixes",
+   "corpo": "| | | |\n|---|---|---|\n| **un-** | não | unlock, uninstall |\n| **re-** | outra vez | restart, reboot |\n| **dis-** | não | disable, disconnect |\n| **en-** | tornar | encrypt, enable |",
+   "fala": "A prefix goes at the beginning of a word. Un means not, like uninstall. Re means again, like restart. Dis also means not, like disconnect. En means to make, like encrypt.",
+   "legenda": "Um prefixo vai no início da palavra. Un significa não, como em desinstalar. Re significa outra vez, como em reiniciar. Dis também significa não, como em desligar. En significa tornar, como em cifrar."
+  },
+  {
+   "titulo": "Suffixes",
+   "corpo": "| | | |\n|---|---|---|\n| **-er** | quem faz | user, printer |\n| **-tion** | ação | installation |\n| **-able** | que pode ser | readable |\n| **-less** | sem | wireless |",
+   "fala": "A suffix goes at the end of a word. E, r means a person or a machine that does something: a user, a printer. Able means that something can be done: readable. Less means without: wireless.",
+   "legenda": "Um sufixo vai no fim da palavra. Er indica uma pessoa ou máquina que faz algo: um utilizador, uma impressora. Able indica que algo pode ser feito: legível. Less significa sem: sem fios."
+  },
+  {
+   "titulo": "A word family",
+   "corpo": "to **program**\n→ program**mer**\n→ program**ming**\n→ program**mable**",
+   "fala": "Look at this word family. To program is the verb. A programmer is the person. Programming is the activity. Programmable means that it can be programmed.",
+   "legenda": "Repara nesta família de palavras. Program é o verbo. Programmer é a pessoa. Programming é a atividade. Programmable significa que pode ser programado."
+  },
+  {
+   "titulo": "Compound words",
+   "corpo": "**keyboard** · **password** · **database**\n\nuser account **settings**\n→ definições da conta de utilizador\n\nLê **de trás para a frente**",
+   "fala": "English joins words together. Keyboard, password, database. The most important word is the last one. So, user account settings are the settings of the user account.",
+   "legenda": "O inglês junta palavras. Teclado, palavra-passe, base de dados. A palavra mais importante é a última. Por isso, user account settings são as definições da conta do utilizador."
+  },
+  {
+   "titulo": "Acronyms",
+   "corpo": "| | |\n|---|---|\n| **CPU** | Central Processing Unit |\n| **RAM** | Random Access Memory |\n| **LAN** | Local Area Network |\n| **ASAP** | As Soon As Possible |",
+   "fala": "Finally, acronyms. C P U is the central processing unit. R A M is random access memory. L A N is a local area network. And in emails, ASAP means as soon as possible.",
+   "legenda": "Por fim, as siglas. CPU é a unidade central de processamento. RAM é a memória de acesso aleatório. LAN é uma rede local. E nos e-mails, ASAP significa o mais depressa possível."
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Prefixo **+** raiz **+** sufixo\n- Compostas: a última palavra manda\n- un·read·able = **ilegível**",
+   "fala": "Resumindo em português: uma palavra inglesa é muitas vezes um prefixo, mais uma raiz, mais um sufixo. Nas palavras compostas, a última palavra é a principal, por isso lê-se de trás para a frente. Faz agora os exercícios da aula.",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "src/styles.css"
+        ],
+        "createdAt": "2026-11-27T20:30:40.222Z",
+        "reason": "user confirmed: escolheu a pré-visualização 'Escuro com cores' com barra de cor por UC nos cartões; a cor identifica a cadeira (função, não decoração)"
+      }
+    ]
+  }
+}

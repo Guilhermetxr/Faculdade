@@ -1,0 +1,155 @@
+{
+ "duracao": 72.46,
+ "cenas": [
+  {
+   "titulo": "Figuras de retórica",
+   "corpo": "Módulo 1 · Aula 2\n\n- Figuras de significado\n- Figuras de construção e de som\n- Como usá-las numa apresentação",
+   "fala": "Olá! As figuras de retórica não são só coisa de poetas. Estão nos slogans, nos discursos e nas apresentações. Hoje vamos conhecê-las e ver como as podes usar.",
+   "inicio": 0.0,
+   "fim": 10.75,
+   "frases": [
+    [
+     0.0,
+     0.86
+    ],
+    [
+     1.11,
+     3.87
+    ],
+    [
+     4.12,
+     7.23
+    ],
+    [
+     7.48,
+     10.05
+    ]
+   ]
+  },
+  {
+   "titulo": "Comparação e metáfora",
+   "corpo": "**Comparação**: leve **como** uma pena\n\n**Metáfora**: a firewall **é** o porteiro da rede",
+   "fala": "A comparação aproxima duas coisas com um conector, como o como: leve como uma pena. A metáfora faz o mesmo, mas sem conector: a firewall é o porteiro da rede. Uma boa metáfora torna uma ideia técnica fácil de perceber.",
+   "inicio": 10.75,
+   "fim": 25.16,
+   "frases": [
+    [
+     10.75,
+     14.41
+    ],
+    [
+     14.66,
+     16.04
+    ],
+    [
+     16.29,
+     19.02
+    ],
+    [
+     19.27,
+     21.09
+    ],
+    [
+     21.34,
+     24.46
+    ]
+   ]
+  },
+  {
+   "titulo": "Exagerar, suavizar, ironizar",
+   "corpo": "- **Hipérbole**: um milhão de vezes\n- **Eufemismo**: reajustar a equipa\n- **Ironia**: que bela altura para o servidor falhar!\n- **Personificação**: o computador recusou-se",
+   "fala": "A hipérbole exagera: já te disse um milhão de vezes. O eufemismo suaviza uma ideia desagradável: a empresa vai reajustar a equipa, que quer dizer despedir pessoas. A ironia diz o contrário do que pensa. E a personificação dá vida às coisas: o computador recusou-se a arrancar.",
+   "inicio": 25.16,
+   "fim": 42.85,
+   "frases": [
+    [
+     25.16,
+     26.59
+    ],
+    [
+     26.84,
+     28.56
+    ],
+    [
+     28.81,
+     31.26
+    ],
+    [
+     31.51,
+     35.07
+    ],
+    [
+     35.32,
+     37.39
+    ],
+    [
+     37.64,
+     39.97
+    ],
+    [
+     40.22,
+     42.15
+    ]
+   ]
+  },
+  {
+   "titulo": "Construção e som",
+   "corpo": "- **Anáfora**: **Mais** velocidade. **Mais** memória.\n- **Enumeração** e **gradação**\n- **Pergunta retórica**: quem nunca perdeu um ficheiro?\n- **Aliteração**: pouco preço, potência pura",
+   "fala": "A anáfora repete uma palavra no início das frases. A enumeração junta vários elementos, e a gradação põe-nos em crescendo. A pergunta retórica não espera resposta. E a aliteração repete sons, como em pouco preço, potência pura.",
+   "inicio": 42.85,
+   "fim": 56.3,
+   "frases": [
+    [
+     42.85,
+     45.4
+    ],
+    [
+     45.65,
+     49.42
+    ],
+    [
+     49.67,
+     51.9
+    ],
+    [
+     52.15,
+     55.6
+    ]
+   ]
+  },
+  {
+   "titulo": "Na tua apresentação",
+   "corpo": "- Abrir com uma **pergunta retórica**\n- Explicar com uma **metáfora**\n- Fechar com uma **enumeração de três**\n\nNos relatórios e atas: **clareza**",
+   "fala": "Numa apresentação, abre com uma pergunta retórica para prender a atenção. Explica o difícil com uma metáfora. E fecha com três ideias, que ficam na memória. Mas nos relatórios e nas atas, deixa as figuras de lado: aí o que conta é a clareza. Até à próxima!",
+   "inicio": 56.3,
+   "fim": 72.46,
+   "frases": [
+    [
+     56.3,
+     60.05
+    ],
+    [
+     60.3,
+     62.26
+    ],
+    [
+     62.51,
+     65.09
+    ],
+    [
+     65.34,
+     68.77
+    ],
+    [
+     69.02,
+     70.95
+    ],
+    [
+     71.2,
+     72.46
+    ]
+   ]
+  }
+ ],
+ "origem": "d1e6dd7576f8a501616e14163544f95455b30279"
+}

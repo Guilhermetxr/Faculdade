@@ -1,0 +1,176 @@
+{
+ "duracao": 88.01,
+ "cenas": [
+  {
+   "titulo": "Linguagem e comunicação",
+   "corpo": "Módulo 1 · Aula 1\n\n- Elementos da comunicação\n- Funções da linguagem\n- Língua falada e escrita\n- Registos",
+   "fala": "Olá! Bem-vindo a Técnicas de Expressão e Comunicação. Nesta primeira aula vamos ver como funciona a comunicação, as funções da linguagem, e porque escrever não é o mesmo que falar.",
+   "inicio": 0.0,
+   "fim": 10.82,
+   "frases": [
+    [
+     0.0,
+     0.86
+    ],
+    [
+     1.11,
+     3.72
+    ],
+    [
+     3.97,
+     10.12
+    ]
+   ]
+  },
+  {
+   "titulo": "Os elementos",
+   "corpo": "**Emissor** → mensagem → **Recetor**\n\n- código · canal · contexto\n- **ruído**\n- **feedback**",
+   "fala": "Em qualquer comunicação há um emissor, que envia uma mensagem a um recetor. A mensagem usa um código, como a língua portuguesa, e passa por um canal, como o e-mail. Há sempre um contexto. E o recetor responde com feedback.",
+   "inicio": 10.82,
+   "fim": 24.15,
+   "frases": [
+    [
+     10.82,
+     14.56
+    ],
+    [
+     14.81,
+     19.72
+    ],
+    [
+     19.97,
+     21.47
+    ],
+    [
+     21.72,
+     23.45
+    ]
+   ]
+  },
+  {
+   "titulo": "O ruído",
+   "corpo": "Não é só barulho:\n\n- assunto vago\n- termo técnico desconhecido\n- frase ambígua\n- tom agressivo",
+   "fala": "O ruído é tudo o que perturba a mensagem. Não é só barulho. Um e-mail com o assunto olá, uma palavra técnica que o outro não conhece, ou um tom agressivo, também são ruído.",
+   "inicio": 24.15,
+   "fim": 34.57,
+   "frases": [
+    [
+     24.15,
+     26.28
+    ],
+    [
+     26.53,
+     27.82
+    ],
+    [
+     28.07,
+     33.87
+    ]
+   ]
+  },
+  {
+   "titulo": "Funções da linguagem",
+   "corpo": "| Função | Centrada em |\n|---|---|\n| **Referencial** | o assunto |\n| **Expressiva** | o emissor |\n| **Apelativa** | o recetor |\n| **Fática** | o canal |\n| **Metalinguística** | o código |\n| **Poética** | a mensagem |",
+   "fala": "Roman Jakobson associou a cada elemento uma função. A referencial informa. A expressiva mostra o que o emissor sente. A apelativa quer levar o recetor a agir. A fática testa o canal, como quando perguntas estás a ouvir-me? A metalinguística fala sobre a própria língua. E a poética trabalha a forma da mensagem, como nos slogans.",
+   "inicio": 34.57,
+   "fim": 54.38,
+   "frases": [
+    [
+     34.57,
+     37.03
+    ],
+    [
+     37.28,
+     38.73
+    ],
+    [
+     38.98,
+     41.23
+    ],
+    [
+     41.48,
+     43.68
+    ],
+    [
+     43.93,
+     47.2
+    ],
+    [
+     47.45,
+     49.84
+    ],
+    [
+     50.09,
+     53.68
+    ]
+   ]
+  },
+  {
+   "titulo": "Falar e escrever",
+   "corpo": "| Falada | Escrita |\n|---|---|\n| espontânea | planeada e revista |\n| gestos e entoação | só palavras e pontuação |\n| correção imediata | o leitor não pode perguntar |",
+   "fala": "A língua falada é espontânea, apoia-se nos gestos e na entoação, e o outro pode interromper-te para perguntar. A escrita é planeada e revista, e só tem as palavras e a pontuação. Por isso, escrever não é falar para o papel: tens de dizer tudo o que os gestos diriam por ti.",
+   "inicio": 54.38,
+   "fim": 70.11,
+   "frases": [
+    [
+     54.38,
+     59.63
+    ],
+    [
+     59.88,
+     64.06
+    ],
+    [
+     64.31,
+     66.69
+    ],
+    [
+     66.94,
+     69.41
+    ]
+   ]
+  },
+  {
+   "titulo": "Registos",
+   "corpo": "- **Cuidado**: Venho por este meio solicitar…\n- **Corrente**: o do dia a dia\n- **Familiar**: Manda-me isso, pá.",
+   "fala": "Há três registos: o cuidado, para relatórios e cartas; o corrente, do dia a dia; e o familiar, entre amigos. Usar o registo errado também é ruído. Um e-mail ao diretor a começar com olá, tudo bem, causa má impressão. Faz agora os exercícios da aula. Até já!",
+   "inicio": 70.11,
+   "fim": 88.01,
+   "frases": [
+    [
+     70.11,
+     71.42
+    ],
+    [
+     71.67,
+     74.12
+    ],
+    [
+     74.37,
+     76.2
+    ],
+    [
+     76.45,
+     78.37
+    ],
+    [
+     78.62,
+     80.83
+    ],
+    [
+     81.08,
+     84.61
+    ],
+    [
+     84.86,
+     86.74
+    ],
+    [
+     86.99,
+     88.01
+    ]
+   ]
+  }
+ ],
+ "origem": "9861e79a901de9341a39d8fcbf838f55daa7b447"
+}

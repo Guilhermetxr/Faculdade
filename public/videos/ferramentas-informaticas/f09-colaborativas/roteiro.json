@@ -1,0 +1,131 @@
+{
+ "duracao": 77.31,
+ "cenas": [
+  {
+   "titulo": "Ferramentas colaborativas",
+   "corpo": "Módulo 7 · Aula 9\n\n- Trabalhar na nuvem\n- Partilhar e coeditar\n- Importar e exportar dados",
+   "fala": "Olá! Esta é a última aula de Ferramentas Informáticas. Vamos ver como trabalhar em equipa na nuvem, e como passar dados de uma aplicação para outra.",
+   "inicio": 0.0,
+   "fim": 9.78,
+   "frases": [
+    [
+     0.0,
+     0.86
+    ],
+    [
+     1.11,
+     3.94
+    ],
+    [
+     4.19,
+     9.08
+    ]
+   ]
+  },
+  {
+   "titulo": "A nuvem",
+   "corpo": "- **Microsoft 365**: OneDrive, Teams\n- **Google Workspace**: Drive, Docs, Sheets\n- **Nextcloud**: alternativa livre",
+   "fala": "As ferramentas colaborativas guardam os ficheiros num servidor, na nuvem, e permitem que várias pessoas os editem ao mesmo tempo. As mais usadas são o Microsoft trezentos e sessenta e cinco e o Google Workspace. Muitas escolas dão licenças aos alunos.",
+   "inicio": 9.78,
+   "fim": 24.2,
+   "frases": [
+    [
+     9.78,
+     16.07
+    ],
+    [
+     16.32,
+     20.91
+    ],
+    [
+     21.16,
+     23.5
+    ]
+   ]
+  },
+  {
+   "titulo": "Partilhar",
+   "corpo": "| Permissão | |\n|---|---|\n| **Ver** | só ler |\n| **Comentar** | ler e comentar |\n| **Editar** | alterar |\n\nMínimo necessário",
+   "fala": "Ao partilhar, escolhes a permissão: ver, comentar ou editar. Regra de ouro: dá sempre o mínimo necessário. E aproveita a coedição em tempo real, os comentários com menções, e o histórico de versões, que permite voltar atrás se alguém estragar alguma coisa.",
+   "inicio": 24.2,
+   "fim": 40.03,
+   "frases": [
+    [
+     24.2,
+     26.17
+    ],
+    [
+     26.42,
+     28.39
+    ],
+    [
+     28.64,
+     29.9
+    ],
+    [
+     30.15,
+     31.84
+    ],
+    [
+     32.09,
+     39.33
+    ]
+   ]
+  },
+  {
+   "titulo": "CSV",
+   "corpo": "```\nnumero;nome;nota\n12345;Ana Silva;15,5\n```\n\n- Codificação **UTF-8**\n- Delimitador `;`\n- Códigos postais como **texto**",
+   "fala": "Para trocar tabelas entre programas, o formato universal é o CSV: texto simples, uma linha por registo. Em Portugal os campos separam-se muitas vezes com ponto e vírgula, porque a vírgula é o separador decimal. Ao importar, escolhe a codificação UTF oito para os acentos, e define códigos postais e telefones como texto, para não perderem os zeros.",
+   "inicio": 40.03,
+   "fim": 59.91,
+   "frases": [
+    [
+     40.03,
+     43.66
+    ],
+    [
+     43.91,
+     46.03
+    ],
+    [
+     46.28,
+     51.54
+    ],
+    [
+     51.79,
+     59.21
+    ]
+   ]
+  },
+  {
+   "titulo": "Entre aplicações",
+   "corpo": "- Folha → texto: tabela ou objeto ligado\n- Folha → impressão em série\n- Tudo → **PDF**\n- **Colar especial**: só valores",
+   "fala": "Os dados circulam entre aplicações: uma tabela do Excel pode ir para um relatório, servir de origem a uma impressão em série, ou ser exportada para uma base de dados. E o colar especial deixa-te colar só os valores, sem as fórmulas. Parabéns, terminaste as aulas! Agora pratica no computador e faz o exame.",
+   "inicio": 59.91,
+   "fim": 77.31,
+   "frases": [
+    [
+     59.91,
+     62.1
+    ],
+    [
+     62.35,
+     68.56
+    ],
+    [
+     68.81,
+     72.27
+    ],
+    [
+     72.52,
+     74.61
+    ],
+    [
+     74.86,
+     77.31
+    ]
+   ]
+  }
+ ],
+ "origem": "073661657ca31b37a2c8ce5401e6181b1624fc3c"
+}

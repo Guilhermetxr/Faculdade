@@ -1,0 +1,206 @@
+{
+ "duracao": 88.51,
+ "cenas": [
+  {
+   "titulo": "Building vocabulary",
+   "corpo": "Module 1 · Lesson 2\n\n- Prefixes · prefixos\n- Suffixes · sufixos\n- Compound words · palavras compostas\n- Acronyms · siglas",
+   "fala": "Olá! Nesta aula vais aprender a desmontar palavras inglesas em peças. Se conheceres as peças, consegues adivinhar o significado de centenas de palavras novas.",
+   "inicio": 0.0,
+   "fim": 10.2,
+   "frases": [
+    [
+     0.0,
+     0.86
+    ],
+    [
+     1.11,
+     4.55
+    ],
+    [
+     4.8,
+     9.5
+    ]
+   ]
+  },
+  {
+   "titulo": "Prefixes",
+   "corpo": "| | | |\n|---|---|---|\n| **un-** | não | unlock, uninstall |\n| **re-** | outra vez | restart, reboot |\n| **dis-** | não | disable, disconnect |\n| **en-** | tornar | encrypt, enable |",
+   "fala": "A prefix goes at the beginning of a word. Un means not, like uninstall. Re means again, like restart. Dis also means not, like disconnect. En means to make, like encrypt.",
+   "legenda": "Um prefixo vai no início da palavra. Un significa não, como em desinstalar. Re significa outra vez, como em reiniciar. Dis também significa não, como em desligar. En significa tornar, como em cifrar.",
+   "inicio": 10.2,
+   "fim": 23.31,
+   "frases": [
+    [
+     10.2,
+     12.53
+    ],
+    [
+     12.78,
+     15.09
+    ],
+    [
+     15.34,
+     17.35
+    ],
+    [
+     17.6,
+     20.36
+    ],
+    [
+     20.61,
+     22.61
+    ]
+   ]
+  },
+  {
+   "titulo": "Suffixes",
+   "corpo": "| | | |\n|---|---|---|\n| **-er** | quem faz | user, printer |\n| **-tion** | ação | installation |\n| **-able** | que pode ser | readable |\n| **-less** | sem | wireless |",
+   "fala": "A suffix goes at the end of a word. E, r means a person or a machine that does something: a user, a printer. Able means that something can be done: readable. Less means without: wireless.",
+   "legenda": "Um sufixo vai no fim da palavra. Er indica uma pessoa ou máquina que faz algo: um utilizador, uma impressora. Able indica que algo pode ser feito: legível. Less significa sem: sem fios.",
+   "inicio": 23.31,
+   "fim": 38.42,
+   "frases": [
+    [
+     23.31,
+     25.48
+    ],
+    [
+     25.73,
+     29.47
+    ],
+    [
+     29.72,
+     31.44
+    ],
+    [
+     31.69,
+     34.11
+    ],
+    [
+     34.36,
+     35.04
+    ],
+    [
+     35.29,
+     36.65
+    ],
+    [
+     36.9,
+     37.72
+    ]
+   ]
+  },
+  {
+   "titulo": "A word family",
+   "corpo": "to **program**\n→ program**mer**\n→ program**ming**\n→ program**mable**",
+   "fala": "Look at this word family. To program is the verb. A programmer is the person. Programming is the activity. Programmable means that it can be programmed.",
+   "legenda": "Repara nesta família de palavras. Program é o verbo. Programmer é a pessoa. Programming é a atividade. Programmable significa que pode ser programado.",
+   "inicio": 38.42,
+   "fim": 49.2,
+   "frases": [
+    [
+     38.42,
+     39.88
+    ],
+    [
+     40.13,
+     41.56
+    ],
+    [
+     41.81,
+     43.43
+    ],
+    [
+     43.68,
+     45.56
+    ],
+    [
+     45.81,
+     48.5
+    ]
+   ]
+  },
+  {
+   "titulo": "Compound words",
+   "corpo": "**keyboard** · **password** · **database**\n\nuser account **settings**\n→ definições da conta de utilizador\n\nLê **de trás para a frente**",
+   "fala": "English joins words together. Keyboard, password, database. The most important word is the last one. So, user account settings are the settings of the user account.",
+   "legenda": "O inglês junta palavras. Teclado, palavra-passe, base de dados. A palavra mais importante é a última. Por isso, user account settings são as definições da conta do utilizador.",
+   "inicio": 49.2,
+   "fim": 61.03,
+   "frases": [
+    [
+     49.2,
+     51.45
+    ],
+    [
+     51.7,
+     54.09
+    ],
+    [
+     54.34,
+     56.68
+    ],
+    [
+     56.93,
+     60.33
+    ]
+   ]
+  },
+  {
+   "titulo": "Acronyms",
+   "corpo": "| | |\n|---|---|\n| **CPU** | Central Processing Unit |\n| **RAM** | Random Access Memory |\n| **LAN** | Local Area Network |\n| **ASAP** | As Soon As Possible |",
+   "fala": "Finally, acronyms. C P U is the central processing unit. R A M is random access memory. L A N is a local area network. And in emails, ASAP means as soon as possible.",
+   "legenda": "Por fim, as siglas. CPU é a unidade central de processamento. RAM é a memória de acesso aleatório. LAN é uma rede local. E nos e-mails, ASAP significa o mais depressa possível.",
+   "inicio": 61.03,
+   "fim": 74.84,
+   "frases": [
+    [
+     61.03,
+     62.46
+    ],
+    [
+     62.71,
+     65.19
+    ],
+    [
+     65.44,
+     67.67
+    ],
+    [
+     67.92,
+     70.34
+    ],
+    [
+     70.59,
+     74.14
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Prefixo **+** raiz **+** sufixo\n- Compostas: a última palavra manda\n- un·read·able = **ilegível**",
+   "fala": "Resumindo em português: uma palavra inglesa é muitas vezes um prefixo, mais uma raiz, mais um sufixo. Nas palavras compostas, a última palavra é a principal, por isso lê-se de trás para a frente. Faz agora os exercícios da aula.",
+   "inicio": 74.84,
+   "fim": 88.51,
+   "frases": [
+    [
+     74.84,
+     76.35
+    ],
+    [
+     76.6,
+     80.9
+    ],
+    [
+     81.15,
+     86.34
+    ],
+    [
+     86.59,
+     88.51
+    ]
+   ]
+  }
+ ],
+ "origem": "f41510c9792ad3ba4084502dda0507ceb849df07"
+}

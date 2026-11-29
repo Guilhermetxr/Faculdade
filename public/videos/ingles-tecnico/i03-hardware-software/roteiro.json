@@ -1,0 +1,222 @@
+{
+ "duracao": 88.04,
+ "cenas": [
+  {
+   "titulo": "Hardware and software",
+   "corpo": "Module 3 · Lesson 3\n\n- Hardware vocabulary\n- Software vocabulary\n- Phrasal verbs",
+   "fala": "Olá! Hoje é dia de vocabulário: as palavras de hardware e software que vais ver todos os dias. Ouve com atenção a pronúncia de cada palavra.",
+   "inicio": 0.0,
+   "fim": 9.99,
+   "frases": [
+    [
+     0.0,
+     0.87
+    ],
+    [
+     1.12,
+     2.82
+    ],
+    [
+     3.07,
+     6.82
+    ],
+    [
+     7.07,
+     9.29
+    ]
+   ]
+  },
+  {
+   "titulo": "Inside the computer",
+   "corpo": "- **motherboard** · placa-mãe\n- **processor** · processador\n- **memory** · memória\n- **graphics card** · placa gráfica\n- **power supply** · fonte de alimentação\n- **fan** · ventoinha",
+   "fala": "Let's open a computer. The motherboard connects everything. The processor runs the programs. The memory stores data while you work. The graphics card creates the image. The power supply gives energy, and the fan keeps it cool.",
+   "legenda": "Vamos abrir um computador. A placa-mãe liga tudo. O processador executa os programas. A memória guarda os dados enquanto trabalhas. A placa gráfica cria a imagem. A fonte de alimentação dá energia, e a ventoinha mantém-no fresco.",
+   "inicio": 9.99,
+   "fim": 26.12,
+   "frases": [
+    [
+     9.99,
+     11.42
+    ],
+    [
+     11.67,
+     13.65
+    ],
+    [
+     13.9,
+     15.8
+    ],
+    [
+     16.05,
+     18.69
+    ],
+    [
+     18.94,
+     21.15
+    ],
+    [
+     21.4,
+     25.42
+    ]
+   ]
+  },
+  {
+   "titulo": "Peripherals",
+   "corpo": "- **keyboard** · teclado\n- **mouse** · rato\n- **screen** · ecrã\n- **printer** · impressora\n- **speakers** · colunas\n- **charger** · carregador",
+   "fala": "Now the peripherals. You type on the keyboard. You click with the mouse. You see the screen. You print on the printer. You hear the sound from the speakers. And you charge a laptop with the charger.",
+   "legenda": "Agora os periféricos. Escreves no teclado. Clicas com o rato. Vês o ecrã. Imprimes na impressora. Ouves o som nas colunas. E carregas o portátil com o carregador.",
+   "inicio": 26.12,
+   "fim": 39.36,
+   "frases": [
+    [
+     26.12,
+     27.5
+    ],
+    [
+     27.75,
+     29.17
+    ],
+    [
+     29.42,
+     30.88
+    ],
+    [
+     31.13,
+     32.23
+    ],
+    [
+     32.48,
+     33.89
+    ],
+    [
+     34.14,
+     36.04
+    ],
+    [
+     36.29,
+     38.66
+    ]
+   ]
+  },
+  {
+   "titulo": "Software actions",
+   "corpo": "- **download** · descarregar\n- **upload** · carregar, enviar\n- **install** · instalar\n- **update** · atualizar\n- **save** · guardar\n- **delete** · eliminar",
+   "fala": "These are common software actions. You download a file from the internet. You upload a file to the cloud. You install a program. You update the system. You save your work. And you delete what you don't need.",
+   "legenda": "Estas são ações comuns de software. Descarregas um ficheiro da internet. Carregas um ficheiro para a nuvem. Instalas um programa. Atualizas o sistema. Guardas o teu trabalho. E eliminas o que não precisas.",
+   "inicio": 39.36,
+   "fim": 53.81,
+   "frases": [
+    [
+     39.36,
+     41.49
+    ],
+    [
+     41.74,
+     44.19
+    ],
+    [
+     44.44,
+     46.42
+    ],
+    [
+     46.67,
+     48.02
+    ],
+    [
+     48.27,
+     49.65
+    ],
+    [
+     49.9,
+     50.91
+    ],
+    [
+     51.16,
+     53.11
+    ]
+   ]
+  },
+  {
+   "titulo": "Problems",
+   "corpo": "- **bug** · erro no programa\n- **to crash** · ir abaixo\n- **to freeze** · bloquear\n- **backup** · cópia de segurança",
+   "fala": "Sometimes there are problems. A bug is an error in a program. When a program crashes, it closes suddenly. When it freezes, it stops and does not respond. That's why you need a backup.",
+   "legenda": "Às vezes há problemas. Um bug é um erro num programa. Quando um programa vai abaixo, fecha de repente. Quando bloqueia, para e não responde. É por isso que precisas de uma cópia de segurança.",
+   "inicio": 53.81,
+   "fim": 67.27,
+   "frases": [
+    [
+     53.81,
+     55.59
+    ],
+    [
+     55.84,
+     57.76
+    ],
+    [
+     58.01,
+     61.03
+    ],
+    [
+     61.28,
+     64.51
+    ],
+    [
+     64.76,
+     66.57
+    ]
+   ]
+  },
+  {
+   "titulo": "Phrasal verbs",
+   "corpo": "- **turn on** · ligar\n- **turn off** · desligar\n- **log in** · iniciar sessão\n- **log out** · terminar sessão\n- **set up** · configurar",
+   "fala": "Phrasal verbs are a verb and a small word. Turn on the computer. Log in with your password. Set up the printer. When you finish, log out and turn off the computer.",
+   "legenda": "Os phrasal verbs são um verbo mais uma palavra pequena. Liga o computador. Inicia sessão com a tua palavra-passe. Configura a impressora. Quando terminares, termina a sessão e desliga o computador.",
+   "inicio": 67.27,
+   "fim": 78.6,
+   "frases": [
+    [
+     67.27,
+     69.79
+    ],
+    [
+     70.04,
+     71.17
+    ],
+    [
+     71.42,
+     72.96
+    ],
+    [
+     73.21,
+     74.35
+    ],
+    [
+     74.6,
+     77.9
+    ]
+   ]
+  },
+  {
+   "titulo": "Pratica",
+   "corpo": "Diz em voz alta:\n\n*My laptop **freezes** when I open the editor.*\n\n*I **restarted** it and **installed** the updates.*",
+   "fala": "Para praticar, repete em voz alta as frases do ecrã. Depois lê o pedido de apoio técnico no texto da aula, e tenta perceber tudo antes de olhares para a tradução. Até à próxima!",
+   "inicio": 78.6,
+   "fim": 88.04,
+   "frases": [
+    [
+     78.6,
+     81.44
+    ],
+    [
+     81.69,
+     86.53
+    ],
+    [
+     86.78,
+     88.04
+    ]
+   ]
+  }
+ ],
+ "origem": "ecf81448429f92a414256c97edc33e55ad6948ae"
+}

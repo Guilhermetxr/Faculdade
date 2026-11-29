@@ -1,0 +1,39 @@
+{
+ "cenas": [
+  {
+   "titulo": "Estrutura, poder e autoridade",
+   "corpo": "Módulo 3 · Aula 5\n\n- Formal e informal\n- Elementos da estrutura\n- Funcional, divisional, matricial\n- Poder e autoridade",
+   "fala": "Olá! Organizar é dividir o trabalho e definir quem responde a quem. Nesta aula vamos ver os tipos de estrutura organizacional, como se coordena o trabalho, e a diferença entre poder e autoridade."
+  },
+  {
+   "titulo": "Formal e informal",
+   "corpo": "- **Formal**: o organograma oficial\n- **Informal**: as relações pessoais\n\nA informação muitas vezes corre mais depressa pela informal",
+   "fala": "A estrutura formal é a oficial, desenhada no organograma. A informal é a rede de relações que nasce sozinha: quem almoça com quem, a quem se pede ajuda quando o sistema falha. Não se consegue eliminar, e um bom gestor aproveita-a."
+  },
+  {
+   "titulo": "Elementos da estrutura",
+   "corpo": "- Especialização\n- Departamentalização\n- Cadeia de comando\n- **Amplitude de controlo**\n- Centralização · formalização",
+   "fala": "Uma estrutura define-se por vários elementos: como se especializa e agrupa o trabalho, quem responde a quem, quantos subordinados tem cada chefe, onde se tomam as decisões e quanto está escrito em regras. Muitos subordinados por chefe dão uma estrutura achatada, com poucos níveis. Poucos subordinados dão uma estrutura alta."
+  },
+  {
+   "titulo": "Tipos de estrutura",
+   "corpo": "| Tipo | Agrupa por | Atenção |\n|---|---|---|\n| **Funcional** | função | departamentos fechados |\n| **Divisional** | produto, região | duplicação |\n| **Matricial** | função × projeto | dois chefes |",
+   "fala": "Há três tipos clássicos. A funcional agrupa por função, como comercial, financeiro e informática. A divisional agrupa por produto ou região. E a matricial cruza funções com projetos. É muito comum em empresas de informática, mas cada pessoa passa a ter dois chefes, o que gera conflitos."
+  },
+  {
+   "titulo": "Coordenação",
+   "corpo": "- **Ajustamento mútuo**: combinar entre todos\n- **Supervisão direta**: um chefe dá ordens\n- **Normalização**: processos, resultados, qualificações",
+   "fala": "Dividir o trabalho obriga a coordená-lo. Numa equipa pequena, as pessoas combinam entre si: é o ajustamento mútuo. Quando cresce, aparece a supervisão direta. E nas organizações grandes, normalizam-se os processos, os resultados ou as qualificações."
+  },
+  {
+   "titulo": "Poder e autoridade",
+   "corpo": "- **Autoridade**: direito formal, vem do cargo\n- **Poder**: capacidade real de influenciar\n\nFontes: legítimo · recompensa · coercivo · **perito** · referência",
+   "fala": "Autoridade é o direito formal de dar ordens, e vem do cargo. Poder é a capacidade real de influenciar, e pode existir sem cargo nenhum. French e Raven identificaram cinco fontes de poder. O técnico que é o único que sabe configurar o servidor tem poder de perito, mesmo sem ser chefe de ninguém."
+  },
+  {
+   "titulo": "Delegar",
+   "corpo": "Transferir **autoridade**\n\nA **responsabilidade** final fica com quem delega",
+   "fala": "Por fim, delegar é transferir autoridade para um subordinado. Mas a responsabilidade final continua com quem delegou. Faz agora os exercícios. Até à próxima!"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "voz": "en_US-lessac-medium",
+ "ritmo": 1.15,
+ "cenas": [
+  {
+   "titulo": "Narrating past events",
+   "corpo": "Module 2 · Lesson 7\n\n- Past simple\n- Irregular verbs\n- Past continuous\n- An incident report",
+   "fala": "Olá! Hoje vais aprender a contar o que aconteceu: no relatório de um problema técnico, num e-mail a um cliente, ou numa entrevista. Vamos ver o past simple e o past continuous.",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  },
+  {
+   "titulo": "Past simple",
+   "corpo": "Regular: **+ed**\n\n- install → install**ed**\n- stop → stop**ped**\n- try → tri**ed**\n\nyesterday · last week · two days ago",
+   "fala": "We use the past simple for finished actions. Regular verbs add e, d. Install becomes installed. Stop becomes stopped. We use it with words like yesterday, last week, and two days ago.",
+   "legenda": "Usamos o past simple para ações terminadas. Os verbos regulares juntam ed. Install passa a installed. Stop passa a stopped. Usamo-lo com palavras como ontem, na semana passada e há dois dias."
+  },
+  {
+   "titulo": "Irregular verbs",
+   "corpo": "| | |\n|---|---|\n| send → **sent** | write → **wrote** |\n| find → **found** | lose → **lost** |\n| make → **made** | take → **took** |\n| go → **went** | build → **built** |",
+   "fala": "Many common verbs are irregular. You need to learn them. Send, sent. Find, found. Make, made. Go, went. Write, wrote. Lose, lost. Take, took. Build, built.",
+   "legenda": "Muitos verbos comuns são irregulares. Tens de os decorar. Enviar, enviei. Encontrar, encontrei. Fazer, fiz. Ir, fui. Escrever, escrevi. Perder, perdi. Levar, levei. Construir, construí."
+  },
+  {
+   "titulo": "Negatives and questions",
+   "corpo": "The backup **didn't work**.\n\n**Did** you **restart** the server?\n\n✗ didn't worked · ✗ did you found",
+   "fala": "For negatives and questions, use did. After did, the verb goes back to its base form. The backup didn't work. Did you restart the server? Yes, I did.",
+   "legenda": "Para negativas e perguntas, usa did. Depois de did, o verbo volta à forma base. A cópia de segurança não funcionou. Reiniciaste o servidor? Sim, reiniciei."
+  },
+  {
+   "titulo": "Past continuous",
+   "corpo": "I **was updating** the system\n\nwhen the power **went** off.",
+   "fala": "The past continuous is was or were, plus a verb with i, n, g. It describes an action in progress in the past. Often, another action interrupts it. I was updating the system when the power went off.",
+   "legenda": "O past continuous é was ou were, mais um verbo com ing. Descreve uma ação a decorrer no passado. Muitas vezes, outra ação interrompe-a. Estava a atualizar o sistema quando a luz foi abaixo."
+  },
+  {
+   "titulo": "An incident report",
+   "corpo": "**Monday, 9:15** · users **reported** a problem\n\n**While** the technician **was checking**…\n\nhe **found** the disk **was** full.\n\n**10:00** · the problem **was** solved",
+   "fala": "Listen to this incident report. On Monday at nine fifteen, users reported that they could not send emails. While the technician was checking the server, he found that the disk was full. He deleted old files and restarted the service. The problem was solved at ten.",
+   "legenda": "Ouve este relatório de incidente. Na segunda-feira às nove e quinze, os utilizadores comunicaram que não conseguiam enviar e-mails. Enquanto o técnico verificava o servidor, descobriu que o disco estava cheio. Apagou ficheiros antigos e reiniciou o serviço. O problema ficou resolvido às dez."
+  },
+  {
+   "titulo": "Dica",
+   "corpo": "Escreve um relatório de 5 frases:\n\no que aconteceu, quando, o que fizeste, como ficou",
+   "fala": "Para treinar, pensa num problema que tiveste com um computador ou telemóvel e escreve um pequeno relatório em inglês, com cinco frases: o que aconteceu, quando, o que fizeste e como ficou. Usa a tabela de verbos irregulares do texto da aula. Bom trabalho!",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  }
+ ]
+}

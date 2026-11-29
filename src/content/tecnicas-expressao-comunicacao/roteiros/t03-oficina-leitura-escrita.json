@@ -1,0 +1,34 @@
+{
+ "cenas": [
+  {
+   "titulo": "Oficina de leitura e de escrita",
+   "corpo": "Módulo 2 · Aula 3\n\n- Ler com método\n- Resumo e síntese\n- Planificar, textualizar, rever",
+   "fala": "Olá! Hoje vamos à oficina: aprender a ler um texto de estudo com método, a resumir, e a escrever textos claros em três etapas."
+  },
+  {
+   "titulo": "Ler em três fases",
+   "corpo": "1. **Pré-leitura**: título, subtítulos, imagens\n2. **Leitura**: sublinhar a ideia principal de cada parágrafo\n3. **Pós-leitura**: qual é a tese? concordo?",
+   "fala": "Um texto de estudo lê-se em três fases. Antes, olhas para o título, os subtítulos e as imagens. Durante, sublinhas só a ideia principal de cada parágrafo. E depois, sem olhar, perguntas a ti próprio qual é a tese do autor, e se concordas."
+  },
+  {
+   "titulo": "Resumo e síntese",
+   "corpo": "**Resumo**: ¼ a ⅓ do texto, ordem do autor, sem opiniões\n\n**Síntese**: o essencial de um ou vários textos, numa nova organização",
+   "fala": "O resumo reduz o texto a um quarto ou um terço, mantendo as ideias e a ordem do autor, e sem a tua opinião. A síntese junta o essencial de um ou de vários textos numa organização nova. Para resumir, elimina exemplos e repetições, e troca enumerações por um termo geral."
+  },
+  {
+   "titulo": "Planificar e textualizar",
+   "corpo": "- **Introdução**: tema\n- **Desenvolvimento**: um parágrafo por ideia\n- **Conclusão**: retomar, sem nada novo\n\nConectores: além disso · contudo · por isso · em suma",
+   "fala": "Para escrever, começa por planificar: objetivo, leitor e um esquema. Depois textualiza: uma introdução que apresenta o tema, um parágrafo por ideia no desenvolvimento, e uma conclusão que retoma o essencial sem informação nova. Liga as ideias com conectores, como além disso, contudo, por isso, e em suma."
+  },
+  {
+   "titulo": "Rever",
+   "corpo": "- Cumpre o objetivo?\n- Frases com mais de 30 palavras?\n- Ortografia e pontuação\n- Ler em **voz alta**",
+   "fala": "Por fim, revê. O texto cumpre o objetivo? Há frases longas demais? Está bem escrito? A melhor dica é ler em voz alta: onde tropeças, há um problema."
+  },
+  {
+   "titulo": "Clareza",
+   "corpo": "✗ Procedeu-se à realização da instalação do software\n\n✓ **O técnico instalou o software.**",
+   "fala": "E lembra-te da regra de ouro: uma ideia por frase, ordem direta, palavras simples. Procedeu-se à realização da instalação do software diz o mesmo que o técnico instalou o software, só que pior. Bom trabalho!"
+  }
+ ]
+}

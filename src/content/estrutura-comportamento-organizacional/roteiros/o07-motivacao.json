@@ -1,0 +1,34 @@
+{
+ "cenas": [
+  {
+   "titulo": "Teorias da motivação",
+   "corpo": "Módulo 4 · Aula 7\n\n- Teorias de conteúdo: Maslow, Herzberg, McClelland\n- Teorias de processo: Vroom, Adams, Locke",
+   "fala": "Olá! Hoje vamos perceber o que leva as pessoas a esforçar-se no trabalho. As teorias da motivação dividem-se em dois grupos: as de conteúdo, que explicam o que motiva, e as de processo, que explicam como se motiva."
+  },
+  {
+   "titulo": "Pirâmide de Maslow",
+   "corpo": "5. Autorrealização\n4. Estima\n3. Sociais\n2. Segurança\n1. Fisiológicas",
+   "fala": "Abraham Maslow organizou as necessidades numa pirâmide. Na base, as fisiológicas, como um salário que chegue para viver. Depois a segurança, as necessidades sociais, a estima, e no topo a autorrealização. Só quando um nível está razoavelmente satisfeito é que o seguinte passa a motivar."
+  },
+  {
+   "titulo": "Os dois fatores de Herzberg",
+   "corpo": "| Higiénicos | Motivadores |\n|---|---|\n| salário, condições, chefia | realização, reconhecimento |\n| se faltam → **insatisfação** | se existem → **satisfação** |",
+   "fala": "Frederick Herzberg separou dois tipos de fatores. Os higiénicos, como o salário e as condições, só evitam a insatisfação. Os motivadores, como o reconhecimento e a responsabilidade, é que criam satisfação. Ou seja: aumentar o salário reduz as queixas, mas não chega para motivar."
+  },
+  {
+   "titulo": "McClelland",
+   "corpo": "Três necessidades, em doses diferentes:\n\n- **Realização**\n- **Afiliação**\n- **Poder**",
+   "fala": "David McClelland diz que cada pessoa tem uma mistura de três necessidades: realização, que é a vontade de fazer melhor; afiliação, a vontade de ter boas relações; e poder, a vontade de influenciar. O bom gestor percebe qual pesa mais em cada pessoa."
+  },
+  {
+   "titulo": "Expectativa de Vroom",
+   "corpo": "**Motivação = E × I × V**\n\n- **E**xpectativa: consigo?\n- **I**nstrumentalidade: serei recompensado?\n- **V**alência: quero a recompensa?",
+   "fala": "Passamos às teorias de processo. Para Victor Vroom, a motivação é o produto de três crenças: consigo atingir o resultado? Se atingir, recebo a recompensa? E essa recompensa interessa-me? Como é uma multiplicação, se uma delas for zero, a motivação é zero. Um prémio impossível não motiva ninguém."
+  },
+  {
+   "titulo": "Equidade e objetivos",
+   "corpo": "- **Adams**: comparo o que dou e recebo com os outros\n- **Locke**: objetivos específicos e desafiantes + feedback",
+   "fala": "John Stacy Adams mostrou que as pessoas comparam o que dão e o que recebem com os colegas. Se sentirem injustiça, esforçam-se menos ou saem. E Edwin Locke provou que objetivos específicos e desafiantes, com feedback, motivam mais do que um simples faz o teu melhor. Lembra-te dos objetivos SMART. Bom estudo!"
+  }
+ ]
+}

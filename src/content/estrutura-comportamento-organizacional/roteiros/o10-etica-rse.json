@@ -1,0 +1,34 @@
+{
+ "cenas": [
+  {
+   "titulo": "Ética e responsabilidade social",
+   "corpo": "Módulo 7 · Aula 10\n\n- Ética na gestão\n- Pirâmide de Carroll\n- ESG e sustentabilidade",
+   "fala": "Olá! Esta é a última aula da cadeira. Vamos falar de ética na gestão e de responsabilidade social das empresas, temas que hoje fazem parte da estratégia."
+  },
+  {
+   "titulo": "Dilemas reais",
+   "corpo": "- Vender dados de clientes?\n- Esconder uma falha de segurança?\n- Contratar um amigo?",
+   "fala": "A ética ajuda a distinguir o certo do errado, e na gestão aparece em decisões muito concretas. Vender os dados dos clientes? Esconder uma falha de segurança até à próxima versão? Contratar um amigo em vez do melhor candidato?"
+  },
+  {
+   "titulo": "Três perspetivas",
+   "corpo": "- **Utilitarista**: maior bem para o maior número\n- **Direitos**: respeita os direitos de todos?\n- **Justiça**: custos e benefícios bem distribuídos?\n\nTeste do jornal",
+   "fala": "Há três perspetivas para analisar um dilema. A utilitarista procura o maior bem para o maior número. A dos direitos pergunta se a decisão respeita a privacidade, a liberdade e a segurança de todos. A da justiça vê se custos e benefícios são distribuídos de forma justa. E há o teste do jornal: ficarias confortável se a tua decisão saísse amanhã na primeira página?"
+  },
+  {
+   "titulo": "Pirâmide de Carroll",
+   "corpo": "4. **Filantrópicas**: contribuir para a comunidade\n3. **Éticas**: fazer o que é correto\n2. **Legais**: cumprir a lei\n1. **Económicas**: ser rentável",
+   "fala": "A responsabilidade social das empresas é integrar, de forma voluntária, preocupações sociais e ambientais. Archie Carroll organiza-a numa pirâmide. Na base, ser rentável. Depois, cumprir a lei. A seguir, fazer o que é correto mesmo sem obrigação. E no topo, contribuir para a comunidade."
+  },
+  {
+   "titulo": "ESG",
+   "corpo": "- **E**nvironmental: ambiente\n- **S**ocial\n- **G**overnance: governo da sociedade\n\nNa informática: energia, lixo eletrónico, acessibilidade",
+   "fala": "Hoje fala-se muito em critérios ESG: ambiente, social e governo da sociedade. Os bancos e os investidores usam-nos para avaliar empresas. Na informática, entram aqui o consumo de energia dos centros de dados, o lixo eletrónico e a acessibilidade digital."
+  },
+  {
+   "titulo": "A favor e contra",
+   "corpo": "**A favor**: reputação, talento, menos riscos\n\n**Contra** (Friedman): a única responsabilidade é o lucro, dentro das regras",
+   "fala": "Há quem defenda e quem critique. A favor: melhora a reputação, atrai talento e reduz riscos. Contra, Milton Friedman dizia que a única responsabilidade da empresa é dar lucro, cumprindo as regras. Pensa em qual destas visões faz mais sentido para ti. E parabéns: terminaste as aulas da cadeira! Agora é rever e fazer o exame."
+  }
+ ]
+}

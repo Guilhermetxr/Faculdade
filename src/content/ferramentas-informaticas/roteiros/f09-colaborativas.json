@@ -1,0 +1,29 @@
+{
+ "cenas": [
+  {
+   "titulo": "Ferramentas colaborativas",
+   "corpo": "Módulo 7 · Aula 9\n\n- Trabalhar na nuvem\n- Partilhar e coeditar\n- Importar e exportar dados",
+   "fala": "Olá! Esta é a última aula de Ferramentas Informáticas. Vamos ver como trabalhar em equipa na nuvem, e como passar dados de uma aplicação para outra."
+  },
+  {
+   "titulo": "A nuvem",
+   "corpo": "- **Microsoft 365**: OneDrive, Teams\n- **Google Workspace**: Drive, Docs, Sheets\n- **Nextcloud**: alternativa livre",
+   "fala": "As ferramentas colaborativas guardam os ficheiros num servidor, na nuvem, e permitem que várias pessoas os editem ao mesmo tempo. As mais usadas são o Microsoft trezentos e sessenta e cinco e o Google Workspace. Muitas escolas dão licenças aos alunos."
+  },
+  {
+   "titulo": "Partilhar",
+   "corpo": "| Permissão | |\n|---|---|\n| **Ver** | só ler |\n| **Comentar** | ler e comentar |\n| **Editar** | alterar |\n\nMínimo necessário",
+   "fala": "Ao partilhar, escolhes a permissão: ver, comentar ou editar. Regra de ouro: dá sempre o mínimo necessário. E aproveita a coedição em tempo real, os comentários com menções, e o histórico de versões, que permite voltar atrás se alguém estragar alguma coisa."
+  },
+  {
+   "titulo": "CSV",
+   "corpo": "```\nnumero;nome;nota\n12345;Ana Silva;15,5\n```\n\n- Codificação **UTF-8**\n- Delimitador `;`\n- Códigos postais como **texto**",
+   "fala": "Para trocar tabelas entre programas, o formato universal é o CSV: texto simples, uma linha por registo. Em Portugal os campos separam-se muitas vezes com ponto e vírgula, porque a vírgula é o separador decimal. Ao importar, escolhe a codificação UTF oito para os acentos, e define códigos postais e telefones como texto, para não perderem os zeros."
+  },
+  {
+   "titulo": "Entre aplicações",
+   "corpo": "- Folha → texto: tabela ou objeto ligado\n- Folha → impressão em série\n- Tudo → **PDF**\n- **Colar especial**: só valores",
+   "fala": "Os dados circulam entre aplicações: uma tabela do Excel pode ir para um relatório, servir de origem a uma impressão em série, ou ser exportada para uma base de dados. E o colar especial deixa-te colar só os valores, sem as fórmulas. Parabéns, terminaste as aulas! Agora pratica no computador e faz o exame."
+  }
+ ]
+}

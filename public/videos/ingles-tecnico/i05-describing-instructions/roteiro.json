@@ -1,0 +1,218 @@
+{
+ "duracao": 98.75,
+ "cenas": [
+  {
+   "titulo": "Describing and instructing",
+   "corpo": "Module 3 · Lesson 5\n\n- Describing a product\n- Describing a process\n- Giving instructions",
+   "fala": "Olá! Nesta aula vais aprender três coisas muito úteis: descrever um produto, explicar como funciona um processo, e dar instruções. Vais usar estas frases nos manuais, nas apresentações e no apoio técnico.",
+   "inicio": 0.0,
+   "fim": 13.21,
+   "frases": [
+    [
+     0.0,
+     0.86
+    ],
+    [
+     1.11,
+     3.97
+    ],
+    [
+     4.22,
+     8.41
+    ],
+    [
+     8.66,
+     12.51
+    ]
+   ]
+  },
+  {
+   "titulo": "Describing a product",
+   "corpo": "- It **is** a portable SSD.\n- It **is used for** storing files.\n- It **has** two USB-C ports.\n- It **weighs** 50 grams.\n- It **allows you to** back up your phone.",
+   "fala": "Here is how to describe a product. It is a portable SSD. It is used for storing files. It has two USB C ports. It weighs fifty grams. It allows you to back up your phone.",
+   "legenda": "Eis como descrever um produto. É um SSD portátil. Serve para guardar ficheiros. Tem duas portas USB C. Pesa cinquenta gramas. Permite-te fazer cópias de segurança do telemóvel.",
+   "inicio": 13.21,
+   "fim": 26.84,
+   "frases": [
+    [
+     13.21,
+     15.08
+    ],
+    [
+     15.33,
+     17.08
+    ],
+    [
+     17.33,
+     19.47
+    ],
+    [
+     19.72,
+     21.82
+    ],
+    [
+     22.07,
+     23.82
+    ],
+    [
+     24.07,
+     26.14
+    ]
+   ]
+  },
+  {
+   "titulo": "Adjectives",
+   "corpo": "a **fast** laptop · um portátil rápido\n\na **reliable** server · um servidor fiável\n\n**user-friendly** · fácil de usar",
+   "fala": "In English, the adjective comes before the noun. We say a fast laptop, not a laptop fast. Other useful adjectives are reliable, powerful, lightweight, and user friendly.",
+   "legenda": "Em inglês, o adjetivo vem antes do nome. Dizemos a fast laptop, e não a laptop fast. Outros adjetivos úteis são fiável, potente, leve e fácil de usar.",
+   "inicio": 26.84,
+   "fim": 39.66,
+   "frases": [
+    [
+     26.84,
+     29.87
+    ],
+    [
+     30.12,
+     33.64
+    ],
+    [
+     33.89,
+     38.96
+    ]
+   ]
+  },
+  {
+   "titulo": "The passive voice",
+   "corpo": "The system encrypts the data.\n\n→ The data **is encrypted**.\n\nThe files **are sent** to the user.",
+   "fala": "To describe a process, we often use the passive voice. We say what happens, not who does it. The system encrypts the data becomes the data is encrypted. The form is is or are, plus the past participle.",
+   "legenda": "Para descrever um processo, usamos muitas vezes a voz passiva. Dizemos o que acontece, e não quem o faz. O sistema cifra os dados passa a os dados são cifrados. A forma é is ou are, mais o particípio passado.",
+   "inicio": 39.66,
+   "fim": 53.49,
+   "frases": [
+    [
+     39.66,
+     43.16
+    ],
+    [
+     43.41,
+     45.79
+    ],
+    [
+     46.04,
+     49.46
+    ],
+    [
+     49.71,
+     52.79
+    ]
+   ]
+  },
+  {
+   "titulo": "An online payment",
+   "corpo": "1. **First**, the card details are entered.\n2. **Then**, the data is encrypted.\n3. **Next**, the bank checks the account.\n4. **Finally**, a confirmation is displayed.",
+   "fala": "Listen to this process. First, the customer enters the card details. Then, the data is encrypted and sent to the bank. Next, the bank checks the account. Finally, a confirmation is displayed on the screen.",
+   "legenda": "Ouve este processo. Primeiro, o cliente introduz os dados do cartão. Depois, os dados são cifrados e enviados para o banco. A seguir, o banco verifica a conta. Por fim, aparece uma confirmação no ecrã.",
+   "inicio": 53.49,
+   "fim": 67.91,
+   "frases": [
+    [
+     53.49,
+     55.1
+    ],
+    [
+     55.35,
+     58.25
+    ],
+    [
+     58.5,
+     61.16
+    ],
+    [
+     61.41,
+     63.76
+    ],
+    [
+     64.01,
+     67.21
+    ]
+   ]
+  },
+  {
+   "titulo": "Giving instructions",
+   "corpo": "1. **Open** the Wi-Fi settings.\n2. **Select** the network.\n3. **Type** your password.\n4. **Click** Connect.\n5. **Don't share** your password.",
+   "fala": "For instructions, use the imperative. It is just the verb, with no subject. Open the settings. Select the network. Type your password. Click connect. To say no, use do not: don't share your password.",
+   "legenda": "Para instruções, usa o imperativo. É só o verbo, sem sujeito. Abre as definições. Seleciona a rede. Escreve a tua palavra-passe. Clica em ligar. Para proibir, usa do not: não partilhes a tua palavra-passe.",
+   "inicio": 67.91,
+   "fim": 83.33,
+   "frases": [
+    [
+     67.91,
+     70.69
+    ],
+    [
+     70.94,
+     73.49
+    ],
+    [
+     73.74,
+     74.98
+    ],
+    [
+     75.23,
+     76.4
+    ],
+    [
+     76.65,
+     77.88
+    ],
+    [
+     78.13,
+     79.02
+    ],
+    [
+     79.27,
+     81.01
+    ],
+    [
+     81.26,
+     82.63
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- **It is used for + -ing**\n- Passiva: **is / are + particípio**\n- **First · Then · Next · Finally**\n- Imperativo: só o verbo",
+   "fala": "Resumindo: para descrever um produto, usa it is used for. Para processos, a voz passiva e as palavras first, then, next e finally. Para instruções, o imperativo. Experimenta descrever o teu telemóvel em três frases. Até já!",
+   "inicio": 83.33,
+   "fim": 98.75,
+   "frases": [
+    [
+     83.33,
+     84.45
+    ],
+    [
+     84.7,
+     87.52
+    ],
+    [
+     87.77,
+     92.28
+    ],
+    [
+     92.53,
+     94.4
+    ],
+    [
+     94.65,
+     97.43
+    ],
+    [
+     97.68,
+     98.75
+    ]
+   ]
+  }
+ ],
+ "origem": "ccf587cf8440d28aef62fecb1497b084bde10a95"
+}

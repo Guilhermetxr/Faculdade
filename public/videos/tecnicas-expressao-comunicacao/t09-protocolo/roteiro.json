@@ -1,0 +1,156 @@
+{
+ "duracao": 85.44,
+ "cenas": [
+  {
+   "titulo": "Protocolo empresarial",
+   "corpo": "Módulo 6 · Aula 9\n\n- Formas de tratamento\n- Cumprimentos e apresentações\n- Reuniões e comunicação",
+   "fala": "Olá! Esta é a última aula da cadeira. Vamos falar de protocolo: as regras de comportamento nas situações formais. Em Portugal há costumes diferentes dos do Brasil, e vale a pena conhecê-los.",
+   "inicio": 0.0,
+   "fim": 12.85,
+   "frases": [
+    [
+     0.0,
+     0.85
+    ],
+    [
+     1.1,
+     3.12
+    ],
+    [
+     3.37,
+     5.13
+    ],
+    [
+     5.38,
+     8.1
+    ],
+    [
+     8.35,
+     12.15
+    ]
+   ]
+  },
+  {
+   "titulo": "Formas de tratamento",
+   "corpo": "| | |\n|---|---|\n| Licenciado | **Senhor Doutor** |\n| Engenheiro | **Senhor Engenheiro** |\n| Professor | **Senhor Professor** |\n| Altas entidades | **Vossa Excelência** |",
+   "fala": "Portugal usa muito os títulos. Um licenciado é tratado por senhor doutor, um engenheiro por senhor engenheiro. Na faculdade, trata os professores por professor ou professora. E para altas entidades, como um presidente de câmara, usa-se Vossa Excelência.",
+   "inicio": 12.85,
+   "fim": 27.55,
+   "frases": [
+    [
+     12.85,
+     14.82
+    ],
+    [
+     15.07,
+     18.67
+    ],
+    [
+     18.92,
+     22.68
+    ],
+    [
+     22.93,
+     26.85
+    ]
+   ]
+  },
+  {
+   "titulo": "Cumprimentar e apresentar",
+   "corpo": "- **Aperto de mão** firme, com olhar\n- Quem estende a mão: o de **maior** hierarquia\n- Apresenta-se o de **menor** ao de **maior**",
+   "fala": "No contexto profissional, cumprimenta-se com um aperto de mão firme e breve, olhando nos olhos. Os beijinhos ficam para contextos de confiança. Quem estende a mão é a pessoa de maior hierarquia. E ao apresentar duas pessoas, apresenta-se a de menor hierarquia à de maior.",
+   "inicio": 27.55,
+   "fim": 42.76,
+   "frases": [
+    [
+     27.55,
+     32.49
+    ],
+    [
+     32.74,
+     35.4
+    ],
+    [
+     35.65,
+     37.92
+    ],
+    [
+     38.17,
+     42.06
+    ]
+   ]
+  },
+  {
+   "titulo": "Reuniões",
+   "corpo": "- Chegar **5 minutos antes**\n- Ordem de trabalhos lida\n- Telemóvel em silêncio\n- Convidado de honra **à direita** do anfitrião",
+   "fala": "Nas reuniões, chega cinco minutos antes, com a ordem de trabalhos lida e o telemóvel em silêncio. Fala na tua vez e não interrompas. À mesa, o convidado mais importante fica à direita do anfitrião.",
+   "inicio": 42.76,
+   "fim": 54.89,
+   "frases": [
+    [
+     42.76,
+     47.96
+    ],
+    [
+     48.21,
+     50.49
+    ],
+    [
+     50.74,
+     54.19
+    ]
+   ]
+  },
+  {
+   "titulo": "Telefone e e-mail",
+   "corpo": "- **Bom dia, fala João Pereira, da empresa X.**\n- E-mail: assunto · saudação · texto curto · assinatura\n- Responder em 24 a 48 horas",
+   "fala": "Ao telefone, identifica-te logo: bom dia, fala João Pereira, da empresa X. No e-mail, assunto claro, saudação, texto curto e assinatura completa. E responde em vinte e quatro a quarenta e oito horas, nem que seja para dizer que vais tratar do assunto.",
+   "inicio": 54.89,
+   "fim": 70.41,
+   "frases": [
+    [
+     54.89,
+     57.16
+    ],
+    [
+     57.41,
+     60.28
+    ],
+    [
+     60.53,
+     64.55
+    ],
+    [
+     64.8,
+     69.71
+    ]
+   ]
+  },
+  {
+   "titulo": "Fim da cadeira",
+   "corpo": "- Exame: 50%\n- Trabalhos práticos: 50%\n\nRevê os módulos 4 e 5",
+   "fala": "E com isto terminaste as aulas de Técnicas de Expressão e Comunicação. A avaliação tem um exame e um portefólio de trabalhos práticos, cada um com metade da nota. Revê bem a ortografia e os textos administrativos, que são o que mais conta. Parabéns, e bom trabalho!",
+   "inicio": 70.41,
+   "fim": 85.44,
+   "frases": [
+    [
+     70.41,
+     73.84
+    ],
+    [
+     74.09,
+     79.08
+    ],
+    [
+     79.33,
+     83.41
+    ],
+    [
+     83.66,
+     85.44
+    ]
+   ]
+  }
+ ],
+ "origem": "d6bb5536b6718364fc6b926052a1e756c3bcf091"
+}

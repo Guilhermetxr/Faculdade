@@ -1,0 +1,184 @@
+{
+ "duracao": 96.45,
+ "cenas": [
+  {
+   "titulo": "Fórmulas, funções e referências",
+   "corpo": "Módulo 6 · Aula 7\n\n- Células e fórmulas\n- Funções essenciais\n- Referências relativas e absolutas\n- Erros comuns",
+   "fala": "Olá! Chegámos à folha de cálculo, provavelmente a ferramenta mais útil desta cadeira. Hoje vamos ver fórmulas, funções e o tema que mais confunde toda a gente: referências relativas e absolutas.",
+   "inicio": 0.0,
+   "fim": 12.83,
+   "frases": [
+    [
+     0.0,
+     0.88
+    ],
+    [
+     1.13,
+     5.34
+    ],
+    [
+     5.59,
+     9.61
+    ],
+    [
+     9.86,
+     12.13
+    ]
+   ]
+  },
+  {
+   "titulo": "Fórmulas",
+   "corpo": "Começam sempre por **=**\n\n- `=B2+C2`\n- `=B2*1,23`\n- `=(B2+C2+D2)/3`\n\n`=2+3*4` → **14**",
+   "fala": "Uma célula identifica-se pela coluna e pela linha, como B três. Uma fórmula começa sempre por igual. Atenção à prioridade: a multiplicação vem antes da soma. Dois mais três vezes quatro dá catorze, não vinte. Para mudar a ordem, usa parênteses.",
+   "inicio": 12.83,
+   "fim": 29.38,
+   "frases": [
+    [
+     12.83,
+     16.62
+    ],
+    [
+     16.87,
+     19.09
+    ],
+    [
+     19.34,
+     20.98
+    ],
+    [
+     21.23,
+     23.43
+    ],
+    [
+     23.68,
+     26.4
+    ],
+    [
+     26.65,
+     28.68
+    ]
+   ]
+  },
+  {
+   "titulo": "Funções essenciais",
+   "corpo": "`SOMA` · `MÉDIA` · `MÁXIMO` · `MÍNIMO`\n\n`CONTAR.SE(E2:E30;\">=9,5\")`\n\n`SE(E2>=9,5;\"Aprovado\";\"Reprovado\")`",
+   "fala": "As funções fazem o trabalho pesado. Soma, média, máximo e mínimo. Contar ponto se conta as células que cumprem uma condição, como as notas maiores ou iguais a nove vírgula cinco. E a função se decide: se a nota for positiva, escreve aprovado, senão, reprovado. Repara que na versão portuguesa os argumentos se separam com ponto e vírgula.",
+   "inicio": 29.38,
+   "fim": 49.5,
+   "frases": [
+    [
+     29.38,
+     31.37
+    ],
+    [
+     31.62,
+     33.51
+    ],
+    [
+     33.76,
+     38.95
+    ],
+    [
+     39.2,
+     40.71
+    ],
+    [
+     40.96,
+     45.02
+    ],
+    [
+     45.27,
+     48.8
+    ]
+   ]
+  },
+  {
+   "titulo": "Referências relativas",
+   "corpo": "`=B2*C2` em D2\n\ncopiada para D3 →\n\n`=B3*C3`",
+   "fala": "Quando copias uma fórmula para baixo, as referências ajustam-se sozinhas. B dois vezes C dois, na linha de baixo, passa a B três vezes C três. Isto chama-se referência relativa, e é quase sempre o que queres.",
+   "inicio": 49.5,
+   "fim": 61.62,
+   "frases": [
+    [
+     49.5,
+     53.11
+    ],
+    [
+     53.36,
+     57.33
+    ],
+    [
+     57.58,
+     60.92
+    ]
+   ]
+  },
+  {
+   "titulo": "Referências absolutas",
+   "corpo": "IVA em **F1**\n\n`=B2*$F$1` → `=B3*$F$1`\n\n**F4** alterna: `A1` · `$A$1` · `A$1` · `$A1`",
+   "fala": "Mas às vezes uma célula tem de ficar fixa, como a taxa de IVA em F um. Aí usas cifrões: B dois vezes cifrão F cifrão um. Ao copiar, o B dois muda, mas o F um não. A tecla F4 alterna entre os quatro tipos de referência enquanto escreves a fórmula.",
+   "inicio": 61.62,
+   "fim": 77.63,
+   "frases": [
+    [
+     61.62,
+     65.35
+    ],
+    [
+     65.6,
+     67.13
+    ],
+    [
+     67.38,
+     69.65
+    ],
+    [
+     69.9,
+     72.73
+    ],
+    [
+     72.98,
+     76.93
+    ]
+   ]
+  },
+  {
+   "titulo": "Erros comuns",
+   "corpo": "| | |\n|---|---|\n| `#DIV/0!` | divisão por zero |\n| `#NOME?` | função mal escrita |\n| `#VALOR!` | tipo errado |\n| `#REF!` | célula eliminada |\n| `####` | coluna estreita |",
+   "fala": "Por fim, os erros. Cardinal div zero é divisão por zero. Cardinal nome, uma função mal escrita. Cardinal valor, o tipo de dados errado. Cardinal ref, uma célula que foi eliminada. E vários cardinais seguidos só querem dizer que a coluna é estreita demais. Agora abre a folha de cálculo e pratica!",
+   "inicio": 77.63,
+   "fim": 96.45,
+   "frases": [
+    [
+     77.63,
+     79.08
+    ],
+    [
+     79.33,
+     81.54
+    ],
+    [
+     81.79,
+     84.2
+    ],
+    [
+     84.45,
+     87.03
+    ],
+    [
+     87.28,
+     89.86
+    ],
+    [
+     90.11,
+     93.89
+    ],
+    [
+     94.14,
+     96.45
+    ]
+   ]
+  }
+ ],
+ "origem": "99b42d625c1dd2d3890e898e29574c2077a9f79d"
+}

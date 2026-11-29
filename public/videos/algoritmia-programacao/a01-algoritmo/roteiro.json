@@ -1,75 +1,347 @@
 {
- "duracao": 178.58,
+ "duracao": 195.99,
  "cenas": [
   {
    "titulo": "O que é um algoritmo",
    "corpo": "Algoritmia e Programação · Módulo 1\n\n- O que é um algoritmo\n- As cinco propriedades\n- Decompor problemas\n- Programação estruturada",
    "fala": "Olá! Bem-vindo à primeira aula de Algoritmia e Programação. Hoje vamos perceber o que é um algoritmo, que propriedades tem de cumprir, e como se parte um problema grande em problemas pequenos. É a base de tudo o que vais programar em C ao longo do semestre.",
    "inicio": 0.0,
-   "fim": 13.85
+   "fim": 14.4,
+   "frases": [
+    [
+     0.0,
+     0.87
+    ],
+    [
+     1.12,
+     3.99
+    ],
+    [
+     4.24,
+     10.19
+    ],
+    [
+     10.44,
+     13.7
+    ]
+   ]
   },
   {
    "titulo": "Um algoritmo é uma receita",
    "corpo": "Uma **sequência finita de passos**, sem ambiguidade, que resolve um problema.\n\n- Uma receita de bacalhau à Brás\n- As instruções para montar um móvel\n- Levantar dinheiro no multibanco",
    "fala": "Um algoritmo é uma sequência finita de passos, sem ambiguidade, que resolve um problema. Já usas algoritmos todos os dias, sem dar por isso. Uma receita de bacalhau à Brás é um algoritmo. As instruções para montar um móvel também. E levantar dinheiro no multibanco segue sempre os mesmos passos: inserir o cartão, marcar o código, escolher o valor, retirar o dinheiro.",
-   "inicio": 13.85,
-   "fim": 34.93
+   "inicio": 14.4,
+   "fim": 36.37,
+   "frases": [
+    [
+     14.4,
+     18.97
+    ],
+    [
+     19.22,
+     22.55
+    ],
+    [
+     22.8,
+     25.63
+    ],
+    [
+     25.88,
+     28.3
+    ],
+    [
+     28.55,
+     31.79
+    ],
+    [
+     32.04,
+     35.67
+    ]
+   ]
   },
   {
    "titulo": "Algoritmo e programa",
    "corpo": "**Algoritmo** → a ideia, os passos\n\n**Programa** → essa ideia escrita numa linguagem que o computador executa\n\nO mesmo algoritmo pode ser escrito em C, Python ou Java.",
    "fala": "Repara numa distinção importante. O algoritmo é a ideia, os passos para resolver o problema. O programa é essa ideia escrita numa linguagem que o computador consegue executar. O mesmo algoritmo pode ser escrito em C, em Python ou em Java. Primeiro pensas no algoritmo; só depois escreves o código.",
-   "inicio": 34.93,
-   "fim": 52.05
+   "inicio": 36.37,
+   "fim": 54.91,
+   "frases": [
+    [
+     36.37,
+     38.44
+    ],
+    [
+     38.69,
+     42.11
+    ],
+    [
+     42.36,
+     46.32
+    ],
+    [
+     46.57,
+     50.15
+    ],
+    [
+     50.4,
+     52.21
+    ],
+    [
+     52.46,
+     54.21
+    ]
+   ]
   },
   {
    "titulo": "As cinco propriedades",
    "corpo": "| Propriedade | Significa |\n|---|---|\n| **Finitude** | termina sempre |\n| **Definição** | cada passo é preciso |\n| **Entrada** | zero ou mais dados |\n| **Saída** | pelo menos um resultado |\n| **Eficácia** | cada passo é executável |",
    "fala": "Para ser um algoritmo, uma sequência de passos tem de cumprir cinco propriedades. Finitude: termina sempre, ao fim de um número limitado de passos. Definição: cada passo é preciso e só tem uma interpretação. Entrada: recebe zero ou mais dados. Saída: produz pelo menos um resultado. E eficácia: cada passo é simples o suficiente para ser executado.",
-   "inicio": 52.05,
-   "fim": 72.73
+   "inicio": 54.91,
+   "fim": 80.32,
+   "frases": [
+    [
+     54.91,
+     59.12
+    ],
+    [
+     59.37,
+     60.49
+    ],
+    [
+     60.74,
+     63.76
+    ],
+    [
+     64.01,
+     65.15
+    ],
+    [
+     65.4,
+     68.09
+    ],
+    [
+     68.34,
+     69.48
+    ],
+    [
+     69.73,
+     71.58
+    ],
+    [
+     71.83,
+     72.95
+    ],
+    [
+     73.2,
+     75.09
+    ],
+    [
+     75.34,
+     76.57
+    ],
+    [
+     76.82,
+     79.62
+    ]
+   ]
   },
   {
    "titulo": "Definição: sem ambiguidade",
    "corpo": "❌ «Mexer até ficar bom»\n\n✅ «Mexer durante 2 minutos em lume médio»",
    "fala": "A propriedade da definição é a que mais falha quando escrevemos em português corrente. Mexer até ficar bom não é um passo bem definido: o que é ficar bom? Já mexer durante dois minutos em lume médio é preciso. Qualquer pessoa, ou qualquer máquina, faz exatamente o mesmo.",
-   "inicio": 72.73,
-   "fim": 86.86
+   "inicio": 80.32,
+   "fim": 95.82,
+   "frases": [
+    [
+     80.32,
+     84.06
+    ],
+    [
+     84.31,
+     86.87
+    ],
+    [
+     87.12,
+     88.49
+    ],
+    [
+     88.74,
+     91.41
+    ],
+    [
+     91.66,
+     95.12
+    ]
+   ]
   },
   {
    "titulo": "Decompor o problema",
    "corpo": "Calcular a média final de um aluno:\n\n1. Obter as três notas\n2. Calcular a soma\n3. Dividir a soma por 3\n4. Mostrar o resultado",
    "fala": "Raramente um problema se resolve de uma vez. A técnica fundamental chama-se decomposição, ou abordagem de cima para baixo: divides o problema em subproblemas mais pequenos, até cada parte ser trivial. Por exemplo, para calcular a média final de um aluno: primeiro obténs as três notas, depois calculas a soma, divides por três e mostras o resultado. Cada passo, sozinho, é fácil.",
-   "inicio": 86.86,
-   "fim": 107.84
+   "inicio": 95.82,
+   "fim": 118.54,
+   "frases": [
+    [
+     95.82,
+     98.06
+    ],
+    [
+     98.31,
+     102.47
+    ],
+    [
+     102.72,
+     106.81
+    ],
+    [
+     107.06,
+     110.0
+    ],
+    [
+     110.25,
+     115.51
+    ],
+    [
+     115.76,
+     117.84
+    ]
+   ]
   },
   {
    "titulo": "Acrescentar uma decisão",
    "corpo": "5. **Se** a média for ≥ 9,5 → mostrar «Aprovado»\n\n   **Senão** → mostrar «Reprovado»",
    "fala": "E se o enunciado pedisse também para dizer se o aluno ficou aprovado? Basta acrescentar um passo: se a média for maior ou igual a nove vírgula cinco, mostrar aprovado; caso contrário, mostrar reprovado. Acabaste de usar uma estrutura de decisão, que vamos ver a fundo no módulo três.",
-   "inicio": 107.84,
-   "fim": 123.02
+   "inicio": 118.54,
+   "fim": 135.17,
+   "frases": [
+    [
+     118.54,
+     121.66
+    ],
+    [
+     121.91,
+     123.66
+    ],
+    [
+     123.91,
+     128.03
+    ],
+    [
+     128.28,
+     130.4
+    ],
+    [
+     130.65,
+     134.47
+    ]
+   ]
   },
   {
    "titulo": "Programação estruturada",
    "corpo": "Qualquer algoritmo escreve-se só com:\n\n- **Sequência** → um passo após o outro\n- **Decisão** → se… então… senão\n- **Repetição** → enquanto…\n\nTeorema de Böhm-Jacopini (1966)",
    "fala": "A programação estruturada defende que qualquer algoritmo pode ser escrito usando apenas três estruturas. Sequência: os passos executam-se um após o outro. Decisão: escolher um caminho conforme uma condição. E repetição: repetir um bloco enquanto uma condição se verificar. Este resultado, de mil novecentos e sessenta e seis, é a base de linguagens como o C.",
-   "inicio": 123.02,
-   "fim": 142.21
+   "inicio": 135.17,
+   "fim": 156.95,
+   "frases": [
+    [
+     135.17,
+     139.94
+    ],
+    [
+     140.19,
+     141.24
+    ],
+    [
+     141.49,
+     143.69
+    ],
+    [
+     143.94,
+     145.09
+    ],
+    [
+     145.34,
+     147.43
+    ],
+    [
+     147.68,
+     148.89
+    ],
+    [
+     149.14,
+     151.64
+    ],
+    [
+     151.89,
+     156.25
+    ]
+   ]
   },
   {
    "titulo": "Entrada, processamento e saída",
    "corpo": "**Entrada** → dados que o programa recebe\n\n**Processamento** → cálculos e decisões\n\n**Saída** → o resultado apresentado\n\nMédia: três notas → soma e divisão → média",
    "fala": "Quase todos os programas seguem o modelo entrada, processamento e saída. A entrada são os dados que o programa recebe, do teclado ou de um ficheiro. O processamento são os cálculos e as decisões. A saída é o resultado que aparece no ecrã. Quando leres um enunciado, o primeiro exercício é sempre identificar estas três partes.",
-   "inicio": 142.21,
-   "fim": 159.5
+   "inicio": 156.95,
+   "fim": 175.25,
+   "frases": [
+    [
+     156.95,
+     160.52
+    ],
+    [
+     160.77,
+     164.62
+    ],
+    [
+     164.87,
+     167.43
+    ],
+    [
+     167.68,
+     169.96
+    ],
+    [
+     170.21,
+     174.55
+    ]
+   ]
   },
   {
    "titulo": "Para praticar",
    "corpo": "1. Escreve um algoritmo para trocar um pneu furado\n2. Identifica entrada, processamento e saída de um conversor Celsius → Fahrenheit\n3. «Repetir até a água ferver» respeita a finitude?\n\nResoluções no texto da aula, logo abaixo.",
    "fala": "Para terminar, três exercícios. Escreve em linguagem natural um algoritmo para trocar um pneu furado. Identifica a entrada, o processamento e a saída de um conversor de graus Celsius para Fahrenheit. E pensa nisto: repetir até a água ferver respeita a propriedade da finitude? As resoluções estão no texto da aula, logo abaixo deste vídeo. Até à próxima!",
-   "inicio": 159.5,
-   "fim": 178.58
+   "inicio": 175.25,
+   "fim": 195.99,
+   "frases": [
+    [
+     175.25,
+     177.48
+    ],
+    [
+     177.73,
+     181.16
+    ],
+    [
+     181.41,
+     186.3
+    ],
+    [
+     186.55,
+     187.81
+    ],
+    [
+     188.06,
+     191.02
+    ],
+    [
+     191.27,
+     194.45
+    ],
+    [
+     194.7,
+     195.99
+    ]
+   ]
   }
  ],
  "origem": "951229dc9d189a13539c11f764c581b496c847ff"

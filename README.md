@@ -42,6 +42,8 @@ Firebase Console → Authentication → Settings → User actions → desmarcar 
 | `src/data/curso.js` | Plano de estudos: UCs, módulos, avaliação (a partir das fichas ECTS) |
 | `src/content/<uc>/index.js` | Lista de aulas, banco de questões e enunciados de trabalhos de cada UC |
 | `src/content/<uc>/aulas/*.md` | Texto das aulas (Markdown) |
+| `src/content/<uc>/roteiros/*.json` | Roteiros das videoaulas (diapositivos + fala) |
+| `public/videos/<uc>/<aula>/` | Narração gerada (`narracao.mp3`) e roteiro com tempos |
 | `public/fichas/` | Fichas ECTS oficiais em PDF |
 | `firestore.rules` | Cada utilizador só acede ao seu próprio progresso |
 | `docs/design.md` | Decisões visuais |
@@ -62,10 +64,16 @@ mkdir -p vozes && cd vozes
 U=https://huggingface.co/rhasspy/piper-voices/resolve/main
 curl -L "$U/pt/pt_PT/tug%C3%A3o/medium/pt_PT-tug%C3%A3o-medium.onnx" -o pt_PT-tugao-medium.onnx
 curl -L "$U/pt/pt_PT/tug%C3%A3o/medium/pt_PT-tug%C3%A3o-medium.onnx.json" -o pt_PT-tugao-medium.onnx.json
+curl -L "$U/en/en_US/lessac/medium/en_US-lessac-medium.onnx" -O          # voz inglesa (Inglês Técnico)
+curl -L "$U/en/en_US/lessac/medium/en_US-lessac-medium.onnx.json" -O
 cd .. && .venv/bin/python scripts/gerar-narracao.py --vozes vozes
 ```
 
 Só os roteiros alterados são regerados. Na lista de aulas do `index.js`, a aula leva `video: true`.
+
+Cada frase é sintetizada à parte e o `roteiro.json` gerado guarda o início e o fim de cada uma (`frases`), por isso as legendas ficam certas.
+
+Campos opcionais no roteiro: `voz` e `ritmo` (no topo ou por cena; `ritmo` > 1 fala mais devagar) e `legenda` por cena (tradução, uma frase por cada frase da fala). As aulas de Inglês Técnico usam a voz inglesa a ritmo 1,15 com a legenda em português, e cenas de apoio com a voz portuguesa.
 
 ## Avaliação
 

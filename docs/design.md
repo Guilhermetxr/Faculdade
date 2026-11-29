@@ -28,7 +28,7 @@ A primeira versão (claro, neutra, em formato de pauta) foi considerada difícil
 
 ## Videoaulas
 
-Diapositivos em HTML sincronizados com narração (voz sintética Piper `pt_PT-tugao-medium`), legendas frase a frase. Roteiros em `src/content/<uc>/roteiros/`, áudio gerado em `public/videos/` por `scripts/gerar-narracao.py`.
+Diapositivos em HTML sincronizados com narração (voz sintética Piper `pt_PT-tugao-medium`; Inglês Técnico em `en_US-lessac-medium`, mais lenta, com tradução em português por baixo), legendas frase a frase com os tempos reais de cada frase. Roteiros em `src/content/<uc>/roteiros/`, áudio gerado em `public/videos/` por `scripts/gerar-narracao.py`.
 
 ## Regras do projeto
 

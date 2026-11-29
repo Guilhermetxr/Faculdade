@@ -1,0 +1,34 @@
+{
+ "cenas": [
+  {
+   "titulo": "Hardware, software e unidades",
+   "corpo": "Módulo 1 · Aula 1\n\n- Componentes do hardware\n- Tipos de software e licenças\n- Bits, bytes e companhia",
+   "fala": "Olá! Bem-vindo a Ferramentas Informáticas. Esta cadeira segue o programa da certificação ECDL. Hoje começamos pelo básico: de que é feito um computador, que tipos de software existem, e como se mede a informação."
+  },
+  {
+   "titulo": "Hardware",
+   "corpo": "| | Função |\n|---|---|\n| **CPU** | executa instruções |\n| **RAM** | dados em uso, volátil |\n| **SSD / disco** | guarda tudo |\n| **Periféricos** | entrada e saída |",
+   "fala": "O hardware é a parte física. O processador executa as instruções. A memória RAM guarda o que está a ser usado, e perde tudo quando desligas. O armazenamento, um SSD ou um disco, guarda de forma permanente. E os periféricos fazem a entrada e a saída de dados."
+  },
+  {
+   "titulo": "Periféricos",
+   "corpo": "- **Entrada**: teclado, rato, microfone\n- **Saída**: monitor, impressora, colunas\n- **Ambos**: ecrã tátil, multifunções",
+   "fala": "O teclado e o rato são periféricos de entrada. O monitor e a impressora são de saída. E há os que fazem as duas coisas, como um ecrã tátil ou uma impressora multifunções, que imprime e digitaliza."
+  },
+  {
+   "titulo": "Software",
+   "corpo": "- **De sistema**: Windows, Linux, macOS, drivers\n- **De aplicação**: texto, folha de cálculo, browser\n\nLicenças: proprietário · livre · freeware · shareware",
+   "fala": "O software divide-se em dois grupos. O software de sistema, como o sistema operativo, gere o hardware. O software de aplicação serve para tarefas concretas. Quanto às licenças, há software proprietário, livre, freeware, que é gratuito mas fechado, e shareware, que experimentas e depois pagas."
+  },
+  {
+   "titulo": "Unidades de informação",
+   "corpo": "| | |\n|---|---|\n| 1 byte | 8 bits |\n| 1 KB | 1024 bytes |\n| 1 MB | 1024 KB |\n| 1 GB | 1024 MB |\n| 1 TB | 1024 GB |",
+   "fala": "O computador trabalha em binário. A unidade mínima é o bit, um zero ou um um. Oito bits formam um byte. E a partir daí, cada unidade vale mil e vinte e quatro da anterior: kilobyte, megabyte, gigabyte, terabyte."
+  },
+  {
+   "titulo": "Bits por segundo",
+   "corpo": "Velocidade de rede em **bits**: Mbps\n\n100 Mbps ÷ 8 ≈ **12,5 MB/s**\n\n500 MB → cerca de **40 s**",
+   "fala": "Cuidado com uma armadilha clássica. As velocidades de rede medem-se em bits por segundo. Uma ligação de cem megabits por segundo transfere, no máximo, cerca de doze vírgula cinco megabytes por segundo, porque se divide por oito. Um ficheiro de quinhentos megabytes demora uns quarenta segundos. Faz os exercícios da aula. Até já!"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "cenas": [
+  {
+   "titulo": "Cultura e gestão da mudança",
+   "corpo": "Módulo 6 · Aula 9\n\n- Os níveis da cultura\n- Fatores de mudança\n- Lewin e Kotter\n- Resistência à mudança",
+   "fala": "Olá! Nesta aula vamos falar da cultura organizacional, aquilo a que muitos chamam a personalidade de uma empresa, e de como se gere a mudança."
+  },
+  {
+   "titulo": "O icebergue de Schein",
+   "corpo": "1. **Artefactos**: o que se vê\n2. **Valores declarados**: o que se diz\n3. **Pressupostos básicos**: o que se acredita sem pensar",
+   "fala": "A cultura é o conjunto de valores e hábitos partilhados que define como se fazem as coisas aqui. Edgar Schein compara-a a um icebergue. À superfície estão os artefactos: o espaço, o vestuário, a linguagem. Depois, os valores declarados. E lá no fundo, os pressupostos básicos, crenças tão enraizadas que ninguém as questiona."
+  },
+  {
+   "titulo": "Quando o discurso não bate certo",
+   "corpo": "Valor declarado: **\"valorizamos a inovação\"**\n\nPressuposto real: **\"errar é inaceitável\"**\n\n→ ninguém arrisca",
+   "fala": "Quando o que se diz não bate certo com o que se acredita, ganha sempre o pressuposto. Se uma empresa diz que valoriza a inovação mas castiga todos os erros, ninguém vai arriscar."
+  },
+  {
+   "titulo": "Porque mudam as organizações",
+   "corpo": "- **Externos**: tecnologia, leis, concorrência, crises\n- **Internos**: nova estratégia, nova gestão, crescimento",
+   "fala": "A mudança pode vir de fora, como uma nova tecnologia, uma nova lei ou uma crise, ou de dentro, como uma nova estratégia ou uma nova administração. A pandemia obrigou milhares de empresas a passar ao teletrabalho numa semana."
+  },
+  {
+   "titulo": "Lewin e Kotter",
+   "corpo": "**Lewin**: descongelar → mudar → recongelar\n\n**Kotter**: urgência · coligação · visão · comunicar · remover obstáculos · vitórias rápidas · consolidar · ancorar",
+   "fala": "Kurt Lewin propôs três fases: descongelar, criando a necessidade de mudar; mudar, com formação e apoio; e recongelar, para não se voltar atrás. John Kotter detalhou o processo em oito passos, que começam por criar um sentido de urgência e acabam por ancorar a mudança na cultura."
+  },
+  {
+   "titulo": "Resistência à mudança",
+   "corpo": "**Causas**: medo, hábito, falta de informação, interesses\n\n**Respostas**: comunicar, envolver, apoiar, negociar",
+   "fala": "A resistência à mudança é normal. Nasce do medo do desconhecido, do hábito, da falta de informação, ou de interesses afetados. Reduz-se comunicando, envolvendo as pessoas, dando formação e negociando. Ao introduzir um novo sistema informático, envolver os utilizadores na escolha faz toda a diferença. Bom estudo!"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "voz": "en_US-lessac-medium",
+ "ritmo": 1.15,
+ "cenas": [
+  {
+   "titulo": "Opinions and requests",
+   "corpo": "Module 2 · Lesson 6\n\n- Giving opinions\n- Preferences\n- Requests · pedidos\n- Suggestions · sugestões",
+   "fala": "Olá! Nesta aula aprendes as frases feitas para reuniões, aulas e entrevistas: dar opinião, dizer o que preferes, pedir coisas com educação e fazer sugestões. Decora-as como blocos.",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  },
+  {
+   "titulo": "Opinions",
+   "corpo": "- **I think** we should…\n- **In my opinion,** …\n- **I agree.** · Concordo.\n- **I see your point, but…**\n\n✗ I am agree",
+   "fala": "To give your opinion, say I think, or in my opinion. To agree, say I agree. Never say I am agree. To disagree politely, say I see your point, but.",
+   "legenda": "Para dar a tua opinião, diz I think, ou in my opinion. Para concordar, diz I agree. Nunca digas I am agree. Para discordar com educação, diz I see your point, but."
+  },
+  {
+   "titulo": "Preferences",
+   "corpo": "- I **like** working in a team.\n- I **prefer** Linux **to** Windows.\n- I**'d rather** work from home.\n- I**'d like** more memory.",
+   "fala": "I like talks about things you enjoy in general. I prefer Linux to Windows compares two things. I would rather work from home is a preference for a situation. I would like is a polite way to say I want.",
+   "legenda": "I like fala de coisas de que gostas em geral. I prefer Linux to Windows compara duas coisas. I would rather work from home é uma preferência numa situação. I would like é uma forma educada de dizer quero."
+  },
+  {
+   "titulo": "Requests",
+   "corpo": "1. **Can you** send me the file?\n2. **Could you** send me the file, please?\n3. **Would you mind** send**ing**…?\n4. **I would be grateful if you could**…",
+   "fala": "Requests go from direct to very formal. Can you send me the file? Could you send me the file, please? Would you mind sending me the file? And in a formal email: I would be grateful if you could send me the file.",
+   "legenda": "Os pedidos vão do mais direto ao muito formal. Podes enviar-me o ficheiro? Podia enviar-me o ficheiro, por favor? Importa-se de me enviar o ficheiro? E num e-mail formal: ficaria grato se me pudesse enviar o ficheiro."
+  },
+  {
+   "titulo": "Suggestions",
+   "corpo": "- **Let's** restart the server.\n- **Why don't we** use the cloud?\n- **How about** test**ing** it first?\n- **You should** back up your files.",
+   "fala": "To make a suggestion, say let's. Let's restart the server. You can also ask: why don't we use the cloud? Or: how about testing it first? To give advice, use should.",
+   "legenda": "Para fazer uma sugestão, diz let's. Vamos reiniciar o servidor. Também podes perguntar: porque não usamos a nuvem? Ou: e se o testássemos primeiro? Para dar um conselho, usa should."
+  },
+  {
+   "titulo": "A team dialogue",
+   "corpo": "**Ana:** I think we should move to the cloud.\n**Rui:** I see your point, but… privacy?\n**Ana:** Why don't we use an encrypted service?\n**Rui:** Good idea. Could you find some options?\n**Ana:** Sure!",
+   "fala": "Listen to Ana and Rui. I think we should move our files to the cloud. I see your point, but I'm worried about privacy. Why don't we use an encrypted service? That's a good idea. Could you find some options? Sure, no problem.",
+   "legenda": "Ouve a Ana e o Rui. Acho que devíamos passar os ficheiros para a nuvem. Percebo, mas estou preocupado com a privacidade. Porque não usamos um serviço cifrado? É uma boa ideia. Podes procurar algumas opções? Claro, sem problema."
+  },
+  {
+   "titulo": "Dica",
+   "corpo": "Repara:\n\n- **mind** + verbo em **-ing**\n- **how about** + verbo em **-ing**\n- **let's** + verbo",
+   "fala": "Uma dica de gramática: depois de would you mind e de how about, o verbo vai com i n g. Depois de let's, vai na forma simples. Repete o diálogo em voz alta, fazendo as duas personagens. Até à próxima!",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  }
+ ]
+}

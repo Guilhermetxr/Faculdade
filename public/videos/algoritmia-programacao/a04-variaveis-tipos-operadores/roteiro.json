@@ -1,68 +1,310 @@
 {
- "duracao": 167.13,
+ "duracao": 181.64,
  "cenas": [
   {
    "titulo": "Variáveis, tipos e operadores",
    "corpo": "Módulo 2 · Aula 4\n\n- Identificadores\n- Tipos de dados\n- `printf` e `scanf`\n- Operadores",
    "fala": "Olá! Nesta aula vamos ver como o C guarda dados: variáveis, tipos, como ler e escrever valores, e os operadores. É uma aula com muitos pormenores que saem em prova, por isso presta atenção aos avisos.",
    "inicio": 0.0,
-   "fim": 11.88
+   "fim": 13.11,
+   "frases": [
+    [
+     0.0,
+     0.87
+    ],
+    [
+     1.12,
+     3.49
+    ],
+    [
+     3.74,
+     8.03
+    ],
+    [
+     8.28,
+     12.41
+    ]
+   ]
   },
   {
    "titulo": "Identificadores",
    "corpo": "✓ `idade`, `nota_final`, `_temp`, `x2`\n\n✗ `2x`, `nota final`, `média`, `int`\n\n- Começam por letra ou `_`\n- Sem espaços, acentos ou símbolos\n- `nota` ≠ `Nota` ≠ `NOTA`",
    "fala": "Os nomes que dás às variáveis chamam-se identificadores. Começam por uma letra ou por um traço baixo, e não podem ter espaços, acentos nem símbolos. Média com acento não é válido. Dois x também não, porque começa por um número. E não podes usar palavras reservadas, como int. Atenção: o C distingue maiúsculas de minúsculas.",
-   "inicio": 11.88,
-   "fim": 30.9
+   "inicio": 13.11,
+   "fim": 34.11,
+   "frases": [
+    [
+     13.11,
+     16.22
+    ],
+    [
+     16.47,
+     21.52
+    ],
+    [
+     21.77,
+     23.7
+    ],
+    [
+     23.95,
+     26.63
+    ],
+    [
+     26.88,
+     29.56
+    ],
+    [
+     29.81,
+     30.91
+    ],
+    [
+     31.16,
+     33.41
+    ]
+   ]
   },
   {
    "titulo": "Tipos elementares",
    "corpo": "| Tipo | Guarda | Bytes | Formato |\n|---|---|---|---|\n| `char` | um carácter | 1 | `%c` |\n| `int` | inteiro | 4 | `%d` |\n| `float` | real | 4 | `%f` |\n| `double` | real (mais precisão) | 8 | `%lf` |",
    "fala": "O C tem quatro tipos elementares. O char guarda um carácter e ocupa um byte. O int guarda inteiros. O float guarda números reais. E o double guarda reais com mais precisão. Cada um tem o seu especificador de formato para o print f e o scan f: percentagem c, percentagem d, percentagem f, e percentagem l f para ler doubles.",
-   "inicio": 30.9,
-   "fim": 50.34
+   "inicio": 34.11,
+   "fim": 55.53,
+   "frases": [
+    [
+     34.11,
+     36.38
+    ],
+    [
+     36.63,
+     39.14
+    ],
+    [
+     39.39,
+     41.0
+    ],
+    [
+     41.25,
+     43.29
+    ],
+    [
+     43.54,
+     45.76
+    ],
+    [
+     46.01,
+     49.67
+    ],
+    [
+     49.92,
+     54.83
+    ]
+   ]
   },
   {
    "titulo": "Ler e escrever",
    "corpo": "```c\nint n;\nfloat preco;\nscanf(\"%d\", &n);\nscanf(\"%f\", &preco);\nprintf(\"Total: %.2f\\n\", n * preco);\n```\n\nO `&` passa o **endereço** da variável.",
    "fala": "Para ler usas o scan f, e para escrever o print f. Repara no e comercial antes da variável no scan f: é obrigatório. Ele passa o endereço da variável, para a função lá escrever o valor lido. Vais perceber isto a fundo na aula de apontadores. No print f, percentagem ponto dois f mostra duas casas decimais.",
-   "inicio": 50.34,
-   "fim": 68.31
+   "inicio": 55.53,
+   "fim": 74.8,
+   "frases": [
+    [
+     55.53,
+     58.63
+    ],
+    [
+     58.88,
+     61.78
+    ],
+    [
+     62.03,
+     63.18
+    ],
+    [
+     63.43,
+     67.09
+    ],
+    [
+     67.34,
+     69.83
+    ],
+    [
+     70.08,
+     74.1
+    ]
+   ]
   },
   {
    "titulo": "A armadilha da divisão",
    "corpo": "| Expressão | Resultado |\n|---|---|\n| `7 / 2` | **3** |\n| `7.0 / 2` | 3.5 |\n| `(float) 7 / 2` | 3.5 |\n| `7 % 2` | 1 |",
    "fala": "Agora a armadilha mais famosa do C. Sete a dividir por dois dá três, e não três vírgula cinco! Se os dois operandos forem inteiros, a divisão é inteira e a parte decimal desaparece. Para obter três vírgula cinco, um dos operandos tem de ser real, ou fazes uma conversão com float entre parênteses. E o operador percentagem dá o resto da divisão inteira: sete a dividir por dois dá resto um.",
-   "inicio": 68.31,
-   "fim": 88.91
+   "inicio": 74.8,
+   "fim": 96.69,
+   "frases": [
+    [
+     74.8,
+     76.91
+    ],
+    [
+     77.16,
+     79.95
+    ],
+    [
+     80.2,
+     84.8
+    ],
+    [
+     85.05,
+     90.54
+    ],
+    [
+     90.79,
+     93.69
+    ],
+    [
+     93.94,
+     95.99
+    ]
+   ]
   },
   {
    "titulo": "Incremento",
    "corpo": "```c\nx += 5;   /* x = x + 5 */\nx++;      /* x = x + 1 */\n\nint x = 5;\nint y = x++;   /* y = 5, x = 6 */\nint z = ++x;   /* z = 7, x = 7 */\n```",
    "fala": "Há atalhos para alterar uma variável. Mais igual cinco soma cinco. Mais mais soma um. Mas cuidado: x mais mais usa o valor primeiro e só depois incrementa. Mais mais x incrementa primeiro. Por isso, com x igual a cinco, y igual a x mais mais dá y cinco e x seis.",
-   "inicio": 88.91,
-   "fim": 106.26
+   "inicio": 96.69,
+   "fim": 115.82,
+   "frases": [
+    [
+     96.69,
+     98.74
+    ],
+    [
+     98.99,
+     100.65
+    ],
+    [
+     100.9,
+     102.24
+    ],
+    [
+     102.49,
+     103.77
+    ],
+    [
+     104.02,
+     107.1
+    ],
+    [
+     107.35,
+     109.39
+    ],
+    [
+     109.64,
+     115.12
+    ]
+   ]
   },
   {
    "titulo": "Relacionais e lógicos",
    "corpo": "- `==` igual · `!=` diferente · `<` `<=` `>` `>=`\n- `&&` E · `||` OU · `!` NÃO\n- **0 é falso**, tudo o resto é verdadeiro\n\n```c\nif (x = 5)   /* ERRO: atribui! */\nif (x == 5)  /* compara */\n```",
    "fala": "Para comparar, usas igual igual, diferente, menor, maior. Para combinar condições, e e comercial duplo para o E, duas barras para o OU, e o ponto de exclamação para o NÃO. Em C, zero é falso e qualquer outro valor é verdadeiro. E o erro clássico: escrever x igual cinco, com um só sinal, dentro de um if. Isso atribui cinco a x, e a condição é sempre verdadeira.",
-   "inicio": 106.26,
-   "fim": 128.67
+   "inicio": 115.82,
+   "fim": 139.71,
+   "frases": [
+    [
+     115.82,
+     119.31
+    ],
+    [
+     119.56,
+     125.54
+    ],
+    [
+     125.79,
+     129.56
+    ],
+    [
+     129.81,
+     131.31
+    ],
+    [
+     131.56,
+     135.2
+    ],
+    [
+     135.45,
+     139.01
+    ]
+   ]
   },
   {
    "titulo": "Precedência",
    "corpo": "| Ordem | Operadores |\n|---|---|\n| 1 | `( )` |\n| 2 | `!` `++` `--` cast |\n| 3 | `*` `/` `%` → `+` `-` |\n| 4 | `<` `<=` `>` `>=` → `==` `!=` |\n| 5 | `&&` → `\\|\\|` |\n| 6 | `=` `+=` … |\n\nNa dúvida, usa parênteses.",
    "fala": "Quando há vários operadores, o C segue uma ordem de precedência. Primeiro os parênteses, depois os unários, depois multiplicação e divisão, soma e subtração, comparações, igualdade, o E, o OU, e por fim as atribuições. Não precisas de decorar tudo: na dúvida, usa parênteses. O código fica mais claro e evitas erros.",
-   "inicio": 128.67,
-   "fim": 148.31
+   "inicio": 139.71,
+   "fim": 160.7,
+   "frases": [
+    [
+     139.71,
+     143.05
+    ],
+    [
+     143.3,
+     152.76
+    ],
+    [
+     153.01,
+     154.88
+    ],
+    [
+     155.13,
+     157.06
+    ],
+    [
+     157.31,
+     160.0
+    ]
+   ]
   },
   {
    "titulo": "Resumo",
    "corpo": "- Identificadores: letra ou `_`, sem acentos\n- `char` `int` `float` `double`\n- `scanf` precisa de `&`\n- `7 / 2` é **3**\n- `=` atribui, `==` compara",
    "fala": "Resumindo: os identificadores seguem regras rígidas. Há quatro tipos elementares. O scan f precisa do e comercial. A divisão entre inteiros é inteira. E um sinal de igual atribui, dois comparam. No texto abaixo tens exercícios resolvidos, incluindo um conversor de segundos em horas, minutos e segundos. Até à próxima!",
-   "inicio": 148.31,
-   "fim": 167.13
+   "inicio": 160.7,
+   "fim": 181.64,
+   "frases": [
+    [
+     160.7,
+     161.76
+    ],
+    [
+     162.01,
+     164.63
+    ],
+    [
+     164.88,
+     166.7
+    ],
+    [
+     166.95,
+     169.11
+    ],
+    [
+     169.36,
+     171.67
+    ],
+    [
+     171.92,
+     174.42
+    ],
+    [
+     174.67,
+     180.12
+    ],
+    [
+     180.37,
+     181.64
+    ]
+   ]
   }
  ],
  "origem": "b60166b314bf161dd5e98eb696e2e288c4eb9b44"

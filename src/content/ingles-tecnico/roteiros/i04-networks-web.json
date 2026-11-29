@@ -1,0 +1,44 @@
+{
+ "voz": "en_US-lessac-medium",
+ "ritmo": 1.15,
+ "cenas": [
+  {
+   "titulo": "Networks and the web",
+   "corpo": "Module 3 · Lesson 4\n\n- Networks · redes\n- The web\n- Security · segurança",
+   "fala": "Olá! Hoje continuamos com vocabulário: redes, a web e segurança informática. Ouve, repete, e usa a tradução em baixo sempre que precisares.",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  },
+  {
+   "titulo": "Networks",
+   "corpo": "- **network** · rede\n- **router** · router\n- **wireless** · sem fios\n- **wired** · por cabo\n- **bandwidth** · largura de banda\n- **outage** · falha de serviço",
+   "fala": "A network connects computers. At home, a router connects your devices to the internet. The connection can be wireless or wired. Bandwidth is how much data can pass per second. An outage is when the service stops working.",
+   "legenda": "Uma rede liga computadores. Em casa, um router liga os teus dispositivos à internet. A ligação pode ser sem fios ou por cabo. A largura de banda é a quantidade de dados que pode passar por segundo. Uma falha de serviço é quando o serviço deixa de funcionar."
+  },
+  {
+   "titulo": "The web",
+   "corpo": "- **browser** · navegador\n- **search engine** · motor de pesquisa\n- **to browse** · navegar\n- **to sign up** · registar-se\n- **to sign in** · entrar\n- **hosting** · alojamento",
+   "fala": "You use a browser to visit websites. You use a search engine to find information. To create a new account, you sign up. Next time, you just sign in. A website needs hosting, which is a server where it lives.",
+   "legenda": "Usas um navegador para visitar sites. Usas um motor de pesquisa para encontrar informação. Para criar uma conta nova, registas-te. Da próxima vez, só precisas de entrar. Um site precisa de alojamento, que é um servidor onde ele vive."
+  },
+  {
+   "titulo": "Security",
+   "corpo": "- **threat** · ameaça\n- **malware** · software malicioso\n- **phishing** · fraude por e-mail\n- **to encrypt** · cifrar\n- **data breach** · fuga de dados",
+   "fala": "The internet has many threats. Malware is software that damages your computer. Phishing is a fake email that steals your password. Companies encrypt data to protect it. A data breach is when private data is stolen.",
+   "legenda": "A internet tem muitas ameaças. O malware é software que danifica o teu computador. O phishing é um e-mail falso que rouba a tua palavra-passe. As empresas cifram os dados para os proteger. Uma fuga de dados é quando dados privados são roubados."
+  },
+  {
+   "titulo": "How Wi-Fi works",
+   "corpo": "A **router** → radio **signals** → your **devices**\n\nThe signal is **weaker** with walls.\n\nUse a **strong password** and **WPA3**.",
+   "fala": "Let's read a short technical text. A wireless router receives data through a cable. It converts the data into radio signals. Your laptop and smartphone receive these signals. The signal is weaker when there are walls. To protect the network, use a strong password.",
+   "legenda": "Vamos ler um pequeno texto técnico. Um router sem fios recebe os dados através de um cabo. Converte os dados em sinais de rádio. O teu portátil e o teu smartphone recebem esses sinais. O sinal é mais fraco quando há paredes. Para proteger a rede, usa uma palavra-passe forte."
+  },
+  {
+   "titulo": "Pratica",
+   "corpo": "Completa em voz alta:\n\n*To protect your account, enable two-factor ______.*",
+   "fala": "Para praticar, tenta completar a frase do ecrã em voz alta. A resposta está nos exercícios da aula. Repara que muitas destas palavras, como router, firewall ou cookies, usam-se em português sem tradução. Até à próxima!",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  }
+ ]
+}

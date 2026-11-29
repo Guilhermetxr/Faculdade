@@ -1,0 +1,29 @@
+{
+ "cenas": [
+  {
+   "titulo": "Impressão em série e revisão",
+   "corpo": "Módulo 5 · Aula 6\n\n- Impressão em série\n- Registo de alterações e comentários\n- Imprimir e exportar",
+   "fala": "Olá! Hoje vamos ver duas ferramentas que poupam horas: a impressão em série, para cartas personalizadas, e a revisão de documentos, para trabalhar em equipa."
+  },
+  {
+   "titulo": "Três ingredientes",
+   "corpo": "1. **Documento principal**: a carta\n2. **Origem de dados**: a tabela\n3. **Campos de união**: «Nome», «Morada»",
+   "fala": "Imagina enviar a mesma carta a oitenta empresas. A impressão em série junta três coisas. O documento principal, com o texto comum. Uma origem de dados, como uma folha de Excel com uma linha por destinatário. E campos de união, que são substituídos pelos dados de cada linha."
+  },
+  {
+   "titulo": "Para que serve",
+   "corpo": "- Cartas e e-mails personalizados\n- Etiquetas e envelopes\n- Certificados\n\nFiltros · regras *Se… Então… Senão*",
+   "fala": "Serve para cartas, etiquetas, envelopes e certificados. Podes filtrar os destinatários, por exemplo só os de Bragança, e usar regras, como escrever Exmo Senhor ou Exma Senhora conforme uma coluna da tabela. Pré-visualiza sempre antes de imprimir."
+  },
+  {
+   "titulo": "Revisão",
+   "corpo": "- **Registar alterações**: aceitar ou rejeitar\n- **Comentários** na margem\n- **Comparar** versões\n- **F7**: ortografia em Português (Portugal)",
+   "fala": "Quando várias pessoas trabalham no mesmo documento, liga o registo de alterações. Cada mudança fica marcada com o autor, e depois aceita-se ou rejeita-se. Os comentários deixam notas sem mexer no texto. E confirma que o idioma é Português de Portugal, para a ortografia europeia."
+  },
+  {
+   "titulo": "Imprimir e exportar",
+   "corpo": "- Intervalo: `1-3, 5`\n- Frente e verso · A4\n- **Exportar para PDF** para entregar",
+   "fala": "Para imprimir só algumas páginas, escreve, por exemplo, um hífen três, vírgula, cinco. E para entregar trabalhos, exporta sempre para PDF: o documento fica igual em qualquer computador. Bom estudo!"
+  }
+ ]
+}

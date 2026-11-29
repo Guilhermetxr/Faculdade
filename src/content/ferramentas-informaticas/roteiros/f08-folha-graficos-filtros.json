@@ -1,0 +1,29 @@
+{
+ "cenas": [
+  {
+   "titulo": "Gráficos, séries e filtros",
+   "corpo": "Módulo 6 · Aula 8\n\n- Preenchimento automático\n- Ordenar e filtrar\n- Escolher o gráfico certo",
+   "fala": "Olá! Continuamos na folha de cálculo. Hoje vamos preencher séries automaticamente, ordenar e filtrar dados, e escolher o gráfico certo para cada pergunta."
+  },
+  {
+   "titulo": "A alça de preenchimento",
+   "corpo": "- `jan` → fev, mar, abr\n- `1`, `2` → 3, 4, 5\n- `Aula 1` → Aula 2, Aula 3\n- uma fórmula → copiada\n\nDuplo clique: até ao fim",
+   "fala": "O pequeno quadrado no canto da célula é a alça de preenchimento. Arrastas e o programa continua o padrão: meses, dias, números, ou texto com números. Se arrastares uma fórmula, ela é copiada. E um duplo clique preenche até ao fim dos dados."
+  },
+  {
+   "titulo": "Ordenar e filtrar",
+   "corpo": "Tabela bem feita: **um cabeçalho, uma linha por registo**\n\n- Ordenar por várias colunas\n- **Filtro**: esconde, não apaga\n- Formatação condicional",
+   "fala": "Para ordenar e filtrar, os dados precisam de estar numa tabela bem feita: um cabeçalho e uma linha por registo, sem linhas vazias. O filtro automático mostra só as linhas que te interessam, e esconde as outras sem as apagar. E a formatação condicional pinta, por exemplo, as notas negativas de vermelho."
+  },
+  {
+   "titulo": "Que gráfico?",
+   "corpo": "| Pergunta | Gráfico |\n|---|---|\n| comparar categorias | **colunas** |\n| evolução no tempo | **linhas** |\n| partes de um todo | **circular** |\n| relação entre variáveis | **dispersão** |",
+   "fala": "O gráfico escolhe-se pela pergunta. Para comparar categorias, colunas ou barras. Para a evolução no tempo, linhas. Para partes de um todo, com poucas partes, o circular. E para a relação entre duas variáveis, a dispersão."
+  },
+  {
+   "titulo": "Um bom gráfico",
+   "corpo": "- Título com a **conclusão**\n- Eixos com unidades\n- Legenda só se houver várias séries\n\n✗ 3D · ✗ dez fatias · ✗ arco-íris",
+   "fala": "Um bom gráfico tem um título que diz a conclusão, eixos com unidades, e legenda só quando há mais de uma série. Evita o efeito três D, gráficos circulares com dez fatias e cores a mais. E lembra-te: o gráfico fica ligado aos dados e atualiza sozinho. Até à próxima!"
+  }
+ ]
+}

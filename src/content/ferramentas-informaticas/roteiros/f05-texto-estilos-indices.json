@@ -1,0 +1,29 @@
+{
+ "cenas": [
+  {
+   "titulo": "Estilos, campos e índices",
+   "corpo": "Módulo 5 · Aula 5\n\n- Estilos\n- Quebras de página e de secção\n- Campos automáticos\n- Índices",
+   "fala": "Olá! Vamos ver o segredo dos documentos profissionais no processador de texto: os estilos. E com eles, campos automáticos e índices que se fazem sozinhos."
+  },
+  {
+   "titulo": "Estilos",
+   "corpo": "*Título 1* · *Título 2* · *Normal* · *Citação*\n\n- Consistência\n- Muda **uma vez**, atualiza tudo\n- Dá **estrutura** ao documento",
+   "fala": "Um estilo é um conjunto de formatações com um nome, como Título um ou Normal. Em vez de pôr cada título a negrito e azul à mão, aplicas o estilo. Se mudares o estilo, todo o documento atualiza. E o programa passa a saber o que é um título, o que permite o índice automático."
+  },
+  {
+   "titulo": "Quebras",
+   "corpo": "- **Ctrl+Enter**: quebra de página\n- **Quebra de secção**: orientação, margens e cabeçalhos diferentes\n\nNunca vários Enter seguidos",
+   "fala": "Para começar um capítulo numa nova página, usa uma quebra de página, com Control Enter, e nunca vários Enters seguidos. E se precisares de uma parte com outra orientação, como um anexo em paisagem, usa quebras de secção."
+  },
+  {
+   "titulo": "Campos automáticos",
+   "corpo": "- Página **3** de **12**\n- Data\n- Legendas: *Figura 1*, *Tabela 2*\n- Referências cruzadas\n\n**F9** atualiza",
+   "fala": "Os campos são textos que o programa calcula sozinho: o número de página, a data, as legendas das figuras e as referências cruzadas, como ver figura três. Se acrescentares uma figura, a numeração ajusta-se. No Word, F9 atualiza os campos."
+  },
+  {
+   "titulo": "Índices",
+   "corpo": "- **Índice**: a partir dos estilos de título\n- **Índice de figuras**: a partir das legendas\n- **Índice remissivo**: termos e páginas\n\nNunca à mão: **atualizar**",
+   "fala": "O índice gera-se a partir dos estilos de título. O índice de figuras, a partir das legendas. E o índice remissivo é a lista alfabética de termos no fim do documento. Nunca escrevas um índice à mão: quando o documento muda, basta atualizá-lo. Até à próxima!"
+  }
+ ]
+}

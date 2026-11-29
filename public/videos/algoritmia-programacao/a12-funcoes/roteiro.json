@@ -1,68 +1,274 @@
 {
- "duracao": 130.37,
+ "duracao": 142.26,
  "cenas": [
   {
    "titulo": "Funções",
    "corpo": "Módulo 7 · Aula 12\n\n- Definir e chamar\n- Protótipos\n- Parâmetros\n- Escopo\n- Recursividade",
    "fala": "Olá! À medida que os programas crescem, pôr tudo no main torna-os ilegíveis. Hoje vamos aprender a dividir o código em funções. É a decomposição de problemas da primeira aula, agora em C.",
    "inicio": 0.0,
-   "fim": 11.15
+   "fim": 11.79,
+   "frases": [
+    [
+     0.0,
+     0.87
+    ],
+    [
+     1.12,
+     4.95
+    ],
+    [
+     5.2,
+     7.72
+    ],
+    [
+     7.97,
+     11.09
+    ]
+   ]
   },
   {
    "titulo": "Definir uma função",
    "corpo": "```c\nfloat media(float a, float b, float c) {\n    return (a + b + c) / 3;\n}\n\nint main(void) {\n    float m = media(12, 15.5, 9);\n    printf(\"%.2f\\n\", m);\n}\n```",
    "fala": "Uma função tem um tipo de retorno, um nome e parâmetros. Esta chama-se média, recebe três floats e devolve um float. O return termina a função e devolve o valor. No main, chamamos média com três argumentos, e guardamos o resultado.",
-   "inicio": 11.15,
-   "fim": 25.04
+   "inicio": 11.79,
+   "fim": 26.21,
+   "frases": [
+    [
+     11.79,
+     15.15
+    ],
+    [
+     15.4,
+     18.88
+    ],
+    [
+     19.13,
+     21.41
+    ],
+    [
+     21.66,
+     25.51
+    ]
+   ]
   },
   {
    "titulo": "void",
    "corpo": "```c\nvoid linha(int n) {\n    for (int i = 0; i < n; i++) putchar('-');\n    putchar('\\n');\n}\n\nlinha(20);\n```\n\nNão devolve valor → tipo `void`",
    "fala": "Uma função que não devolve nada tem tipo void. Esta desenha uma linha de traços com o comprimento pedido. Não tem return com valor; simplesmente faz o trabalho e termina.",
-   "inicio": 25.04,
-   "fim": 34.5
+   "inicio": 26.21,
+   "fim": 36.71,
+   "frases": [
+    [
+     26.21,
+     28.71
+    ],
+    [
+     28.96,
+     31.78
+    ],
+    [
+     32.03,
+     33.76
+    ],
+    [
+     34.01,
+     36.01
+    ]
+   ]
   },
   {
    "titulo": "Protótipos",
    "corpo": "```c\nint maior(int a, int b);      /* protótipo */\n\nint main(void) {\n    printf(\"%d\\n\", maior(3, 8));\n}\n\nint maior(int a, int b) {     /* definição */\n    return a > b ? a : b;\n}\n```",
    "fala": "O compilador lê o ficheiro de cima para baixo. Se chamares uma função antes de a definir, tens de a declarar primeiro, com um protótipo: a primeira linha da função, terminada em ponto e vírgula. Assim podes ter o main no topo e as funções em baixo.",
-   "inicio": 34.5,
-   "fim": 48.39
+   "inicio": 36.71,
+   "fim": 51.39,
+   "frases": [
+    [
+     36.71,
+     39.21
+    ],
+    [
+     39.46,
+     43.9
+    ],
+    [
+     44.15,
+     47.37
+    ],
+    [
+     47.62,
+     50.69
+    ]
+   ]
   },
   {
    "titulo": "Parâmetros",
    "corpo": "- **Por valor** → a função recebe uma cópia (padrão)\n- **Por referência** → recebe o endereço (`int *p`)\n- **Vetores** → passam sempre o endereço\n\n```c\nint soma(const int v[], int n);\n```\n\n`const` → a função não altera o vetor",
    "fala": "Os parâmetros são passados por valor: a função recebe uma cópia. Para alterar o original, passas o endereço, como vimos nos apontadores. Os vetores são sempre passados por endereço, por isso a função também precisa de receber o tamanho. E o const garante que a função só lê o vetor, sem o alterar.",
-   "inicio": 48.39,
-   "fim": 64.56
+   "inicio": 51.39,
+   "fim": 68.91,
+   "frases": [
+    [
+     51.39,
+     53.53
+    ],
+    [
+     53.78,
+     55.49
+    ],
+    [
+     55.74,
+     59.75
+    ],
+    [
+     60.0,
+     64.57
+    ],
+    [
+     64.82,
+     68.21
+    ]
+   ]
   },
   {
    "titulo": "Escopo",
    "corpo": "```c\nint contador = 0;          /* global */\n\nvoid incrementar(void) {\n    int passo = 1;         /* local */\n    contador += passo;\n}\n/* passo não existe fora da função */\n```\n\nEvita globais: passa dados por parâmetro.",
    "fala": "O escopo é a zona onde uma variável existe. As variáveis locais, declaradas dentro de uma função, só existem lá dentro, e desaparecem quando a função termina. As globais, declaradas fora, são visíveis em todo o ficheiro. Evita globais: fica difícil saber que função alterou o quê.",
-   "inicio": 64.56,
-   "fim": 81.42
+   "inicio": 68.91,
+   "fim": 86.96,
+   "frases": [
+    [
+     68.91,
+     71.73
+    ],
+    [
+     71.98,
+     77.97
+    ],
+    [
+     78.22,
+     81.75
+    ],
+    [
+     82.0,
+     83.44
+    ],
+    [
+     83.69,
+     86.26
+    ]
+   ]
   },
   {
    "titulo": "static e recursividade",
    "corpo": "```c\nvoid chamadas(void) {\n    static int n = 0;   /* guarda o valor */\n    printf(\"Chamada %d\\n\", ++n);\n}\n\nlong fatorial(int n) {\n    if (n <= 1) return 1;        /* caso base */\n    return n * fatorial(n - 1);\n}\n```",
    "fala": "Uma variável local static mantém o valor entre chamadas: é inicializada uma só vez. E uma função pode chamar-se a si própria, o que se chama recursividade. O fatorial de n é n vezes o fatorial de n menos um. O caso base, n menor ou igual a um, é essencial: sem ele, a recursão nunca termina.",
-   "inicio": 81.42,
-   "fim": 99.49
+   "inicio": 86.96,
+   "fim": 107.26,
+   "frases": [
+    [
+     86.96,
+     90.05
+    ],
+    [
+     90.3,
+     92.26
+    ],
+    [
+     92.51,
+     96.1
+    ],
+    [
+     96.35,
+     99.85
+    ],
+    [
+     100.1,
+     103.82
+    ],
+    [
+     104.07,
+     106.56
+    ]
+   ]
   },
   {
    "titulo": "Boas práticas",
    "corpo": "- Uma função, **uma** tarefa\n- Nomes com verbo: `calcular_media`, `ler_aluno`\n- Curtas: cabem num ecrã\n- Funções de cálculo **devolvem**, não fazem `printf`",
    "fala": "Quatro boas práticas. Uma função faz uma só tarefa. O nome começa por um verbo: calcular média, ler aluno. Funções curtas, que caibam num ecrã. E as funções de cálculo devolvem o resultado em vez de o escrever: quem chama decide o que fazer com ele.",
-   "inicio": 99.49,
-   "fim": 114.29
+   "inicio": 107.26,
+   "fim": 123.98,
+   "frases": [
+    [
+     107.26,
+     108.8
+    ],
+    [
+     109.05,
+     111.0
+    ],
+    [
+     111.25,
+     113.06
+    ],
+    [
+     113.31,
+     115.23
+    ],
+    [
+     115.48,
+     117.74
+    ],
+    [
+     117.99,
+     121.34
+    ],
+    [
+     121.59,
+     123.28
+    ]
+   ]
   },
   {
    "titulo": "Resumo",
    "corpo": "- tipo nome(parâmetros) { … return … }\n- `void` quando não devolve nada\n- Protótipo antes de usar\n- Locais vivem só na função\n- Recursividade precisa de caso base",
    "fala": "Resumindo: uma função tem tipo, nome e parâmetros. Void quando não devolve nada. Declara o protótipo antes de usar. As variáveis locais só existem dentro da função. E a recursividade precisa sempre de um caso base. Nos exercícios abaixo tens a função é primo. Até à próxima!",
-   "inicio": 114.29,
-   "fim": 130.37
+   "inicio": 123.98,
+   "fim": 142.26,
+   "frases": [
+    [
+     123.98,
+     125.01
+    ],
+    [
+     125.26,
+     127.84
+    ],
+    [
+     128.09,
+     129.74
+    ],
+    [
+     129.99,
+     131.94
+    ],
+    [
+     132.19,
+     134.87
+    ],
+    [
+     135.12,
+     137.79
+    ],
+    [
+     138.04,
+     140.74
+    ],
+    [
+     140.99,
+     142.26
+    ]
+   ]
   }
  ],
  "origem": "cd02f99e9390d7135c690bc509758139c3393361"

@@ -1,0 +1,164 @@
+{
+ "duracao": 89.65,
+ "cenas": [
+  {
+   "titulo": "Controlo de gestão",
+   "corpo": "Módulo 5 · Aula 8\n\n- O processo de controlo\n- Preventivo, concorrente, por retroação\n- Orçamento, KPI, Balanced Scorecard",
+   "fala": "Olá! Chegamos à última função da gestão: o controlo. Vamos ver o processo de controlo, os tipos de controlo e os principais instrumentos.",
+   "inicio": 0.0,
+   "fim": 9.67,
+   "frases": [
+    [
+     0.0,
+     0.86
+    ],
+    [
+     1.11,
+     3.08
+    ],
+    [
+     3.33,
+     4.34
+    ],
+    [
+     4.59,
+     8.97
+    ]
+   ]
+  },
+  {
+   "titulo": "O processo",
+   "corpo": "1. Definir **padrões**\n2. **Medir**\n3. **Comparar**\n4. **Agir**",
+   "fala": "Controlar é verificar se estamos a atingir os objetivos e corrigir os desvios. Tem quatro passos: definir o padrão, medir o desempenho real, comparar os dois, e agir. Por exemplo: o padrão é resolver noventa por cento dos pedidos de suporte em vinte e quatro horas. Em março mediram-se setenta e cinco. Descobriu-se que faltava um técnico, e redistribuíram-se os turnos.",
+   "inicio": 9.67,
+   "fim": 32.64,
+   "frases": [
+    [
+     9.67,
+     13.9
+    ],
+    [
+     14.15,
+     15.56
+    ],
+    [
+     15.81,
+     19.57
+    ],
+    [
+     19.82,
+     20.95
+    ],
+    [
+     21.2,
+     25.8
+    ],
+    [
+     26.05,
+     27.97
+    ],
+    [
+     28.22,
+     31.94
+    ]
+   ]
+  },
+  {
+   "titulo": "Quando se controla",
+   "corpo": "| Tipo | Momento | Exemplo |\n|---|---|---|\n| **Preventivo** | antes | testar o código |\n| **Concorrente** | durante | monitorizar o servidor |\n| **Retroação** | depois | inquérito ao cliente |",
+   "fala": "O controlo pode acontecer em três momentos. Antes da atividade, o preventivo, como testar o código antes de publicar. Durante a atividade, o concorrente, como monitorizar um servidor em tempo real. E depois, por retroação, como um inquérito de satisfação.",
+   "inicio": 32.64,
+   "fim": 47.27,
+   "frases": [
+    [
+     32.64,
+     34.94
+    ],
+    [
+     35.19,
+     39.0
+    ],
+    [
+     39.25,
+     43.1
+    ],
+    [
+     43.35,
+     46.57
+    ]
+   ]
+  },
+  {
+   "titulo": "Instrumentos",
+   "corpo": "- **Orçamento**: previsto vs. realizado\n- **KPI**: indicadores numéricos\n- **Tableau de bord**: painel de indicadores",
+   "fala": "Os instrumentos mais usados são o orçamento, onde se compara o previsto com o realizado; os KPI, que são indicadores numéricos ligados aos objetivos; e o tableau de bord, um painel com os indicadores-chave de cada responsável. É o antepassado dos dashboards que vais construir como técnico de informática.",
+   "inicio": 47.27,
+   "fim": 64.41,
+   "frases": [
+    [
+     47.27,
+     51.48
+    ],
+    [
+     51.73,
+     55.55
+    ],
+    [
+     55.8,
+     59.59
+    ],
+    [
+     59.84,
+     63.71
+    ]
+   ]
+  },
+  {
+   "titulo": "Balanced Scorecard",
+   "corpo": "| Perspetiva | Indicador |\n|---|---|\n| Financeira | margem de lucro |\n| Clientes | satisfação |\n| Processos | tempo de entrega |\n| Aprendizagem | horas de formação |",
+   "fala": "O Balanced Scorecard, de Kaplan e Norton, equilibra os números financeiros com outras três perspetivas: os clientes, os processos internos, e a aprendizagem e crescimento. Assim a empresa não olha só para o lucro de hoje.",
+   "inicio": 64.41,
+   "fim": 77.19,
+   "frases": [
+    [
+     64.41,
+     69.86
+    ],
+    [
+     70.11,
+     73.77
+    ],
+    [
+     74.02,
+     76.49
+    ]
+   ]
+  },
+  {
+   "titulo": "Cuidado com o excesso",
+   "corpo": "Se o KPI é \"pedidos fechados\"…\n\n→ fecham-se pedidos **sem os resolver**\n\nPoucos indicadores, relevantes e conhecidos",
+   "fala": "Atenção ao controlo a mais. Se o indicador for o número de pedidos fechados, as pessoas começam a fechar pedidos sem os resolver. Os indicadores devem ser poucos, relevantes e conhecidos de todos. Até à próxima!",
+   "inicio": 77.19,
+   "fim": 89.65,
+   "frases": [
+    [
+     77.19,
+     79.0
+    ],
+    [
+     79.25,
+     84.09
+    ],
+    [
+     84.34,
+     88.16
+    ],
+    [
+     88.41,
+     89.65
+    ]
+   ]
+  }
+ ],
+ "origem": "c84379bfe9c11da97cbc35ecda82ce62e8036fcc"
+}

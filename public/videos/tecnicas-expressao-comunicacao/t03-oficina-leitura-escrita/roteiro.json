@@ -1,0 +1,160 @@
+{
+ "duracao": 80.91,
+ "cenas": [
+  {
+   "titulo": "Oficina de leitura e de escrita",
+   "corpo": "Módulo 2 · Aula 3\n\n- Ler com método\n- Resumo e síntese\n- Planificar, textualizar, rever",
+   "fala": "Olá! Hoje vamos à oficina: aprender a ler um texto de estudo com método, a resumir, e a escrever textos claros em três etapas.",
+   "inicio": 0.0,
+   "fim": 8.72,
+   "frases": [
+    [
+     0.0,
+     0.86
+    ],
+    [
+     1.11,
+     2.51
+    ],
+    [
+     2.76,
+     8.02
+    ]
+   ]
+  },
+  {
+   "titulo": "Ler em três fases",
+   "corpo": "1. **Pré-leitura**: título, subtítulos, imagens\n2. **Leitura**: sublinhar a ideia principal de cada parágrafo\n3. **Pós-leitura**: qual é a tese? concordo?",
+   "fala": "Um texto de estudo lê-se em três fases. Antes, olhas para o título, os subtítulos e as imagens. Durante, sublinhas só a ideia principal de cada parágrafo. E depois, sem olhar, perguntas a ti próprio qual é a tese do autor, e se concordas.",
+   "inicio": 8.72,
+   "fim": 23.68,
+   "frases": [
+    [
+     8.72,
+     10.88
+    ],
+    [
+     11.13,
+     14.37
+    ],
+    [
+     14.62,
+     17.83
+    ],
+    [
+     18.08,
+     22.98
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo e síntese",
+   "corpo": "**Resumo**: ¼ a ⅓ do texto, ordem do autor, sem opiniões\n\n**Síntese**: o essencial de um ou vários textos, numa nova organização",
+   "fala": "O resumo reduz o texto a um quarto ou um terço, mantendo as ideias e a ordem do autor, e sem a tua opinião. A síntese junta o essencial de um ou de vários textos numa organização nova. Para resumir, elimina exemplos e repetições, e troca enumerações por um termo geral.",
+   "inicio": 23.68,
+   "fim": 37.88,
+   "frases": [
+    [
+     23.68,
+     29.04
+    ],
+    [
+     29.29,
+     32.68
+    ],
+    [
+     32.93,
+     37.18
+    ]
+   ]
+  },
+  {
+   "titulo": "Planificar e textualizar",
+   "corpo": "- **Introdução**: tema\n- **Desenvolvimento**: um parágrafo por ideia\n- **Conclusão**: retomar, sem nada novo\n\nConectores: além disso · contudo · por isso · em suma",
+   "fala": "Para escrever, começa por planificar: objetivo, leitor e um esquema. Depois textualiza: uma introdução que apresenta o tema, um parágrafo por ideia no desenvolvimento, e uma conclusão que retoma o essencial sem informação nova. Liga as ideias com conectores, como além disso, contudo, por isso, e em suma.",
+   "inicio": 37.88,
+   "fim": 56.54,
+   "frases": [
+    [
+     37.88,
+     40.41
+    ],
+    [
+     40.66,
+     42.76
+    ],
+    [
+     43.01,
+     44.47
+    ],
+    [
+     44.72,
+     51.07
+    ],
+    [
+     51.32,
+     55.84
+    ]
+   ]
+  },
+  {
+   "titulo": "Rever",
+   "corpo": "- Cumpre o objetivo?\n- Frases com mais de 30 palavras?\n- Ortografia e pontuação\n- Ler em **voz alta**",
+   "fala": "Por fim, revê. O texto cumpre o objetivo? Há frases longas demais? Está bem escrito? A melhor dica é ler em voz alta: onde tropeças, há um problema.",
+   "inicio": 56.54,
+   "fim": 68.52,
+   "frases": [
+    [
+     56.54,
+     57.88
+    ],
+    [
+     58.13,
+     59.8
+    ],
+    [
+     60.05,
+     61.69
+    ],
+    [
+     61.94,
+     63.19
+    ],
+    [
+     63.44,
+     65.63
+    ],
+    [
+     65.88,
+     67.82
+    ]
+   ]
+  },
+  {
+   "titulo": "Clareza",
+   "corpo": "✗ Procedeu-se à realização da instalação do software\n\n✓ **O técnico instalou o software.**",
+   "fala": "E lembra-te da regra de ouro: uma ideia por frase, ordem direta, palavras simples. Procedeu-se à realização da instalação do software diz o mesmo que o técnico instalou o software, só que pior. Bom trabalho!",
+   "inicio": 68.52,
+   "fim": 80.91,
+   "frases": [
+    [
+     68.52,
+     70.19
+    ],
+    [
+     70.44,
+     73.67
+    ],
+    [
+     73.92,
+     79.48
+    ],
+    [
+     79.73,
+     80.91
+    ]
+   ]
+  }
+ ],
+ "origem": "ae6ec5b2e4f15ccf54ac8f954da3042c25fdb665"
+}

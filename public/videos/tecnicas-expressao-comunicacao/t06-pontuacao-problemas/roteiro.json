@@ -1,0 +1,184 @@
+{
+ "duracao": 89.91,
+ "cenas": [
+  {
+   "titulo": "Pontuação e problemas críticos",
+   "corpo": "Módulo 4 · Aula 6\n\n- A vírgula\n- Outros sinais\n- Os erros mais frequentes",
+   "fala": "Olá! Hoje vamos ver a pontuação e os erros que aparecem em quase todos os relatórios e e-mails. Se os evitares, a tua escrita melhora logo muito.",
+   "inicio": 0.0,
+   "fim": 9.18,
+   "frases": [
+    [
+     0.0,
+     0.86
+    ],
+    [
+     1.11,
+     5.22
+    ],
+    [
+     5.47,
+     8.48
+    ]
+   ]
+  },
+  {
+   "titulo": "A vírgula",
+   "corpo": "Sim:\n\n- enumerações · vocativo · intercaladas\n- antes de **mas**\n\n**Nunca** entre sujeito e verbo:\n\n✗ *O diretor do departamento, aprovou.*",
+   "fala": "A vírgula usa-se nas enumerações, para isolar o vocativo, como em Ana, envia-me o ficheiro, e para isolar expressões intercaladas. Também antes de mas. Mas há uma regra que nunca podes quebrar: não se põe vírgula entre o sujeito e o verbo, mesmo que o sujeito seja comprido.",
+   "inicio": 9.18,
+   "fim": 25.43,
+   "frases": [
+    [
+     9.18,
+     16.15
+    ],
+    [
+     16.4,
+     17.83
+    ],
+    [
+     18.08,
+     20.16
+    ],
+    [
+     20.41,
+     24.73
+    ]
+   ]
+  },
+  {
+   "titulo": "Outros sinais",
+   "corpo": "- **;** partes longas de uma enumeração\n- **:** antes de lista, explicação, citação\n- **\"…\"** citações, títulos\n- **( )** informação acessória",
+   "fala": "O ponto e vírgula separa partes longas. Os dois pontos anunciam uma lista, uma explicação ou uma citação. As aspas marcam citações e títulos. E os parênteses guardam informação acessória.",
+   "inicio": 25.43,
+   "fim": 37.7,
+   "frases": [
+    [
+     25.43,
+     27.92
+    ],
+    [
+     28.17,
+     31.7
+    ],
+    [
+     31.95,
+     34.39
+    ],
+    [
+     34.64,
+     37.0
+    ]
+   ]
+  },
+  {
+   "titulo": "Há, à, a",
+   "corpo": "- **há** = existe · tempo passado: *há duas horas*\n- **à** = a + a: *vou à reunião*\n- **a** = tempo futuro: *daqui a duas horas*",
+   "fala": "Agora os erros mais comuns. Há é o verbo haver: há três erros, cheguei há duas horas. À, com acento grave, é a preposição mais o artigo: vou à reunião. E a, sem nada, usa-se para o futuro: daqui a duas horas.",
+   "inicio": 37.7,
+   "fim": 53.47,
+   "frases": [
+    [
+     37.7,
+     39.5
+    ],
+    [
+     39.75,
+     41.12
+    ],
+    [
+     41.37,
+     43.52
+    ],
+    [
+     43.77,
+     46.96
+    ],
+    [
+     47.21,
+     48.42
+    ],
+    [
+     48.67,
+     51.0
+    ],
+    [
+     51.25,
+     52.77
+    ]
+   ]
+  },
+  {
+   "titulo": "Porque, porquê, por que",
+   "corpo": "- **Porque** é que não vieste? **Porque** estava doente.\n- Não vieste **porquê**?\n- O motivo **por que** saiu · **Por que** razão?",
+   "fala": "Em Portugal, porque, junto, usa-se na pergunta e na resposta: porque é que não vieste? Porque estava doente. Porquê, com acento, aparece no fim da frase. E por que, separado, quando quer dizer pelo qual, ou antes de razão e motivo.",
+   "inicio": 53.47,
+   "fim": 69.6,
+   "frases": [
+    [
+     53.47,
+     57.42
+    ],
+    [
+     57.67,
+     59.14
+    ],
+    [
+     59.39,
+     60.88
+    ],
+    [
+     61.13,
+     64.31
+    ],
+    [
+     64.56,
+     68.9
+    ]
+   ]
+  },
+  {
+   "titulo": "O verbo haver e outros",
+   "corpo": "✗ Houveram · ✓ **Houve** problemas\n\n✗ Fazem dois anos · ✓ **Faz** dois anos\n\n✗ tu fizestes · ✓ **tu fizeste**\n\n-**ram** passado · -**rão** futuro",
+   "fala": "O verbo haver, quando quer dizer existir, não vai para o plural: houve problemas, nunca houveram. O mesmo com fazer, no sentido de tempo: faz dois anos. Tu fizeste, sem s no fim. E cuidado com ram, que é passado, e rão, que é futuro. Faz os exercícios para treinar. Até já!",
+   "inicio": 69.6,
+   "fim": 89.91,
+   "frases": [
+    [
+     69.6,
+     73.16
+    ],
+    [
+     73.41,
+     75.37
+    ],
+    [
+     75.62,
+     78.16
+    ],
+    [
+     78.41,
+     79.76
+    ],
+    [
+     80.01,
+     82.38
+    ],
+    [
+     82.63,
+     86.39
+    ],
+    [
+     86.64,
+     88.61
+    ],
+    [
+     88.86,
+     89.91
+    ]
+   ]
+  }
+ ],
+ "origem": "de0c4908a0ffa8e5c8414df3352508257964bd31"
+}

@@ -1,0 +1,34 @@
+{
+ "cenas": [
+  {
+   "titulo": "Controlo de gestão",
+   "corpo": "Módulo 5 · Aula 8\n\n- O processo de controlo\n- Preventivo, concorrente, por retroação\n- Orçamento, KPI, Balanced Scorecard",
+   "fala": "Olá! Chegamos à última função da gestão: o controlo. Vamos ver o processo de controlo, os tipos de controlo e os principais instrumentos."
+  },
+  {
+   "titulo": "O processo",
+   "corpo": "1. Definir **padrões**\n2. **Medir**\n3. **Comparar**\n4. **Agir**",
+   "fala": "Controlar é verificar se estamos a atingir os objetivos e corrigir os desvios. Tem quatro passos: definir o padrão, medir o desempenho real, comparar os dois, e agir. Por exemplo: o padrão é resolver noventa por cento dos pedidos de suporte em vinte e quatro horas. Em março mediram-se setenta e cinco. Descobriu-se que faltava um técnico, e redistribuíram-se os turnos."
+  },
+  {
+   "titulo": "Quando se controla",
+   "corpo": "| Tipo | Momento | Exemplo |\n|---|---|---|\n| **Preventivo** | antes | testar o código |\n| **Concorrente** | durante | monitorizar o servidor |\n| **Retroação** | depois | inquérito ao cliente |",
+   "fala": "O controlo pode acontecer em três momentos. Antes da atividade, o preventivo, como testar o código antes de publicar. Durante a atividade, o concorrente, como monitorizar um servidor em tempo real. E depois, por retroação, como um inquérito de satisfação."
+  },
+  {
+   "titulo": "Instrumentos",
+   "corpo": "- **Orçamento**: previsto vs. realizado\n- **KPI**: indicadores numéricos\n- **Tableau de bord**: painel de indicadores",
+   "fala": "Os instrumentos mais usados são o orçamento, onde se compara o previsto com o realizado; os KPI, que são indicadores numéricos ligados aos objetivos; e o tableau de bord, um painel com os indicadores-chave de cada responsável. É o antepassado dos dashboards que vais construir como técnico de informática."
+  },
+  {
+   "titulo": "Balanced Scorecard",
+   "corpo": "| Perspetiva | Indicador |\n|---|---|\n| Financeira | margem de lucro |\n| Clientes | satisfação |\n| Processos | tempo de entrega |\n| Aprendizagem | horas de formação |",
+   "fala": "O Balanced Scorecard, de Kaplan e Norton, equilibra os números financeiros com outras três perspetivas: os clientes, os processos internos, e a aprendizagem e crescimento. Assim a empresa não olha só para o lucro de hoje."
+  },
+  {
+   "titulo": "Cuidado com o excesso",
+   "corpo": "Se o KPI é \"pedidos fechados\"…\n\n→ fecham-se pedidos **sem os resolver**\n\nPoucos indicadores, relevantes e conhecidos",
+   "fala": "Atenção ao controlo a mais. Se o indicador for o número de pedidos fechados, as pessoas começam a fechar pedidos sem os resolver. Os indicadores devem ser poucos, relevantes e conhecidos de todos. Até à próxima!"
+  }
+ ]
+}

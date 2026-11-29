@@ -1,0 +1,152 @@
+{
+ "duracao": 78.27,
+ "cenas": [
+  {
+   "titulo": "Apresentações",
+   "corpo": "Módulo 4 · Aula 4\n\n- Storyboarding\n- Modelo global\n- Objetos, transições e animações\n- Hiperligações",
+   "fala": "Olá! Hoje vamos aprender a fazer apresentações que ajudam quem fala, em vez de o atrapalhar. Funciona igual no PowerPoint, no Impress e no Google Slides.",
+   "inicio": 0.0,
+   "fim": 10.2,
+   "frases": [
+    [
+     0.0,
+     0.86
+    ],
+    [
+     1.11,
+     5.4
+    ],
+    [
+     5.65,
+     9.5
+    ]
+   ]
+  },
+  {
+   "titulo": "Primeiro o storyboard",
+   "corpo": "1. Mensagem principal numa frase\n2. Público e tempo\n3. Sequência das ideias\n4. Uma imagem por ideia\n\n≈ **1 diapositivo por minuto**",
+   "fala": "Antes de abrir o programa, faz um storyboard em papel. Qual é a mensagem principal? Quem é o público, e quanto tempo tens? Que sequência de ideias leva à conclusão? Conta com um diapositivo por minuto, e uma ideia por diapositivo.",
+   "inicio": 10.2,
+   "fim": 24.26,
+   "frases": [
+    [
+     10.2,
+     13.02
+    ],
+    [
+     13.27,
+     15.01
+    ],
+    [
+     15.26,
+     17.64
+    ],
+    [
+     17.89,
+     19.84
+    ],
+    [
+     20.09,
+     23.56
+    ]
+   ]
+  },
+  {
+   "titulo": "O modelo global",
+   "corpo": "Define **uma vez**, aplica a **todos**:\n\n- tipos de letra e cores\n- logótipo\n- posição dos títulos\n- numeração",
+   "fala": "O modelo global de diapositivos define a aparência de todos de uma só vez: letras, cores, logótipo e numeração. O erro mais comum é pôr o logótipo à mão em cada diapositivo. Põe-no no modelo global, e pronto.",
+   "inicio": 24.26,
+   "fim": 37.55,
+   "frases": [
+    [
+     24.26,
+     27.95
+    ],
+    [
+     28.2,
+     30.89
+    ],
+    [
+     31.14,
+     34.38
+    ],
+    [
+     34.63,
+     36.85
+    ]
+   ]
+  },
+  {
+   "titulo": "Transições e animações",
+   "corpo": "- **Transição**: entre diapositivos\n- **Animação**: num objeto\n\nPoucas, sempre do mesmo tipo",
+   "fala": "Uma transição é o efeito na passagem de um diapositivo para o seguinte. Uma animação é o efeito num objeto dentro do diapositivo. Usa-as com moderação, e sempre do mesmo tipo. Mostrar pontos um a um ajuda. Dez efeitos diferentes distraem.",
+   "inicio": 37.55,
+   "fim": 51.94,
+   "frases": [
+    [
+     37.55,
+     41.01
+    ],
+    [
+     41.26,
+     44.13
+    ],
+    [
+     44.38,
+     47.04
+    ],
+    [
+     47.29,
+     49.08
+    ],
+    [
+     49.33,
+     51.24
+    ]
+   ]
+  },
+  {
+   "titulo": "Hiperligações",
+   "corpo": "**Ctrl+K** para:\n\n- um site\n- outro diapositivo\n- um ficheiro ou e-mail",
+   "fala": "Com Control K crias uma hiperligação. Pode apontar para um site, para um ficheiro, ou para outro diapositivo da mesma apresentação, o que permite fazer menus e apresentações não lineares.",
+   "inicio": 51.94,
+   "fim": 62.93,
+   "frases": [
+    [
+     51.94,
+     54.39
+    ],
+    [
+     54.64,
+     62.23
+    ]
+   ]
+  },
+  {
+   "titulo": "Apresentar",
+   "corpo": "- **F5**: do início\n- **Shift+F5**: do diapositivo atual\n- **Vista do orador**: notas só para ti\n- Exportar para **PDF**",
+   "fala": "Na hora de apresentar, F5 começa do início, e Shift F5 do diapositivo atual. A vista do orador mostra-te as notas e o diapositivo seguinte, só no teu ecrã. E para enviar, exporta para PDF, que abre igual em qualquer computador. Boas apresentações!",
+   "inicio": 62.93,
+   "fim": 78.27,
+   "frases": [
+    [
+     62.93,
+     67.82
+    ],
+    [
+     68.07,
+     72.28
+    ],
+    [
+     72.53,
+     76.5
+    ],
+    [
+     76.75,
+     78.27
+    ]
+   ]
+  }
+ ],
+ "origem": "b636e446110fcbc4c2f0f25ccc5f190f9d993b7e"
+}

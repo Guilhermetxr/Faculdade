@@ -1,0 +1,185 @@
+{
+ "duracao": 102.93,
+ "cenas": [
+  {
+   "titulo": "Estrutura, poder e autoridade",
+   "corpo": "Módulo 3 · Aula 5\n\n- Formal e informal\n- Elementos da estrutura\n- Funcional, divisional, matricial\n- Poder e autoridade",
+   "fala": "Olá! Organizar é dividir o trabalho e definir quem responde a quem. Nesta aula vamos ver os tipos de estrutura organizacional, como se coordena o trabalho, e a diferença entre poder e autoridade.",
+   "inicio": 0.0,
+   "fim": 11.44,
+   "frases": [
+    [
+     0.0,
+     0.86
+    ],
+    [
+     1.11,
+     4.28
+    ],
+    [
+     4.53,
+     10.74
+    ]
+   ]
+  },
+  {
+   "titulo": "Formal e informal",
+   "corpo": "- **Formal**: o organograma oficial\n- **Informal**: as relações pessoais\n\nA informação muitas vezes corre mais depressa pela informal",
+   "fala": "A estrutura formal é a oficial, desenhada no organograma. A informal é a rede de relações que nasce sozinha: quem almoça com quem, a quem se pede ajuda quando o sistema falha. Não se consegue eliminar, e um bom gestor aproveita-a.",
+   "inicio": 11.44,
+   "fim": 24.78,
+   "frases": [
+    [
+     11.44,
+     14.63
+    ],
+    [
+     14.88,
+     17.39
+    ],
+    [
+     17.64,
+     21.03
+    ],
+    [
+     21.28,
+     24.08
+    ]
+   ]
+  },
+  {
+   "titulo": "Elementos da estrutura",
+   "corpo": "- Especialização\n- Departamentalização\n- Cadeia de comando\n- **Amplitude de controlo**\n- Centralização · formalização",
+   "fala": "Uma estrutura define-se por vários elementos: como se especializa e agrupa o trabalho, quem responde a quem, quantos subordinados tem cada chefe, onde se tomam as decisões e quanto está escrito em regras. Muitos subordinados por chefe dão uma estrutura achatada, com poucos níveis. Poucos subordinados dão uma estrutura alta.",
+   "inicio": 24.78,
+   "fim": 42.55,
+   "frases": [
+    [
+     24.78,
+     27.11
+    ],
+    [
+     27.36,
+     35.12
+    ],
+    [
+     35.37,
+     39.38
+    ],
+    [
+     39.63,
+     41.85
+    ]
+   ]
+  },
+  {
+   "titulo": "Tipos de estrutura",
+   "corpo": "| Tipo | Agrupa por | Atenção |\n|---|---|---|\n| **Funcional** | função | departamentos fechados |\n| **Divisional** | produto, região | duplicação |\n| **Matricial** | função × projeto | dois chefes |",
+   "fala": "Há três tipos clássicos. A funcional agrupa por função, como comercial, financeiro e informática. A divisional agrupa por produto ou região. E a matricial cruza funções com projetos. É muito comum em empresas de informática, mas cada pessoa passa a ter dois chefes, o que gera conflitos.",
+   "inicio": 42.55,
+   "fim": 60.96,
+   "frases": [
+    [
+     42.55,
+     44.35
+    ],
+    [
+     44.6,
+     49.03
+    ],
+    [
+     49.28,
+     51.85
+    ],
+    [
+     52.1,
+     54.52
+    ],
+    [
+     54.77,
+     60.26
+    ]
+   ]
+  },
+  {
+   "titulo": "Coordenação",
+   "corpo": "- **Ajustamento mútuo**: combinar entre todos\n- **Supervisão direta**: um chefe dá ordens\n- **Normalização**: processos, resultados, qualificações",
+   "fala": "Dividir o trabalho obriga a coordená-lo. Numa equipa pequena, as pessoas combinam entre si: é o ajustamento mútuo. Quando cresce, aparece a supervisão direta. E nas organizações grandes, normalizam-se os processos, os resultados ou as qualificações.",
+   "inicio": 60.96,
+   "fim": 76.54,
+   "frases": [
+    [
+     60.96,
+     63.1
+    ],
+    [
+     63.35,
+     66.12
+    ],
+    [
+     66.37,
+     67.83
+    ],
+    [
+     68.08,
+     70.73
+    ],
+    [
+     70.98,
+     75.84
+    ]
+   ]
+  },
+  {
+   "titulo": "Poder e autoridade",
+   "corpo": "- **Autoridade**: direito formal, vem do cargo\n- **Poder**: capacidade real de influenciar\n\nFontes: legítimo · recompensa · coercivo · **perito** · referência",
+   "fala": "Autoridade é o direito formal de dar ordens, e vem do cargo. Poder é a capacidade real de influenciar, e pode existir sem cargo nenhum. French e Raven identificaram cinco fontes de poder. O técnico que é o único que sabe configurar o servidor tem poder de perito, mesmo sem ser chefe de ninguém.",
+   "inicio": 76.54,
+   "fim": 93.33,
+   "frases": [
+    [
+     76.54,
+     79.74
+    ],
+    [
+     79.99,
+     83.9
+    ],
+    [
+     84.15,
+     86.99
+    ],
+    [
+     87.24,
+     92.63
+    ]
+   ]
+  },
+  {
+   "titulo": "Delegar",
+   "corpo": "Transferir **autoridade**\n\nA **responsabilidade** final fica com quem delega",
+   "fala": "Por fim, delegar é transferir autoridade para um subordinado. Mas a responsabilidade final continua com quem delegou. Faz agora os exercícios. Até à próxima!",
+   "inicio": 93.33,
+   "fim": 102.93,
+   "frases": [
+    [
+     93.33,
+     96.57
+    ],
+    [
+     96.82,
+     99.49
+    ],
+    [
+     99.74,
+     101.35
+    ],
+    [
+     101.6,
+     102.93
+    ]
+   ]
+  }
+ ],
+ "origem": "cc3d9483facdced0db32b27c2694992adb7821a3"
+}
