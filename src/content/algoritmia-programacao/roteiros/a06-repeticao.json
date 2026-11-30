@@ -2,48 +2,98 @@
  "cenas": [
   {
    "titulo": "Estruturas de repetição",
-   "corpo": "Módulo 3 · Aula 6\n\n- `while`\n- `do … while`\n- `for`\n- `break` e `continue`\n- Padrões comuns",
-   "fala": "Olá! Hoje vamos aprender a repetir. O C tem três ciclos, while, do while e for, e escolher o certo torna o código mais claro. No fim vamos ver os padrões que vais usar em quase todos os exercícios."
+   "corpo": "Módulo 3 · Aula 6\n\n- As quatro partes de um ciclo\n- while, do while e for\n- break e continue\n- Os padrões de ciclo\n- Ciclos encaixados e infinitos",
+   "fala": "Olá! Hoje chegamos à terceira estrutura da programação estruturada: a repetição. É aqui que o computador mostra o que vale: fazer a mesma coisa muitas vezes, depressa e sem se cansar. Vamos ver os três ciclos do C, quando usar cada um, e os padrões que vais repetir em quase todos os programas."
+  },
+  {
+   "titulo": "Porquê repetir?",
+   "corpo": "30 alunos sem ciclos:\n\n```c\nscanf(...); soma += ...;\nscanf(...); soma += ...;\nscanf(...); soma += ...;\n// … mais 27 vezes\n```\n\nCom um ciclo: escreve-se **uma vez**",
+   "fala": "Imagina somar as notas de trinta alunos sem ciclos. Trinta scan f e trinta somas escritas à mão. E se fossem três mil? Com um ciclo, escreves uma vez, e o computador repete trinta, três mil ou três milhões de vezes."
+  },
+  {
+   "titulo": "As quatro partes",
+   "corpo": "1. **Inicialização** → `i = 1`\n2. **Condição** → `i <= 10`\n3. **Corpo** → o que se repete\n4. **Atualização** → `i++`\n\nSem inicialização → lixo\nSem atualização → **nunca termina**",
+   "fala": "Todos os ciclos, em qualquer linguagem, têm quatro partes. A inicialização, que dá valor às variáveis antes de começar. A condição, que decide se repete outra vez. O corpo, que é o que se repete. E a atualização, o que muda em cada volta para que um dia a condição seja falsa. Sem inicialização, o ciclo parte de lixo. Sem atualização, nunca termina."
   },
   {
    "titulo": "while",
-   "corpo": "```c\nint n = 1;\nwhile (n <= 5) {\n    printf(\"%d \", n);\n    n++;\n}\n/* 1 2 3 4 5 */\n```\n\nTesta **antes**. Pode não executar nenhuma vez.",
-   "fala": "O while testa a condição antes de cada iteração. Enquanto n for menor ou igual a cinco, escreve n e incrementa. Se a condição for falsa logo de início, o bloco nunca executa. Usa-se quando não sabes à partida quantas vezes vais repetir."
+   "corpo": "```c\nint i = 1;\nwhile (i <= 5) {\n    printf(\"%d \", i);\n    i++;\n}\n// 1 2 3 4 5    e no fim i = 6\n```\n\nTesta **antes** → pode dar **0** voltas",
+   "fala": "O while testa a condição antes de cada volta. Se for falsa logo à partida, o corpo não executa nenhuma vez. Aqui escreve um, dois, três, quatro, cinco. E repara: no fim, i vale seis, porque foi esse o valor que tornou a condição falsa. O while é ideal quando não sabes quantas voltas vai dar."
   },
   {
-   "titulo": "do … while",
-   "corpo": "```c\nint nota;\ndo {\n    printf(\"Nota (0-20): \");\n    scanf(\"%d\", &nota);\n} while (nota < 0 || nota > 20);\n```\n\nTesta **depois**. Executa pelo menos uma vez.",
-   "fala": "O do while testa a condição depois. Por isso executa sempre pelo menos uma vez. É o ciclo perfeito para validar entradas: pedes a nota, e enquanto ela estiver fora do intervalo, voltas a pedir. Atenção ao ponto e vírgula no fim, depois do while: é obrigatório."
+   "titulo": "do while",
+   "corpo": "```c\ndo {\n    printf(\"Nota (0 a 20): \");\n    scanf(\"%d\", &nota);\n} while (nota < 0 || nota > 20);\n```\n\nTesta **depois** → pelo menos **1** volta\n⚠ o `;` no fim",
+   "fala": "O do while testa depois, por isso executa sempre pelo menos uma vez. É perfeito para validar entradas: pedes a nota, e repetes enquanto for inválida. E para menus. Atenção ao ponto e vírgula no fim, que é obrigatório. E atenção: continua enquanto a condição for verdadeira, ao contrário do repetir até do pseudocódigo."
   },
   {
    "titulo": "for",
-   "corpo": "```c\nfor (int i = 0; i < 10; i++) {\n    printf(\"%d \", i);\n}\n```\n\n1. inicialização (uma vez)\n2. teste\n3. corpo\n4. atualização → volta ao 2",
-   "fala": "O for junta tudo numa linha: inicialização, condição e atualização. A ordem é esta: inicializa uma vez, testa a condição, executa o corpo, atualiza, e volta a testar. Usa-se quando sabes quantas vezes queres repetir. Este exemplo escreve os números de zero a nove."
+   "corpo": "```c\nfor (int i = 1; i <= 5; i++) {\n    printf(\"%d \", i);\n}\n```\n\n① inicializa (1 vez) → ② testa → ③ corpo → ④ atualiza → volta a ②",
+   "fala": "O for junta as quatro partes numa só linha. É a escolha natural quando sabes quantas vezes vais repetir. Funciona assim: inicializa uma só vez. Depois testa a condição. Se for verdadeira, executa o corpo, faz a atualização, e volta a testar. Quando a condição for falsa, sai."
+  },
+  {
+   "titulo": "Quantas voltas?",
+   "corpo": "| Ciclo | Voltas |\n|---|---|\n| `i = 0; i < n` | **n** |\n| `i = 1; i <= n` | **n** |\n| `i = 0; i <= n` | n + 1 |\n| `i = 1; i < n` | n − 1 |",
+   "fala": "Quantas voltas dá cada ciclo? De zero até menor que n, dá n voltas. De um até menor ou igual a n, também n. Mas de zero até menor ou igual a n dá n mais um, e de um até menor que n dá n menos um. A primeira forma, de zero até menor que n, é a mais usada em C, porque é a que serve para percorrer vetores. Habitua-te a ela."
+  },
+  {
+   "titulo": "Qual escolher?",
+   "corpo": "- **for** → sabes o número de voltas\n- **while** → enquanto algo acontece (0 ou mais)\n- **do while** → pelo menos uma vez (menus, validação)\n\nQualquer `for` pode ser `while` e vice-versa",
+   "fala": "Então, qual escolher? For, quando sabes o número de voltas. While, quando repetes enquanto algo acontece, e pode não acontecer nenhuma vez. Do while, quando tem de executar pelo menos uma vez. Na verdade, qualquer for pode escrever-se como while, e vice-versa. A escolha é sobre clareza."
   },
   {
    "titulo": "break e continue",
-   "corpo": "```c\nfor (int i = 1; i <= 10; i++) {\n    if (i % 3 == 0) continue;\n    if (i > 8) break;\n    printf(\"%d \", i);\n}\n/* 1 2 4 5 7 8 */\n```",
-   "fala": "Dois comandos alteram o fluxo de um ciclo. O continue salta o resto da iteração atual e passa à seguinte. O break sai do ciclo de imediato. Neste exemplo, os múltiplos de três são saltados, e quando i passa de oito, o ciclo termina. O resultado é um, dois, quatro, cinco, sete, oito."
+   "corpo": "```c\nfor (int i = 50; i <= 100; i++) {\n    if (i % 7 == 0) {\n        printf(\"%d\\n\", i);   // 56\n        break;               // sai do ciclo\n    }\n}\n\nif (x <= 0) continue;   // salta esta volta\n```",
+   "fala": "Dois comandos controlam os ciclos. O break sai imediatamente do ciclo. Aqui procuramos o primeiro múltiplo de sete a partir de cinquenta: encontramos o cinquenta e seis e saímos. O continue salta o resto desta volta e passa à seguinte. Usa-os com moderação: muitos breaks espalhados tornam o código difícil de seguir."
+  },
+  {
+   "titulo": "Padrão: contador",
+   "corpo": "```c\nint positivas = 0;\nfor (int i = 0; i < 30; i++) {\n    scanf(\"%lf\", &nota);\n    if (nota >= 9.5) positivas++;\n}\n```\n\nComeça em **0**, soma **1**",
+   "fala": "Agora os padrões, que vais usar em quase todos os programas. Primeiro, o contador: conta quantas vezes algo acontece. Começa em zero e soma um. Aqui contamos quantas notas são positivas."
+  },
+  {
+   "titulo": "Padrão: acumulador",
+   "corpo": "```c\nint soma = 0;                 // somas → 0\nfor (int i = 1; i <= 100; i++)\n    soma += i;                // 5050\n\nlong fat = 1;                 // produtos → 1\nfor (int i = 2; i <= n; i++)\n    fat *= i;                 // n!\n```",
+   "fala": "O acumulador junta valores. Para somas começa em zero. Para produtos começa em um, porque multiplicar por zero dá sempre zero. Somar de um a cem dá cinco mil e cinquenta. E o fatorial de n é o produto de todos os números de dois até n."
+  },
+  {
+   "titulo": "Padrão: máximo e mínimo",
+   "corpo": "```c\nscanf(\"%d\", &x);\nint maior = x, menor = x;   // NÃO com 0!\nfor (int i = 1; i < n; i++) {\n    scanf(\"%d\", &x);\n    if (x > maior) maior = x;\n    if (x < menor) menor = x;\n}\n```",
+   "fala": "Para o máximo e o mínimo, assume que o primeiro valor é o maior e o menor, e corrige sempre que aparecer outro. Um erro muito comum é começar o máximo com zero. Se todos os valores forem negativos, o resultado sai errado, porque zero é maior do que todos."
+  },
+  {
+   "titulo": "Padrão: sentinela",
+   "corpo": "```c\nscanf(\"%d\", &x);\nwhile (x != -1) {      // -1 é a sentinela\n    soma += x;\n    cont++;\n    scanf(\"%d\", &x);\n}\nif (cont > 0) media = (double) soma / cont;\n```",
+   "fala": "A sentinela é um valor especial que marca o fim dos dados, como o menos um. Lês antes do ciclo, e voltas a ler no fim de cada volta: é a leitura antecipada. No fim, antes de dividir, confirmas que leste pelo menos um número. Senão, dividias por zero."
+  },
+  {
+   "titulo": "Padrão: algarismos",
+   "corpo": "```c\nint n = 4721, soma = 0;\nwhile (n > 0) {\n    soma += n % 10;   // último algarismo\n    n /= 10;          // tira-o\n}\n// soma = 1 + 2 + 7 + 4 = 14\n```",
+   "fala": "E o padrão dos algarismos, que junta o resto e a divisão da aula quatro. Enquanto n for maior que zero, somas o último algarismo, que é n resto dez, e tiras-o, dividindo n por dez. Com quatro mil setecentos e vinte e um, a soma dá catorze."
   },
   {
    "titulo": "Ciclos encaixados",
-   "corpo": "```c\nfor (int i = 1; i <= 3; i++) {\n    for (int j = 1; j <= 3; j++)\n        printf(\"%3d\", i * j);\n    printf(\"\\n\");\n}\n```\n```\n  1  2  3\n  2  4  6\n  3  6  9\n```",
-   "fala": "Um ciclo pode estar dentro de outro. O interior completa todas as suas voltas por cada volta do exterior. Aqui, para cada linha i, percorremos as colunas j e escrevemos o produto. O resultado é uma pequena tabuada em forma de tabela."
+   "corpo": "```c\nfor (int l = 1; l <= 3; l++) {\n    for (int c = 1; c <= 4; c++)\n        printf(\"%4d\", l * c);\n    printf(\"\\n\");\n}\n```\n```\n   1   2   3   4\n   2   4   6   8\n   3   6   9  12\n```",
+   "fala": "Um ciclo pode estar dentro de outro. O interior faz todas as suas voltas por cada volta do exterior. Aqui, para cada uma das três linhas, o ciclo interior escreve quatro colunas. O print f interior executa três vezes quatro, doze vezes. Com ciclos encaixados, o trabalho multiplica-se, e é por isso que alguns algoritmos ficam lentos com muitos dados."
   },
   {
-   "titulo": "Padrões que vais usar sempre",
-   "corpo": "- **Acumulador** → `soma = 0;` … `soma += x;`\n- **Contador** → `conta = 0;` … `conta++;`\n- **Máximo** → começa com o primeiro valor\n- **Sentinela** → um valor especial termina a leitura",
-   "fala": "Há quatro padrões que aparecem em quase todos os exercícios. O acumulador: começa em zero e vai somando. O contador: começa em zero e soma um quando a condição se verifica. O máximo: inicializas com o primeiro valor lido e comparas os seguintes. E a sentinela: um valor especial, como o zero, indica o fim dos dados."
+   "titulo": "Ciclos infinitos",
+   "corpo": "```c\nwhile (i < 10) { printf(...); }   // sem i++\nfor (int i = 10; i > 0; i++)      // sobe!\nwhile (x != 0.3) x += 0.1;        // reais\n```\n\nPrograma \"congelado\"? → **Ctrl + C**",
+   "fala": "Um ciclo cuja condição nunca fica falsa não termina. As causas habituais: esquecer a atualização, atualizar no sentido errado, ou comparar reais com diferente. Se o teu programa congelar, provavelmente está num ciclo infinito. No terminal, interrompe-o com control C."
   },
   {
-   "titulo": "Cuidado com ciclos infinitos",
-   "corpo": "```c\nint i = 0;\nwhile (i < 10) {\n    printf(\"%d\", i);\n    /* falta i++ */\n}\n```\n\nNo terminal: **Ctrl + C** interrompe.",
-   "fala": "O erro mais comum com ciclos: esquecer de atualizar a variável da condição. Aqui falta i mais mais, por isso i fica sempre zero, e o ciclo nunca termina. Se isso te acontecer, carrega em control C no terminal para interromper o programa."
+   "titulo": "Exemplo: adivinhar",
+   "corpo": "```c\nint segredo = rand() % 100 + 1;\ndo {\n    scanf(\"%d\", &palpite);\n    tentativas++;\n    if (palpite < segredo) printf(\"Maior\\n\");\n    else if (palpite > segredo) printf(\"Menor\\n\");\n} while (palpite != segredo);\n```",
+   "fala": "Um exemplo divertido: o jogo de adivinhar. O programa escolhe um número de um a cem. Um do while pede palpites, um contador conta as tentativas, e um if dá a pista. Repete até acertares. Dica: se começares em cinquenta e dividires sempre o intervalo ao meio, nunca precisas de mais de sete tentativas. Chama-se pesquisa binária."
+  },
+  {
+   "titulo": "Traçado de um ciclo",
+   "corpo": "```c\nint s = 0;\nfor (int i = 1; i <= 7; i += 2) s += i;\n```\n```\ni:  1   3   5   7   9\ns:  1   4   9  16   (sai)\n```",
+   "fala": "Faz sempre o traçado. Aqui, i começa em um e sobe de dois em dois. S fica um, quatro, nove, dezasseis. Quando i chega a nove, a condição é falsa e sai. Resultado: dezasseis. Curiosidade: a soma dos n primeiros ímpares é sempre n ao quadrado."
   },
   {
    "titulo": "Resumo",
-   "corpo": "- `while`: testa antes\n- `do while`: executa pelo menos uma vez\n- `for`: número de repetições conhecido\n- Acumulador, contador, máximo, sentinela",
-   "fala": "Resumindo: o while testa antes, o do while executa pelo menos uma vez, e o for é para quando sabes quantas repetições fazer. Domina os quatro padrões e resolves a maioria dos problemas. Nos exercícios abaixo tens o fatorial, a média com sentinela e o teste de número primo. Até à próxima!"
+   "corpo": "- Inicialização · condição · corpo · atualização\n- `while` 0+ · `do while` 1+ · `for` contado\n- `for (i = 0; i < n; i++)` → n voltas\n- `break` sai · `continue` salta\n- Contador, acumulador, máx/mín, sentinela\n- Congelou? Ctrl + C",
+   "fala": "Resumindo. Todo o ciclo tem inicialização, condição, corpo e atualização. While pode dar zero voltas, do while dá pelo menos uma, e o for é para quando sabes quantas. De zero até menor que n dá n voltas. Break sai, continue salta. E os padrões: contador, acumulador, máximo e mínimo, sentinela. No texto tens exercícios ótimos, dos números primos ao losango de asteriscos. Até à próxima!"
   }
  ]
 }

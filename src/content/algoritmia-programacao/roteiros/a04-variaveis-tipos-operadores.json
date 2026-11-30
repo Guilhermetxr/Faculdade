@@ -2,48 +2,98 @@
  "cenas": [
   {
    "titulo": "Variáveis, tipos e operadores",
-   "corpo": "Módulo 2 · Aula 4\n\n- Identificadores\n- Tipos de dados\n- `printf` e `scanf`\n- Operadores",
-   "fala": "Olá! Nesta aula vamos ver como o C guarda dados: variáveis, tipos, como ler e escrever valores, e os operadores. É uma aula com muitos pormenores que saem em prova, por isso presta atenção aos avisos."
+   "corpo": "Módulo 2 · Aula 4\n\n- Variáveis e memória\n- Tipos e os seus limites\n- printf e scanf\n- Divisão inteira e conversões\n- Condições e precedência",
+   "fala": "Olá! Esta é uma das aulas mais importantes do semestre. Vamos ver como o C guarda os dados na memória, que tipos existem e quais os seus limites, como se lê e escreve com scan f e print f, e as armadilhas dos operadores, em especial a divisão inteira, que apanha toda a gente."
+  },
+  {
+   "titulo": "A memória",
+   "corpo": "- Uma fila enorme de **bytes**\n- Cada byte tem um **endereço**\n- 1 byte = 8 bits = 0 a 255\n\nUma **variável** = nome + tipo + valor + endereço",
+   "fala": "A memória do computador é uma fila enorme de bytes, e cada byte tem um número, o seu endereço. Quando o programa precisa de guardar um valor, reserva alguns bytes seguidos e tu dás-lhes um nome. Isso é uma variável. Tem um nome, um tipo, um valor e um endereço."
+  },
+  {
+   "titulo": "Declarar e inicializar",
+   "corpo": "```c\nint idade;          // reserva 4 bytes: LIXO\nidade = 19;         // atribuição\n\nint ano = 2027;     // declarar e inicializar\ndouble altura = 1.78, peso = 72.5;\n```\n\n⚠ Sem inicialização, a variável **não vale 0**",
+   "fala": "Em C, tens de declarar cada variável antes de a usar, dizendo o tipo e o nome. Podes dar-lhe logo um valor, e isso chama-se inicializar. Atenção a um pormenor crucial: uma variável declarada e não inicializada não vale zero. Vale o que estiver naquela zona da memória, a que chamamos lixo. Usar uma variável sem lhe dar valor é um dos erros mais comuns em C."
   },
   {
    "titulo": "Identificadores",
-   "corpo": "✓ `idade`, `nota_final`, `_temp`, `x2`\n\n✗ `2x`, `nota final`, `média`, `int`\n\n- Começam por letra ou `_`\n- Sem espaços, acentos ou símbolos\n- `nota` ≠ `Nota` ≠ `NOTA`",
-   "fala": "Os nomes que dás às variáveis chamam-se identificadores. Começam por uma letra ou por um traço baixo, e não podem ter espaços, acentos nem símbolos. Média com acento não é válido. Dois x também não, porque começa por um número. E não podes usar palavras reservadas, como int. Atenção: o C distingue maiúsculas de minúsculas."
+   "corpo": "✓ `idade` · `nota_final` · `notaFinal` · `_temp`\n\n✗ `2x` · `nota final` · `média` · `int`\n\n- Letra ou `_` no início\n- Sem espaços, acentos ou símbolos\n- `nota` ≠ `Nota` ≠ `NOTA`",
+   "fala": "Os nomes chamam-se identificadores. Começam por uma letra ou sublinhado, e não podem ter espaços, acentos nem símbolos. Média, com acento, é inválido. Dois x também, porque começa por um algarismo. Int não pode ser, porque é uma palavra reservada. E o C distingue maiúsculas de minúsculas: nota, Nota e NOTA são três variáveis diferentes."
   },
   {
-   "titulo": "Tipos elementares",
-   "corpo": "| Tipo | Guarda | Bytes | Formato |\n|---|---|---|---|\n| `char` | um carácter | 1 | `%c` |\n| `int` | inteiro | 4 | `%d` |\n| `float` | real | 4 | `%f` |\n| `double` | real (mais precisão) | 8 | `%lf` |",
-   "fala": "O C tem quatro tipos elementares. O char guarda um carácter e ocupa um byte. O int guarda inteiros. O float guarda números reais. E o double guarda reais com mais precisão. Cada um tem o seu especificador de formato para o print f e o scan f: percentagem c, percentagem d, percentagem f, e percentagem l f para ler doubles."
+   "titulo": "Os tipos básicos",
+   "corpo": "| Tipo | Bytes | printf | scanf |\n|---|---|---|---|\n| `char` | 1 | `%c` | `%c` |\n| `int` | 4 | `%d` | `%d` |\n| `float` | 4 | `%f` | `%f` |\n| `double` | 8 | `%f` | `%lf` |",
+   "fala": "Há quatro tipos básicos. Char, um byte, para um carácter. Int, quatro bytes, para inteiros. Float, quatro bytes, para reais com cerca de sete algarismos de precisão. E double, oito bytes, com cerca de quinze. Repara na última coluna: para ler um double com scan f, usa-se percentagem l f. Este pormenor aparece muito nos testes."
   },
   {
-   "titulo": "Ler e escrever",
-   "corpo": "```c\nint n;\nfloat preco;\nscanf(\"%d\", &n);\nscanf(\"%f\", &preco);\nprintf(\"Total: %.2f\\n\", n * preco);\n```\n\nO `&` passa o **endereço** da variável.",
-   "fala": "Para ler usas o scan f, e para escrever o print f. Repara no e comercial antes da variável no scan f: é obrigatório. Ele passa o endereço da variável, para a função lá escrever o valor lido. Vais perceber isto a fundo na aula de apontadores. No print f, percentagem ponto dois f mostra duas casas decimais."
+   "titulo": "Os tipos têm limites",
+   "corpo": "```c\nint grande = 2147483647;\ngrande = grande + 1;\nprintf(\"%d\\n\", grande);\n// -2147483648 !\n```\n\n**Overflow**: o valor \"dá a volta\"",
+   "fala": "Com trinta e dois bits, um int vai até pouco mais de dois mil milhões. Se passares o limite, acontece overflow: o valor dá a volta e fica negativo. E não há erro nenhum: o resultado está simplesmente errado. Por isso escolhe o tipo a pensar no maior valor possível."
   },
   {
-   "titulo": "A armadilha da divisão",
-   "corpo": "| Expressão | Resultado |\n|---|---|\n| `7 / 2` | **3** |\n| `7.0 / 2` | 3.5 |\n| `(float) 7 / 2` | 3.5 |\n| `7 % 2` | 1 |",
-   "fala": "Agora a armadilha mais famosa do C. Sete a dividir por dois dá três, e não três vírgula cinco! Se os dois operandos forem inteiros, a divisão é inteira e a parte decimal desaparece. Para obter três vírgula cinco, um dos operandos tem de ser real, ou fazes uma conversão com float entre parênteses. E o operador percentagem dá o resto da divisão inteira: sete a dividir por dois dá resto um."
+   "titulo": "O problema dos reais",
+   "corpo": "```c\ndouble x = 0.1 + 0.2;\nprintf(\"%.17f\\n\", x);\n// 0.30000000000000004\n```\n\n- Nunca compares reais com `==`\n- Prefere `double` a `float`",
+   "fala": "Os reais têm outro problema. São guardados em binário, e muitos decimais simples não têm representação exata, tal como um terço não tem em decimal. Zero vírgula um mais zero vírgula dois dá zero vírgula trinta mil milhões de zeros e um quatro. Conclusão: nunca compares reais com igual igual, e prefere double a float."
+  },
+  {
+   "titulo": "Caracteres são números",
+   "corpo": "```c\nchar c = 'A';\nprintf(\"%c %d\\n\", c, c);   // A 65\nprintf(\"%c\\n\", c + 1);     // B\nint d = '7' - '0';         // 7\n```\n\n`'A'` é um carácter · `\"A\"` é uma string",
+   "fala": "Um char é, na verdade, um inteiro pequeno. Cada carácter tem um código na tabela ASCII: A maiúsculo é sessenta e cinco. Por isso A mais um dá B. E o carácter sete menos o carácter zero dá o número sete, um truque muito útil. Atenção às aspas: entre plicas é um carácter, entre aspas é uma string, que é outra coisa."
+  },
+  {
+   "titulo": "printf: formatos",
+   "corpo": "| Formato | Resultado |\n|---|---|\n| `%5d` com 42 | `   42` |\n| `%05d` com 42 | `00042` |\n| `%.2f` com 3.14159 | `3.14` |\n| `%8.2f` com 3.14159 | `    3.14` |",
+   "fala": "O print f usa especificadores que começam por percentagem. Entre o percentagem e a letra podes controlar a largura e as casas decimais. Percentagem cinco d ocupa cinco posições. Com um zero à frente, preenche com zeros. Percentagem ponto dois f mostra duas casas decimais, arredondadas. É assim que se fazem tabelas alinhadas."
+  },
+  {
+   "titulo": "scanf: três regras",
+   "corpo": "```c\nscanf(\"%d\", &n);       // & obrigatório\nscanf(\"%lf\", &preco);  // %lf para double\nscanf(\" %c\", &op);     // espaço antes de %c\n```",
+   "fala": "O scan f tem três regras. Primeira: o e comercial antes da variável é obrigatório. O scan f precisa de saber onde escrever, e o e comercial dá o endereço da variável. Segunda: para double usa-se percentagem l f. Terceira: quando lês um carácter depois de outra leitura, põe um espaço antes do percentagem c. Senão, ele lê o Enter que ficou para trás."
+  },
+  {
+   "titulo": "A divisão inteira",
+   "corpo": "| Expressão | Resultado |\n|---|---|\n| `7 / 2` | `3` |\n| `7.0 / 2` | `3.5` |\n| `2 / 3` | `0` |\n| `7 % 2` | `1` |\n\nint / int → **int** (corta, não arredonda)",
+   "fala": "Agora a armadilha mais famosa. Se os dois operandos forem inteiros, a divisão é inteira: sete a dividir por dois dá três. A parte decimal é cortada, não arredondada. Dois a dividir por três dá zero. Basta um dos operandos ser real para a divisão ser real. E o operador percentagem dá o resto: sete a dividir por dois dá resto um."
+  },
+  {
+   "titulo": "O cast",
+   "corpo": "```c\nint soma = 47, n = 3;\ndouble m1 = soma / n;            // 15.00 ✗\ndouble m2 = (double) soma / n;   // 15.67 ✓\ndouble m3 = (double)(soma / n);  // 15.00 ✗\n```\n\nO tipo do **destino** não muda o cálculo",
+   "fala": "Repara neste exemplo. Soma a dividir por n, com dois inteiros, dá quinze, mesmo guardando num double. Porquê? O C calcula primeiro a divisão com as regras dos inteiros, e só depois guarda. O tipo do destino não muda o cálculo. A solução é o cast: double entre parênteses antes da soma converte-a para real antes de dividir. Mas atenção: se converteres depois de dividir, já é tarde."
+  },
+  {
+   "titulo": "O resto é útil",
+   "corpo": "- `n % 2 == 0` → é par\n- `n % 10` → último algarismo\n- `n / 10` → tira o último algarismo\n- `total % 60` → segundos que sobram",
+   "fala": "O operador resto é surpreendentemente útil. N resto dois igual a zero quer dizer que n é par. N resto dez dá o último algarismo. N a dividir por dez tira o último algarismo. E total resto sessenta dá os segundos que sobram. Vais usar isto muitas vezes."
+  },
+  {
+   "titulo": "Exemplo: segundos",
+   "corpo": "```c\nh = total / 3600;\nm = (total % 3600) / 60;\ns = total % 60;\n```\n\n3725 → **1** h **2** min **5** s",
+   "fala": "Um exemplo: converter três mil setecentos e vinte e cinco segundos em horas, minutos e segundos. Horas: total a dividir por três mil e seiscentos, dá um. O que sobra são cento e vinte e cinco segundos, que a dividir por sessenta dão dois minutos. E total resto sessenta dá cinco segundos. Aqui a divisão inteira é exatamente o que queremos."
   },
   {
    "titulo": "Incremento",
-   "corpo": "```c\nx += 5;   /* x = x + 5 */\nx++;      /* x = x + 1 */\n\nint x = 5;\nint y = x++;   /* y = 5, x = 6 */\nint z = ++x;   /* z = 7, x = 7 */\n```",
-   "fala": "Há atalhos para alterar uma variável. Mais igual cinco soma cinco. Mais mais soma um. Mas cuidado: x mais mais usa o valor primeiro e só depois incrementa. Mais mais x incrementa primeiro. Por isso, com x igual a cinco, y igual a x mais mais dá y cinco e x seis."
+   "corpo": "```c\nx += 5;    // x = x + 5\nx++;       // x = x + 1\n\nx = 5; y = x++;   // y = 5, x = 6\nx = 5; y = ++x;   // y = 6, x = 6\n```",
+   "fala": "Há atalhos. X mais igual cinco é o mesmo que x igual x mais cinco. X mais mais soma um. E há uma subtileza: x mais mais usa o valor primeiro e só depois incrementa. Mais mais x incrementa primeiro. Sozinhos numa linha, fazem o mesmo. A diferença só aparece quando o resultado é usado na mesma expressão."
   },
   {
-   "titulo": "Relacionais e lógicos",
-   "corpo": "- `==` igual · `!=` diferente · `<` `<=` `>` `>=`\n- `&&` E · `||` OU · `!` NÃO\n- **0 é falso**, tudo o resto é verdadeiro\n\n```c\nif (x = 5)   /* ERRO: atribui! */\nif (x == 5)  /* compara */\n```",
-   "fala": "Para comparar, usas igual igual, diferente, menor, maior. Para combinar condições, e e comercial duplo para o E, duas barras para o OU, e o ponto de exclamação para o NÃO. Em C, zero é falso e qualquer outro valor é verdadeiro. E o erro clássico: escrever x igual cinco, com um só sinal, dentro de um if. Isso atribui cinco a x, e a condição é sempre verdadeira."
+   "titulo": "Verdadeiro e falso",
+   "corpo": "- **0** é falso, o resto é verdadeiro\n- `==` `!=` `<` `<=` `>` `>=`\n- `&&` E · `||` OU · `!` NÃO\n\n```c\nint valida = (nota >= 0 && nota <= 20);\n```",
+   "fala": "Em C clássico não há um tipo booleano. Zero é falso e qualquer outro valor é verdadeiro. As comparações devolvem um ou zero. Os operadores lógicos são o e, com dois e comerciais, o ou, com duas barras, e o não, com um ponto de exclamação. Uma nota é válida se for maior ou igual a zero e menor ou igual a vinte."
   },
   {
-   "titulo": "Precedência",
-   "corpo": "| Ordem | Operadores |\n|---|---|\n| 1 | `( )` |\n| 2 | `!` `++` `--` cast |\n| 3 | `*` `/` `%` → `+` `-` |\n| 4 | `<` `<=` `>` `>=` → `==` `!=` |\n| 5 | `&&` → `\\|\\|` |\n| 6 | `=` `+=` … |\n\nNa dúvida, usa parênteses.",
-   "fala": "Quando há vários operadores, o C segue uma ordem de precedência. Primeiro os parênteses, depois os unários, depois multiplicação e divisão, soma e subtração, comparações, igualdade, o E, o OU, e por fim as atribuições. Não precisas de decorar tudo: na dúvida, usa parênteses. O código fica mais claro e evitas erros."
+   "titulo": "Dois erros clássicos",
+   "corpo": "```c\nif (x = 5)          // ✗ atribui! sempre verdadeiro\nif (x == 5)         // ✓\n\nif (0 <= n <= 20)   // ✗ sempre verdadeiro\nif (n >= 0 && n <= 20)  // ✓\n```",
+   "fala": "Dois erros clássicos. Primeiro: um sinal de igual em vez de dois. If x igual cinco não compara, atribui. E como cinco é diferente de zero, a condição é sempre verdadeira. Segundo: escrever intervalos como na matemática. Zero menor ou igual a n menor ou igual a vinte compila, mas o C compara primeiro zero com n, que dá zero ou um, e depois compara isso com vinte. É sempre verdadeiro. Tens de usar o e."
+  },
+  {
+   "titulo": "Curto-circuito e precedência",
+   "corpo": "```c\nif (n != 0 && total / n > 10)  // seguro\n```\n\n`()` → `!` `++` → `* / %` → `+ -` → `< >` → `== !=` → `&&` → `||` → `=`\n\nNa dúvida: **parênteses**",
+   "fala": "O e e o ou param assim que sabem a resposta. Se n for zero, a primeira parte é falsa, e a divisão nem chega a ser calculada. Isto chama-se curto-circuito e evita a divisão por zero. Quanto à precedência, os parênteses vêm primeiro, depois multiplicação e divisão, depois soma, depois comparações, e no fim o e, o ou e a atribuição. Na dúvida, usa parênteses."
   },
   {
    "titulo": "Resumo",
-   "corpo": "- Identificadores: letra ou `_`, sem acentos\n- `char` `int` `float` `double`\n- `scanf` precisa de `&`\n- `7 / 2` é **3**\n- `=` atribui, `==` compara",
-   "fala": "Resumindo: os identificadores seguem regras rígidas. Há quatro tipos elementares. O scan f precisa do e comercial. A divisão entre inteiros é inteira. E um sinal de igual atribui, dois comparam. No texto abaixo tens exercícios resolvidos, incluindo um conversor de segundos em horas, minutos e segundos. Até à próxima!"
+   "corpo": "- Variável: nome, tipo, valor, endereço\n- Sem inicializar → **lixo**\n- Os tipos têm limites (**overflow**)\n- `scanf` com `&` · `%lf` para double\n- int / int → **divisão inteira**\n- 0 é falso · curto-circuito · parênteses",
+   "fala": "Resumindo. Uma variável tem nome, tipo, valor e endereço, e sem inicialização contém lixo. Os tipos têm limites. O scan f precisa do e comercial, e de percentagem l f para double. Inteiro a dividir por inteiro dá divisão inteira. Zero é falso. E na dúvida, parênteses. No texto tens exercícios ótimos, incluindo o das moedas de troco. Faz o teste de mesa antes de compilar. Até à próxima!"
   }
  ]
 }

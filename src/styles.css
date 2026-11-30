@@ -503,3 +503,13 @@ table.pauta { width: 100%; border-collapse: collapse; font-size: var(--t-sm); }
 .dia:focus-visible { outline: 2px solid var(--uc); outline-offset: 2px; border-radius: 4px; }
 .dia[aria-pressed='true'] { font-weight: 650; text-decoration: none; }
 .dia.ligacao { color: var(--uc-forte); }
+
+/* Figuras (SVG) nas aulas */
+.sebenta figure { margin: 1.5em 0; }
+.sebenta figure svg { display: block; width: 100%; max-width: 540px; height: auto; margin: 0 auto; }
+.sebenta figure svg text { font-family: var(--ui); fill: var(--texto); }
+.sebenta figure svg .f { fill: var(--superficie-2); stroke: var(--borda-forte); stroke-width: 1.5; }
+.sebenta figure svg .d { fill: var(--uc-fundo-2); stroke: var(--uc); stroke-width: 1.5; }
+.sebenta figure svg .l { fill: none; stroke: var(--texto-3); stroke-width: 1.5; }
+.sebenta figure svg .r { fill: var(--texto-3); font-size: 13px; }
+.sebenta figcaption { text-align: center; font-size: var(--t-sm); color: var(--texto-3); margin-top: var(--e2); }

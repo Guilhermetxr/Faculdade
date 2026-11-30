@@ -2,38 +2,83 @@
  "cenas": [
   {
    "titulo": "Estruturas (struct)",
-   "corpo": "Módulo 4 · Aula 9\n\n- Agrupar dados diferentes\n- `typedef`\n- Vetores de estruturas",
-   "fala": "Olá! Um vetor junta dados do mesmo tipo. Mas um aluno tem um número, que é inteiro, um nome, que é texto, e uma média, que é real. Para juntar tudo isso numa só variável, usamos estruturas."
+   "corpo": "Módulo 4 · Aula 9\n\n- Porque precisamos de estruturas\n- Definir, aceder, atribuir\n- typedef\n- Vetores de estruturas\n- Estruturas encaixadas e modelação",
+   "fala": "Olá! Hoje vamos aprender a criar os nossos próprios tipos de dados, com estruturas. É o passo que transforma programas de exercício em programas que representam coisas reais: alunos, produtos, livros. E é a ponte para as bases de dados que vais estudar no próximo semestre."
   },
   {
-   "titulo": "Definir uma struct",
-   "corpo": "```c\nstruct Aluno {\n    int numero;\n    char nome[50];\n    float media;\n};\n\nstruct Aluno a;\na.numero = 1234;\nstrcpy(a.nome, \"Guilherme\");\na.media = 15.3;\n```",
-   "fala": "Uma struct define um novo tipo, com vários campos. Aqui, o aluno tem número, nome e média. Para aceder a um campo, usas o ponto: a ponto número, a ponto média. Para o nome, como é uma string, usas s t r c p y."
+   "titulo": "Vetores paralelos",
+   "corpo": "```c\nint numeros[MAX];\nchar nomes[MAX][50];\nint idades[MAX];\ndouble medias[MAX];\n```\n\n- O aluno 7 está em **4 sítios**\n- Ordenar uma coluna mistura os dados",
+   "fala": "Imagina que queres guardar alunos: número, nome, idade e média. Com o que sabes, terias quatro vetores paralelos. Funciona, mas é frágil. O aluno sete está espalhado por quatro sítios. Se ordenares as médias e te esqueceres de mover os nomes, os dados misturam-se. E passar um aluno a uma função obriga a passar quatro coisas."
+  },
+  {
+   "titulo": "A solução: struct",
+   "corpo": "```c\nstruct Aluno {\n    int numero;\n    char nome[50];\n    int idade;\n    double media;\n};          // ← ; obrigatório\n```\n\nAgrupa **campos de tipos diferentes**",
+   "fala": "Uma estrutura agrupa, num só tipo, vários dados relacionados, que podem ser de tipos diferentes. Cada um chama-se campo. Atenção ao ponto e vírgula depois da última chaveta: é obrigatório, e esquece-se muito. E repara: isto não cria nenhuma variável. Define um tipo novo, um molde."
+  },
+  {
+   "titulo": "Vetor vs estrutura",
+   "corpo": "| Vetor | Estrutura |\n|---|---|\n| mesmo tipo | tipos diferentes |\n| por índice: `v[3]` | por nome: `a.idade` |\n| não se atribui | **atribui-se** com `=` |",
+   "fala": "Compara com os vetores. Um vetor tem elementos do mesmo tipo, acedidos por índice. Uma estrutura tem campos de tipos diferentes, acedidos por nome. E uma diferença importante: os vetores não se atribuem com igual, mas as estruturas sim."
+  },
+  {
+   "titulo": "O operador ponto",
+   "corpo": "```c\nstruct Aluno a1;\na1.numero = 1234;\nstrcpy(a1.nome, \"Ana Silva\");\na1.media = 15.4;\n\nscanf(\"%d\", &a1.idade);   // & no número\nscanf(\"%49s\", a1.nome);   // sem & na string\n```",
+   "fala": "Cada campo acede-se com o operador ponto. A um ponto número recebe mil duzentos e trinta e quatro. O nome é uma string, por isso usa s t r c p y. Cada campo comporta-se exatamente como uma variável do seu tipo. No scan f, o número leva e comercial, e a string não, tal como antes."
+  },
+  {
+   "titulo": "Inicializar e atribuir",
+   "corpo": "```c\nstruct Aluno a = {1234, \"Ana\", 19, 15.4};\nstruct Aluno b = { .nome = \"Rui\",\n                   .numero = 1235 };\nstruct Aluno c;\nc = a;      // ✓ copia tudo\na == c      // ✗ não compila\n```",
+   "fala": "Podes inicializar pela ordem dos campos, ou por nome, com ponto campo igual. Os campos não mencionados ficam a zero. E podes atribuir uma estrutura a outra: c igual a copia tudo, incluindo o nome. Mas não podes comparar com igual igual. Tens de decidir o critério e comparar campo a campo."
   },
   {
    "titulo": "typedef",
-   "corpo": "```c\ntypedef struct {\n    int numero;\n    char nome[50];\n    float media;\n} Aluno;\n\nAluno a, b;\nAluno c = {5678, \"Marta\", 17.0};\n```",
-   "fala": "Escrever struct Aluno sempre é cansativo. O typedef cria um nome curto para o tipo, e passas a escrever só Aluno. Podes também inicializar todos os campos de uma vez, entre chavetas, pela ordem em que foram declarados."
+   "corpo": "```c\ntypedef struct {\n    int numero;\n    char nome[50];\n    double media;\n} Aluno;\n\nAluno a1, a2;    // sem \"struct\"\n```",
+   "fala": "Escrever struct Aluno em todo o lado cansa. O typedef dá um nome novo a um tipo. Com typedef struct, e o nome no fim, passas a escrever só Aluno. A convenção é dar aos tipos nomes com maiúscula inicial, e às variáveis com minúscula. Daqui em diante, usamos sempre typedef."
   },
   {
-   "titulo": "Copiar sim, comparar não",
-   "corpo": "```c\nb = a;       /* ✓ copia todos os campos */\n\nif (a == b)  /* ✗ não compila */\n\nif (a.numero == b.numero) ...  /* campo a campo */\n```",
-   "fala": "Ao contrário dos vetores, as estruturas podem ser copiadas com um sinal de igual: todos os campos são copiados, incluindo o nome. Mas não podem ser comparadas com igual igual. Para comparar, tens de o fazer campo a campo."
+   "titulo": "Vetor de estruturas",
+   "corpo": "```c\nAluno turma[MAX];\nturma[0].numero = 1234;\nprintf(\"%s\", turma[2].nome);\n```\n\n| | numero | nome | media |\n|---|---|---|---|\n| [0] | 1234 | Ana | 15.4 |\n| [1] | 1235 | Rui | 11.0 |",
+   "fala": "É aqui que as estruturas mostram o que valem. Um vetor de estruturas é uma tabela. Cada elemento é uma linha, cada campo é uma coluna. Acedes com o índice primeiro e o campo depois: turma de zero ponto número. Atenção à ordem: é turma de i ponto nome, e não turma ponto nome de i."
   },
   {
-   "titulo": "Vetores de estruturas",
-   "corpo": "```c\nAluno turma[100];\n\nfor (int i = 0; i < n; i++)\n    scanf(\"%d %49s %f\", &turma[i].numero,\n          turma[i].nome, &turma[i].media);\n\nint m = 0;\nfor (int i = 1; i < n; i++)\n    if (turma[i].media > turma[m].media) m = i;\n```",
-   "fala": "O caso mais comum é um vetor de estruturas, como uma tabela. Turma de i ponto média é a média do aluno na posição i. Aqui lemos todos os alunos, e depois procuramos o de melhor média, com o mesmo padrão do máximo que já conheces."
+   "titulo": "Ler e procurar",
+   "corpo": "```c\nfor (int i = 0; i < n; i++)\n    scanf(\"%d %49s %lf\", &turma[i].numero,\n          turma[i].nome, &turma[i].media);\n\nint pos = -1;\nfor (int i = 0; i < n; i++)\n    if (turma[i].numero == num) {\n        pos = i; break;\n    }\n```",
+   "fala": "Ler a turma é um ciclo com um scan f por aluno. E procurar por número é a mesma pesquisa dos vetores: percorres, e quando encontras, guardas a posição e sais. A posição menos um quer dizer não encontrado. É uma convenção muito usada."
   },
   {
-   "titulo": "Estruturas dentro de estruturas",
-   "corpo": "```c\ntypedef struct { int dia, mes, ano; } Data;\n\ntypedef struct {\n    char titulo[100];\n    Data entrega;\n} Trabalho;\n\nt.entrega.dia = 15;\n```",
-   "fala": "Uma estrutura pode ter outra lá dentro. Um trabalho tem um título e uma data de entrega, e a data tem dia, mês e ano. Para chegar ao dia, encadeias pontos: t ponto entrega ponto dia."
+   "titulo": "Trocar dois alunos",
+   "corpo": "```c\nAluno t = turma[i];\nturma[i] = turma[j];\nturma[j] = t;\n```\n\nOs dados de cada aluno **nunca se separam**",
+   "fala": "E para ordenar, que vemos na próxima aula, basta trocar estruturas inteiras, com uma variável auxiliar. Os dados de cada aluno viajam juntos e nunca se separam. É exatamente o problema que os vetores paralelos tinham."
+  },
+  {
+   "titulo": "Listagem em tabela",
+   "corpo": "```c\nprintf(\"%-8s %-20s %6s\\n\",\n       \"Número\", \"Nome\", \"Média\");\nfor (int i = 0; i < n; i++)\n    printf(\"%-8d %-20s %6.1f\\n\",\n           turma[i].numero, turma[i].nome,\n           turma[i].media);\n```",
+   "fala": "Para mostrar a turma como uma tabela, usa as larguras do print f. Percentagem menos oito d alinha o número à esquerda em oito posições. Menos vinte s, o nome em vinte. E seis ponto um f, a média com uma casa. Fica uma tabela bem alinhada."
+  },
+  {
+   "titulo": "Estruturas encaixadas",
+   "corpo": "```c\ntypedef struct { int dia, mes, ano; } Data;\n\ntypedef struct {\n    char nome[50];\n    Data nascimento;\n} Aluno;\n\na.nascimento.dia = 14;\n```",
+   "fala": "Um campo pode ser outra estrutura. Defines Data uma vez, com dia, mês e ano, e reutilizas em vários sítios: data de nascimento, data de inscrição. Os pontos encadeiam-se: a ponto nascimento ponto dia lê-se o dia da data de nascimento do aluno a."
+  },
+  {
+   "titulo": "Modelar um problema",
+   "corpo": "1. Que **coisas** existem? (livro, sócio)\n2. Que **informação** tem cada uma?\n3. Que **tipo** tem cada campo?\n4. Como se **ligam**?\n\nISBN, telemóvel, código postal → **string**",
+   "fala": "Escolher os campos é uma decisão de desenho. Pergunta: que coisas existem no problema? Numa biblioteca, livros, sócios e empréstimos. Que informação tem cada uma? Que tipo tem cada campo? E como se ligam? Atenção a uma armadilha: o ISBN, o telemóvel e o código postal são strings, não inteiros. Não fazes contas com eles, podem começar por zero, e não cabem num int."
+  },
+  {
+   "titulo": "Ligações",
+   "corpo": "```c\ntypedef struct {\n    char isbn[14];\n    char titulo[80];\n    int exemplares;\n} Livro;\n\ntypedef struct {\n    char isbn[14];   // que livro\n    int socio;       // que sócio\n    Data saida;\n} Emprestimo;\n```",
+   "fala": "Quanto às ligações: um empréstimo refere um livro e um sócio. Em vez de copiar o livro todo para dentro do empréstimo, guarda-se só o ISBN. É exatamente a ideia de chave que vais estudar em Bases de Dados."
+  },
+  {
+   "titulo": "Erros comuns",
+   "corpo": "- Esquecer o `;` após a `}`\n- `a.nome = \"Ana\"` → `strcpy`\n- `turma.nome[i]` → `turma[i].nome`\n- Comparar com `==`\n- Telemóvel como `int`",
+   "fala": "Os erros comuns: esquecer o ponto e vírgula depois da chaveta. Atribuir uma string com igual. Pôr o índice no sítio errado. Comparar estruturas com igual igual. E escolher tipos maus, como guardar o telemóvel num inteiro."
   },
   {
    "titulo": "Resumo",
-   "corpo": "- `struct` junta campos de tipos diferentes\n- Acesso com `.`\n- `typedef` simplifica\n- `=` copia; comparar campo a campo\n- Vetor de structs = tabela",
-   "fala": "Resumindo: a struct junta dados de tipos diferentes, acedes com o ponto, e o typedef simplifica o nome. Podes copiar com igual, mas comparas campo a campo. E um vetor de estruturas funciona como uma tabela de registos, que vais usar no trabalho prático. Até à próxima!"
+   "corpo": "- `struct`: campos de tipos diferentes\n- Acesso com `.`\n- `typedef` para nomes curtos\n- `=` copia · `==` não existe\n- Vetor de structs = **tabela**\n- Modelar: coisas, campos, tipos, ligações",
+   "fala": "Resumindo. Uma struct agrupa campos de tipos diferentes, e acede-se com o ponto. O typedef dá-lhe um nome curto. As estruturas copiam-se com igual, mas não se comparam. Um vetor de estruturas é uma tabela. E modelar é escolher as coisas, os campos, os tipos e as ligações. No texto tens o desafio da agenda de contactos. Até à próxima!"
   }
  ]
 }

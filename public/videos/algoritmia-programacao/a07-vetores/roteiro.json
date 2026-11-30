@@ -1,12 +1,12 @@
 {
- "duracao": 118.86,
+ "duracao": 315.76,
  "cenas": [
   {
    "titulo": "Vetores",
-   "corpo": "Módulo 4 · Aula 7\n\n- Declarar e aceder\n- Percorrer com `for`\n- Operações típicas\n- Matrizes",
-   "fala": "Olá! Imagina guardar as notas de trinta alunos. Trinta variáveis, de n um a n trinta? Impraticável. Hoje vamos aprender os vetores, que guardam muitos valores do mesmo tipo com um só nome.",
+   "corpo": "Módulo 4 · Aula 7\n\n- Porque precisamos de vetores\n- Índices e memória\n- Sair dos limites\n- Vetores parcialmente preenchidos\n- Operações típicas e matrizes",
+   "fala": "Olá! Hoje vamos aprender a guardar muitos valores de uma vez, com vetores. Vamos ver como se declaram, como ficam na memória, porque é que sair dos limites é tão perigoso, e as operações que vais usar em quase todos os trabalhos práticos. No fim, as matrizes.",
    "inicio": 0.0,
-   "fim": 12.92,
+   "fim": 15.58,
    "frases": [
     [
      0.0,
@@ -14,229 +14,534 @@
     ],
     [
      1.12,
-     3.81
+     4.55
     ],
     [
-     4.06,
-     6.37
+     4.8,
+     12.82
     ],
     [
-     6.62,
-     7.88
+     13.07,
+     14.88
+    ]
+   ]
+  },
+  {
+   "titulo": "O problema",
+   "corpo": "Ler 30 notas, calcular a média e mostrar **quais ficaram acima da média**.\n\n- Num ciclo, cada `scanf` apaga a anterior\n- `nota1`, `nota2`… `nota30`? Não dá para percorrer\n\n→ Precisamos de guardar **todas**",
+   "fala": "Imagina este problema: ler as notas de trinta alunos, calcular a média, e mostrar quais ficaram acima da média. Com um ciclo calculas a média, mas quando chegas ao fim já perdeste as notas, porque cada scan f escreveu por cima da anterior. E declarar trinta variáveis não serve, porque não as consegues percorrer com um ciclo. Precisamos de outra coisa.",
+   "inicio": 15.58,
+   "fim": 35.84,
+   "frases": [
+    [
+     15.58,
+     17.17
     ],
     [
-     8.13,
-     12.22
+     17.42,
+     22.48
+    ],
+    [
+     22.73,
+     28.89
+    ],
+    [
+     29.14,
+     33.34
+    ],
+    [
+     33.59,
+     35.14
     ]
    ]
   },
   {
    "titulo": "O que é um vetor",
-   "corpo": "```c\nfloat notas[30];        /* índices 0 a 29 */\nint dias[7] = {1, 2, 3, 4, 5, 6, 7};\nint zeros[100] = {0};\n```\n\nMesmo tipo · posições **contíguas** · acesso por **índice**",
-   "fala": "Um vetor é uma coleção de elementos do mesmo tipo, guardados lado a lado na memória, e acedidos por um índice. Declara-se com o tamanho entre parêntesis retos. Podes inicializar com valores entre chavetas, ou pôr tudo a zero escrevendo chaveta zero chaveta.",
-   "inicio": 12.92,
-   "fim": 26.72,
+   "corpo": "Elementos do **mesmo tipo**, em posições **seguidas**, acedidos por **índice**\n\n```c\nint notas[5];      // notas[0] … notas[4]\nnotas[0] = 14;\nnotas[4] = 17;\nnotas[2]++;\n```",
+   "fala": "Um vetor é uma coleção de elementos do mesmo tipo, guardados em posições seguidas da memória, e acedidos por um índice. Int notas cinco declara cinco inteiros. E atenção: o índice vai de zero a quatro. Cada elemento é uma variável como as outras: podes atribuir, somar, incrementar.",
+   "inicio": 35.84,
+   "fim": 54.07,
    "frases": [
     [
-     12.92,
-     18.58
+     35.84,
+     41.8
     ],
     [
-     18.83,
-     21.23
+     42.05,
+     44.43
     ],
     [
-     21.48,
-     26.02
+     44.68,
+     45.82
+    ],
+    [
+     46.07,
+     47.77
+    ],
+    [
+     48.02,
+     50.73
+    ],
+    [
+     50.98,
+     53.37
     ]
    ]
   },
   {
-   "titulo": "Os índices começam em 0",
-   "corpo": "```c\nnotas[0]  = 14.5;  /* primeiro */\nnotas[29] = 12;    /* último */\nnotas[30] = 10;    /* ERRO */\n```\n\nTamanho N → índices de **0** a **N − 1**",
-   "fala": "Regra de ouro: os índices começam em zero. Um vetor de trinta elementos vai de zero a vinte e nove. Escrever na posição trinta é um erro grave, e o C não te avisa. Não dá erro de compilação: o programa corrompe outras variáveis ou termina abruptamente. Por isso, verifica sempre os limites.",
-   "inicio": 26.72,
-   "fim": 45.34,
+   "titulo": "Porquê começar em 0?",
+   "corpo": "```\níndice     [0]   [1]   [2]   [3]   [4]\nvalor       14     9    12    18    17\nendereço  2000  2004  2008  2012  2016\n```\n\nendereço = início + índice × 4",
+   "fala": "Porquê começar em zero? Porque o índice é o deslocamento a partir do início. O primeiro elemento está a zero posições do início. Como os elementos estão seguidos e têm todos o mesmo tamanho, o computador calcula o endereço de qualquer um com uma conta simples: início mais índice vezes o tamanho. Por isso, aceder ao elemento três ou ao três mil é igualmente rápido.",
+   "inicio": 54.07,
+   "fim": 74.07,
    "frases": [
     [
-     26.72,
-     27.94
+     54.07,
+     55.62
     ],
     [
-     28.19,
-     30.15
+     55.87,
+     58.36
     ],
     [
-     30.4,
-     32.99
+     58.61,
+     61.01
     ],
     [
-     33.24,
-     36.59
+     61.26,
+     67.26
     ],
     [
-     36.84,
-     38.52
+     67.51,
+     69.46
     ],
     [
-     38.77,
-     42.04
-    ],
-    [
-     42.29,
-     44.64
+     69.71,
+     73.37
     ]
    ]
   },
   {
-   "titulo": "Percorrer um vetor",
-   "corpo": "```c\n#define N 5\nfloat notas[N], soma = 0;\n\nfor (int i = 0; i < N; i++)\n    scanf(\"%f\", &notas[i]);\n\nfor (int i = 0; i < N; i++)\n    soma += notas[i];\n\nprintf(\"Média: %.2f\\n\", soma / N);\n```",
-   "fala": "O for é o parceiro natural dos vetores. Com i de zero até menor que N, percorres todas as posições. Aqui, o primeiro ciclo lê as notas e o segundo soma-as. Repara no define N cinco: se quiseres mudar o tamanho, mudas num só sítio.",
-   "inicio": 45.34,
-   "fim": 60.5,
+   "titulo": "Inicialização",
+   "corpo": "```c\nint a[5] = {3, 1, 4, 1, 5};\nint b[5] = {7, 2};    // {7, 2, 0, 0, 0}\nint c[5] = {0};       // tudo a zero\nint d[] = {10, 20, 30};  // tamanho 3\nint e[5];             // LIXO\n```",
+   "fala": "Podes inicializar com chavetas. Se deres menos valores do que o tamanho, os restantes ficam a zero. Por isso, chaveta zero chaveta põe tudo a zero: um truque muito usado. Se omitires o tamanho, ele é deduzido. E sem inicialização, como sempre, o vetor tem lixo.",
+   "inicio": 74.07,
+   "fim": 90.97,
    "frases": [
     [
-     45.34,
-     48.03
+     74.07,
+     76.08
     ],
     [
-     48.28,
-     51.51
+     76.33,
+     79.61
     ],
     [
-     51.76,
-     54.84
+     79.86,
+     82.69
     ],
     [
-     55.09,
-     56.75
+     82.94,
+     84.4
     ],
     [
-     57.0,
-     59.8
+     84.65,
+     86.94
+    ],
+    [
+     87.19,
+     90.27
     ]
    ]
   },
   {
-   "titulo": "Máximo e posição",
-   "corpo": "```c\nint pos = 0;\nfor (int i = 1; i < N; i++)\n    if (v[i] > v[pos])\n        pos = i;\n\nprintf(\"Maior: %d na posição %d\\n\", v[pos], pos);\n```",
-   "fala": "Uma operação muito comum: encontrar o maior elemento e onde está. Guardamos a posição do maior até agora, começando na zero. Depois comparamos cada elemento com ele, e se for maior, atualizamos a posição. No fim, sabemos o valor e o índice.",
-   "inicio": 60.5,
-   "fim": 75.47,
+   "titulo": "Tamanho fixo",
+   "corpo": "```c\n#define N 30\ndouble notas[N];\n```\n\n✗ `b = a;`  (não compila)\n✗ `a == b`  (compara endereços)\n\n→ Copiar e comparar: elemento a elemento",
+   "fala": "O tamanho de um vetor é fixo, e deve ser uma constante. Se amanhã a turma tiver trinta e cinco alunos, mudas uma linha. E há duas coisas que não podes fazer: atribuir um vetor inteiro a outro, que nem compila, e comparar dois vetores com igual igual, que compila mas compara endereços, não conteúdos. Para copiar e comparar, percorres elemento a elemento.",
+   "inicio": 90.97,
+   "fim": 111.71,
    "frases": [
     [
-     60.5,
-     62.14
+     90.97,
+     93.95
     ],
     [
-     62.39,
-     64.36
+     94.2,
+     98.03
     ],
     [
-     64.61,
-     67.51
+     98.28,
+     100.46
     ],
     [
-     67.76,
-     71.97
+     100.71,
+     108.05
     ],
     [
-     72.22,
-     74.77
+     108.3,
+     111.01
     ]
    ]
   },
   {
-   "titulo": "Inverter e copiar",
-   "corpo": "```c\nfor (int i = 0; i < N / 2; i++) {\n    int aux = v[i];\n    v[i] = v[N - 1 - i];\n    v[N - 1 - i] = aux;\n}\n\n/* b = a; não funciona com vetores */\nfor (int i = 0; i < N; i++) b[i] = a[i];\n```",
-   "fala": "Para inverter um vetor, trocas o primeiro com o último, o segundo com o penúltimo, até ao meio. Cada troca precisa de uma variável auxiliar. E atenção: não podes copiar um vetor com um sinal de igual. Tens de copiar elemento a elemento, com um ciclo.",
-   "inicio": 75.47,
-   "fim": 90.47,
+   "titulo": "Percorrer",
+   "corpo": "```c\nfor (int i = 0; i < N; i++) {\n    printf(\"Valor %d: \", i + 1);\n    scanf(\"%d\", &v[i]);\n}\nfor (int i = 0; i < N; i++)\n    soma += v[i];\n```",
+   "fala": "O for de zero até menor que N foi feito para percorrer vetores. No primeiro ciclo lemos os valores. Repara: para o utilizador, mostramos i mais um, porque as pessoas contam a partir de um. E o scan f precisa do e comercial antes de v de i, como qualquer variável. No segundo ciclo, somamos.",
+   "inicio": 111.71,
+   "fim": 129.69,
    "frases": [
     [
-     75.47,
-     80.33
+     111.71,
+     114.8
     ],
     [
-     80.58,
-     83.09
+     115.05,
+     117.18
     ],
     [
-     83.34,
-     84.5
+     117.43,
+     118.45
     ],
     [
-     84.75,
-     87.21
+     118.7,
+     122.39
     ],
     [
-     87.46,
-     89.77
+     122.64,
+     126.92
+    ],
+    [
+     127.17,
+     128.99
+    ]
+   ]
+  },
+  {
+   "titulo": "Sair dos limites",
+   "corpo": "```c\nint v[5];\nfor (int i = 0; i <= 5; i++)   // ✗\n    v[i] = 0;                  // escreve v[5]!\n```\n\n- O C **não verifica** os índices\n- Estraga outras variáveis… ou *segmentation fault*",
+   "fala": "Agora o perigo. O C não verifica se o índice é válido. Escrever v de cinco num vetor de cinco elementos compila e corre: escreve no que estiver a seguir na memória, que pode ser outra variável tua. O resultado é imprevisível. Às vezes nada acontece, às vezes uma variável muda sozinha, às vezes o programa termina com segmentation fault. É a origem de muitas falhas de segurança reais.",
+   "inicio": 129.69,
+   "fim": 152.56,
+   "frases": [
+    [
+     129.69,
+     130.8
+    ],
+    [
+     131.05,
+     133.32
+    ],
+    [
+     133.57,
+     136.69
+    ],
+    [
+     136.94,
+     140.77
+    ],
+    [
+     141.02,
+     142.75
+    ],
+    [
+     143.0,
+     148.89
+    ],
+    [
+     149.14,
+     151.86
+    ]
+   ]
+  },
+  {
+   "titulo": "Vetor parcialmente preenchido",
+   "corpo": "```c\n#define MAX 100\ndouble notas[MAX];\nint n = 0;              // quantos estão ocupados\nscanf(\"%lf\", &x);\nwhile (x != -1 && n < MAX) {\n    notas[n] = x;\n    n++;\n    scanf(\"%lf\", &x);\n}\n// válidos: notas[0] … notas[n-1]\n```",
+   "fala": "Muitas vezes não sabes quantos elementos vais ter. Então declaras o vetor com o máximo possível, e usas uma variável n com o número de elementos ocupados. Repara na condição: paramos na sentinela, ou quando o vetor encher. A partir daqui, todos os ciclos usam n, e não MAX. Vais ver este par vetor e contador em todos os trabalhos.",
+   "inicio": 152.56,
+   "fim": 172.59,
+   "frases": [
+    [
+     152.56,
+     154.98
+    ],
+    [
+     155.23,
+     160.24
+    ],
+    [
+     160.49,
+     161.87
+    ],
+    [
+     162.12,
+     164.6
+    ],
+    [
+     164.85,
+     168.5
+    ],
+    [
+     168.75,
+     171.89
+    ]
+   ]
+  },
+  {
+   "titulo": "Acima da média",
+   "corpo": "```c\nfor (int i = 0; i < n; i++) soma += v[i];\nmedia = soma / n;\n\nfor (int i = 0; i < n; i++)\n    if (v[i] > media) printf(\"%.1f \", v[i]);\n```",
+   "fala": "E agora resolvemos o problema inicial. Um ciclo calcula a soma e a média. Um segundo ciclo percorre as notas outra vez, e mostra as que estão acima da média. Só é possível porque as notas ficaram guardadas.",
+   "inicio": 172.59,
+   "fim": 185.55,
+   "frases": [
+    [
+     172.59,
+     174.77
+    ],
+    [
+     175.02,
+     177.34
+    ],
+    [
+     177.59,
+     181.76
+    ],
+    [
+     182.01,
+     184.85
+    ]
+   ]
+  },
+  {
+   "titulo": "Máximo e a sua posição",
+   "corpo": "```c\nint pos = 0;\nfor (int i = 1; i < n; i++)\n    if (v[i] > v[pos]) pos = i;\nprintf(\"%d na posição %d\", v[pos], pos);\n```",
+   "fala": "Para o máximo, em vez de guardar o valor, guarda a posição. Assim tens as duas coisas: o valor é v de pos, e sabes onde está. Começa em zero e, sempre que encontrares um maior, atualiza a posição.",
+   "inicio": 185.55,
+   "fim": 198.56,
+   "frases": [
+    [
+     185.55,
+     188.8
+    ],
+    [
+     189.05,
+     190.94
+    ],
+    [
+     191.19,
+     193.81
+    ],
+    [
+     194.06,
+     197.86
+    ]
+   ]
+  },
+  {
+   "titulo": "Inverter",
+   "corpo": "```c\nfor (int i = 0; i < n / 2; i++) {\n    int t = v[i];\n    v[i] = v[n - 1 - i];\n    v[n - 1 - i] = t;\n}\n```\n\nSó até **metade**!",
+   "fala": "Para inverter, trocas o primeiro com o último, o segundo com o penúltimo, e assim por diante. O par de i é n menos um menos i. E atenção: só até metade. Se fores até ao fim, trocas tudo duas vezes, e o vetor fica igual ao início.",
+   "inicio": 198.56,
+   "fim": 214.42,
+   "frases": [
+    [
+     198.56,
+     203.51
+    ],
+    [
+     203.76,
+     206.15
+    ],
+    [
+     206.4,
+     207.55
+    ],
+    [
+     207.8,
+     209.05
+    ],
+    [
+     209.3,
+     213.72
+    ]
+   ]
+  },
+  {
+   "titulo": "Inserir e remover",
+   "corpo": "**Inserir** em `p`: empurra do **fim** para a frente\n```c\nfor (int i = n; i > p; i--) v[i] = v[i-1];\nv[p] = x; n++;\n```\n**Remover** `p`: puxa para trás\n```c\nfor (int i = p; i < n-1; i++) v[i] = v[i+1];\nn--;\n```",
+   "fala": "Para inserir na posição p, empurras os elementos uma casa para a frente, começando pelo fim. Se começares pelo início, escreves por cima do que ainda não moveste. Depois metes o valor e aumentas n. Para remover, puxas os seguintes uma casa para trás e diminuis n.",
+   "inicio": 214.42,
+   "fim": 229.43,
+   "frases": [
+    [
+     214.42,
+     218.75
+    ],
+    [
+     219.0,
+     222.58
+    ],
+    [
+     222.83,
+     224.99
+    ],
+    [
+     225.24,
+     228.73
     ]
    ]
   },
   {
    "titulo": "Matrizes",
-   "corpo": "```c\nint m[3][4];   /* 3 linhas, 4 colunas */\n\nfor (int i = 0; i < 3; i++)\n    for (int j = 0; j < 4; j++)\n        m[i][j] = i * j;\n```\n\nDiagonal principal: `m[i][i]`",
-   "fala": "Uma matriz é um vetor com duas dimensões: linhas e colunas. O primeiro índice é a linha, o segundo a coluna. Percorre-se com dois ciclos encaixados. Os elementos da diagonal principal são aqueles em que a linha é igual à coluna.",
-   "inicio": 90.47,
-   "fim": 105.04,
+   "corpo": "```c\nint m[3][4];        // 3 linhas × 4 colunas\nm[1][2] = 7;\n\nfor (int i = 0; i < 3; i++) {\n    for (int j = 0; j < 4; j++)\n        printf(\"%4d\", m[i][j]);\n    printf(\"\\n\");\n}\n```",
+   "fala": "Uma matriz é um vetor de vetores, com linhas e colunas. M três quatro tem três linhas e quatro colunas. Acedes com dois índices: linha e coluna. E percorres com dois ciclos encaixados: o exterior para as linhas, o interior para as colunas. Servem para tabuleiros de jogos, imagens, folhas de cálculo.",
+   "inicio": 229.43,
+   "fim": 250.09,
    "frases": [
     [
-     90.47,
-     93.0
+     229.43,
+     232.84
     ],
     [
-     93.25,
-     94.76
+     233.09,
+     236.13
     ],
     [
-     95.01,
-     97.73
+     236.38,
+     238.13
     ],
     [
-     97.98,
-     100.17
+     238.38,
+     239.67
     ],
     [
-     100.42,
-     104.34
+     239.92,
+     242.35
+    ],
+    [
+     242.6,
+     245.56
+    ],
+    [
+     245.81,
+     249.39
+    ]
+   ]
+  },
+  {
+   "titulo": "Linhas e colunas",
+   "corpo": "Notas[aluno][disciplina]\n\n- **Média de cada aluno** → ciclo de alunos por fora\n- **Média de cada disciplina** → ciclo de disciplinas por fora\n\nTrocar os ciclos é a competência-chave",
+   "fala": "Um exemplo: uma matriz com as notas de cada aluno, nas linhas, a cada disciplina, nas colunas. Para a média de cada aluno, o ciclo dos alunos fica por fora e percorres a linha. Para a média de cada disciplina, o ciclo das disciplinas fica por fora e percorres a coluna. Saber trocar os ciclos é a competência-chave com matrizes.",
+   "inicio": 250.09,
+   "fim": 269.83,
+   "frases": [
+    [
+     250.09,
+     251.22
+    ],
+    [
+     251.47,
+     256.0
+    ],
+    [
+     256.25,
+     260.57
+    ],
+    [
+     260.82,
+     265.62
+    ],
+    [
+     265.87,
+     269.13
+    ]
+   ]
+  },
+  {
+   "titulo": "Exemplo: histograma",
+   "corpo": "```c\nint freq[21] = {0};\n...\nif (nota >= 0 && nota <= 20)\n    freq[nota]++;     // a nota É o índice\n```\n```\n12 | *** (3)\n14 | ***** (5)\n```",
+   "fala": "Termino com um truque elegante: o histograma de notas. Em vez de vinte e uma variáveis contadoras, usamos um vetor de vinte e um contadores. E a própria nota serve de índice: um catorze incrementa freq de catorze. Depois desenhamos uma barra de asteriscos por nota. Repara na validação: uma nota de vinte e cinco escreveria fora do vetor.",
+   "inicio": 269.83,
+   "fim": 291.32,
+   "frases": [
+    [
+     269.83,
+     271.57
+    ],
+    [
+     271.82,
+     273.44
+    ],
+    [
+     273.69,
+     278.2
+    ],
+    [
+     278.45,
+     280.49
+    ],
+    [
+     280.74,
+     283.02
+    ],
+    [
+     283.27,
+     285.78
+    ],
+    [
+     286.03,
+     287.47
+    ],
+    [
+     287.72,
+     290.62
     ]
    ]
   },
   {
    "titulo": "Resumo",
-   "corpo": "- Mesmo tipo, acesso por índice\n- Índices de **0** a **N − 1**\n- O C **não** verifica limites\n- Copiar elemento a elemento\n- Matriz: `m[linha][coluna]`",
-   "fala": "Resumindo: um vetor guarda vários valores do mesmo tipo. Os índices vão de zero a N menos um, e o C não verifica limites, por isso o cuidado é teu. Copias elemento a elemento. E as matrizes têm linha e coluna. Até à próxima!",
-   "inicio": 105.04,
-   "fim": 118.86,
+   "corpo": "- Mesmo tipo, posições seguidas, índice **0 a N−1**\n- `{0}` põe tudo a zero\n- `for (i = 0; i < n; i++)`\n- O C **não verifica** limites\n- Capacidade `MAX` + contador `n`\n- Matrizes: dois ciclos",
+   "fala": "Resumindo. Um vetor guarda elementos do mesmo tipo em posições seguidas, com índices de zero a N menos um. Chaveta zero põe tudo a zero. Percorre-se com o for de zero até menor que n. O C não verifica os limites, por isso cuidado. Para quantidades variáveis, usa uma capacidade máxima e um contador. E as matrizes percorrem-se com dois ciclos. No texto tens o jogo do galo como desafio. Até à próxima!",
+   "inicio": 291.32,
+   "fim": 315.76,
    "frases": [
     [
-     105.04,
-     106.07
+     291.32,
+     292.36
     ],
     [
-     106.32,
-     108.73
+     292.61,
+     297.05
     ],
     [
-     108.98,
-     113.34
+     297.3,
+     299.27
     ],
     [
-     113.59,
-     115.15
+     299.52,
+     301.66
     ],
     [
-     115.4,
-     117.33
+     301.91,
+     304.63
     ],
     [
-     117.58,
-     118.86
+     304.88,
+     308.9
+    ],
+    [
+     309.15,
+     311.55
+    ],
+    [
+     311.8,
+     314.23
+    ],
+    [
+     314.48,
+     315.76
     ]
    ]
   }
  ],
- "origem": "50ea9dd4da5140e7d06d88389bcefdfeb1d5a909"
+ "origem": "b991859086bc23a1a9ccf78d8e7420d637d767d4"
 }

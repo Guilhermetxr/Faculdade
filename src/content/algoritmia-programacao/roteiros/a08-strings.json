@@ -2,38 +2,88 @@
  "cenas": [
   {
    "titulo": "Strings",
-   "corpo": "Módulo 4 · Aula 8\n\n- O terminador `'\\0'`\n- Ler e escrever texto\n- `string.h`\n- `ctype.h`",
-   "fala": "Olá! Hoje vamos trabalhar com texto. Em C não existe um tipo string: uma string é um vetor de caracteres com um marcador especial no fim. Vamos ver como isso funciona e as funções que facilitam a vida."
+   "corpo": "Módulo 4 · Aula 8\n\n- Texto = vetor de char + `'\\0'`\n- Ler com segurança: scanf e fgets\n- Percorrer até ao terminador\n- string.h e ctype.h\n- Os erros clássicos",
+   "fala": "Olá! Hoje vamos trabalhar com texto. Em C, o texto tem uma forma muito própria de ser guardado, e perceber isso evita os erros mais clássicos da linguagem. Vamos ver como se guarda, como se lê com segurança, e as bibliotecas que tratam strings e caracteres."
   },
   {
-   "titulo": "Vetor de char + '\\0'",
-   "corpo": "```c\nchar nome[10] = \"Ana\";\n```\n\n| 0 | 1 | 2 | 3 | 4 … 9 |\n|---|---|---|---|---|\n| `A` | `n` | `a` | `\\0` | lixo |\n\n10 posições → **9** caracteres úteis",
-   "fala": "A string Ana ocupa quatro posições: a, n, a, e o carácter nulo, barra zero, que marca o fim do texto. Por isso, um vetor de dez caracteres guarda no máximo nove letras: uma posição fica sempre para o terminador. Atenção também às aspas: aspas simples são um carácter, aspas duplas são uma string."
+   "titulo": "Uma string é um vetor",
+   "corpo": "```c\nchar nome[10] = \"Ana\";\n```\n```\n[0]  [1]  [2]  [3]   [4] … [9]\n'A'  'n'  'a'  '\\0'   (ignorado)\n```\n\n**n letras → n + 1 posições**",
+   "fala": "O C não tem um tipo próprio para texto. Uma string é simplesmente um vetor de char, terminado pelo carácter nulo, barra zero. Ana ocupa quatro posições: as três letras e o terminador. O barra zero é o que permite saber onde acaba o texto. Regra fundamental: uma string de n letras precisa de n mais um posições."
   },
   {
-   "titulo": "Ler texto",
-   "corpo": "```c\nchar nome[50];\nscanf(\"%49s\", nome);   /* sem & */\n\nfgets(nome, sizeof(nome), stdin);\nnome[strcspn(nome, \"\\n\")] = '\\0';\n```\n\n`scanf` pára no espaço · `fgets` lê a linha toda",
-   "fala": "Para ler uma palavra, usas scan f com percentagem s, e sem e comercial, porque o nome do vetor já é um endereço. O quarenta e nove limita a leitura e protege o vetor. Mas o scan f pára no primeiro espaço: Ana Silva fica só Ana. Para ler uma linha inteira, usa f gets, e depois retira a mudança de linha que ele guarda."
+   "titulo": "Aspas e plicas",
+   "corpo": "| Escrita | É | Bytes |\n|---|---|---|\n| `'A'` | um carácter (65) | 1 |\n| `\"A\"` | `'A'` + `'\\0'` | 2 |\n| `\"\"` | só `'\\0'` | 1 |",
+   "fala": "Atenção às aspas. A entre plicas é um carácter, um número, sessenta e cinco. A entre aspas é uma string: o A seguido do terminador, dois bytes. E aspas aspas é a string vazia, que tem só o terminador."
   },
   {
-   "titulo": "Não uses = nem ==",
-   "corpo": "```c\nchar a[20] = \"porto\", b[20];\n\nb = a;          /* ERRO */\nif (a == b)     /* compara endereços */\n\nstrcpy(b, a);\nif (strcmp(a, b) == 0) printf(\"Iguais\\n\");\n```",
-   "fala": "Como as strings são vetores, não as podes atribuir com igual nem comparar com igual igual. Comparar com igual igual compara endereços de memória, não o texto. Para copiar, usas s t r c p y. Para comparar, usas s t r c m p, que devolve zero quando as strings são iguais."
+   "titulo": "Não se atribui com =",
+   "corpo": "```c\nchar nome[20] = \"Ana\";   // ✓ na declaração\nnome = \"Rui\";            // ✗ não compila\nstrcpy(nome, \"Rui\");     // ✓\n```",
+   "fala": "Na declaração, podes inicializar com igual. Mas depois disso, não podes atribuir com igual, porque um vetor não se atribui. Para copiar texto para uma string, usa a função s t r c p y, da biblioteca string ponto h."
   },
   {
-   "titulo": "A biblioteca string.h",
-   "corpo": "| Função | Faz |\n|---|---|\n| `strlen(s)` | comprimento (sem `'\\0'`) |\n| `strcpy(d, o)` | copia |\n| `strcat(d, o)` | acrescenta ao fim |\n| `strcmp(a, b)` | 0 se iguais |\n| `strstr(s, sub)` | procura texto |",
-   "fala": "Estas são as funções que mais vais usar. S t r l e n dá o comprimento, sem contar o terminador. S t r c p y copia. S t r c a t acrescenta uma string ao fim de outra. S t r c m p compara. E s t r s t r procura um texto dentro de outro. Atenção: copiar e concatenar não verificam o espaço do destino; garante que o vetor é grande o suficiente."
+   "titulo": "Ler uma palavra",
+   "corpo": "```c\nchar nome[20];\nscanf(\"%19s\", nome);    // sem &, com limite\n```\n\n- Sem `&`: o nome do vetor já é um endereço\n- `%19s`: deixa espaço para o `'\\0'`\n- ⚠ Para no primeiro **espaço**",
+   "fala": "Para ler uma palavra, usa scan f com percentagem s. Repara: não há e comercial, porque o nome de um vetor já representa um endereço. E o dezanove limita a leitura, deixando espaço para o terminador. Sem limite, alguém que escreva trinta letras escreve fora do vetor. É o famoso buffer overflow. E atenção: o percentagem s para no primeiro espaço."
   },
   {
-   "titulo": "Percorrer caracteres",
-   "corpo": "```c\n#include <ctype.h>\n\nint vogais = 0;\nfor (int i = 0; s[i] != '\\0'; i++) {\n    char c = tolower(s[i]);\n    if (c == 'a' || c == 'e' || c == 'i'\n        || c == 'o' || c == 'u') vogais++;\n}\n```",
-   "fala": "Para percorrer uma string, o ciclo pára no terminador. Aqui contamos as vogais. Usamos to lower, da biblioteca c type, para converter para minúscula e não ter de testar a maiúscula e a minúscula. Essa biblioteca tem também is digit, is alpha, to upper, e outras."
+   "titulo": "Ler uma linha: fgets",
+   "corpo": "```c\nchar frase[100];\nfgets(frase, sizeof(frase), stdin);\nfrase[strcspn(frase, \"\\n\")] = '\\0';\n```\n\n- Lê espaços\n- Nunca ultrapassa o tamanho\n- ⚠ Guarda o `'\\n'` → tira-o",
+   "fala": "Para ler uma linha inteira, com espaços, usa f gets. Recebe o vetor, o tamanho, e s t d i n, que é o teclado. Nunca ultrapassa o tamanho, por isso é seguro. Mas tem uma particularidade: guarda o Enter, o barra n. A segunda linha tira-o: encontra a posição do barra n e substitui-o pelo terminador."
+  },
+  {
+   "titulo": "scanf + fgets = problema",
+   "corpo": "```c\nscanf(\"%d\", &idade);      // deixa '\\n'\nfgets(nome, 50, stdin);   // lê o '\\n' → vazio!\n```\n\nSolução:\n```c\nscanf(\"%d\", &idade);\nwhile (getchar() != '\\n');\n```",
+   "fala": "Um clássico que faz perder horas. Lês a idade com scan f, que deixa o Enter no buffer. Depois, o f gets encontra logo esse Enter e termina, e o nome fica vazio. A solução é limpar o resto da linha depois do scan f: um ciclo que lê caracteres até encontrar o barra n."
+  },
+  {
+   "titulo": "Percorrer",
+   "corpo": "```c\nfor (int i = 0; s[i] != '\\0'; i++) {\n    if (s[i] == 'a') cont++;\n}\n```\n\nO comprimento **não está guardado**: conta-se até ao `'\\0'`",
+   "fala": "Para percorrer uma string, o ciclo para no terminador. Não precisas de saber o comprimento. Aliás, o comprimento não está guardado em lado nenhum: é preciso contar até ao barra zero, cada vez. É exatamente isso que faz a função s t r len."
+  },
+  {
+   "titulo": "string.h",
+   "corpo": "| Função | Faz |\n|---|---|\n| `strlen(s)` | comprimento |\n| `strcpy(d, o)` | copia |\n| `strcat(d, o)` | junta ao fim |\n| `strcmp(a, b)` | compara |\n| `strstr(s, x)` | procura |",
+   "fala": "A biblioteca string ponto h tem as funções principais. S t r len dá o comprimento. S t r c p y copia. S t r c a t junta uma string ao fim de outra. S t r c m p compara. E s t r s t r procura um texto dentro de outro."
+  },
+  {
+   "titulo": "O destino tem de ter espaço",
+   "corpo": "```c\nchar nome[10] = \"Ana\";\nstrcat(nome, \" Margarida Silva\");  // ✗ 20 > 10\n```\n\n`strlen(d) + strlen(o) + 1 <= tamanho`",
+   "fala": "Atenção: nenhuma destas funções sabe o tamanho do vetor de destino. Se o texto não couber, escrevem para lá do fim, e estragam a memória. Antes de juntar, confirma que o comprimento das duas, mais um para o terminador, cabe no vetor."
+  },
+  {
+   "titulo": "Comparar: strcmp",
+   "corpo": "```c\nif (r == \"sim\")              // ✗ endereços\nif (strcmp(r, \"sim\") == 0)   // ✓\n```\n\n- `0` → iguais\n- `< 0` → a vem antes\n- `> 0` → a vem depois",
+   "fala": "Nunca compares strings com igual igual. Isso compara endereços, e é quase sempre falso. Usa s t r c m p. Devolve zero se forem iguais, um valor negativo se a primeira vier antes na ordem alfabética, e positivo se vier depois. Cuidado: todas as maiúsculas vêm antes de todas as minúsculas, por isso rui e Rui são diferentes."
+  },
+  {
+   "titulo": "ctype.h",
+   "corpo": "- `isalpha` · `isdigit` · `isspace`\n- `isupper` · `islower`\n- `toupper` · `tolower`\n\n```c\nfor (int i = 0; s[i]; i++)\n    s[i] = toupper(s[i]);   // \"ola\" → \"OLA\"\n```",
+   "fala": "A biblioteca c type ponto h trabalha com um carácter de cada vez. Is alpha diz se é uma letra, is digit se é um algarismo, is space se é um espaço. E to upper e to lower convertem para maiúscula e minúscula. Uma nota: estas funções não tratam bem os acentos, por isso trabalha sem acentos nos exercícios."
+  },
+  {
+   "titulo": "Exemplo: palíndromo",
+   "corpo": "```c\nint n = strlen(p), ok = 1;\nfor (int i = 0; i < n / 2; i++)\n    if (p[i] != p[n - 1 - i]) {\n        ok = 0;\n        break;\n    }\n```\n\nradar ✓ · ovo ✓ · casa ✗",
+   "fala": "Um exemplo: verificar se uma palavra é um palíndromo, como radar ou ovo. É o mesmo padrão de inverter um vetor: comparas a posição i com a posição n menos um menos i, até ao meio. Se alguma for diferente, não é palíndromo."
+  },
+  {
+   "titulo": "Exemplo: contar palavras",
+   "corpo": "```c\nint palavras = 0, dentro = 0;\nfor (int i = 0; f[i]; i++) {\n    if (isspace(f[i])) dentro = 0;\n    else if (!dentro) {\n        dentro = 1;\n        palavras++;\n    }\n}\n```",
+   "fala": "Outro: contar palavras numa frase. A ideia é guardar um estado: estou dentro de uma palavra, ou não? Quando encontras uma letra e não estavas dentro, começou uma palavra nova, e contas. Quando encontras um espaço, saíste. Funciona mesmo com vários espaços seguidos."
+  },
+  {
+   "titulo": "Não esquecer o terminador",
+   "corpo": "```c\nfor (...) {\n    ini[k++] = toupper(nome[i]);\n    ini[k++] = '.';\n}\nini[k] = '\\0';    // ← obrigatório\n```\n\n\"Ana Margarida Silva\" → **A.M.S.**",
+   "fala": "Quando constróis uma string carácter a carácter, és tu que tens de pôr o terminador no fim. Aqui construímos as iniciais de um nome. Se esqueceres o barra zero, o print f continua a escrever lixo até encontrar um zero por acaso na memória."
+  },
+  {
+   "titulo": "Erros comuns",
+   "corpo": "- Sem espaço para o `'\\0'`\n- `=` em vez de `strcpy`\n- `==` em vez de `strcmp`\n- `scanf(\"%s\")` sem limite\n- O `'\\n'` do fgets / do scanf\n- Esquecer o `'\\0'` ao construir",
+   "fala": "Os erros comuns: esquecer o espaço para o terminador. Atribuir com igual em vez de s t r c p y. Comparar com igual igual em vez de s t r c m p. Ler sem limite. Esquecer o barra n que o f gets guarda e que o scan f deixa. E construir uma string sem pôr o terminador."
   },
   {
    "titulo": "Resumo",
-   "corpo": "- String = vetor de `char` + `'\\0'`\n- `fgets` para linhas com espaços\n- `strcpy` e `strcmp`, nunca `=` e `==`\n- `strlen` não conta o `'\\0'`",
-   "fala": "Resumindo: uma string é um vetor de caracteres terminado por barra zero. Usa f gets para ler linhas completas. Copia com s t r c p y e compara com s t r c m p. E lembra-te que s t r l e n não conta o terminador. Nos exercícios tens o palíndromo e a contagem de palavras. Até à próxima!"
+   "corpo": "- String = vetor de `char` + `'\\0'`\n- n letras → n + 1 posições\n- `scanf(\"%19s\")` · `fgets` + tirar `'\\n'`\n- Percorrer até `'\\0'`\n- `strcpy` · `strcat` · **`strcmp`**\n- `ctype.h` para caracteres",
+   "fala": "Resumindo. Uma string é um vetor de char terminado em barra zero, e n letras precisam de n mais um posições. Lê palavras com scan f com limite, e linhas com f gets, tirando o barra n. Percorre até ao terminador. Copia com s t r c p y e compara com s t r c m p. No texto tens a cifra de César como desafio. Até à próxima!"
   }
  ]
 }

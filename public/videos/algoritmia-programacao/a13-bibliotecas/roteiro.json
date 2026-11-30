@@ -1,201 +1,567 @@
 {
- "duracao": 107.59,
+ "duracao": 307.75,
  "cenas": [
   {
    "titulo": "Bibliotecas",
-   "corpo": "Módulo 7 · Aula 13\n\n- Ficheiros de cabeçalho\n- `math.h`, `string.h`, `stdlib.h`\n- Criar a tua própria biblioteca",
-   "fala": "Olá! Uma biblioteca é um conjunto de funções já escritas e testadas, que podes reutilizar. Hoje vamos ver as bibliotecas standard mais usadas e, no fim, criar a nossa própria biblioteca.",
+   "corpo": "Módulo 7 · Aula 13\n\n- O que é uma biblioteca\n- math.h, stdlib.h, time.h\n- Números aleatórios\n- Criar a tua biblioteca\n- Compilar vários ficheiros",
+   "fala": "Olá! Hoje vamos ver as bibliotecas: as que vêm com o C, e as que tu próprio vais criar. Vamos usar matemática, números aleatórios e datas, e aprender a dividir um programa em vários ficheiros, como se faz nos projetos a sério.",
    "inicio": 0.0,
-   "fim": 11.85,
+   "fim": 14.12,
    "frases": [
     [
      0.0,
-     0.85
+     0.87
     ],
     [
-     1.1,
-     5.68
+     1.12,
+     2.83
     ],
     [
-     5.93,
-     11.15
+     3.08,
+     5.96
+    ],
+    [
+     6.21,
+     13.42
     ]
    ]
   },
   {
-   "titulo": "Cabeçalhos",
-   "corpo": "| Cabeçalho | Para quê |\n|---|---|\n| `stdio.h` | `printf`, `scanf`, ficheiros |\n| `stdlib.h` | `rand`, `atoi`, `exit` |\n| `string.h` | `strlen`, `strcpy`, `strcmp` |\n| `math.h` | `sqrt`, `pow`, `fabs` |\n| `ctype.h` | `toupper`, `isdigit` |",
-   "fala": "Cada biblioteca tem um ficheiro de cabeçalho, ponto h, com os protótipos das funções. O include copia esse ficheiro para o teu código, para o compilador saber que as funções existem. Estes são os cinco cabeçalhos que vais usar mais.",
-   "inicio": 11.85,
-   "fim": 25.05,
+   "titulo": "Duas partes",
+   "corpo": "1. **Cabeçalho** `.h` → protótipos, constantes, tipos\n2. **Código compilado** → junto pelo **ligador**\n\n```c\n// dentro do stdio.h:\nextern int printf (const char *format, ...);\n```",
+   "fala": "Uma biblioteca é uma coleção de funções já escritas e testadas. Tem duas partes. O cabeçalho, com extensão ponto h, que contém os protótipos: o índice do que existe. E o código compilado, que o ligador junta ao teu programa. O include só copia os protótipos. Se abrires o stdio ponto h, encontras linhas como esta: é um protótipo, exatamente como os que escreveste na aula passada.",
+   "inicio": 14.12,
+   "fim": 39.07,
    "frases": [
     [
-     11.85,
-     16.87
+     14.12,
+     17.82
     ],
     [
-     17.12,
-     21.59
+     18.07,
+     19.45
     ],
     [
-     21.84,
-     24.35
+     19.7,
+     23.41
+    ],
+    [
+     23.66,
+     25.16
+    ],
+    [
+     25.41,
+     28.43
+    ],
+    [
+     28.68,
+     30.9
+    ],
+    [
+     31.15,
+     34.41
+    ],
+    [
+     34.66,
+     38.37
+    ]
+   ]
+  },
+  {
+   "titulo": "< > ou \" \"",
+   "corpo": "```c\n#include <stdio.h>    // pastas do sistema\n#include \"notas.h\"    // pasta do projeto\n```",
+   "fala": "Repara nos símbolos. Com menor e maior, o compilador procura nas pastas do sistema: usa para as bibliotecas standard. Com aspas, procura primeiro na pasta do teu projeto: usa para as tuas bibliotecas.",
+   "inicio": 39.07,
+   "fim": 52.67,
+   "frases": [
+    [
+     39.07,
+     40.58
+    ],
+    [
+     40.83,
+     44.32
+    ],
+    [
+     44.57,
+     46.64
+    ],
+    [
+     46.89,
+     49.69
+    ],
+    [
+     49.94,
+     51.97
+    ]
+   ]
+  },
+  {
+   "titulo": "As principais",
+   "corpo": "| | |\n|---|---|\n| `stdio.h` | printf, scanf, fgets |\n| `stdlib.h` | rand, atoi, abs, exit |\n| `string.h` | strlen, strcpy, strcmp |\n| `ctype.h` | isdigit, toupper |\n| `math.h` | sqrt, pow, round |\n| `time.h` | time, clock |",
+   "fala": "Estas são as principais. Stdio para entrada e saída. Stdlib para utilitários, como números aleatórios e conversões. String para texto. C type para caracteres. Math para matemática. E time para datas e horas. Não precisas de decorar tudo: precisas de saber que existe, e onde procurar. O site cppreference documenta todas as funções.",
+   "inicio": 52.67,
+   "fim": 76.18,
+   "frases": [
+    [
+     52.67,
+     54.39
+    ],
+    [
+     54.64,
+     56.42
+    ],
+    [
+     56.67,
+     60.13
+    ],
+    [
+     60.38,
+     61.71
+    ],
+    [
+     61.96,
+     63.55
+    ],
+    [
+     63.8,
+     65.19
+    ],
+    [
+     65.44,
+     67.25
+    ],
+    [
+     67.5,
+     69.46
+    ],
+    [
+     69.71,
+     72.28
+    ],
+    [
+     72.53,
+     75.48
     ]
    ]
   },
   {
    "titulo": "math.h",
-   "corpo": "```c\n#include <math.h>\n\nsqrt(16.0)    /* 4.0 */\npow(2, 10)    /* 1024.0 */\nfabs(-3.7)    /* 3.7 */\nceil(2.1)     /* 3.0 */\nfloor(2.9)    /* 2.0 */\n```\n\nLinux: `gcc prog.c -o prog -lm`",
-   "fala": "A math ponto h tem as funções matemáticas. Raiz quadrada, potência, valor absoluto de reais, arredondar para cima e para baixo. Trabalham com doubles, e as trigonométricas usam radianos. No Linux, não te esqueças de ligar a biblioteca matemática com menos l m ao compilar.",
-   "inicio": 25.05,
-   "fim": 41.7,
+   "corpo": "- `sqrt(16)` → 4.0\n- `pow(2, 10)` → 1024.0\n- `fabs(-3.5)` → 3.5\n- `round` · `floor` · `ceil`\n\n⚠ Devolvem **double**\n⚠ Linux: `gcc prog.c -o prog -lm`",
+   "fala": "Na math ponto h tens a raiz quadrada, a potência, o valor absoluto de reais, e três arredondamentos: ao mais próximo, para baixo e para cima. Dois avisos. Todas devolvem double, mesmo quando o resultado parece inteiro. E no Linux tens de ligar a biblioteca com traço l m. Sem isso, aparece um erro de ligação: undefined reference to sqrt.",
+   "inicio": 76.18,
+   "fim": 98.77,
    "frases": [
     [
-     25.05,
-     27.7
+     76.18,
+     81.93
     ],
     [
-     27.95,
-     32.55
+     82.18,
+     84.78
     ],
     [
-     32.8,
-     36.06
+     85.03,
+     86.23
     ],
     [
-     36.31,
-     41.0
+     86.48,
+     89.79
+    ],
+    [
+     90.04,
+     93.07
+    ],
+    [
+     93.32,
+     95.85
+    ],
+    [
+     96.1,
+     98.07
+    ]
+   ]
+  },
+  {
+   "titulo": "Exemplo: 2.º grau",
+   "corpo": "```c\ndouble delta = b * b - 4 * a * c;\nif (delta < 0)\n    printf(\"Sem soluções reais\");\nelse {\n    double r = sqrt(delta);\n    x1 = (-b + r) / (2 * a);\n    x2 = (-b - r) / (2 * a);\n}\n```",
+   "fala": "Um exemplo clássico: a equação do segundo grau. Calculas o delta. Se for negativo, não há soluções reais. Senão, tiras a raiz quadrada e aplicas a fórmula resolvente. Repara como a decisão protege o sqrt de receber um número negativo.",
+   "inicio": 98.77,
+   "fim": 114.62,
+   "frases": [
+    [
+     98.77,
+     100.3
+    ],
+    [
+     100.55,
+     102.16
+    ],
+    [
+     102.41,
+     103.78
+    ],
+    [
+     104.03,
+     106.57
+    ],
+    [
+     106.82,
+     110.37
+    ],
+    [
+     110.62,
+     113.92
+    ]
+   ]
+  },
+  {
+   "titulo": "stdlib.h",
+   "corpo": "```c\natoi(\"123\")    // 123\natof(\"3.14\")   // 3.14\nabs(-7)        // 7\nexit(1);       // termina já\n```",
+   "fala": "Na stdlib ponto h, a t o i converte texto num inteiro, e a t o f num real. São úteis quando lês tudo com f gets. Abs dá o valor absoluto de um inteiro. E exit termina o programa imediatamente.",
+   "inicio": 114.62,
+   "fim": 127.66,
+   "frases": [
+    [
+     114.62,
+     119.19
+    ],
+    [
+     119.44,
+     121.96
+    ],
+    [
+     122.21,
+     124.48
+    ],
+    [
+     124.73,
+     126.96
     ]
    ]
   },
   {
    "titulo": "Números aleatórios",
-   "corpo": "```c\n#include <stdlib.h>\n#include <time.h>\n\nsrand(time(NULL));\nint dado = rand() % 6 + 1;   /* 1 a 6 */\n```",
-   "fala": "Para números aleatórios, usas rand, da stdlib. Rand percentagem seis dá um valor de zero a cinco; somando um, fica de um a seis, como um dado. Mas chama primeiro s rand com a hora atual. Sem isso, o programa gera sempre a mesma sequência.",
-   "inicio": 41.7,
-   "fim": 56.39,
+   "corpo": "```c\n#include <stdlib.h>\n#include <time.h>\n\nsrand(time(NULL));   // UMA vez, no início\nint x = rand();      // 0 a RAND_MAX\n```\n\n**Pseudoaleatórios**: dependem da **semente**",
+   "fala": "O rand gera números que parecem aleatórios, mas vêm de uma fórmula. Chamam-se pseudoaleatórios, e a sequência depende de um valor inicial, a semente. Sem s rand, a semente é sempre a mesma, e o programa gera sempre os mesmos números. Com s rand de time NULL, a semente é a hora atual, e cada execução é diferente. Chama s rand uma só vez, no início.",
+   "inicio": 127.66,
+   "fim": 148.59,
    "frases": [
     [
-     41.7,
-     44.38
+     127.66,
+     131.13
     ],
     [
-     44.63,
-     47.13
+     131.38,
+     135.63
     ],
     [
-     47.38,
-     50.01
+     135.88,
+     140.72
     ],
     [
-     50.26,
-     52.38
+     140.97,
+     145.28
     ],
     [
-     52.63,
-     55.69
+     145.53,
+     147.89
     ]
    ]
   },
   {
-   "titulo": "A tua biblioteca: o .h",
-   "corpo": "```c\n/* notas.h */\n#ifndef NOTAS_H\n#define NOTAS_H\n\nfloat media(const float v[], int n);\nint aprovados(const float v[], int n);\n\n#endif\n```",
-   "fala": "Agora a tua própria biblioteca. Tem duas partes. O ficheiro ponto h é a interface: diz o que existe, com os protótipos. As linhas if n def, define e end if são uma guarda de inclusão: impedem que o cabeçalho seja incluído duas vezes.",
-   "inicio": 56.39,
-   "fim": 72.13,
+   "titulo": "Num intervalo",
+   "corpo": "```c\nint dado = rand() % 6 + 1;              // 1 a 6\nint x = rand() % (max - min + 1) + min; // min a max\ndouble r = (double) rand() / RAND_MAX;  // 0 a 1\n```",
+   "fala": "Para um número num intervalo, usas o resto. Rand resto seis dá de zero a cinco: os restos possíveis. Mais um, dá de um a seis: um dado. A fórmula geral é rand resto max menos min mais um, mais min. E para um real entre zero e um, divides pelo RAND MAX.",
+   "inicio": 148.59,
+   "fim": 166.03,
    "frases": [
     [
-     56.39,
-     58.2
+     148.59,
+     151.06
     ],
     [
-     58.45,
-     59.81
+     151.31,
+     153.11
     ],
     [
-     60.06,
-     62.25
+     153.36,
+     155.05
     ],
     [
-     62.5,
-     64.77
+     155.3,
+     157.14
     ],
     [
-     65.02,
-     68.57
+     157.39,
+     158.35
     ],
     [
-     68.82,
-     71.43
+     158.6,
+     161.88
+    ],
+    [
+     162.13,
+     165.33
     ]
    ]
   },
   {
-   "titulo": "O .c e o main",
-   "corpo": "```c\n/* notas.c */\n#include \"notas.h\"\nfloat media(const float v[], int n) { ... }\n\n/* main.c */\n#include <stdio.h>\n#include \"notas.h\"\n```\n\n```bash\ngcc main.c notas.c -o notas\n```",
-   "fala": "O ficheiro ponto c tem a implementação das funções. O main inclui o cabeçalho com aspas, não com ângulos: as aspas procuram primeiro na pasta do projeto, os ângulos nas pastas do sistema. Para compilar, passas os dois ficheiros ponto c ao gcc.",
-   "inicio": 72.13,
-   "fim": 87.09,
+   "titulo": "time.h",
+   "corpo": "```c\ntime_t agora = time(NULL);\nstruct tm *t = localtime(&agora);\nt->tm_mday         // dia\nt->tm_mon + 1      // mês: 0 a 11!\nt->tm_year + 1900  // ano desde 1900!\n\nclock_t ini = clock();   // medir tempo\n```",
+   "fala": "A time ponto h trata datas. Time NULL dá os segundos desde mil novecentos e setenta. Local time separa em dia, mês, ano. Duas surpresas: os meses vão de zero a onze, e o ano conta desde mil e novecentos. E com clock podes medir quanto tempo demora um pedaço de código. Ótimo para comparar algoritmos.",
+   "inicio": 166.03,
+   "fim": 184.86,
    "frases": [
     [
-     72.13,
-     75.08
+     166.03,
+     167.98
     ],
     [
-     75.33,
-     78.22
+     168.23,
+     170.77
     ],
     [
-     78.47,
-     82.79
+     171.02,
+     173.37
     ],
     [
-     83.04,
-     86.39
+     173.62,
+     175.07
+    ],
+    [
+     175.32,
+     178.57
+    ],
+    [
+     178.82,
+     181.92
+    ],
+    [
+     182.17,
+     184.16
+    ]
+   ]
+  },
+  {
+   "titulo": "A tua biblioteca: .h",
+   "corpo": "```c\n#ifndef NOTAS_H\n#define NOTAS_H\n\n#define APROVACAO 9.5\n\ndouble lerNota(void);\ndouble media(const double v[], int n);\nint aprovado(double nota);\n\n#endif\n```",
+   "fala": "Agora a tua própria biblioteca. O ficheiro notas ponto h tem só o que os outros precisam de saber: constantes, tipos e protótipos. Nunca o código das funções. As três linhas de cardinal são os include guards, que vemos já a seguir.",
+   "inicio": 184.86,
+   "fim": 199.13,
+   "frases": [
+    [
+     184.86,
+     186.71
+    ],
+    [
+     186.96,
+     190.25
+    ],
+    [
+     190.5,
+     192.51
+    ],
+    [
+     192.76,
+     194.63
+    ],
+    [
+     194.88,
+     198.43
+    ]
+   ]
+  },
+  {
+   "titulo": "Include guards",
+   "corpo": "1.ª inclusão: `NOTAS_H` não existe → inclui e define\n2.ª inclusão: já existe → **salta** até `#endif`\n\nSem eles: \"redefinição\" de tipos e protótipos",
+   "fala": "Os include guards evitam inclusões duplicadas. Da primeira vez, NOTAS underscore H não está definido, por isso o conteúdo entra e fica definido. Da segunda vez, já está, e o pré-processador salta tudo até ao endif. Sem eles, se dois ficheiros incluírem o mesmo cabeçalho, o compilador queixa-se de redefinições. Usa sempre.",
+   "inicio": 199.13,
+   "fim": 218.73,
+   "frases": [
+    [
+     199.13,
+     201.92
+    ],
+    [
+     202.17,
+     207.26
+    ],
+    [
+     207.51,
+     211.39
+    ],
+    [
+     211.64,
+     216.66
+    ],
+    [
+     216.91,
+     218.03
+    ]
+   ]
+  },
+  {
+   "titulo": "A implementação: .c",
+   "corpo": "```c\n#include <stdio.h>\n#include \"notas.h\"\n\ndouble media(const double v[], int n) {\n    double s = 0;\n    for (int i = 0; i < n; i++) s += v[i];\n    return n > 0 ? s / n : 0;\n}\n\nint aprovado(double nota) {\n    return nota >= APROVACAO;\n}\n```",
+   "fala": "O notas ponto c tem as definições. E inclui o seu próprio cabeçalho, para o compilador verificar que as definições batem com os protótipos. Uma função auxiliar que só serve aqui dentro declara-se static, e fica invisível para os outros ficheiros.",
+   "inicio": 218.73,
+   "fim": 232.6,
+   "frases": [
+    [
+     218.73,
+     221.04
+    ],
+    [
+     221.29,
+     226.58
+    ],
+    [
+     226.83,
+     231.9
+    ]
+   ]
+  },
+  {
+   "titulo": "Compilar",
+   "corpo": "```bash\ngcc -Wall main.c notas.c -o programa\n```\n\n- Cada `.c` → código objeto\n- Ligador junta tudo\n- Os `.h` **não se compilam**",
+   "fala": "Para compilar, dás ao GCC todos os ficheiros ponto c. Cada um é compilado separadamente, e o ligador junta-os num só executável. Os ponto h não se compilam: são incluídos. Se te esqueceres do notas ponto c, aparece undefined reference to media. Em projetos grandes, usa-se o make para automatizar isto.",
+   "inicio": 232.6,
+   "fim": 251.59,
+   "frases": [
+    [
+     232.6,
+     235.84
+    ],
+    [
+     236.09,
+     239.85
+    ],
+    [
+     240.1,
+     241.77
+    ],
+    [
+     242.02,
+     243.24
+    ],
+    [
+     243.49,
+     247.51
+    ],
+    [
+     247.76,
+     250.89
+    ]
+   ]
+  },
+  {
+   "titulo": "Contrato e implementação",
+   "corpo": "- `.h` = **contrato público**: o que se pode usar\n- `.c` = **implementação**: pode mudar à vontade\n- `static` = interno\n\n→ a ideia de **interface** da POO",
+   "fala": "Pensa assim: o ponto h é o contrato público do módulo, o que os outros podem usar. O ponto c é a implementação, que podes mudar à vontade, desde que o contrato se mantenha. É a mesma ideia de interface que vais encontrar em Programação Orientada a Objetos, no próximo semestre.",
+   "inicio": 251.59,
+   "fim": 267.83,
+   "frases": [
+    [
+     251.59,
+     252.72
+    ],
+    [
+     252.97,
+     257.06
+    ],
+    [
+     257.31,
+     261.8
+    ],
+    [
+     262.05,
+     267.13
+    ]
+   ]
+  },
+  {
+   "titulo": "Erros comuns",
+   "corpo": "- Falta o `#include`\n- Falta o `-lm`\n- Código no `.h`\n- Sem *include guards*\n- Compilar só o `main.c`\n- `srand` dentro do ciclo",
+   "fala": "Os erros comuns: esquecer o include. Esquecer o traço l m. Pôr código no ponto h. Esquecer os include guards. Compilar só o main ponto c. E chamar s rand dentro do ciclo, que repete sempre o mesmo número.",
+   "inicio": 267.83,
+   "fim": 282.72,
+   "frases": [
+    [
+     267.83,
+     269.27
+    ],
+    [
+     269.52,
+     270.81
+    ],
+    [
+     271.06,
+     272.8
+    ],
+    [
+     273.05,
+     274.56
+    ],
+    [
+     274.81,
+     276.43
+    ],
+    [
+     276.68,
+     278.35
+    ],
+    [
+     278.6,
+     282.02
     ]
    ]
   },
   {
    "titulo": "Resumo",
-   "corpo": "- `#include` traz os protótipos\n- `math.h` precisa de `-lm` no Linux\n- `srand(time(NULL))` antes de `rand()`\n- `.h` = interface · `.c` = implementação\n- `\"meu.h\"` vs `<sistema.h>`",
-   "fala": "Resumindo: o include traz os protótipos das funções. A math precisa de menos l m no Linux. Chama s rand antes de rand. Uma biblioteca tua tem o ponto h, com a interface, e o ponto c, com a implementação. E incluis os teus cabeçalhos com aspas. Vais precisar disto no segundo trabalho prático. Até à próxima!",
-   "inicio": 87.09,
-   "fim": 107.59,
+   "corpo": "- Biblioteca = `.h` + código compilado\n- `<sistema>` · `\"projeto\"`\n- `math.h` + `-lm` · `rand() % n + 1`\n- `srand(time(NULL))` uma vez\n- `.h`: guards + protótipos · `.c`: definições\n- `gcc main.c modulo.c`",
+   "fala": "Resumindo. Uma biblioteca é um cabeçalho mais código compilado. Menor e maior para o sistema, aspas para o projeto. Math com traço l m. Rand resto n mais um, com s rand uma vez. E a tua biblioteca: o ponto h com guards e protótipos, o ponto c com as definições, e compilas os dois juntos. No texto tens o totoloto e a agenda em módulo como desafios. Até à próxima!",
+   "inicio": 282.72,
+   "fim": 307.75,
    "frases": [
     [
-     87.09,
-     88.15
+     282.72,
+     283.79
     ],
     [
-     88.4,
-     91.06
+     284.04,
+     287.22
     ],
     [
-     91.31,
-     93.66
+     287.47,
+     290.48
     ],
     [
-     93.91,
-     95.71
+     290.73,
+     292.53
     ],
     [
-     95.96,
-     100.76
+     292.78,
+     295.77
     ],
     [
-     101.01,
-     103.4
+     296.02,
+     297.42
     ],
     [
-     103.65,
-     106.02
+     297.67,
+     302.65
     ],
     [
-     106.27,
-     107.59
+     302.9,
+     306.22
+    ],
+    [
+     306.47,
+     307.75
     ]
    ]
   }
  ],
- "origem": "7862bf2e2ca9c451830fa843fec6fb1d1e4e4f79"
+ "origem": "2d9e7c8d427a0eec4579724e602e1d29767209a9"
 }

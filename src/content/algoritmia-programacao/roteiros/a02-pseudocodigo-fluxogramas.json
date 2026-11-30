@@ -2,48 +2,88 @@
  "cenas": [
   {
    "titulo": "Pseudocódigo e fluxogramas",
-   "corpo": "Módulo 1 · Aula 2\n\n- Porque não basta o português\n- Pseudocódigo\n- Fluxogramas\n- Teste de mesa",
-   "fala": "Olá! Na aula anterior vimos o que é um algoritmo. Hoje vamos aprender duas formas de o escrever com rigor: o pseudocódigo e o fluxograma. E no fim vais aprender o teste de mesa, uma técnica que aparece em quase todas as provas."
+   "corpo": "Módulo 1 · Aula 2\n\n- Porque não escrever logo em C\n- Pseudocódigo: a convenção da UC\n- Fluxogramas: os símbolos\n- Teste de mesa",
+   "fala": "Olá! Na aula passada escrevemos algoritmos em português corrente. Hoje vamos aprender duas notações mais rigorosas: o pseudocódigo e o fluxograma. E vamos aprender a testar um algoritmo à mão, antes de escrever uma linha de código."
   },
   {
-   "titulo": "O problema da linguagem natural",
-   "corpo": "«Se o valor for grande, divide-o.»\n\n- O que é «grande»?\n- Divide por quanto?\n\nPrecisamos de uma notação **sem ambiguidade**.",
-   "fala": "A linguagem natural é ambígua. Se eu disser: se o valor for grande, divide-o, ficam duas perguntas por responder. O que é grande? E divide por quanto? Por isso usamos notações intermédias, entre o português e o código, que obrigam a ser preciso."
+   "titulo": "O problema do português",
+   "corpo": "\"Se o valor for **grande**, divide-o por dois e mostra-o.\"\n\n- O que é grande?\n- Mostra-se o original ou o dividido?\n- E se não for grande?",
+   "fala": "O português é ambíguo. Se o valor for grande, divide-o por dois e mostra-o. O que é grande? Mostra-se o valor original ou o dividido? E se não for grande, mostra-se alguma coisa? Por outro lado, escrever logo em C obriga-te a pensar no problema e nos pormenores da linguagem ao mesmo tempo. O pseudocódigo e o fluxograma ficam no meio."
   },
   {
    "titulo": "Pseudocódigo",
-   "corpo": "```\nINÍCIO\n    LER n1, n2, n3\n    media ← (n1 + n2 + n3) / 3\n    SE media >= 9.5 ENTÃO\n        ESCREVER \"Aprovado\"\n    SENÃO\n        ESCREVER \"Reprovado\"\n    FIM SE\nFIM\n```",
-   "fala": "O pseudocódigo é texto estruturado, com palavras-chave fixas, mas sem as regras rígidas de uma linguagem real. Repara neste exemplo: primeiro declaramos as variáveis e o tipo delas. Depois lemos as três notas, calculamos a média e decidimos se o aluno está aprovado. A indentação mostra o que está dentro de cada bloco."
+   "corpo": "```\nALGORITMO Media\nVARIÁVEIS\n    n1, n2, n3, media : real\nINÍCIO\n    LER n1, n2, n3\n    media ← (n1 + n2 + n3) / 3\n    SE media >= 9.5 ENTÃO\n        ESCREVER \"Aprovado\"\n    SENÃO\n        ESCREVER \"Reprovado\"\n    FIM SE\nFIM\n```",
+   "fala": "Isto é pseudocódigo. Tem um cabeçalho com o nome do algoritmo, a declaração das variáveis com o tipo, e o corpo entre início e fim. Usa palavras-chave fixas, como ler, escrever, se, senão. E a indentação mostra o que está dentro de cada bloco. Não há uma norma única, mas nesta cadeira vamos usar sempre esta convenção."
   },
   {
-   "titulo": "A seta de atribuição",
-   "corpo": "`media ← (n1 + n2 + n3) / 3`\n\nLê-se: **media recebe** a soma a dividir por 3\n\n- `←` atribui um valor\n- `=` compara dois valores",
-   "fala": "Atenção à seta. Lê-se: media recebe o resultado da soma a dividir por três. É uma atribuição, guarda um valor na variável. Não confundas com o sinal de igual, que no pseudocódigo serve para comparar. Esta confusão vai voltar a aparecer no C, por isso convém ficar já clara."
+   "titulo": "Os tipos de dados",
+   "corpo": "- `inteiro` → 7, -3, 0\n- `real` → 9.5, 3.14\n- `carácter` → 'A', '?'\n- `cadeia` → \"Mirandela\"\n- `lógico` → verdadeiro / falso",
+   "fala": "Cada variável tem um tipo. Inteiro, para números sem casas decimais. Real, para números com casas decimais. Carácter, para uma letra ou símbolo. Cadeia, para texto. E lógico, para verdadeiro ou falso. Escolher bem o tipo é importante, e em C vai ser obrigatório."
   },
   {
-   "titulo": "Estruturas em pseudocódigo",
-   "corpo": "```\nSE condição ENTÃO ... SENÃO ... FIM SE\n\nENQUANTO condição FAZER ... FIM ENQUANTO\n\nPARA i DE 1 ATÉ 10 FAZER ... FIM PARA\n\nREPETIR ... ATÉ condição\n```",
-   "fala": "Estas são as estruturas que vais usar. Se, então, senão, para decisões. Enquanto, para repetir enquanto uma condição for verdadeira. Para, quando sabes quantas vezes queres repetir. E repetir até, que executa pelo menos uma vez antes de testar a condição."
+   "titulo": "A atribuição",
+   "corpo": "`x ← x + 1`\n\n- Não é uma equação!\n- 1.º calcula o lado **direito**\n- 2.º guarda o resultado em `x`\n- `←` atribui · `=` compara",
+   "fala": "A seta é a atribuição, e merece atenção. x recebe x mais um não é uma equação: seria impossível. Lê-se assim: primeiro calcula o lado direito, com o valor atual de x, e depois guarda o resultado em x, substituindo o valor antigo. Usamos a seta precisamente para não confundir com o sinal de igual, que serve para comparar."
   },
   {
-   "titulo": "Fluxogramas",
-   "corpo": "| Símbolo | Uso |\n|---|---|\n| Oval | Início e fim |\n| Retângulo | Cálculo ou atribuição |\n| Paralelogramo | Ler ou escrever |\n| Losango | Decisão (Sim / Não) |\n| Seta | Sentido do fluxo |",
-   "fala": "O fluxograma representa o mesmo algoritmo com desenhos. A oval marca o início e o fim. O retângulo é um cálculo. O paralelogramo é ler ou escrever dados. O losango é uma decisão, com duas saídas, sim e não. E as setas mostram o caminho. Um ciclo aparece como uma seta que volta atrás até um losango."
+   "titulo": "Decisões encadeadas",
+   "corpo": "```\nSE nota >= 17.5 ENTÃO\n    ESCREVER \"Excelente\"\nSENÃO SE nota >= 13.5 ENTÃO\n    ESCREVER \"Bom\"\nSENÃO SE nota >= 9.5 ENTÃO\n    ESCREVER \"Suficiente\"\nSENÃO\n    ESCREVER \"Insuficiente\"\nFIM SE\n```",
+   "fala": "Para mais de dois caminhos, encadeiam-se as decisões. E a ordem importa! A primeira condição verdadeira ganha e as outras já não são testadas. Se começássemos por nota maior ou igual a nove vírgula cinco, um dezoito escreveria suficiente. Por isso, as condições mais restritivas vêm primeiro."
+  },
+  {
+   "titulo": "Três formas de repetir",
+   "corpo": "- `ENQUANTO cond FAZER` → testa **antes**\n- `REPETIR … ATÉ cond` → testa **depois**\n- `PARA i DE 1 ATÉ 10` → número **conhecido** de vezes\n\n⚠ ENQUANTO continua se for **verdadeira**\n⚠ ATÉ continua se for **falsa**",
+   "fala": "Há três estruturas de repetição. O enquanto testa a condição antes, por isso pode não executar nenhuma vez. O repetir até testa depois, por isso executa sempre pelo menos uma vez. E o para usa-se quando sabes quantas vezes vais repetir. Atenção: o enquanto continua enquanto a condição for verdadeira, e o repetir até continua até ela ser verdadeira. São lógicas opostas."
+  },
+  {
+   "titulo": "Exemplo: somar até zero",
+   "corpo": "```\nsoma ← 0\nLER n\nENQUANTO n <> 0 FAZER\n    soma ← soma + n\n    LER n\nFIM ENQUANTO\nESCREVER \"Soma: \", soma\n```",
+   "fala": "Um exemplo: ler números até aparecer um zero, e mostrar a soma. Repara em dois padrões que vais usar muitas vezes. Primeiro, soma recebe zero antes do ciclo: um acumulador tem de começar com um valor conhecido. Segundo, há um ler antes do ciclo e outro no fim do ciclo. Chama-se leitura antecipada. Assim o zero nunca é somado, e se o primeiro número for zero, o ciclo nem executa."
+  },
+  {
+   "titulo": "Os símbolos do fluxograma",
+   "corpo": "- **Terminal** (arredondado) → início e fim\n- **Paralelogramo** → ler / escrever\n- **Retângulo** → cálculo, atribuição\n- **Losango** → decisão: Sim / Não\n- **Seta** → sentido do fluxo",
+   "fala": "Passemos aos fluxogramas. São diagramas com símbolos ligados por setas. O terminal, de cantos arredondados, marca o início e o fim. O paralelogramo é para ler e escrever dados. O retângulo é para cálculos e atribuições. O losango é uma decisão, com duas saídas, sim e não. E as setas mostram o sentido."
+  },
+  {
+   "titulo": "Uma decisão no fluxograma",
+   "corpo": "```\n      ( Início )\n          ↓\n   / Ler n1,n2,n3 /\n          ↓\n [ media ← soma / 3 ]\n          ↓\n    < media ≥ 9,5? >\n   Sim ↙      ↘ Não\n/Aprovado/  /Reprovado/\n        ↘    ↙\n       ( Fim )\n```",
+   "fala": "Este é o fluxograma da média. Início, ler as três notas, calcular a média, e chegamos ao losango. Se a média for maior ou igual a nove vírgula cinco, segue pelo sim e escreve aprovado. Senão, segue pelo não e escreve reprovado. Os dois caminhos voltam a juntar-se antes do fim. No texto da aula tens este desenho a sério."
+  },
+  {
+   "titulo": "Um ciclo no fluxograma",
+   "corpo": "- Não há \"caixa de ciclo\"\n- Um ciclo é uma **seta que volta para trás**\n- Regressa **antes** do losango\n- A condição é testada de novo",
+   "fala": "E os ciclos? No fluxograma não existe uma caixa de ciclo. Um ciclo é simplesmente uma seta que volta para trás, para antes do losango, para a condição ser testada outra vez. Quando a condição deixa de se verificar, o fluxo sai pelo outro ramo e segue em frente."
+  },
+  {
+   "titulo": "Regras do bom fluxograma",
+   "corpo": "- Um só **início** e um só **fim**\n- Cada losango: **duas** saídas etiquetadas\n- Uma ação por caixa\n- Evitar setas cruzadas",
+   "fala": "Algumas regras. Um só início e um só fim. Cada losango tem exatamente duas saídas, com etiqueta: sim e não. Cada caixa tem uma só ação. E evita setas que se cruzam. Estas regras costumam contar na cotação dos testes."
   },
   {
    "titulo": "Teste de mesa",
-   "corpo": "`soma ← 0` · `PARA i DE 1 ATÉ 4: soma ← soma + i`\n\n| i | — | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|---|\n| soma | 0 | 1 | 3 | 6 | **10** |",
-   "fala": "Antes de programar, verifica o algoritmo à mão com um teste de mesa. Fazes uma tabela com uma coluna por variável e vais registando os valores, passo a passo. Aqui, a soma começa em zero. Com i igual a um, passa a um. Com dois, passa a três. Com três, a seis. Com quatro, a dez. O resultado final é dez."
+   "corpo": "Entradas: 4, 7, -2, 0\n\n```\npasso        n    soma   ecrã\nsoma ← 0     ?     0\nLER n        4     0\nsoma+n       4     4\nLER n        7     4\nsoma+n       7    11\nLER n       -2    11\nsoma+n      -2     9\nLER n        0     9\nESCREVER     0     9   Soma: 9\n```",
+   "fala": "Agora o teste de mesa. Fazes uma tabela com uma coluna por variável e uma para o ecrã, e executas à mão. Com as entradas quatro, sete, menos dois e zero: a soma começa a zero, passa a quatro, a onze, a nove, e quando lemos o zero, o ciclo termina e escreve soma nove. O ponto de interrogação lembra que, antes do primeiro ler, n tem um valor desconhecido."
   },
   {
-   "titulo": "Treina o teste de mesa",
-   "corpo": "```\nx ← 1\nENQUANTO x < 20 FAZER\n    x ← x * 3\nFIM ENQUANTO\nESCREVER x\n```\n\nQual é a saída? Pausa e pensa.",
-   "fala": "Agora tenta tu. O x começa em um e, enquanto for menor que vinte, é multiplicado por três. Qual é o valor escrito no fim? Pausa o vídeo e faz a tabela. A resposta: um, três, nove, vinte e sete. Com vinte e sete a condição falha, por isso a saída é vinte e sete."
+   "titulo": "Encontra o erro",
+   "corpo": "Devia mostrar de 1 a 5:\n\n```\ni ← 1\nENQUANTO i < 5 FAZER\n    ESCREVER i\n    i ← i + 1\nFIM ENQUANTO\n```\n\nEscreve 1, 2, 3, 4… e o **5**?",
+   "fala": "Um desafio. Este algoritmo devia mostrar os números de um a cinco. Faz o teste de mesa. Escreve um, dois, três, quatro. Quando i chega a cinco, cinco menor que cinco é falso, e o ciclo termina sem escrever o cinco."
+  },
+  {
+   "titulo": "Erro off-by-one",
+   "corpo": "Correção: `ENQUANTO i <= 5`\n\n- Falhar por **uma unidade**\n- O erro mais comum em programação\n- Atenção às **fronteiras**: `<` ou `<=`?",
+   "fala": "A correção é usar menor ou igual. Este erro, falhar por uma unidade, chama-se off-by-one, e é talvez o erro mais comum em toda a programação. O teste de mesa, com atenção às fronteiras, apanha-o antes de correres o programa."
+  },
+  {
+   "titulo": "Erros comuns",
+   "corpo": "- `=` para atribuir (usa `←`)\n- Acumuladores sem valor inicial\n- Losangos com uma só saída\n- Ciclos onde nada muda a condição\n- Indentação descuidada",
+   "fala": "Os erros mais comuns: usar igual para atribuir em vez da seta. Esquecer de inicializar acumuladores e contadores. Losangos com uma só saída. Ciclos onde nada altera a condição, que nunca terminam. E indentação descuidada, que no pseudocódigo esconde o que está dentro de cada bloco."
   },
   {
    "titulo": "Resumo",
-   "corpo": "- Pseudocódigo: texto estruturado, preciso\n- `←` atribui; `=` compara\n- Fluxograma: oval, retângulo, paralelogramo, losango\n- Teste de mesa: tabela com os valores passo a passo",
-   "fala": "Resumindo. O pseudocódigo é texto estruturado e preciso. A seta atribui, o igual compara. O fluxograma usa quatro símbolos principais. E o teste de mesa permite verificar um algoritmo sem computador. No texto abaixo tens mais exercícios com resolução. Até à próxima!"
+   "corpo": "- Pseudocódigo: palavras-chave + `←` + indentação\n- Fluxograma: terminal, paralelogramo, retângulo, losango\n- Ciclo = seta para trás\n- ENQUANTO ≠ REPETIR… ATÉ\n- **Teste de mesa** antes de programar",
+   "fala": "Resumindo. O pseudocódigo usa palavras-chave, a seta de atribuição e indentação. O fluxograma usa terminal, paralelogramo, retângulo e losango, e um ciclo é uma seta para trás. Enquanto e repetir até têm lógicas opostas. E faz sempre o teste de mesa. No texto da aula tens os fluxogramas desenhados e exercícios, incluindo a sequência de Fibonacci. Até à próxima!"
   }
  ]
 }

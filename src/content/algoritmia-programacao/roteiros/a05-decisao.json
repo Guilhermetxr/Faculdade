@@ -2,43 +2,93 @@
  "cenas": [
   {
    "titulo": "Estruturas de decisão",
-   "corpo": "Módulo 3 · Aula 5\n\n- `if` e `else`\n- `else if` encadeado\n- Operador ternário\n- `switch`",
-   "fala": "Olá! Até agora os nossos programas faziam sempre a mesma coisa. Hoje vamos ensiná-los a decidir: seguir caminhos diferentes conforme os dados. Vamos ver o if, o else, o operador ternário e o switch."
+   "corpo": "Módulo 3 · Aula 5\n\n- if e else\n- Cadeias else if\n- Armadilhas: chavetas, `;`, else pendurado\n- O operador ternário\n- switch",
+   "fala": "Olá! Até agora os nossos programas faziam sempre a mesma coisa, pela mesma ordem. Hoje vão começar a tomar decisões. Vamos ver o if, o else, as cadeias de else if, as armadilhas mais comuns, o operador ternário e o switch."
   },
   {
-   "titulo": "if … else",
-   "corpo": "```c\nif (nota >= 9.5) {\n    printf(\"Aprovado\\n\");\n} else {\n    printf(\"Reprovado\\n\");\n}\n```",
-   "fala": "A estrutura mais simples é o if. Se a condição entre parênteses for verdadeira, executa o primeiro bloco. Caso contrário, executa o bloco do else. Neste exemplo, se a nota for maior ou igual a nove vírgula cinco, aparece aprovado; senão, reprovado."
+   "titulo": "Porquê decidir?",
+   "corpo": "- Desconto **se** a compra > 50 €\n- Aprovado **se** média ≥ 9,5\n- Entrar **se** a senha estiver certa\n\nExecutar um bloco **ou** outro, conforme uma condição",
+   "fala": "Quase todos os problemas reais dependem dos dados. Uma loja dá desconto se a compra passar de cinquenta euros. Um aluno é aprovado se tiver nove vírgula cinco. Uma senha é aceite se estiver certa. As estruturas de decisão permitem executar um bloco de instruções ou outro, conforme uma condição."
   },
   {
-   "titulo": "Vários casos: else if",
-   "corpo": "```c\nif (nota < 0 || nota > 20)\n    printf(\"Inválida\\n\");\nelse if (nota < 9.5)\n    printf(\"Reprovado\\n\");\nelse if (nota < 14)\n    printf(\"Suficiente/Bom\\n\");\nelse if (nota < 18)\n    printf(\"Muito bom\\n\");\nelse\n    printf(\"Excelente\\n\");\n```",
-   "fala": "Quando há mais de dois casos, encadeias else if. As condições são avaliadas por ordem, e só o primeiro bloco verdadeiro é executado. Repara num pormenor elegante: no segundo else if não é preciso escrever nota maior ou igual a nove vírgula cinco, porque se chegámos lá, isso já é verdade."
+   "titulo": "if e else",
+   "corpo": "```c\nif (temperatura > 38.0) {\n    printf(\"Tem febre.\\n\");\n}\n\nif (nota >= 9.5) {\n    printf(\"Aprovado\\n\");\n} else {\n    printf(\"Reprovado\\n\");\n}\n```",
+   "fala": "O if mais simples executa um bloco só se a condição for verdadeira. A condição vai sempre entre parênteses. Com else, temos uma alternativa: se a nota for maior ou igual a nove vírgula cinco, aprovado, senão, reprovado. Exatamente um dos dois blocos executa: nunca os dois, nunca nenhum."
+  },
+  {
+   "titulo": "Cadeia else if",
+   "corpo": "```c\nif (nota < 0 || nota > 20) {\n    printf(\"Nota inválida\\n\");\n} else if (nota < 9.5) {\n    printf(\"Reprovado\\n\");\n} else if (nota < 14) {\n    printf(\"Suficiente / Bom\\n\");\n} else if (nota < 18) {\n    printf(\"Muito bom\\n\");\n} else {\n    printf(\"Excelente\\n\");\n}\n```",
+   "fala": "Para mais de dois casos, encadeamos com else if. As condições são avaliadas por ordem, e só o primeiro bloco verdadeiro executa. Os restantes são saltados. Primeiro verificamos se a nota é inválida, depois se é menor que nove e meio, depois menor que catorze, e assim por diante."
+  },
+  {
+   "titulo": "Aproveitar o que já se sabe",
+   "corpo": "No 2.º teste, porque não `nota >= 0 && nota < 9.5`?\n\n→ Se lá chegámos, o 1.º teste **já foi falso**\n→ A nota já é válida\n\nCondições completas = redundantes = mais erros",
+   "fala": "Repara num pormenor. No segundo teste escrevemos só nota menor que nove e meio, e não nota maior ou igual a zero e menor que nove e meio. Porquê? Se o programa chegou ao segundo teste, o primeiro foi falso, logo a nota já é válida. Escrever a condição completa não está errado, mas é redundante e dá mais hipóteses de errar."
+  },
+  {
+   "titulo": "A ordem importa",
+   "corpo": "```c\nif (nota < 18)        // ✗ começa pelo maior\n    printf(\"Muito bom\");\nelse if (nota < 14)   // nunca chega aqui\n    ...\n```\n\n`<` → do mais **baixo** para o mais alto\n`>=` → do mais **alto** para o mais baixo",
+   "fala": "A ordem das condições importa muito. Se começares por nota menor que dezoito, um cinco e um doze também são menores que dezoito, e ficam todos com muito bom. Regra prática: numa cadeia de menor que, começa pelo valor mais baixo. Numa cadeia de maior ou igual, começa pelo mais alto."
+  },
+  {
+   "titulo": "if separados vs else if",
+   "corpo": "`n = 15`\n\n```c\nif (n > 0) ... \"positivo\"\nelse if (n > 10) ... \"grande\"\n// → positivo\n\nif (n > 0)  ... \"positivo\"\nif (n > 10) ... \"grande\"\n// → positivo grande\n```",
+   "fala": "Atenção: vários if separados não são o mesmo que else if. Com n igual a quinze, a cadeia else if escreve só positivo, porque o primeiro verdadeiro ganha. Com if separados, escreve positivo e grande, porque cada if é avaliado sozinho. Usa else if quando os casos são exclusivos, e if separados quando várias coisas podem ser verdade ao mesmo tempo."
   },
   {
    "titulo": "Usa sempre chavetas",
-   "corpo": "```c\nif (saldo < 0)\n    printf(\"Saldo negativo\\n\");\n    bloquear();   /* executa SEMPRE */\n```\n\nA indentação engana. O compilador só vê a primeira instrução.",
-   "fala": "Com uma só instrução, as chavetas são opcionais. Mas usa-as sempre. Neste exemplo, a indentação sugere que bloquear faz parte do if, mas não faz: o compilador só considera a primeira instrução. Bloquear é executado sempre, mesmo com saldo positivo. Este erro já causou problemas sérios em software real."
+   "corpo": "```c\nif (n < 0)\n    printf(\"Negativo\\n\");\n    n = -n;     // executa SEMPRE!\n```\n\nO compilador **ignora a indentação**",
+   "fala": "Com uma só instrução, as chavetas são opcionais. Mas é uma armadilha. Se mais tarde acrescentares uma linha com a mesma indentação, ela fica fora do if, e executa sempre. O compilador ignora completamente a indentação. Por isso, a recomendação é simples: usa sempre chavetas."
   },
   {
-   "titulo": "Operador ternário",
-   "corpo": "```c\nmaior = (a > b) ? a : b;\n\nprintf(\"%s\\n\", (n % 2 == 0) ? \"Par\" : \"Ímpar\");\n```\n\n`condição ? valor_se_verdadeiro : valor_se_falso`",
-   "fala": "O operador ternário é um if compacto que produz um valor. Lê-se assim: condição, ponto de interrogação, valor se for verdadeira, dois pontos, valor se for falsa. Maior recebe a se a for maior que b, senão recebe b. É útil para escolhas simples numa só linha."
+   "titulo": "O ; traiçoeiro",
+   "corpo": "```c\nif (n < 0);        // ← instrução vazia\n{\n    printf(\"Negativo\\n\");  // SEMPRE\n}\n```",
+   "fala": "Outra armadilha. Um ponto e vírgula logo a seguir ao parêntese do if é uma instrução vazia. O if passa a controlar o nada, e o bloco a seguir executa sempre. É um erro difícil de ver a olho. Felizmente, o traço Wall avisa."
+  },
+  {
+   "titulo": "O else pendurado",
+   "corpo": "```c\nif (a > 0)\n    if (b > 0)\n        printf(\"ambos\\n\");\nelse\n    printf(\"???\\n\");\n```\n\nO `else` pertence ao `if` **mais próximo**",
+   "fala": "E o famoso else pendurado. A indentação sugere que o else pertence ao primeiro if. Mas a regra do C é: o else pertence ao if mais próximo que ainda não tenha else. Ou seja, ao segundo. Com a negativo, não aparece nada! Mais uma razão para usar sempre chavetas: com elas, não há dúvidas."
+  },
+  {
+   "titulo": "O operador ternário",
+   "corpo": "`condição ? se_verdadeiro : se_falso`\n\n```c\nint maior = (a > b) ? a : b;\nprintf(\"%s\\n\", nota >= 9.5 ? \"Aprovado\"\n                            : \"Reprovado\");\n```",
+   "fala": "Para escolher entre dois valores, há uma forma compacta: o operador ternário. Condição, ponto de interrogação, o valor se for verdadeira, dois pontos, o valor se for falsa. Maior recebe a se a for maior que b, senão recebe b. É ótimo em atribuições e dentro do print f. Mas não o uses para lógica complicada."
   },
   {
    "titulo": "switch",
-   "corpo": "```c\nswitch (opcao) {\n    case 1: printf(\"Somar\\n\");    break;\n    case 2: printf(\"Subtrair\\n\"); break;\n    case 3: printf(\"Sair\\n\");     break;\n    default: printf(\"Inválida\\n\");\n}\n```",
-   "fala": "O switch compara uma expressão inteira com vários valores. É ideal para menus. Cada case trata um valor, e o default trata todos os outros. Atenção ao break: termina o switch. Sem ele, a execução continua para o case seguinte."
+   "corpo": "```c\nswitch (opcao) {\n    case 1:\n        printf(\"Novo jogo\\n\");\n        break;\n    case 2:\n        printf(\"Carregar\\n\");\n        break;\n    default:\n        printf(\"Opção inválida\\n\");\n}\n```",
+   "fala": "O switch compara uma variável inteira, ou um carácter, com uma lista de valores. Quando encontra um case igual, salta para lá e executa até encontrar um break. O default apanha todos os valores que não correspondem a nenhum case, tal como o else final. É perfeito para menus."
   },
   {
-   "titulo": "Fall-through e limites",
-   "corpo": "```c\nswitch (letra) {\n    case 'a': case 'e': case 'i':\n    case 'o': case 'u':\n        printf(\"Vogal\\n\"); break;\n    default:\n        printf(\"Consoante\\n\");\n}\n```\n\n✗ `float`, `double`, intervalos (`case nota > 10`)",
-   "fala": "Às vezes a falta de break é intencional, para agrupar casos. Aqui, todas as vogais caem no mesmo bloco. Mas o switch tem limites: só funciona com inteiros e caracteres. Não aceita floats, nem intervalos como case nota maior que dez. Para isso, usa if."
+   "titulo": "Esqueceste o break?",
+   "corpo": "```c\nswitch (opcao) {\n    case 1: printf(\"Um\\n\");\n    case 2: printf(\"Dois\\n\");\n    case 3: printf(\"Três\\n\");\n}\n```\n\n`opcao = 1` → Um, Dois, Três (*fall-through*)",
+   "fala": "Esquecer o break é o erro mais comum com o switch. Sem break, a execução cai pelos casos seguintes. Com opção um, aparece um, dois e três. Chama-se fall-through. Às vezes é útil: podes juntar vários casos seguidos, como todas as vogais, e tratá-los de uma vez."
+  },
+  {
+   "titulo": "Limites do switch",
+   "corpo": "- Só **inteiros** e **char**\n- Não: `float`, `double`, strings\n- `case` com **constantes**: nada de `case n > 10:`\n- Intervalos → **if**",
+   "fala": "O switch tem limites. Só funciona com inteiros e caracteres, não com reais nem com strings. Cada case tem de ser um valor constante: não podes escrever case n maior que dez. Para intervalos, como uma nota entre dez e treze, usa if. Resumindo: switch para valores exatos, if para tudo o resto."
+  },
+  {
+   "titulo": "Exemplo: ano bissexto",
+   "corpo": "Divisível por 4, exceto por 100, a não ser por 400\n\n```c\nif ((ano % 4 == 0 && ano % 100 != 0)\n    || ano % 400 == 0)\n```\n\nTestar: 2023 ✗ · 2024 ✓ · 1900 ✗ · 2000 ✓",
+   "fala": "Um exemplo clássico: o ano bissexto. É bissexto se for divisível por quatro, exceto se for divisível por cem, a não ser que também seja por quatrocentos. Fica assim: divisível por quatro e não por cem, ou divisível por quatrocentos. E testamos os quatro casos: dois mil e vinte e três não é, dois mil e vinte e quatro é, mil e novecentos não é, dois mil é. Escolher valores que exercitam cada ramo é uma técnica que vais usar sempre."
+  },
+  {
+   "titulo": "Exemplo: calculadora",
+   "corpo": "```c\nscanf(\"%lf %c %lf\", &a, &op, &b);\nswitch (op) {\n    case '+': printf(\"%.2f\", a + b); break;\n    case '*':\n    case 'x': printf(\"%.2f\", a * b); break;\n    case '/':\n        if (b == 0) printf(\"Erro\");\n        else printf(\"%.2f\", a / b);\n        break;\n    default: printf(\"Operador?\");\n}\n```",
+   "fala": "Outro exemplo: uma calculadora. Lemos dois números e um operador. O switch escolhe a operação. Repara: o asterisco e o x estão juntos, graças ao fall-through. Dentro do case da divisão há um if que evita dividir por zero. E o default trata operadores desconhecidos."
+  },
+  {
+   "titulo": "Erros comuns",
+   "corpo": "- `=` em vez de `==`\n- `;` depois do `if (...)`\n- Falta de chavetas\n- Ordem errada no `else if`\n- Esquecer o `break`\n- `switch` com reais ou intervalos",
+   "fala": "Os erros mais comuns: um igual em vez de dois. Ponto e vírgula depois do if. Falta de chavetas. Ordem errada numa cadeia else if. Esquecer o break. E tentar usar switch com reais ou com intervalos."
   },
   {
    "titulo": "Resumo",
-   "corpo": "- `if` / `else if` / `else`: por ordem, só um executa\n- Usa sempre chavetas\n- `? :` para escolhas simples\n- `switch` para valores inteiros fixos, com `break`",
-   "fala": "Resumindo: o if decide, e numa cadeia de else if só um bloco é executado. Usa sempre chavetas. O ternário serve para escolhas numa linha. E o switch é ideal para menus com valores inteiros, sem esquecer o break. Nos exercícios abaixo tens o ano bissexto e uma calculadora. Até à próxima!"
+   "corpo": "- `if` / `else`: um caminho ou outro\n- `else if`: só o **primeiro** verdadeiro\n- Sempre **chavetas**\n- `? :` para escolher entre dois valores\n- `switch`: valores exatos + `break` + `default`\n- Testa **cada ramo** e as **fronteiras**",
+   "fala": "Resumindo. If e else escolhem entre dois caminhos. Numa cadeia else if, só o primeiro verdadeiro executa, por isso a ordem importa. Usa sempre chavetas. O ternário escolhe entre dois valores. O switch serve para valores exatos, com break e default. E testa sempre cada ramo e as fronteiras. No texto tens exemplos de escalões de imposto e um desafio: ordenar três números só com if. Até à próxima!"
   }
  ]
 }

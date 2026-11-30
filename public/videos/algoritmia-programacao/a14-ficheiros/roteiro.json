@@ -1,242 +1,551 @@
 {
- "duracao": 132.25,
+ "duracao": 311.56,
  "cenas": [
   {
    "titulo": "Ficheiros",
-   "corpo": "Módulo 8 · Aula 14\n\n- Abrir, usar, fechar\n- Modos de abertura\n- Ler e escrever texto\n- Detetar o fim do ficheiro",
-   "fala": "Olá! Esta é a última aula de Algoritmia e Programação. As variáveis desaparecem quando o programa termina. Para guardar dados de forma permanente, escrevemos em ficheiros. Vamos ver como.",
+   "corpo": "Módulo 8 · Aula 14\n\n- Memória vs disco\n- Abrir, usar, fechar\n- Modos de abertura\n- Escrever e ler texto\n- Guardar e carregar uma turma",
+   "fala": "Olá, e bem-vindo à última aula de Algoritmia e Programação! Hoje resolvemos um problema que todos os teus programas tinham: quando terminam, os dados desaparecem. Vamos aprender a guardá-los em ficheiros, e a carregá-los da próxima vez.",
    "inicio": 0.0,
-   "fim": 12.95,
+   "fim": 14.71,
    "frases": [
     [
      0.0,
-     0.88
+     3.85
     ],
     [
-     1.13,
-     4.24
+     4.1,
+     7.22
     ],
     [
-     4.49,
-     7.14
+     7.47,
+     9.76
     ],
     [
-     7.39,
-     10.71
+     10.01,
+     14.01
+    ]
+   ]
+  },
+  {
+   "titulo": "Memória vs disco",
+   "corpo": "| RAM | Disco |\n|---|---|\n| muito rápida | mais lenta |\n| **volátil** | **persistente** |\n| variáveis | ficheiros |",
+   "fala": "As variáveis vivem na memória RAM, que é muito rápida, mas volátil: perde tudo quando o programa fecha. O disco é mais lento, mas persistente. Os ficheiros guardam dados no disco, e é assim que os programas se lembram das coisas entre execuções.",
+   "inicio": 14.71,
+   "fim": 29.29,
+   "frases": [
+    [
+     14.71,
+     18.69
     ],
     [
-     10.96,
-     12.25
+     18.94,
+     20.79
+    ],
+    [
+     21.04,
+     23.53
+    ],
+    [
+     23.78,
+     28.59
+    ]
+   ]
+  },
+  {
+   "titulo": "Texto e binário",
+   "corpo": "**Texto** → legível num editor (`.txt`, `.csv`)\n**Binário** → bytes como na memória (`.jpg`, `.exe`)\n\nNesta UC: sobretudo **texto**",
+   "fala": "Há dois tipos de ficheiro. Os de texto têm caracteres legíveis, e abres num editor qualquer. Os binários têm os bytes tal como estão na memória, e não se leem num editor. Nesta cadeira trabalhamos sobretudo com texto: é fácil verificar se está certo, abrindo o ficheiro.",
+   "inicio": 29.29,
+   "fim": 45.56,
+   "frases": [
+    [
+     29.29,
+     31.01
+    ],
+    [
+     31.26,
+     34.81
+    ],
+    [
+     35.06,
+     38.94
+    ],
+    [
+     39.19,
+     41.68
+    ],
+    [
+     41.93,
+     44.86
     ]
    ]
   },
   {
    "titulo": "Três passos",
-   "corpo": "```c\nFILE *f = fopen(\"dados.txt\", \"w\");\nif (f == NULL) {\n    printf(\"Não foi possível abrir\\n\");\n    return 1;\n}\nfprintf(f, \"Olá ficheiro\\n\");\nfclose(f);\n```",
-   "fala": "Trabalhar com ficheiros tem sempre três passos. Abrir com f open, que devolve um apontador para FILE. Ler ou escrever. E fechar com f close. Testa sempre se o f open devolveu NULL: acontece quando o ficheiro não existe, quando não tens permissões, ou quando o caminho está errado.",
-   "inicio": 12.95,
-   "fim": 31.03,
+   "corpo": "```c\nFILE *f = fopen(\"notas.txt\", \"w\");\nif (f == NULL) {\n    perror(\"notas.txt\");\n    return 1;\n}\nfprintf(f, \"Ana 15.5\\n\");\nfclose(f);\n```",
+   "fala": "O trabalho com ficheiros tem sempre três passos. Primeiro, abrir com f open, que devolve um apontador para FILE. Segundo, ler ou escrever. Terceiro, fechar com f close. E entre o primeiro e o segundo, verificas sempre se o f open devolveu NULL.",
+   "inicio": 45.56,
+   "fim": 61.63,
    "frases": [
     [
-     12.95,
-     15.67
+     45.56,
+     48.25
     ],
     [
-     15.92,
-     18.99
+     48.5,
+     52.03
     ],
     [
-     19.24,
-     20.72
+     52.28,
+     54.3
     ],
     [
-     20.97,
-     22.57
+     54.55,
+     56.72
     ],
     [
-     22.82,
-     25.22
+     56.97,
+     60.93
+    ]
+   ]
+  },
+  {
+   "titulo": "Porquê verificar e fechar?",
+   "corpo": "`fopen` falha se: não existe, sem permissões, disco cheio → **NULL**\n\n`fclose` despeja o **buffer** → sem ele, perdes as últimas escritas",
+   "fala": "Porquê verificar? O f open pode falhar: o ficheiro não existe, não há permissões, o disco está cheio. Nesse caso devolve NULL, e usar NULL rebenta o programa. E porquê fechar? As escritas acumulam-se num buffer na memória, e só vão para o disco em blocos. O f close despeja o que falta. Sem ele, podes perder as últimas escritas.",
+   "inicio": 61.63,
+   "fim": 83.11,
+   "frases": [
+    [
+     61.63,
+     62.91
     ],
     [
-     25.47,
-     30.33
+     63.16,
+     64.98
+    ],
+    [
+     65.23,
+     68.67
+    ],
+    [
+     68.92,
+     71.83
+    ],
+    [
+     72.08,
+     73.31
+    ],
+    [
+     73.56,
+     77.5
+    ],
+    [
+     77.75,
+     79.58
+    ],
+    [
+     79.83,
+     82.41
     ]
    ]
   },
   {
    "titulo": "Modos de abertura",
-   "corpo": "| Modo | Faz | Se existir |\n|---|---|---|\n| `\"r\"` | ler | lê do início |\n| `\"w\"` | escrever | **apaga tudo** |\n| `\"a\"` | acrescentar | escreve no fim |\n| `\"r+\"` | ler e escrever | mantém |",
-   "fala": "O segundo argumento do f open é o modo. R para ler. W para escrever, e atenção, se o ficheiro já existir, apaga o conteúdo. A para acrescentar ao fim, sem perder nada. E r mais para ler e escrever. Escolher w quando querias a é um erro que apaga dados.",
-   "inicio": 31.03,
-   "fim": 48.48,
+   "corpo": "| Modo | Não existe | Já existe |\n|---|---|---|\n| `\"r\"` ler | **erro** | lê |\n| `\"w\"` escrever | cria | **APAGA** |\n| `\"a\"` acrescentar | cria | escreve no fim |\n\n`b` para binário: `\"rb\"`, `\"wb\"`",
+   "fala": "O segundo parâmetro do f open é o modo. R, para ler: se o ficheiro não existir, dá erro. W, para escrever: cria o ficheiro, mas se já existir, apaga o conteúdo todo, sem aviso! A, para acrescentar: escreve no fim, mantendo o que havia. Pensa sempre: quero substituir, ou juntar? Acrescenta um b para ficheiros binários.",
+   "inicio": 83.11,
+   "fim": 106.95,
    "frases": [
     [
-     31.03,
-     33.58
+     83.11,
+     85.68
     ],
     [
-     33.83,
-     34.97
+     85.93,
+     87.31
     ],
     [
-     35.22,
-     39.7
+     87.56,
+     89.82
     ],
     [
-     39.95,
-     42.27
+     90.07,
+     91.8
     ],
     [
-     42.52,
-     44.57
+     92.05,
+     96.19
     ],
     [
-     44.82,
-     47.78
+     96.44,
+     97.84
+    ],
+    [
+     98.09,
+     100.29
+    ],
+    [
+     100.54,
+     101.72
+    ],
+    [
+     101.97,
+     103.83
+    ],
+    [
+     104.08,
+     106.25
     ]
    ]
   },
   {
-   "titulo": "Escrever e ler",
-   "corpo": "```c\nfprintf(f, \"%d;%s;%.1f\\n\", num, nome, media);\nfputs(\"uma linha\\n\", f);\n\nfscanf(f, \"%d\", &n);\nfgets(linha, sizeof(linha), f);\nint c = fgetc(f);\n```",
-   "fala": "As funções são as que já conheces, com um f à frente e o ficheiro como argumento. F print f escreve texto formatado. F puts escreve uma linha. Para ler, f scan f com formato, f gets para uma linha inteira, e f get c para um carácter.",
-   "inicio": 48.48,
-   "fim": 64.05,
+   "titulo": "Escrever",
+   "corpo": "- `fprintf(f, ...)` ↔ `printf`\n- `fputs(s, f)` ↔ `puts`\n- `fputc(c, f)` ↔ `putchar`\n\n`printf(...)` = `fprintf(stdout, ...)`",
+   "fala": "Para escrever, as funções são as que já conheces, com o ficheiro como parâmetro extra. F print f, f puts, f put c. Na verdade, o ecrã e o teclado também são ficheiros, sempre abertos: s t d out e s t d in. Print f é o mesmo que f print f para s t d out.",
+   "inicio": 106.95,
+   "fim": 126.4,
    "frases": [
     [
-     48.48,
-     52.86
+     106.95,
+     111.42
     ],
     [
-     53.11,
-     55.39
+     111.67,
+     114.54
     ],
     [
-     55.64,
-     57.4
+     114.79,
+     118.54
     ],
     [
-     57.65,
-     63.35
+     118.79,
+     121.75
+    ],
+    [
+     122.0,
+     125.7
     ]
    ]
   },
   {
-   "titulo": "Ler até ao fim",
-   "corpo": "```c\nchar linha[200];\nwhile (fgets(linha, sizeof(linha), f) != NULL)\n    printf(\"%s\", linha);\n\n/* ✗ evita: while (!feof(f)) */\n```",
-   "fala": "Para ler um ficheiro até ao fim, usa o valor que a própria função de leitura devolve. O f gets devolve NULL quando acaba. Evita o padrão while não feof: o feof só fica verdadeiro depois de uma leitura falhar, e acabas por processar a última linha duas vezes.",
-   "inicio": 64.05,
-   "fim": 79.2,
+   "titulo": "Ler",
+   "corpo": "- `fscanf(f, ...)` → devolve quantos leu\n- `fgets(s, n, f)` → `NULL` no fim\n- `fgetc(f)` → `EOF` no fim\n\n```c\nwhile (fscanf(f, \"%49s %lf\",\n              nome, &nota) == 2) { ... }\n```",
+   "fala": "Para ler, f scan f, f gets e f get c. Como não sabes quantos dados há, usas o valor que cada função devolve para saber quando parar. O f scan f devolve quantos valores leu: se pediste dois e leu dois, continua. O f gets devolve NULL no fim, e o f get c devolve EOF.",
+   "inicio": 126.4,
+   "fim": 145.31,
    "frases": [
     [
-     64.05,
-     68.25
+     126.4,
+     130.79
     ],
     [
-     68.5,
-     70.55
+     131.04,
+     135.42
     ],
     [
-     70.8,
-     72.69
+     135.67,
+     137.96
     ],
     [
-     72.94,
-     78.5
+     138.21,
+     140.51
+    ],
+    [
+     140.76,
+     144.61
     ]
    ]
   },
   {
-   "titulo": "Guardar e carregar uma turma",
-   "corpo": "```c\nfor (int i = 0; i < n; i++)\n    fprintf(f, \"%d %s %.2f\\n\",\n            t[i].numero, t[i].nome, t[i].media);\n\nwhile (n < max && fscanf(f, \"%d %49s %f\",\n        &t[n].numero, t[n].nome, &t[n].media) == 3)\n    n++;\n```",
-   "fala": "Um exemplo completo, que vais usar no trabalho. Para guardar a turma, escreves uma linha por aluno. Para carregar, lês enquanto o f scan f conseguir ler os três campos. O igual igual três garante que a linha estava completa; uma linha mal formada termina a leitura, em vez de criar dados errados.",
-   "inicio": 79.2,
-   "fim": 96.73,
+   "titulo": "A armadilha do feof",
+   "corpo": "```c\nwhile (!feof(f)) {         // ✗\n    fscanf(f, ...);\n    printf(...);           // última linha 2×\n}\n```\n\nControla pelo **resultado da leitura**",
+   "fala": "Atenção a uma armadilha muito comum: controlar o ciclo com f e o f. O f e o f só fica verdadeiro depois de uma leitura falhar. Na última volta, o f scan f falha, mas o print f executa na mesma, e a última linha aparece duas vezes. Controla sempre o ciclo pelo resultado da própria leitura.",
+   "inicio": 145.31,
+   "fim": 164.0,
    "frases": [
     [
-     79.2,
-     81.72
+     145.31,
+     147.35
     ],
     [
-     81.97,
-     84.66
+     147.6,
+     150.19
     ],
     [
-     84.91,
-     88.73
+     150.44,
+     153.81
     ],
     [
-     88.98,
-     91.89
+     154.06,
+     160.17
     ],
     [
-     92.14,
-     96.03
+     160.42,
+     163.3
     ]
    ]
   },
   {
-   "titulo": "Ficheiros binários",
-   "corpo": "```c\nfwrite(t, sizeof(Aluno), n, f);\nfread(t, sizeof(Aluno), n, f);\n```\n\n- Mais rápidos\n- Não legíveis num editor de texto\n- Modos `\"rb\"` / `\"wb\"`",
-   "fala": "Por fim, os ficheiros binários. F write e f read copiam blocos de memória diretamente, por exemplo um vetor de estruturas inteiro de uma vez. São mais rápidos, mas o ficheiro não se lê num editor de texto. Usam os modos r b e w b.",
-   "inicio": 96.73,
-   "fim": 111.74,
+   "titulo": "Linha a linha",
+   "corpo": "```c\nchar linha[200];\nwhile (fgets(linha, sizeof(linha), f) != NULL) {\n    linha[strcspn(linha, \"\\n\")] = '\\0';\n    ...\n}\n\nint c;     // int, não char!\nwhile ((c = fgetc(f)) != EOF) ...\n```",
+   "fala": "Para ler linha a linha, f gets até devolver NULL, tirando o barra n de cada linha. E carácter a carácter, f get c até EOF. Repara que c é int, e não char: o EOF é um valor especial que tem de ser diferente de todos os caracteres possíveis.",
+   "inicio": 164.0,
+   "fim": 178.82,
    "frases": [
     [
-     96.73,
-     98.87
+     164.0,
+     168.41
     ],
     [
-     99.12,
-     104.6
+     168.66,
+     171.5
     ],
     [
-     104.85,
-     108.27
+     171.75,
+     173.78
     ],
     [
-     108.52,
-     111.04
+     174.03,
+     178.12
     ]
    ]
   },
   {
-   "titulo": "Resumo e fim da UC",
-   "corpo": "- `fopen` → testar `NULL` → usar → `fclose`\n- `\"w\"` apaga, `\"a\"` acrescenta\n- Ler enquanto a leitura tiver sucesso\n- Próximo passo: **quiz do módulo 8**, **Prova Intercalar 2** e o **trabalho prático**",
-   "fala": "Resumindo: abres, testas o NULL, usas e fechas. O modo w apaga, o a acrescenta. E lês enquanto a leitura tiver sucesso. Com esta aula terminas o programa de Algoritmia e Programação! Agora faz o quiz do módulo oito, a Prova Intercalar dois, e o trabalho prático, que junta tudo o que aprendeste. Bom trabalho!",
-   "inicio": 111.74,
-   "fim": 132.25,
+   "titulo": "CSV",
+   "corpo": "```\nnumero;nome;media\n1234;Ana Silva;15.40\n1235;Rui Costa;11.00\n```\n\n```c\nfscanf(f, \"%d;%49[^;];%lf\\n\", ...)\n```\n\n`%[^;]` → tudo até ao próximo `;`",
+   "fala": "Um formato muito usado é o CSV: uma linha por registo, campos separados por ponto e vírgula. Abre-se diretamente no Excel ou no LibreOffice. Para ler nomes com espaços, como Ana Silva, usa-se percentagem, parêntese reto, acento circunflexo, ponto e vírgula: lê tudo até ao próximo ponto e vírgula.",
+   "inicio": 178.82,
+   "fim": 197.48,
    "frases": [
     [
-     111.74,
-     112.82
+     178.82,
+     180.86
     ],
     [
-     113.07,
-     115.68
+     181.11,
+     184.45
     ],
     [
-     115.93,
-     118.36
+     184.7,
+     187.34
     ],
     [
-     118.61,
-     121.14
+     187.59,
+     194.14
     ],
     [
-     121.39,
-     124.78
+     194.39,
+     196.78
+    ]
+   ]
+  },
+  {
+   "titulo": "Guardar a turma",
+   "corpo": "```c\nint guardar(const char fich[],\n            const Aluno t[], int n) {\n    FILE *f = fopen(fich, \"w\");\n    if (f == NULL) return 0;\n    fprintf(f, \"numero;nome;media\\n\");\n    for (int i = 0; i < n; i++)\n        fprintf(f, \"%d;%s;%.2f\\n\", t[i].numero,\n                t[i].nome, t[i].media);\n    fclose(f);\n    return 1;\n}\n```",
+   "fala": "Juntando tudo: uma função que guarda a turma. Abre com w, porque vai escrever a turma toda e substituir a versão anterior. Escreve o cabeçalho, depois uma linha por aluno, e fecha. Devolve um se correu bem, zero se não.",
+   "inicio": 197.48,
+   "fim": 212.07,
+   "frases": [
+    [
+     197.48,
+     198.81
     ],
     [
-     125.03,
-     130.8
+     199.06,
+     200.85
     ],
     [
-     131.05,
-     132.25
+     201.1,
+     205.34
+    ],
+    [
+     205.59,
+     208.86
+    ],
+    [
+     209.11,
+     211.37
+    ]
+   ]
+  },
+  {
+   "titulo": "Carregar a turma",
+   "corpo": "```c\nFILE *f = fopen(fich, \"r\");\nif (f == NULL) return 0;     // 1.ª vez: vazia\nfgets(cab, sizeof(cab), f);  // salta cabeçalho\nwhile (n < max && fscanf(f,\n       \"%d;%49[^;];%lf\\n\", ...) == 3)\n    n++;\nfclose(f);\nreturn n;\n```",
+   "fala": "E a função que carrega. Se o ficheiro não existir, é a primeira execução, e devolve zero alunos. Senão, salta o cabeçalho e lê alunos enquanto houver espaço e o f scan f ler os três campos. Devolve quantos leu.",
+   "inicio": 212.07,
+   "fim": 226.17,
+   "frases": [
+    [
+     212.07,
+     213.73
+    ],
+    [
+     213.98,
+     218.02
+    ],
+    [
+     218.27,
+     223.85
+    ],
+    [
+     224.1,
+     225.47
+    ]
+   ]
+  },
+  {
+   "titulo": "O padrão universal",
+   "corpo": "1. **Carregar** tudo no início\n2. **Trabalhar** com o vetor em memória\n3. **Guardar** tudo no fim\n\n→ corre várias vezes: os dados **ficam**",
+   "fala": "O padrão é universal: carregar tudo no início, trabalhar com o vetor em memória, guardar tudo no fim. Corre o programa várias vezes, e a turma vai crescendo, porque cada execução começa com os dados da anterior. Abre o ficheiro no LibreOffice, e vês a tabela.",
+   "inicio": 226.17,
+   "fim": 241.53,
+   "frases": [
+    [
+     226.17,
+     227.9
+    ],
+    [
+     228.15,
+     232.35
+    ],
+    [
+     232.6,
+     237.85
+    ],
+    [
+     238.1,
+     240.83
+    ]
+   ]
+  },
+  {
+   "titulo": "Binários",
+   "corpo": "```c\nfwrite(turma, sizeof(Aluno), n, f);\nfread(turma, sizeof(Aluno), n, f);\nfseek(f, k * sizeof(Aluno), SEEK_SET);\n```\n\n- Código curto, compacto\n- Acesso direto ao registo k\n- Não legível",
+   "fala": "Nos ficheiros binários, f write e f read guardam e leem estruturas inteiras, tal como estão na memória, numa só linha. É compacto, e como todos os registos têm o mesmo tamanho, podes saltar diretamente para o registo k com f seek. É o princípio de como as bases de dados guardam tabelas. O preço: não se lê num editor.",
+   "inicio": 241.53,
+   "fim": 260.98,
+   "frases": [
+    [
+     241.53,
+     248.11
+    ],
+    [
+     248.36,
+     254.16
+    ],
+    [
+     254.41,
+     257.21
+    ],
+    [
+     257.46,
+     258.52
+    ],
+    [
+     258.77,
+     260.28
+    ]
+   ]
+  },
+  {
+   "titulo": "Erros comuns",
+   "corpo": "- Não verificar `NULL`\n- `\"w\"` em vez de `\"a\"` → **apaga**\n- Esquecer `fclose`\n- `while (!feof(f))`\n- `%s` com espaços\n- Ficheiro noutra pasta",
+   "fala": "Os erros comuns: não verificar o NULL. Abrir com w quando querias acrescentar, e perder tudo. Esquecer o f close. Controlar o ciclo com f e o f. Ler nomes com espaços com percentagem s. E procurar o ficheiro na pasta errada: ele fica na pasta de trabalho do programa.",
+   "inicio": 260.98,
+   "fim": 280.5,
+   "frases": [
+    [
+     260.98,
+     262.41
+    ],
+    [
+     262.66,
+     264.03
+    ],
+    [
+     264.28,
+     267.51
+    ],
+    [
+     267.76,
+     269.16
+    ],
+    [
+     269.41,
+     272.05
+    ],
+    [
+     272.3,
+     274.78
+    ],
+    [
+     275.03,
+     277.39
+    ],
+    [
+     277.64,
+     279.8
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo e despedida",
+   "corpo": "- RAM volátil · ficheiros persistentes\n- `fopen` → `NULL`? → usar → `fclose`\n- `\"r\"` · **`\"w\"` apaga** · `\"a\"` acrescenta\n- Ciclos pelo **valor devolvido**\n- Carregar → trabalhar → guardar\n\nTens todas as peças para um projeto completo!",
+   "fala": "Resumindo. A RAM é volátil e os ficheiros são persistentes. Abre, verifica o NULL, usa, e fecha. Cuidado com o w, que apaga. Controla os ciclos pelo valor devolvido. E o padrão: carregar, trabalhar, guardar. E com isto, terminámos Algoritmia e Programação! Tens agora todas as peças para um projeto completo: estruturas, vetores, funções, bibliotecas e ficheiros. Faz o desafio da pauta, e depois inventa um projeto teu. Parabéns pelo caminho até aqui!",
+   "inicio": 280.5,
+   "fim": 311.56,
+   "frases": [
+    [
+     280.5,
+     281.58
+    ],
+    [
+     281.83,
+     285.1
+    ],
+    [
+     285.35,
+     288.02
+    ],
+    [
+     288.27,
+     290.18
+    ],
+    [
+     290.43,
+     292.69
+    ],
+    [
+     292.94,
+     294.1
+    ],
+    [
+     294.35,
+     296.38
+    ],
+    [
+     296.63,
+     299.73
+    ],
+    [
+     299.98,
+     302.81
+    ],
+    [
+     303.06,
+     306.43
+    ],
+    [
+     306.68,
+     309.6
+    ],
+    [
+     309.85,
+     311.56
     ]
    ]
   }
  ],
- "origem": "f593f4571a2b32349df275b5feb852a4c3bf4d01"
+ "origem": "025bc83923a11267435f2f9fbbe4490586f1cc79"
 }

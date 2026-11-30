@@ -1,275 +1,555 @@
 {
- "duracao": 142.26,
+ "duracao": 316.53,
  "cenas": [
   {
    "titulo": "Funções",
-   "corpo": "Módulo 7 · Aula 12\n\n- Definir e chamar\n- Protótipos\n- Parâmetros\n- Escopo\n- Recursividade",
-   "fala": "Olá! À medida que os programas crescem, pôr tudo no main torna-os ilegíveis. Hoje vamos aprender a dividir o código em funções. É a decomposição de problemas da primeira aula, agora em C.",
+   "corpo": "Módulo 7 · Aula 12\n\n- Porque precisamos de funções\n- Definir, chamar, devolver\n- Protótipos\n- Passagem por valor e por referência\n- Escopo e recursividade",
+   "fala": "Olá! Hoje aprendemos a organizar programas em funções. É a decomposição da primeira aula transformada em código: cada subproblema passa a ser uma função. Vamos ver como se definem, como se passam dados, onde vivem as variáveis, e uma introdução à recursividade.",
    "inicio": 0.0,
-   "fim": 11.79,
+   "fim": 16.17,
    "frases": [
     [
      0.0,
-     0.87
+     0.85
     ],
     [
-     1.12,
-     4.95
+     1.1,
+     3.92
     ],
     [
-     5.2,
-     7.72
+     4.17,
+     6.92
     ],
     [
-     7.97,
-     11.09
+     7.17,
+     9.33
+    ],
+    [
+     9.58,
+     15.47
     ]
    ]
   },
   {
-   "titulo": "Definir uma função",
-   "corpo": "```c\nfloat media(float a, float b, float c) {\n    return (a + b + c) / 3;\n}\n\nint main(void) {\n    float m = media(12, 15.5, 9);\n    printf(\"%.2f\\n\", m);\n}\n```",
-   "fala": "Uma função tem um tipo de retorno, um nome e parâmetros. Esta chama-se média, recebe três floats e devolve um float. O return termina a função e devolve o valor. No main, chamamos média com três argumentos, e guardamos o resultado.",
-   "inicio": 11.79,
-   "fim": 26.21,
+   "titulo": "Porquê funções?",
+   "corpo": "- **Reutilizar**: escreve uma vez, usa muitas\n- **Ler**: `if (ehPrimo(n))` diz o que faz\n- **Testar**: cada função sozinha\n- **Manter**: corrige num sítio só",
+   "fala": "Com tudo dentro da main, um programa de trezentas linhas fica ilegível e cheio de código repetido. As funções resolvem isso. Escreves uma vez e usas muitas. O código lê-se melhor: if é primo de n diz exatamente o que faz. Podes testar cada função sozinha. E corrigir um erro numa função corrige-o em todos os sítios onde é usada.",
+   "inicio": 16.17,
+   "fim": 36.63,
    "frases": [
     [
-     11.79,
-     15.15
+     16.17,
+     20.84
     ],
     [
-     15.4,
-     18.88
+     21.09,
+     22.84
     ],
     [
-     19.13,
-     21.41
+     23.09,
+     25.36
     ],
     [
-     21.66,
-     25.51
+     25.61,
+     27.14
+    ],
+    [
+     27.39,
+     29.8
+    ],
+    [
+     30.05,
+     32.17
+    ],
+    [
+     32.42,
+     35.93
     ]
    ]
   },
   {
-   "titulo": "void",
-   "corpo": "```c\nvoid linha(int n) {\n    for (int i = 0; i < n; i++) putchar('-');\n    putchar('\\n');\n}\n\nlinha(20);\n```\n\nNão devolve valor → tipo `void`",
-   "fala": "Uma função que não devolve nada tem tipo void. Esta desenha uma linha de traços com o comprimento pedido. Não tem return com valor; simplesmente faz o trabalho e termina.",
-   "inicio": 26.21,
-   "fim": 36.71,
+   "titulo": "Definição",
+   "corpo": "```c\ndouble media3(double a, double b, double c) {\n    return (a + b + c) / 3;\n}\n```\n\n- **tipo de retorno** · **nome** · **parâmetros**\n- `return` termina e devolve\n- `void` = não devolve nada",
+   "fala": "Uma função tem um tipo de retorno, um nome, uma lista de parâmetros e um corpo. Esta recebe três reais e devolve a média. O return termina a função imediatamente e devolve o valor. Se a função não devolver nada, o tipo é void.",
+   "inicio": 36.63,
+   "fim": 50.88,
    "frases": [
     [
-     26.21,
-     28.71
+     36.63,
+     40.97
     ],
     [
-     28.96,
-     31.78
+     41.22,
+     43.84
     ],
     [
-     32.03,
-     33.76
+     44.09,
+     47.01
     ],
     [
-     34.01,
-     36.01
+     47.26,
+     50.18
+    ]
+   ]
+  },
+  {
+   "titulo": "Chamar",
+   "corpo": "```c\ndouble m = media3(12, 15.5, 9);\nprintf(\"%.2f\", media3(n1, n2, n3));\n```\n\n1. Calcula os argumentos\n2. **Copia**-os para os parâmetros, pela ordem\n3. Executa até ao `return`\n4. A chamada é **substituída** pelo resultado",
+   "fala": "Quando chamas a função, os argumentos são copiados, pela ordem, para os parâmetros: a recebe doze, b quinze e meio, c nove. Os nomes não têm de coincidir. A função executa até ao return, e a chamada é substituída pelo valor devolvido. Por isso podes usá-la dentro de um print f ou de um if.",
+   "inicio": 50.88,
+   "fim": 69.09,
+   "frases": [
+    [
+     50.88,
+     55.17
+    ],
+    [
+     55.42,
+     58.41
+    ],
+    [
+     58.66,
+     60.65
+    ],
+    [
+     60.9,
+     65.21
+    ],
+    [
+     65.46,
+     68.39
+    ]
+   ]
+  },
+  {
+   "titulo": "main fica legível",
+   "corpo": "```c\nint lerNota(void) {\n    int x;\n    do scanf(\"%d\", &x);\n    while (x < 0 || x > 20);\n    return x;\n}\n\nint main(void) {\n    int n1 = lerNota();\n    int n2 = lerNota();\n```",
+   "fala": "Repara neste exemplo. A função lerNota pede uma nota até ser válida, e devolve-a. Não recebe nada, por isso tem void nos parâmetros. Na main, chamamos lerNota duas vezes. A validação está escrita uma só vez, e a main lê-se quase como o algoritmo em português.",
+   "inicio": 69.09,
+   "fim": 85.43,
+   "frases": [
+    [
+     69.09,
+     70.53
+    ],
+    [
+     70.78,
+     74.23
+    ],
+    [
+     74.48,
+     77.42
+    ],
+    [
+     77.67,
+     80.05
+    ],
+    [
+     80.3,
+     84.73
+    ]
+   ]
+  },
+  {
+   "titulo": "Vários return",
+   "corpo": "```c\nint ehPrimo(int n) {\n    if (n < 2) return 0;\n    for (int d = 2; d * d <= n; d++)\n        if (n % d == 0) return 0;\n    return 1;\n}\n```\n\nTodos os caminhos → um `return`",
+   "fala": "Uma função pode ter vários return, e o primeiro a ser executado termina-a. Aqui, se encontrar um divisor, sai logo com zero. Se o ciclo acabar sem encontrar nenhum, devolve um. Atenção: numa função que não é void, todos os caminhos têm de chegar a um return. Senão, devolve lixo.",
+   "inicio": 85.43,
+   "fim": 102.77,
+   "frases": [
+    [
+     85.43,
+     88.97
+    ],
+    [
+     89.22,
+     92.22
+    ],
+    [
+     92.47,
+     95.01
+    ],
+    [
+     95.26,
+     96.31
+    ],
+    [
+     96.56,
+     100.21
+    ],
+    [
+     100.46,
+     102.07
     ]
    ]
   },
   {
    "titulo": "Protótipos",
-   "corpo": "```c\nint maior(int a, int b);      /* protótipo */\n\nint main(void) {\n    printf(\"%d\\n\", maior(3, 8));\n}\n\nint maior(int a, int b) {     /* definição */\n    return a > b ? a : b;\n}\n```",
-   "fala": "O compilador lê o ficheiro de cima para baixo. Se chamares uma função antes de a definir, tens de a declarar primeiro, com um protótipo: a primeira linha da função, terminada em ponto e vírgula. Assim podes ter o main no topo e as funções em baixo.",
-   "inicio": 36.71,
-   "fim": 51.39,
+   "corpo": "```c\ndouble media3(double a, double b, double c);\nint ehPrimo(int n);\n\nint main(void) {\n    ... media3(...) ...\n}\n\ndouble media3(...) { ... }\nint ehPrimo(int n) { ... }\n```",
+   "fala": "O compilador lê de cima para baixo. Se a main chama uma função que só aparece depois, ele não sabe que tipos tem. A solução é o protótipo: só o cabeçalho, com ponto e vírgula, no início do ficheiro. As definições completas vêm depois. Os protótipos funcionam como um índice do programa. E na próxima aula vais ver que é exatamente isso que está dentro do stdio ponto h.",
+   "inicio": 102.77,
+   "fim": 124.53,
    "frases": [
     [
-     36.71,
-     39.21
+     102.77,
+     104.74
     ],
     [
-     39.46,
-     43.9
+     104.99,
+     108.88
     ],
     [
-     44.15,
-     47.37
+     109.13,
+     110.8
     ],
     [
-     47.62,
-     50.69
+     111.05,
+     114.36
+    ],
+    [
+     114.61,
+     116.91
+    ],
+    [
+     117.16,
+     119.77
+    ],
+    [
+     120.02,
+     123.83
     ]
    ]
   },
   {
-   "titulo": "Parâmetros",
-   "corpo": "- **Por valor** → a função recebe uma cópia (padrão)\n- **Por referência** → recebe o endereço (`int *p`)\n- **Vetores** → passam sempre o endereço\n\n```c\nint soma(const int v[], int n);\n```\n\n`const` → a função não altera o vetor",
-   "fala": "Os parâmetros são passados por valor: a função recebe uma cópia. Para alterar o original, passas o endereço, como vimos nos apontadores. Os vetores são sempre passados por endereço, por isso a função também precisa de receber o tamanho. E o const garante que a função só lê o vetor, sem o alterar.",
-   "inicio": 51.39,
-   "fim": 68.91,
+   "titulo": "Passagem por valor",
+   "corpo": "```c\nvoid dobrar(int x) { x = x * 2; }\ndobrar(n);          // n não muda\n\nint dobro(int x) { return x * 2; }\nn = dobro(n);       // ✓\n```\n\nOs argumentos são **cópias**: uma proteção",
+   "fala": "Em C, os argumentos são sempre copiados. Se a função alterar o parâmetro, altera a cópia, e o original fica igual. Isto é uma proteção: podes chamar qualquer função sabendo que ela não te estraga as variáveis. Se quiseres o resultado, a função devolve-o com return.",
+   "inicio": 124.53,
+   "fim": 140.85,
    "frases": [
     [
-     51.39,
-     53.53
+     124.53,
+     127.07
     ],
     [
-     53.78,
-     55.49
+     127.32,
+     131.5
     ],
     [
-     55.74,
-     59.75
+     131.75,
+     133.17
     ],
     [
-     60.0,
-     64.57
+     133.42,
+     136.9
     ],
     [
-     64.82,
-     68.21
+     137.15,
+     140.15
     ]
    ]
   },
   {
-   "titulo": "Escopo",
-   "corpo": "```c\nint contador = 0;          /* global */\n\nvoid incrementar(void) {\n    int passo = 1;         /* local */\n    contador += passo;\n}\n/* passo não existe fora da função */\n```\n\nEvita globais: passa dados por parâmetro.",
-   "fala": "O escopo é a zona onde uma variável existe. As variáveis locais, declaradas dentro de uma função, só existem lá dentro, e desaparecem quando a função termina. As globais, declaradas fora, são visíveis em todo o ficheiro. Evita globais: fica difícil saber que função alterou o quê.",
-   "inicio": 68.91,
-   "fim": 86.96,
+   "titulo": "Passagem por referência",
+   "corpo": "```c\nvoid dobrar(int *x) { *x = *x * 2; }\ndobrar(&n);         // n muda\n```\n\n**Regra**: calcula → `return`\nAltera o original / vários resultados → **apontadores**",
+   "fala": "Quando a função tem mesmo de alterar o original, passas o endereço, como vimos na aula de apontadores. A regra prática é esta: se a função só calcula, devolve o resultado com return. Usa apontadores só quando precisas de alterar o original, ou de devolver vários valores.",
+   "inicio": 140.85,
+   "fim": 156.81,
    "frases": [
     [
-     68.91,
-     71.73
+     140.85,
+     146.01
     ],
     [
-     71.98,
-     77.97
+     146.26,
+     148.09
     ],
     [
-     78.22,
-     81.75
+     148.34,
+     151.35
     ],
     [
-     82.0,
-     83.44
-    ],
-    [
-     83.69,
-     86.26
+     151.6,
+     156.11
     ]
    ]
   },
   {
-   "titulo": "static e recursividade",
-   "corpo": "```c\nvoid chamadas(void) {\n    static int n = 0;   /* guarda o valor */\n    printf(\"Chamada %d\\n\", ++n);\n}\n\nlong fatorial(int n) {\n    if (n <= 1) return 1;        /* caso base */\n    return n * fatorial(n - 1);\n}\n```",
-   "fala": "Uma variável local static mantém o valor entre chamadas: é inicializada uma só vez. E uma função pode chamar-se a si própria, o que se chama recursividade. O fatorial de n é n vezes o fatorial de n menos um. O caso base, n menor ou igual a um, é essencial: sem ele, a recursão nunca termina.",
-   "inicio": 86.96,
-   "fim": 107.26,
+   "titulo": "Vetores e strings",
+   "corpo": "```c\ndouble media(const double v[], int n);\nvoid ordenar(int v[], int n);\nint contaVogais(const char s[]);\n```\n\n- Vetor = endereço → pode ser **alterado**\n- Passa o **tamanho** (strings não: `'\\0'`)\n- `const` → promessa de não alterar",
+   "fala": "Um vetor passa sempre como endereço. Por isso a função pode alterá-lo, como a ordenar, e tens de passar o tamanho à parte. As strings não precisam, porque têm o terminador. A palavra const promete que a função não altera o vetor: se tentar, o compilador dá erro. Usa-a sempre que a função só lê.",
+   "inicio": 156.81,
+   "fim": 175.04,
    "frases": [
     [
-     86.96,
-     90.05
+     156.81,
+     159.06
     ],
     [
-     90.3,
-     92.26
+     159.31,
+     163.69
     ],
     [
-     92.51,
-     96.1
+     163.94,
+     166.62
     ],
     [
-     96.35,
-     99.85
+     166.87,
+     169.84
     ],
     [
-     100.1,
-     103.82
+     170.09,
+     172.09
     ],
     [
-     104.07,
-     106.56
+     172.34,
+     174.34
+    ]
+   ]
+  },
+  {
+   "titulo": "Estruturas",
+   "corpo": "```c\nvoid mostrar(Aluno a);              // cópia\nvoid bonificar(Aluno *a, double b); // altera\nAluno lerAluno(void);               // devolve uma struct\n```",
+   "fala": "As estruturas, ao contrário dos vetores, passam por valor: são copiadas inteiras. Para alterar, ou para não copiar estruturas grandes, usas um apontador. E uma função pode devolver uma estrutura inteira, o que é uma forma elegante de devolver vários valores sem apontadores.",
+   "inicio": 175.04,
+   "fim": 191.14,
+   "frases": [
+    [
+     175.04,
+     178.37
+    ],
+    [
+     178.62,
+     180.39
+    ],
+    [
+     180.64,
+     184.42
+    ],
+    [
+     184.67,
+     190.44
+    ]
+   ]
+  },
+  {
+   "titulo": "Variáveis locais",
+   "corpo": "```c\nint quadrado(int x) {\n    int r = x * x;      // r e x: locais\n    return r;\n}\nint main(void) {\n    int r = 3;          // outro r\n    quadrado(r);        // r continua 3\n}\n```\n\nNascem na chamada, **morrem** no fim",
+   "fala": "Uma variável declarada dentro de uma função é local. Só é visível dentro dela, nasce quando a função é chamada e morre quando termina. Os parâmetros também são locais. Por isso, duas funções podem ter variáveis com o mesmo nome, sem conflito. E por isso nunca deves devolver o endereço de uma variável local: ela deixa de existir.",
+   "inicio": 191.14,
+   "fim": 210.68,
+   "frases": [
+    [
+     191.14,
+     193.98
+    ],
+    [
+     194.23,
+     198.15
+    ],
+    [
+     198.4,
+     200.33
+    ],
+    [
+     200.58,
+     204.73
+    ],
+    [
+     204.98,
+     208.19
+    ],
+    [
+     208.44,
+     209.98
+    ]
+   ]
+  },
+  {
+   "titulo": "Globais e static",
+   "corpo": "**Global**: fora das funções, visível em todo o lado\n→ qualquer função a pode estragar: **evita**\n\n**static** local: mantém o valor entre chamadas\n```c\nint proximo(void) {\n    static int n = 0;\n    return ++n;     // 1, 2, 3…\n}\n```",
+   "fala": "Uma variável declarada fora das funções é global: visível e alterável em todo o programa. Parece prático, mas quando o valor está errado é difícil descobrir quem o estragou. Evita as globais. Já uma variável local static só é visível na função, mas não morre: mantém o valor entre chamadas. Esta função devolve um, depois dois, depois três.",
+   "inicio": 210.68,
+   "fim": 233.33,
+   "frases": [
+    [
+     210.68,
+     213.67
+    ],
+    [
+     213.92,
+     216.43
+    ],
+    [
+     216.68,
+     220.62
+    ],
+    [
+     220.87,
+     222.39
+    ],
+    [
+     222.64,
+     226.65
+    ],
+    [
+     226.9,
+     228.76
+    ],
+    [
+     229.01,
+     232.63
+    ]
+   ]
+  },
+  {
+   "titulo": "Recursividade",
+   "corpo": "```c\nlong fatorial(int n) {\n    if (n == 0) return 1;          // caso base\n    return n * fatorial(n - 1);    // caso recursivo\n}\n```\n\nSem caso base → *stack overflow*",
+   "fala": "Uma função recursiva chama-se a si própria. O fatorial de n é n vezes o fatorial de n menos um, e o fatorial de zero é um. Toda a função recursiva precisa de um caso base, que responde sem nova chamada, e de um caso recursivo, que chama a função com um problema mais pequeno. Sem caso base, chama-se infinitamente até esgotar a memória.",
+   "inicio": 233.33,
+   "fim": 253.1,
+   "frases": [
+    [
+     233.33,
+     235.84
+    ],
+    [
+     236.09,
+     241.49
+    ],
+    [
+     241.74,
+     248.94
+    ],
+    [
+     249.19,
+     252.4
+    ]
+   ]
+  },
+  {
+   "titulo": "Traçado: fatorial(3)",
+   "corpo": "```\nfatorial(3) = 3 * fatorial(2)\n              2 * fatorial(1)\n                  1 * fatorial(0)\n                      = 1\n                  = 1\n              = 2\n            = 6\n```",
+   "fala": "Vamos ver fatorial de três. Chama fatorial de dois, que chama fatorial de um, que chama fatorial de zero. Esse é o caso base: devolve um. Depois as chamadas desempilham-se: um vezes um dá um, dois vezes um dá dois, três vezes dois dá seis.",
+   "inicio": 253.1,
+   "fim": 269.37,
+   "frases": [
+    [
+     253.1,
+     255.04
+    ],
+    [
+     255.29,
+     259.42
+    ],
+    [
+     259.67,
+     261.16
+    ],
+    [
+     261.41,
+     262.4
+    ],
+    [
+     262.65,
+     264.55
+    ],
+    [
+     264.8,
+     268.67
     ]
    ]
   },
   {
    "titulo": "Boas práticas",
-   "corpo": "- Uma função, **uma** tarefa\n- Nomes com verbo: `calcular_media`, `ler_aluno`\n- Curtas: cabem num ecrã\n- Funções de cálculo **devolvem**, não fazem `printf`",
-   "fala": "Quatro boas práticas. Uma função faz uma só tarefa. O nome começa por um verbo: calcular média, ler aluno. Funções curtas, que caibam num ecrã. E as funções de cálculo devolvem o resultado em vez de o escrever: quem chama decide o que fazer com ele.",
-   "inicio": 107.26,
-   "fim": 123.98,
+   "corpo": "- **Uma função, uma tarefa**\n- Curta: cabe no ecrã\n- Nomes com **verbos**: `calcularMedia`, `ehPrimo`\n- Funções de cálculo **sem printf**\n- `const` · **sem globais**",
+   "fala": "Algumas boas práticas. Uma função, uma tarefa: se precisas de um e para a descrever, divide-a. Funções curtas. Nomes com verbos. Funções de cálculo sem print f: devolvem o resultado e quem chama decide se o mostra. Usa const, e evita globais.",
+   "inicio": 269.37,
+   "fim": 287.99,
    "frases": [
     [
-     107.26,
-     108.8
+     269.37,
+     271.22
     ],
     [
-     109.05,
-     111.0
+     271.47,
+     273.35
     ],
     [
-     111.25,
-     113.06
+     273.6,
+     276.21
     ],
     [
-     113.31,
-     115.23
+     276.46,
+     277.91
     ],
     [
-     115.48,
-     117.74
+     278.16,
+     279.51
     ],
     [
-     117.99,
-     121.34
+     279.76,
+     281.93
     ],
     [
-     121.59,
-     123.28
+     282.18,
+     284.83
+    ],
+    [
+     285.08,
+     287.29
     ]
    ]
   },
   {
    "titulo": "Resumo",
-   "corpo": "- tipo nome(parâmetros) { … return … }\n- `void` quando não devolve nada\n- Protótipo antes de usar\n- Locais vivem só na função\n- Recursividade precisa de caso base",
-   "fala": "Resumindo: uma função tem tipo, nome e parâmetros. Void quando não devolve nada. Declara o protótipo antes de usar. As variáveis locais só existem dentro da função. E a recursividade precisa sempre de um caso base. Nos exercícios abaixo tens a função é primo. Até à próxima!",
-   "inicio": 123.98,
-   "fim": 142.26,
+   "corpo": "- Tipo, nome, parâmetros, `return`\n- **Protótipos** no início\n- Por valor = cópia · por referência = endereço\n- Vetores: endereço + tamanho\n- Locais morrem · globais evitam-se · static persiste\n- Recursão: **caso base**",
+   "fala": "Resumindo. Uma função tem tipo, nome, parâmetros e return. Os protótipos vão no início. Os argumentos passam por valor; para alterar o original, passa o endereço. Os vetores passam como endereço, com o tamanho à parte. As variáveis locais morrem no fim da chamada, as globais evitam-se, e as static persistem. E a recursão precisa sempre de um caso base. No texto tens o desafio do Fibonacci, que mostra porque a recursão nem sempre é eficiente. Até à próxima!",
+   "inicio": 287.99,
+   "fim": 316.53,
    "frases": [
     [
-     123.98,
-     125.01
+     287.99,
+     289.07
     ],
     [
-     125.26,
-     127.84
+     289.32,
+     292.4
     ],
     [
-     128.09,
-     129.74
+     292.65,
+     294.51
     ],
     [
-     129.99,
-     131.94
+     294.76,
+     296.58
     ],
     [
-     132.19,
-     134.87
+     296.83,
+     299.35
     ],
     [
-     135.12,
-     137.79
+     299.6,
+     302.5
     ],
     [
-     138.04,
-     140.74
+     302.75,
+     307.59
     ],
     [
-     140.99,
-     142.26
+     307.84,
+     310.29
+    ],
+    [
+     310.54,
+     314.98
+    ],
+    [
+     315.23,
+     316.53
     ]
    ]
   }
  ],
- "origem": "cd02f99e9390d7135c690bc509758139c3393361"
+ "origem": "cad1c86c6c329581167af59020f3f82d5a37bdba"
 }

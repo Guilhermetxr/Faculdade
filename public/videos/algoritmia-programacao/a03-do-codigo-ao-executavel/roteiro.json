@@ -1,275 +1,669 @@
 {
- "duracao": 156.47,
+ "duracao": 398.2,
  "cenas": [
   {
    "titulo": "Do código ao executável",
-   "corpo": "Módulo 2 · Aula 3\n\n- O primeiro programa em C\n- As fases até ao executável\n- Tipos de erro",
-   "fala": "Olá! Hoje começamos a programar a sério, em linguagem C. Vamos escrever o primeiro programa, perceber cada linha, e ver o caminho que o código faz até se tornar um programa que o computador executa.",
+   "corpo": "Módulo 2 · Aula 3\n\n- Porquê C\n- Preparar o ambiente\n- O primeiro programa, linha a linha\n- As fases até ao executável\n- Tipos de erro e como os ler",
+   "fala": "Olá! Hoje começamos a programar a sério, em linguagem C. Vamos preparar o computador, escrever o primeiro programa, perceber cada linha, e ver o caminho que o código faz até se tornar um programa que corre. E vamos aprender a ler as mensagens de erro, que vão ser as tuas companheiras durante todo o curso.",
    "inicio": 0.0,
-   "fim": 12.09,
+   "fim": 17.46,
    "frases": [
     [
      0.0,
-     0.85
+     0.86
     ],
     [
-     1.1,
-     4.17
+     1.11,
+     4.08
     ],
     [
-     4.42,
-     11.39
+     4.33,
+     11.77
+    ],
+    [
+     12.02,
+     16.76
     ]
    ]
   },
   {
    "titulo": "Porquê C?",
-   "corpo": "- Criado por Dennis Ritchie, anos 70, para o Unix\n- Sistemas operativos, Arduino, bases de dados\n- Obriga a perceber a **memória**\n- Depois do C, as outras linguagens ficam fáceis",
-   "fala": "O C foi criado por Dennis Ritchie no início dos anos setenta, para escrever o sistema operativo Unix. Ainda hoje está em sistemas operativos, em microcontroladores como o Arduino e em bases de dados. Aprender C obriga-te a perceber o que o computador faz com a memória, e isso facilita qualquer linguagem que aprendas depois.",
-   "inicio": 12.09,
-   "fim": 28.8,
+   "corpo": "- Dennis Ritchie, 1972, para o **Unix**\n- Núcleo de Linux, Windows, macOS\n- Bases de dados, Arduino, Python…\n- **Não esconde nada**: tu geres a memória",
+   "fala": "O C foi criado por Dennis Ritchie, no início dos anos setenta, para escrever o Unix. Ainda hoje, o núcleo do Linux, do Windows e do macOS está escrito em C, tal como bases de dados, o firmware do Arduino e até o interpretador oficial do Python. Para quem aprende, o C tem uma grande vantagem: não esconde nada. Obriga-te a perceber o que o computador faz realmente, e depois qualquer outra linguagem fica fácil.",
+   "inicio": 17.46,
+   "fim": 41.47,
    "frases": [
     [
-     12.09,
-     16.97
+     17.46,
+     22.01
     ],
     [
-     17.22,
-     21.9
+     22.26,
+     30.79
     ],
     [
-     22.15,
-     28.1
+     31.04,
+     33.77
+    ],
+    [
+     34.02,
+     35.27
+    ],
+    [
+     35.52,
+     40.77
+    ]
+   ]
+  },
+  {
+   "titulo": "Compilado vs interpretado",
+   "corpo": "**Compilado** (C)\n- Traduzido **todo** antes de correr\n- Muito rápido\n\n**Interpretado** (Python)\n- Lido e executado linha a linha\n- Mais cómodo para experimentar",
+   "fala": "O C é uma linguagem compilada. Antes de correr, o programa é traduzido por inteiro para a linguagem máquina do processador. Outras linguagens, como o Python, são interpretadas: um programa lê o código e executa-o linha a linha. Os compilados são muito mais rápidos; os interpretados são mais cómodos para experimentar.",
+   "inicio": 41.47,
+   "fim": 61.41,
+   "frases": [
+    [
+     41.47,
+     43.7
+    ],
+    [
+     43.95,
+     48.24
+    ],
+    [
+     48.49,
+     51.96
+    ],
+    [
+     52.21,
+     55.45
+    ],
+    [
+     55.7,
+     57.76
+    ],
+    [
+     58.01,
+     60.71
+    ]
+   ]
+  },
+  {
+   "titulo": "Preparar o ambiente",
+   "corpo": "- **Editor**: VS Code + extensão C/C++\n- **Compilador**: GCC\n  - Linux: `sudo pacman -S gcc`\n  - Windows: MSYS2 ou Code::Blocks\n- Confirmar: `gcc --version`",
+   "fala": "Precisas de duas coisas: um editor e um compilador. Como editor, o VS Code com a extensão de C e C++ é uma boa escolha. Como compilador, o GCC. No Linux instala-se com o gestor de pacotes; no Windows, com o MSYS2, ou usando o Code::Blocks, que já traz compilador. Para confirmar que está instalado, escreve gcc traço traço version no terminal.",
+   "inicio": 61.41,
+   "fim": 84.2,
+   "frases": [
+    [
+     61.41,
+     63.16
+    ],
+    [
+     63.41,
+     65.12
+    ],
+    [
+     65.37,
+     69.83
+    ],
+    [
+     70.08,
+     72.07
+    ],
+    [
+     72.32,
+     74.73
+    ],
+    [
+     74.98,
+     79.24
+    ],
+    [
+     79.49,
+     83.5
     ]
    ]
   },
   {
    "titulo": "O primeiro programa",
-   "corpo": "```c\n#include <stdio.h>\n\nint main(void) {\n    printf(\"Olá, Mirandela!\\n\");\n    return 0;\n}\n```",
-   "fala": "Este é o primeiro programa. Ele escreve uma frase no ecrã. Parece pouco, mas tem tudo o que um programa em C precisa. Vamos ver linha a linha.",
-   "inicio": 28.8,
-   "fim": 38.12,
+   "corpo": "```c\n#include <stdio.h>\n\nint main(void) {\n    printf(\"Olá, Mirandela!\\n\");\n    return 0;\n}\n```\n\n```bash\ngcc -Wall ola.c -o ola\n./ola\n```",
+   "fala": "Este é o primeiro programa. Grava-o como ola ponto c. Depois compila com gcc traço Wall ola ponto c traço o ola, e executa com ponto barra ola. Aparece Olá, Mirandela no ecrã. Parece pouco, mas tem tudo o que um programa em C precisa. Vamos ver linha a linha.",
+   "inicio": 84.2,
+   "fim": 101.11,
    "frases": [
     [
-     28.8,
-     30.38
+     84.2,
+     85.82
     ],
     [
-     30.63,
-     32.33
+     86.07,
+     87.8
     ],
     [
-     32.58,
-     35.54
+     88.05,
+     92.88
     ],
     [
-     35.79,
-     37.42
+     93.13,
+     95.18
+    ],
+    [
+     95.43,
+     98.5
+    ],
+    [
+     98.75,
+     100.41
     ]
    ]
   },
   {
-   "titulo": "Linha a linha",
-   "corpo": "- `#include <stdio.h>` → biblioteca de entrada e saída\n- `int main(void)` → onde o programa começa\n- `{ }` → o bloco de instruções\n- `printf(...)` → escreve no ecrã; `\\n` muda de linha\n- `;` → fim de cada instrução\n- `return 0;` → terminou sem erros",
-   "fala": "O include traz a biblioteca de entrada e saída, onde está o print f. A função main é o ponto de entrada: todo o programa em C começa aqui. As chavetas delimitam o bloco. O print f escreve no ecrã, e a barra n muda de linha. O ponto e vírgula termina cada instrução; esquecê-lo é o erro mais comum de quem começa. E o return zero diz ao sistema que tudo correu bem.",
-   "inicio": 38.12,
-   "fim": 61.25,
+   "titulo": "Linha a linha (1)",
+   "corpo": "- `#include <stdio.h>`\n  → biblioteca de entrada e saída\n- `int main(void)`\n  → **ponto de entrada**: tudo começa aqui\n  → `int`: devolve um inteiro ao sistema\n  → `void`: não recebe parâmetros",
+   "fala": "O include traz a biblioteca de entrada e saída padrão, onde estão o print f e o scan f. Sem ela, o compilador não sabe o que é print f. Depois, int main void define a função main, o ponto de entrada. Todo o programa em C começa a executar na primeira linha da main. O int diz que devolve um inteiro ao sistema operativo, e o void diz que não recebe nada.",
+   "inicio": 101.11,
+   "fim": 121.98,
    "frases": [
     [
-     38.12,
-     42.1
+     101.11,
+     106.02
     ],
     [
-     42.35,
-     44.4
+     106.27,
+     109.36
     ],
     [
-     44.65,
-     46.61
+     109.61,
+     113.09
     ],
     [
-     46.86,
-     48.66
+     113.34,
+     116.64
     ],
     [
-     48.91,
-     52.31
+     116.89,
+     121.28
+    ]
+   ]
+  },
+  {
+   "titulo": "Linha a linha (2)",
+   "corpo": "- `{ }` → o bloco de instruções\n- `printf(...)` → escreve no ecrã\n- `\\n` → muda de linha\n- `;` → termina cada instrução\n- `return 0;` → \"correu tudo bem\"",
+   "fala": "As chavetas delimitam o bloco. O print f escreve no ecrã, e a barra n é uma sequência de escape que muda de linha. O ponto e vírgula termina cada instrução: esquecê-lo é o erro número um de quem começa. E o return zero diz ao sistema que tudo correu bem. Por convenção, qualquer outro valor indica um erro.",
+   "inicio": 121.98,
+   "fim": 140.23,
+   "frases": [
+    [
+     121.98,
+     123.75
     ],
     [
-     52.56,
-     55.05
+     124.0,
+     128.81
     ],
     [
-     55.3,
-     57.7
+     129.06,
+     131.32
     ],
     [
-     57.95,
-     60.55
+     131.57,
+     133.72
+    ],
+    [
+     133.97,
+     136.44
+    ],
+    [
+     136.69,
+     139.53
+    ]
+   ]
+  },
+  {
+   "titulo": "Sequências de escape",
+   "corpo": "| Escreves | Aparece |\n|---|---|\n| `\\n` | nova linha |\n| `\\t` | tabulação |\n| `\\\"` | aspas |\n| `\\\\` | barra invertida |\n| `%%` | % (no printf) |",
+   "fala": "Há outras sequências de escape. Barra t é uma tabulação, útil para alinhar colunas. Barra aspas mete aspas dentro do texto. Duas barras dão uma barra. E, dentro do print f, para escrever um sinal de percentagem escreves dois, porque o percentagem sozinho tem um significado especial, que vamos ver na próxima aula.",
+   "inicio": 140.23,
+   "fim": 158.83,
+   "frases": [
+    [
+     140.23,
+     142.0
+    ],
+    [
+     142.25,
+     145.55
+    ],
+    [
+     145.8,
+     148.05
+    ],
+    [
+     148.3,
+     149.95
+    ],
+    [
+     150.2,
+     158.13
     ]
    ]
   },
   {
    "titulo": "As fases",
-   "corpo": "1. **Edição** → escreves o ficheiro `.c`\n2. **Pré-processamento** → trata as linhas com `#`\n3. **Compilação** → C para código máquina (`.o`)\n4. **Ligação** → junta as bibliotecas → executável\n5. **Execução** → o sistema corre o programa",
-   "fala": "O ficheiro que escreves é código-fonte. Até ser executado, passa por várias fases. Na edição, escreves o código. No pré-processamento, são tratadas as linhas que começam por cardinal, como o include. Na compilação, o C é traduzido para código máquina. Na ligação, o linker junta o teu código com o das bibliotecas e produz o executável. Por fim, a execução.",
-   "inicio": 61.25,
-   "fim": 84.93,
+   "corpo": "1. **Edição** → `ola.c`\n2. **Pré-processamento** → trata os `#`\n3. **Compilação** → código objeto `ola.o`\n4. **Ligação** → junta as bibliotecas\n5. **Execução** → o sistema corre-o",
+   "fala": "O ficheiro que escreves é código-fonte, texto. O processador só percebe linguagem máquina. Entre um e outro há fases. Primeiro, a edição. Depois, o pré-processamento. A seguir, a compilação, que gera o código objeto. Depois, a ligação, que gera o executável. E por fim, a execução. Vamos ver as do meio com mais calma.",
+   "inicio": 158.83,
+   "fim": 182.16,
    "frases": [
     [
-     61.25,
-     63.55
+     158.83,
+     161.77
     ],
     [
-     63.8,
-     66.69
+     162.02,
+     164.32
     ],
     [
-     66.94,
-     69.06
+     164.57,
+     166.05
     ],
     [
-     69.31,
-     73.94
+     166.3,
+     168.01
     ],
     [
-     74.19,
-     77.45
+     168.26,
+     170.28
     ],
     [
-     77.7,
-     82.25
+     170.53,
+     173.75
     ],
     [
-     82.5,
-     84.23
+     174.0,
+     177.1
+    ],
+    [
+     177.35,
+     179.18
+    ],
+    [
+     179.43,
+     181.46
     ]
    ]
   },
   {
-   "titulo": "Compilar com o GCC",
-   "corpo": "```bash\ngcc -Wall ola.c -o ola\n./ola\n```\n\n- `-Wall` → mostra todos os avisos\n- `-o ola` → nome do executável",
-   "fala": "Na prática, com o compilador GCC, fazes tudo de uma vez: g c c, menos Wall, ola ponto c, menos o, ola. O menos Wall liga todos os avisos, e recomendo usá-lo sempre. O menos o define o nome do executável. Depois corres o programa com ponto barra ola.",
-   "inicio": 84.93,
-   "fim": 101.15,
+   "titulo": "Pré-processamento",
+   "corpo": "Trata as **diretivas** (linhas com `#`):\n\n- `#include` → copia o ficheiro para ali\n- `#define IVA 0.23` → substitui o nome pelo valor\n- Remove os comentários\n\nO resultado ainda é C, só que \"expandido\".",
+   "fala": "O pré-processador trata as linhas que começam por cardinal, chamadas diretivas. O include copia para ali o conteúdo do ficheiro indicado. O define substitui um nome por um valor em todo o código. E os comentários são removidos. O resultado continua a ser C, só que expandido. Experimenta gcc traço E: vais ver que o teu programa de cinco linhas fica com centenas.",
+   "inicio": 182.16,
+   "fim": 203.75,
    "frases": [
     [
-     84.93,
-     88.68
+     182.16,
+     186.38
     ],
     [
-     88.93,
-     92.09
+     186.63,
+     189.68
     ],
     [
-     92.34,
-     95.44
+     189.93,
+     192.54
     ],
     [
-     95.69,
-     97.74
+     192.79,
+     194.63
     ],
     [
-     97.99,
-     100.45
+     194.88,
+     197.52
+    ],
+    [
+     197.77,
+     199.55
+    ],
+    [
+     199.8,
+     203.05
     ]
    ]
   },
   {
-   "titulo": "Tipos de erro",
-   "corpo": "| Tipo | Quando | Exemplo |\n|---|---|---|\n| Sintaxe | Compilação | falta um `;` |\n| Ligação | Ligação | `prinft` em vez de `printf` |\n| Execução | Execução | dividir por zero |\n| Lógico | Nunca é detetado | `+` em vez de `*` |",
-   "fala": "Os erros também têm fases. Os erros de sintaxe, como a falta de um ponto e vírgula, aparecem na compilação. Os erros de ligação aparecem quando usas uma função que não existe, por exemplo prinft mal escrito. Os erros de execução surgem com o programa a correr, como uma divisão por zero. E os erros lógicos são os mais traiçoeiros: o programa corre, mas o resultado está errado.",
-   "inicio": 101.15,
-   "fim": 123.07,
+   "titulo": "Compilação e ligação",
+   "corpo": "**Compilador**\n- Verifica as regras → **erros de sintaxe**\n- Traduz para código objeto\n- O `printf` ainda **não está lá**\n\n**Ligador**\n- Junta o teu código + bibliotecas\n- Gera o **executável**",
+   "fala": "O compilador verifica se o código respeita as regras da linguagem. É aqui que aparecem os erros de sintaxe. Depois traduz para código objeto, que é linguagem máquina mas incompleta: diz chama aqui o print f, mas o código do print f não está lá. Quem o junta é o ligador, ou linker, que combina o teu código com o das bibliotecas e produz o executável final.",
+   "inicio": 203.75,
+   "fim": 224.19,
    "frases": [
     [
-     101.15,
-     102.89
+     203.75,
+     207.18
     ],
     [
-     103.14,
-     107.81
+     207.43,
+     209.74
     ],
     [
-     108.06,
-     112.93
+     209.99,
+     213.89
     ],
     [
-     113.18,
-     116.91
+     214.14,
+     217.48
     ],
     [
-     117.16,
-     119.66
-    ],
-    [
-     119.91,
-     122.37
+     217.73,
+     223.49
     ]
    ]
   },
   {
-   "titulo": "Estrutura típica",
-   "corpo": "```c\n#include <stdio.h>     /* bibliotecas */\n#define IVA 0.23        /* constantes */\n\nint main(void) {\n    float preco, total; /* variáveis */\n    scanf(\"%f\", &preco);\n    total = preco * (1 + IVA);\n    printf(\"%.2f\\n\", total);\n    return 0;\n}\n```",
-   "fala": "Um programa típico segue sempre esta ordem. Primeiro as bibliotecas. Depois as constantes, com define. Dentro do main, primeiro declaras as variáveis, e depois vêm as instruções: ler o preço, calcular o total com IVA e mostrar o resultado com duas casas decimais.",
-   "inicio": 123.07,
-   "fim": 140.22,
+   "titulo": "Opções do GCC",
+   "corpo": "- `-o nome` → nome do executável\n- `-Wall` → avisos (**usa sempre**)\n- `-g` → informação para o debugger\n- `-lm` → biblioteca matemática\n\nUm **aviso** não impede compilar, mas quase sempre é um erro real.",
+   "fala": "Algumas opções úteis do GCC. Traço o dá nome ao executável. Traço Wall ativa os avisos, e deves usá-la sempre. Traço g prepara o programa para o debugger. E traço l m liga a biblioteca matemática. Um aviso não impede a compilação, mas é quase sempre sinal de um erro verdadeiro. Trata os avisos como erros.",
+   "inicio": 224.19,
+   "fim": 243.87,
    "frases": [
     [
-     123.07,
-     125.54
+     224.19,
+     226.3
     ],
     [
-     125.79,
-     127.44
+     226.55,
+     228.33
     ],
     [
-     127.69,
-     129.79
+     228.58,
+     231.52
     ],
     [
-     130.04,
-     134.39
+     231.77,
+     234.03
     ],
     [
-     134.64,
-     139.52
+     234.28,
+     237.03
+    ],
+    [
+     237.28,
+     241.19
+    ],
+    [
+     241.44,
+     243.17
+    ]
+   ]
+  },
+  {
+   "titulo": "Quatro tipos de erro",
+   "corpo": "- **Sintaxe** → compilação: falta `;`\n- **Ligação** → `prinft` não existe\n- **Execução** → dividir por zero\n- **Lógico** → `+` em vez de `*`\n\nOs lógicos são os **mais perigosos**.",
+   "fala": "Há quatro tipos de erro. De sintaxe, detetados na compilação, como um ponto e vírgula em falta. De ligação, quando chamas uma função que não existe, como prinft. De execução, que só aparecem quando o programa corre, como dividir por zero. E lógicos: o programa corre, mas o resultado está errado. Estes são os mais perigosos, porque ninguém te avisa. A única defesa é testar com valores cujo resultado conheces.",
+   "inicio": 243.87,
+   "fim": 269.33,
+   "frases": [
+    [
+     243.87,
+     245.42
+    ],
+    [
+     245.67,
+     249.7
+    ],
+    [
+     249.95,
+     253.79
+    ],
+    [
+     254.04,
+     258.02
+    ],
+    [
+     258.27,
+     259.46
+    ],
+    [
+     259.71,
+     262.17
+    ],
+    [
+     262.42,
+     265.24
+    ],
+    [
+     265.49,
+     268.63
+    ]
+   ]
+  },
+  {
+   "titulo": "Ler uma mensagem de erro",
+   "corpo": "```\nola.c:4:20: error: expected ';'\n            before 'return'\n    4 |     printf(\"Olá\\n\")\n      |                    ^\n      |                    ;\n```\n\nFicheiro **:** linha **:** coluna **:** mensagem",
+   "fala": "Vamos ler uma mensagem de erro. Ola ponto c, dois pontos, quatro, dois pontos, vinte: ficheiro, linha quatro, coluna vinte. Depois, error: expected ponto e vírgula before return. Era esperado um ponto e vírgula antes do return. O GCC até mostra a linha e sugere a correção. Com o tempo, vais ler isto num segundo.",
+   "inicio": 269.33,
+   "fim": 290.48,
+   "frases": [
+    [
+     269.33,
+     271.22
+    ],
+    [
+     271.47,
+     274.86
+    ],
+    [
+     275.11,
+     277.64
+    ],
+    [
+     277.89,
+     279.06
+    ],
+    [
+     279.31,
+     281.6
+    ],
+    [
+     281.85,
+     284.3
+    ],
+    [
+     284.55,
+     287.26
+    ],
+    [
+     287.51,
+     289.78
+    ]
+   ]
+  },
+  {
+   "titulo": "Três conselhos",
+   "corpo": "1. Corrige o **primeiro** erro primeiro\n2. Procura também na **linha anterior**\n3. Lê a mensagem **inteira**\n\n*expected* · *undeclared* · *undefined reference*",
+   "fala": "Três conselhos. Primeiro: corrige o primeiro erro e compila de novo, porque um só erro pode gerar dezenas de mensagens. Segundo: o erro está muitas vezes na linha anterior à indicada. O compilador só percebe que falta o ponto e vírgula quando encontra a palavra seguinte. Terceiro: lê a mensagem inteira. Mesmo em inglês, são sempre as mesmas palavras: expected, esperado; undeclared, não declarado; undefined reference, que é um erro de ligação.",
+   "inicio": 290.48,
+   "fim": 320.42,
+   "frases": [
+    [
+     290.48,
+     291.78
+    ],
+    [
+     292.03,
+     293.06
+    ],
+    [
+     293.31,
+     298.04
+    ],
+    [
+     298.29,
+     299.35
+    ],
+    [
+     299.6,
+     302.24
+    ],
+    [
+     302.49,
+     306.78
+    ],
+    [
+     307.03,
+     308.04
+    ],
+    [
+     308.29,
+     309.85
+    ],
+    [
+     310.1,
+     312.93
+    ],
+    [
+     313.18,
+     314.6
+    ],
+    [
+     314.85,
+     316.9
+    ],
+    [
+     317.15,
+     319.72
+    ]
+   ]
+  },
+  {
+   "titulo": "Comentários",
+   "corpo": "```c\n// uma linha\n/* várias\n   linhas */\n\ni = i + 1; // soma 1 a i       ✗\ni = i + 1; // salta o cabeçalho ✓\n```",
+   "fala": "Os comentários são removidos pelo pré-processador. Servem para explicar o porquê do código, não para repetir o que ele diz. Soma um a i é inútil, porque o código já o diz. Salta o cabeçalho é útil, porque explica a intenção.",
+   "inicio": 320.42,
+   "fim": 333.99,
+   "frases": [
+    [
+     320.42,
+     323.01
+    ],
+    [
+     323.26,
+     326.82
+    ],
+    [
+     327.07,
+     330.03
+    ],
+    [
+     330.28,
+     333.29
+    ]
+   ]
+  },
+  {
+   "titulo": "Estrutura de um programa",
+   "corpo": "```c\n#include <stdio.h>          // bibliotecas\n#define IVA 0.23            // constantes\n\nint main(void) {\n    float preco, total;     // variáveis\n    printf(\"Preço: \");      // entrada\n    scanf(\"%f\", &preco);\n    total = preco * (1 + IVA); // processamento\n    printf(\"%.2f\\n\", total);   // saída\n    return 0;\n}\n```",
+   "fala": "Um programa típico tem esta estrutura: bibliotecas, constantes, a função main, a declaração das variáveis, e depois a entrada, o processamento e a saída. Reconheces o modelo da primeira aula? Os pormenores, como o float, o scan f e o percentagem ponto dois f, são o tema da próxima aula.",
+   "inicio": 333.99,
+   "fim": 352.38,
+   "frases": [
+    [
+     333.99,
+     336.34
+    ],
+    [
+     336.59,
+     343.46
+    ],
+    [
+     343.71,
+     345.72
+    ],
+    [
+     345.97,
+     351.68
+    ]
+   ]
+  },
+  {
+   "titulo": "Estilo",
+   "corpo": "- Uma instrução por linha\n- Indentação de **4 espaços**\n- Nomes claros: `preco`, `numAlunos`\n- Linhas em branco entre partes\n\nO código é lido muito mais vezes do que é escrito.",
+   "fala": "O compilador ignora espaços e linhas: podias escrever o programa todo numa linha. Mas ninguém o conseguiria ler. Por isso: uma instrução por linha, indentação de quatro espaços dentro de cada bloco, nomes que dizem o que guardam, e linhas em branco entre as partes. O código é lido muito mais vezes do que é escrito, a começar por ti daqui a uma semana.",
+   "inicio": 352.38,
+   "fim": 373.06,
+   "frases": [
+    [
+     352.38,
+     354.9
+    ],
+    [
+     355.15,
+     357.45
+    ],
+    [
+     357.7,
+     359.46
+    ],
+    [
+     359.71,
+     360.77
+    ],
+    [
+     361.02,
+     367.67
+    ],
+    [
+     367.92,
+     372.36
     ]
    ]
   },
   {
    "titulo": "Resumo",
-   "corpo": "- `main` é o ponto de entrada\n- Edição → pré-processamento → compilação → ligação → execução\n- Compila sempre com `-Wall`\n- Sintaxe, ligação, execução e lógica",
-   "fala": "Resumindo: o programa começa sempre no main. O código passa por pré-processamento, compilação e ligação até ser um executável. Compila sempre com menos Wall. E aprende a reconhecer em que fase aparece cada tipo de erro, porque isso sai nas provas. Até à próxima!",
-   "inicio": 140.22,
-   "fim": 156.47,
+   "corpo": "- C: compilado, rápido, não esconde nada\n- Tudo começa em `main`\n- Pré-processar → compilar → ligar → executar\n- `gcc -Wall ficheiro.c -o programa`\n- Sintaxe, ligação, execução, lógico\n- Primeiro erro primeiro",
+   "fala": "Resumindo. O C é compilado e não esconde nada. Tudo começa na main. O caminho é pré-processar, compilar, ligar e executar. Compila sempre com traço Wall. Há erros de sintaxe, de ligação, de execução e lógicos. E corrige sempre o primeiro erro primeiro. Agora instala o GCC, escreve o primeiro programa, e no texto da aula tens um programa com quatro erros escondidos para encontrares. Até à próxima!",
+   "inicio": 373.06,
+   "fim": 398.2,
    "frases": [
     [
-     140.22,
-     141.25
+     373.06,
+     374.1
     ],
     [
-     141.5,
-     143.57
+     374.35,
+     376.62
     ],
     [
-     143.82,
-     148.31
+     376.87,
+     378.32
     ],
     [
-     148.56,
-     150.25
+     378.57,
+     381.92
     ],
     [
-     150.5,
-     154.97
+     382.17,
+     383.96
     ],
     [
-     155.22,
-     156.47
+     384.21,
+     387.96
+    ],
+    [
+     388.21,
+     390.23
+    ],
+    [
+     390.48,
+     396.61
+    ],
+    [
+     396.86,
+     398.2
     ]
    ]
   }
  ],
- "origem": "758d7d1b9a9385bc0c0f79531d17cec6d480ad99"
+ "origem": "1f76c24d28a9e1beab87f466500571493743e1fe"
 }
