@@ -8,6 +8,7 @@ import { semestreAtual } from './lib/notas'
 import Entrar from './pages/Entrar'
 import Painel from './pages/Painel'
 import Plano from './pages/Plano'
+import Rotina from './pages/Rotina'
 import UC from './pages/UC'
 import Aula from './pages/Aula'
 import Prova from './pages/Prova'
@@ -39,6 +40,7 @@ export default function App() {
         </div>
         <nav className="nav">
           <NavLink to="/" end>Painel</NavLink>
+          <NavLink to="/rotina">Rotina de estudo</NavLink>
           <NavLink to="/plano">Plano de estudos</NavLink>
           <NavLink to="/pauta">Pauta</NavLink>
           {(() => {
@@ -85,6 +87,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Painel />} />
             <Route path="/plano" element={<Plano />} />
+            <Route path="/rotina" element={<Rotina />} />
             <Route path="/pauta" element={<Pauta />} />
             <Route path="/uc/:ucId" element={<UC />} />
             <Route path="/uc/:ucId/aula/:aulaId" element={<Aula />} />

@@ -31,6 +31,7 @@ export default function Painel() {
       <header>
         <p className="ter">{nomeSemestre(atual.ano, atual.semestre)} · {CURSO.anoLetivo}</p>
         <h1 style={{ marginTop: 4 }}>{saudacao()}</h1>
+        <p className="sec" style={{ marginTop: 8 }}><Link to="/rotina">Ver a rotina desta noite</Link></p>
       </header>
 
       {destaque ? (
