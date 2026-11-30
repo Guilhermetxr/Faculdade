@@ -1,172 +1,530 @@
 {
- "duracao": 93.63,
+ "duracao": 321.67,
  "cenas": [
   {
-   "titulo": "Hardware, software e unidades",
-   "corpo": "Módulo 1 · Aula 1\n\n- Componentes do hardware\n- Tipos de software e licenças\n- Bits, bytes e companhia",
-   "fala": "Olá! Bem-vindo a Ferramentas Informáticas. Esta cadeira segue o programa da certificação ECDL. Hoje começamos pelo básico: de que é feito um computador, que tipos de software existem, e como se mede a informação.",
+   "titulo": "Sistemas informáticos",
+   "corpo": "Módulo 1 · Aula 1\n\n- Hardware e software\n- Processador, memória, armazenamento\n- Periféricos e portas\n- Tipos de software e licenças\n- Unidades de informação",
+   "fala": "Olá, e bem-vindo a Ferramentas Informáticas! Nesta primeira aula vamos abrir o computador, em sentido figurado: o que está lá dentro, o que faz cada peça, que tipos de software existem, e como se mede a informação. No fim, vais saber ler a ficha técnica de um portátil.",
    "inicio": 0.0,
-   "fim": 13.54,
+   "fim": 16.61,
    "frases": [
     [
      0.0,
-     0.87
+     2.97
     ],
     [
-     1.12,
-     3.37
+     3.22,
+     6.86
     ],
     [
-     3.62,
-     6.37
+     7.11,
+     12.49
     ],
     [
-     6.62,
-     8.3
-    ],
-    [
-     8.55,
-     12.84
+     12.74,
+     15.91
     ]
    ]
   },
   {
-   "titulo": "Hardware",
-   "corpo": "| | Função |\n|---|---|\n| **CPU** | executa instruções |\n| **RAM** | dados em uso, volátil |\n| **SSD / disco** | guarda tudo |\n| **Periféricos** | entrada e saída |",
-   "fala": "O hardware é a parte física. O processador executa as instruções. A memória RAM guarda o que está a ser usado, e perde tudo quando desligas. O armazenamento, um SSD ou um disco, guarda de forma permanente. E os periféricos fazem a entrada e a saída de dados.",
-   "inicio": 13.54,
-   "fim": 30.52,
+   "titulo": "Hardware e software",
+   "corpo": "- **Hardware** → o físico, o que se toca\n- **Software** → o lógico: programas e dados\n\nHardware = o piano · Software = a partitura",
+   "fala": "Um sistema informático tem duas partes inseparáveis. O hardware é a parte física, tudo o que se pode tocar. O software é a parte lógica: os programas e os dados, que dizem ao hardware o que fazer. O hardware é o piano, o software é a partitura. Um sem o outro não faz música.",
+   "inicio": 16.61,
+   "fim": 35.25,
    "frases": [
     [
-     13.54,
-     15.59
+     16.61,
+     19.57
     ],
     [
-     15.84,
-     18.16
+     19.82,
+     23.05
     ],
     [
-     18.41,
-     22.18
+     23.3,
+     25.15
     ],
     [
-     22.43,
-     26.58
+     25.4,
+     28.62
     ],
     [
-     26.83,
-     29.82
+     28.87,
+     32.37
+    ],
+    [
+     32.62,
+     34.55
+    ]
+   ]
+  },
+  {
+   "titulo": "O modelo de von Neumann",
+   "corpo": "**Entrada** → **Processador** → **Saída**\n          ↕               ↕\n      **RAM**     **Armazenamento**\n\nTudo ligado pela **placa principal**",
+   "fala": "Todos os computadores, do telemóvel ao servidor, seguem o mesmo modelo, proposto por von Neumann nos anos quarenta. Dispositivos de entrada enviam dados para o processador. O processador trabalha com a memória e o armazenamento. E envia os resultados para os dispositivos de saída. Tudo ligado pela placa principal.",
+   "inicio": 35.25,
+   "fim": 53.0,
+   "frases": [
+    [
+     35.25,
+     40.94
+    ],
+    [
+     41.19,
+     43.82
+    ],
+    [
+     44.07,
+     46.98
+    ],
+    [
+     47.23,
+     50.03
+    ],
+    [
+     50.28,
+     52.3
+    ]
+   ]
+  },
+  {
+   "titulo": "O processador (CPU)",
+   "corpo": "- **GHz** → ciclos por segundo\n- **Núcleos** → tarefas em paralelo\n- **Cache** → memória rapidíssima interna\n- **Geração** → conta mais do que os GHz\n\nIntel · AMD · Apple M · ARM",
+   "fala": "O processador é o cérebro: executa as instruções. Na ficha técnica vais ver a frequência em gigahertz, os núcleos, que permitem fazer várias coisas em paralelo, e a cache, uma memória muito rápida lá dentro. Atenção: comparar só os gigahertz de processadores de gerações diferentes engana. Uma geração nova a três gigahertz pode bater uma antiga a quatro.",
+   "inicio": 53.0,
+   "fim": 74.05,
+   "frases": [
+    [
+     53.0,
+     54.69
+    ],
+    [
+     54.94,
+     56.68
+    ],
+    [
+     56.93,
+     65.03
+    ],
+    [
+     65.28,
+     66.38
+    ],
+    [
+     66.63,
+     69.95
+    ],
+    [
+     70.2,
+     73.35
+    ]
+   ]
+  },
+  {
+   "titulo": "A memória RAM",
+   "corpo": "- Guarda o que **está em uso**\n- Muito rápida\n- **Volátil**: perde tudo ao desligar\n- 8 GB mínimo · **16 GB** recomendado\n\nCorte de energia → perdes o que não guardaste",
+   "fala": "A memória RAM guarda os programas e os dados que estão a ser usados. É muito rápida, mas volátil: perde tudo quando desligas. Quando abres um documento, ele é copiado do disco para a RAM. Enquanto trabalhas, as alterações estão na RAM. É por isso que um corte de energia faz perder o que não guardaste. Para este curso, dezasseis gigabytes é o recomendado.",
+   "inicio": 74.05,
+   "fim": 96.07,
+   "frases": [
+    [
+     74.05,
+     77.49
+    ],
+    [
+     77.74,
+     79.86
+    ],
+    [
+     80.11,
+     81.82
+    ],
+    [
+     82.07,
+     85.52
+    ],
+    [
+     85.77,
+     88.76
+    ],
+    [
+     89.01,
+     92.05
+    ],
+    [
+     92.3,
+     95.37
+    ]
+   ]
+  },
+  {
+   "titulo": "O armazenamento",
+   "corpo": "| Tipo | Leitura |\n|---|---|\n| HDD | ~150 MB/s |\n| SSD SATA | ~550 MB/s |\n| SSD NVMe | 3000–7000 MB/s |\n\nTrocar HDD por SSD = a melhoria que **mais** acelera",
+   "fala": "O armazenamento guarda os dados de forma permanente. O disco rígido, ou HDD, tem pratos magnéticos a girar: é barato mas lento. O SSD usa memória flash, sem peças móveis, e é várias vezes mais rápido. E o SSD NVMe é ainda mais rápido. Trocar um disco rígido por um SSD é, de longe, a melhoria que mais acelera um computador antigo.",
+   "inicio": 96.07,
+   "fim": 118.53,
+   "frases": [
+    [
+     96.07,
+     98.7
+    ],
+    [
+     98.95,
+     103.0
+    ],
+    [
+     103.25,
+     104.75
+    ],
+    [
+     105.0,
+     109.69
+    ],
+    [
+     109.94,
+     112.58
+    ],
+    [
+     112.83,
+     117.83
+    ]
+   ]
+  },
+  {
+   "titulo": "A hierarquia de memória",
+   "corpo": "Registos → Cache → RAM → SSD → HDD → Nuvem\n\n↑ mais **rápido**, mais **caro**, mais **pequeno**",
+   "fala": "Os componentes de memória formam uma hierarquia. No topo, os registos e a cache do processador: rapidíssimos, caros e pequenos. Depois a RAM. Depois os discos. E no fim a nuvem. Quanto mais rápido, mais caro e mais pequeno.",
+   "inicio": 118.53,
+   "fim": 134.72,
+   "frases": [
+    [
+     118.53,
+     121.1
+    ],
+    [
+     121.35,
+     124.07
+    ],
+    [
+     124.32,
+     126.43
+    ],
+    [
+     126.68,
+     127.91
+    ],
+    [
+     128.16,
+     129.65
+    ],
+    [
+     129.9,
+     131.32
+    ],
+    [
+     131.57,
+     134.02
     ]
    ]
   },
   {
    "titulo": "Periféricos",
-   "corpo": "- **Entrada**: teclado, rato, microfone\n- **Saída**: monitor, impressora, colunas\n- **Ambos**: ecrã tátil, multifunções",
-   "fala": "O teclado e o rato são periféricos de entrada. O monitor e a impressora são de saída. E há os que fazem as duas coisas, como um ecrã tátil ou uma impressora multifunções, que imprime e digitaliza.",
-   "inicio": 30.52,
-   "fim": 42.22,
+   "corpo": "- **Entrada** → teclado, rato, microfone, scanner\n- **Saída** → monitor, impressora, colunas\n- **Entrada e saída** → ecrã tátil, disco externo, multifunções",
+   "fala": "Os periféricos ligam o computador ao exterior. De entrada, como o teclado, o rato e o microfone. De saída, como o monitor, a impressora e as colunas. E de entrada e saída, como o ecrã tátil, o disco externo ou uma impressora multifunções, que também digitaliza.",
+   "inicio": 134.72,
+   "fim": 151.43,
    "frases": [
     [
-     30.52,
-     33.31
+     134.72,
+     137.12
     ],
     [
-     33.56,
-     35.79
+     137.37,
+     140.71
     ],
     [
-     36.04,
-     41.52
+     140.96,
+     144.29
+    ],
+    [
+     144.54,
+     150.73
     ]
    ]
   },
   {
-   "titulo": "Software",
-   "corpo": "- **De sistema**: Windows, Linux, macOS, drivers\n- **De aplicação**: texto, folha de cálculo, browser\n\nLicenças: proprietário · livre · freeware · shareware",
-   "fala": "O software divide-se em dois grupos. O software de sistema, como o sistema operativo, gere o hardware. O software de aplicação serve para tarefas concretas. Quanto às licenças, há software proprietário, livre, freeware, que é gratuito mas fechado, e shareware, que experimentas e depois pagas.",
-   "inicio": 42.22,
-   "fim": 60.13,
+   "titulo": "Portas",
+   "corpo": "- **USB-A** → a clássica\n- **USB-C** → pequena, reversível (ver funções!)\n- **HDMI** → monitores, projetores\n- **Ethernet** → rede com fios\n- **Áudio 3,5 mm**",
+   "fala": "As portas mais comuns: a USB-A, a clássica retangular. A USB-C, pequena e reversível, que pode carregar, transferir dados e ligar ecrãs, mas atenção, nem todas fazem tudo. A HDMI, para monitores e projetores. A Ethernet, para rede com fios. E a de áudio.",
+   "inicio": 151.43,
+   "fim": 171.18,
    "frases": [
     [
-     42.22,
-     44.47
+     151.43,
+     153.23
     ],
     [
-     44.72,
-     48.46
+     153.48,
+     155.93
     ],
     [
-     48.71,
-     51.88
+     156.18,
+     163.9
     ],
     [
-     52.13,
-     59.43
+     164.15,
+     166.72
+    ],
+    [
+     166.97,
+     169.15
+    ],
+    [
+     169.4,
+     170.48
     ]
    ]
   },
   {
-   "titulo": "Unidades de informação",
-   "corpo": "| | |\n|---|---|\n| 1 byte | 8 bits |\n| 1 KB | 1024 bytes |\n| 1 MB | 1024 KB |\n| 1 GB | 1024 MB |\n| 1 TB | 1024 GB |",
-   "fala": "O computador trabalha em binário. A unidade mínima é o bit, um zero ou um um. Oito bits formam um byte. E a partir daí, cada unidade vale mil e vinte e quatro da anterior: kilobyte, megabyte, gigabyte, terabyte.",
-   "inicio": 60.13,
-   "fim": 74.59,
+   "titulo": "Tipos de software",
+   "corpo": "- **Sistema** → sistema operativo, *drivers*\n- **Aplicação** → Word, Excel, browser\n- **Utilitários** → antivírus, compressão, backup\n- **Programação** → compiladores, editores",
+   "fala": "O software divide-se em tipos. O de sistema gere o hardware: o sistema operativo e os drivers, que ensinam o sistema a falar com cada dispositivo. O de aplicação faz tarefas para o utilizador: Word, Excel, o browser. Os utilitários fazem manutenção: antivírus, compressão, cópias de segurança. E o de programação serve para criar outros programas.",
+   "inicio": 171.18,
+   "fim": 194.44,
    "frases": [
     [
-     60.13,
-     61.98
+     171.18,
+     173.14
     ],
     [
-     62.23,
-     65.16
+     173.39,
+     175.26
     ],
     [
-     65.41,
-     67.13
+     175.51,
+     179.83
     ],
     [
-     67.38,
-     70.9
+     180.08,
+     182.56
     ],
     [
-     71.15,
-     73.89
+     182.81,
+     185.0
+    ],
+    [
+     185.25,
+     187.44
+    ],
+    [
+     187.69,
+     190.46
+    ],
+    [
+     190.71,
+     193.74
     ]
    ]
   },
   {
-   "titulo": "Bits por segundo",
-   "corpo": "Velocidade de rede em **bits**: Mbps\n\n100 Mbps ÷ 8 ≈ **12,5 MB/s**\n\n500 MB → cerca de **40 s**",
-   "fala": "Cuidado com uma armadilha clássica. As velocidades de rede medem-se em bits por segundo. Uma ligação de cem megabits por segundo transfere, no máximo, cerca de doze vírgula cinco megabytes por segundo, porque se divide por oito. Um ficheiro de quinhentos megabytes demora uns quarenta segundos. Faz os exercícios da aula. Até já!",
-   "inicio": 74.59,
-   "fim": 93.63,
+   "titulo": "Licenças",
+   "corpo": "| Licença | Grátis? | Código aberto? |\n|---|---|---|\n| Proprietário | não | não |\n| Subscrição (SaaS) | paga-se sempre | não |\n| Freeware | sim | não |\n| **Open source** | sim | **sim** |",
+   "fala": "Quando compras software, compras uma licença de utilização. O proprietário paga-se, e o código é fechado. A subscrição paga-se mensal ou anualmente, como o Microsoft trezentos e sessenta e cinco. O freeware é grátis, mas fechado. E o open source tem o código aberto: podes ver e alterar. O LibreOffice é uma alternativa livre ao Office. E como estudante tens normalmente o Microsoft trezentos e sessenta e cinco grátis.",
+   "inicio": 194.44,
+   "fim": 220.42,
    "frases": [
     [
-     74.59,
-     76.63
+     194.44,
+     197.5
     ],
     [
-     76.88,
-     79.59
+     197.75,
+     200.48
     ],
     [
-     79.84,
-     87.02
+     200.73,
+     205.53
     ],
     [
-     87.27,
-     90.34
+     205.78,
+     207.87
     ],
     [
-     90.59,
-     92.37
+     208.12,
+     210.26
     ],
     [
-     92.62,
-     93.63
+     210.51,
+     211.99
+    ],
+    [
+     212.24,
+     215.09
+    ],
+    [
+     215.34,
+     219.72
+    ]
+   ]
+  },
+  {
+   "titulo": "Bit e byte",
+   "corpo": "- **bit** (b) → 0 ou 1\n- **byte** (B) → 8 bits → 256 valores\n\n| | |\n|---|---|\n| KB | 1000 B |\n| MB | 1000 KB |\n| GB | 1000 MB |\n| TB | 1000 GB |",
+   "fala": "Os computadores representam tudo com zeros e uns. Um bit é um zero ou um um, e escreve-se com b minúsculo. Um byte são oito bits, com B maiúsculo, e representa duzentos e cinquenta e seis valores. Depois vêm os múltiplos: quilobyte, megabyte, gigabyte e terabyte, cada um mil vezes o anterior.",
+   "inicio": 220.42,
+   "fim": 238.9,
+   "frases": [
+    [
+     220.42,
+     223.4
+    ],
+    [
+     223.65,
+     226.8
+    ],
+    [
+     227.05,
+     231.78
+    ],
+    [
+     232.03,
+     233.79
+    ],
+    [
+     234.04,
+     238.2
+    ]
+   ]
+  },
+  {
+   "titulo": "1000 ou 1024?",
+   "corpo": "Fabricantes: **1000**\nWindows: **1024** (mas escreve \"GB\")\n\n1 TB = 10¹² B ÷ 1024³ ≈ **931 GB** no Windows\n\nKiB · MiB · GiB → base 1024",
+   "fala": "Historicamente, a informática usou mil e vinte e quatro em vez de mil, porque trabalha em potências de dois. Para acabar com a confusão, criaram-se os kibibytes, mebibytes e gibibytes. Na prática, os fabricantes usam base mil e o Windows usa base mil e vinte e quatro. Por isso um disco de um terabyte aparece com novecentos e trinta e um gigas. Ninguém te roubou espaço.",
+   "inicio": 238.9,
+   "fim": 259.94,
+   "frases": [
+    [
+     238.9,
+     244.22
+    ],
+    [
+     244.47,
+     248.95
+    ],
+    [
+     249.2,
+     253.59
+    ],
+    [
+     253.84,
+     257.29
+    ],
+    [
+     257.54,
+     259.24
+    ]
+   ]
+  },
+  {
+   "titulo": "Mbps não é MB/s",
+   "corpo": "Rede → **bits** por segundo (b)\nFicheiros → **bytes** (B)\n\n**100 Mbps ÷ 8 = 12,5 MB/s**\n\nJogo de 50 GB a 200 Mbps:\n200 ÷ 8 = 25 MB/s → 50 000 ÷ 25 = 2000 s ≈ **33 min**",
+   "fala": "Atenção às velocidades. A internet mede-se em bits por segundo, com b minúsculo. Os ficheiros medem-se em bytes. Para converter, divide por oito. Cem megabits por segundo dão doze vírgula cinco megabytes por segundo. Um jogo de cinquenta gigas, a duzentos megabits, demora cerca de trinta e três minutos, no melhor caso.",
+   "inicio": 259.94,
+   "fim": 279.78,
+   "frases": [
+    [
+     259.94,
+     261.62
+    ],
+    [
+     261.87,
+     264.97
+    ],
+    [
+     265.22,
+     267.06
+    ],
+    [
+     267.31,
+     269.35
+    ],
+    [
+     269.6,
+     273.13
+    ],
+    [
+     273.38,
+     279.08
+    ]
+   ]
+  },
+  {
+   "titulo": "Um portátil para o curso",
+   "corpo": "- CPU: i5 / Ryzen 5 recente (ou Apple M)\n- RAM: **16 GB**\n- **SSD** 512 GB\n- Ecrã Full HD, 14–15,6\"\n- USB-A, USB-C, HDMI\n\nPlaca gráfica dedicada: **não é precisa**",
+   "fala": "Juntando tudo, para um curso de informática procura: um processador de gama média recente, dezasseis gigas de RAM, um SSD de quinhentos e doze gigas, um ecrã Full HD, e as portas principais. Uma placa gráfica dedicada não é precisa para este curso.",
+   "inicio": 279.78,
+   "fim": 294.88,
+   "frases": [
+    [
+     279.78,
+     282.92
+    ],
+    [
+     283.17,
+     290.92
+    ],
+    [
+     291.17,
+     294.18
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Hardware + software\n- CPU · **RAM** (volátil) · **armazenamento** (permanente)\n- Entrada · saída · entrada/saída\n- Sistema · aplicação · utilitários · licenças\n- 1 byte = 8 bits · **÷ 8** para Mbps → MB/s",
+   "fala": "Resumindo. Um sistema tem hardware e software. O processador executa, a RAM guarda o que está em uso e é volátil, e o armazenamento guarda tudo de forma permanente. Há periféricos de entrada, saída e ambos. Software de sistema, de aplicação e utilitários, com várias licenças. E um byte são oito bits: divide por oito para converter velocidades. No texto tens exercícios de conversões. Até à próxima!",
+   "inicio": 294.88,
+   "fim": 321.67,
+   "frases": [
+    [
+     294.88,
+     295.93
+    ],
+    [
+     296.18,
+     298.76
+    ],
+    [
+     299.01,
+     305.1
+    ],
+    [
+     305.35,
+     308.2
+    ],
+    [
+     308.45,
+     312.77
+    ],
+    [
+     313.02,
+     314.65
+    ],
+    [
+     314.9,
+     317.33
+    ],
+    [
+     317.58,
+     320.14
+    ],
+    [
+     320.39,
+     321.67
     ]
    ]
   }
  ],
- "origem": "2d114089ef4ceb99e8d88ea4bb2e97f115d9db38"
+ "origem": "25906f28ecb3862f4e343ca410099570a03087c3"
 }

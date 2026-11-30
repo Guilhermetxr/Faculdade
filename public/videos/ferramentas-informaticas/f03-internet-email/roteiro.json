@@ -1,172 +1,561 @@
 {
- "duracao": 88.39,
+ "duracao": 303.49,
  "cenas": [
   {
-   "titulo": "Internet, pesquisa e e-mail",
-   "corpo": "Módulo 3 · Aula 3\n\n- URL e browser\n- Pesquisar como um profissional\n- Correio eletrónico\n- Segurança",
-   "fala": "Olá! Nesta aula vamos usar a internet como deve ser: perceber um URL, pesquisar com operadores, escrever e-mails corretos e defender-nos de fraudes.",
+   "titulo": "Internet, pesquisa e email",
+   "corpo": "Módulo 3 · Aula 3\n\n- Internet e web\n- Anatomia de um URL\n- O browser\n- Pesquisar como um profissional\n- Email e segurança",
+   "fala": "Olá! Hoje vemos as ferramentas que usas todos os dias, mas que poucos dominam: o browser, a pesquisa e o email. E vamos aprender a proteger-nos do ataque mais comum de todos: o phishing.",
    "inicio": 0.0,
-   "fim": 9.41,
+   "fim": 12.47,
    "frases": [
     [
      0.0,
-     0.87
+     0.86
     ],
     [
-     1.12,
-     3.67
+     1.11,
+     4.78
     ],
     [
-     3.92,
-     8.71
+     5.03,
+     7.12
+    ],
+    [
+     7.37,
+     10.44
+    ],
+    [
+     10.69,
+     11.77
+    ]
+   ]
+  },
+  {
+   "titulo": "Internet ≠ web",
+   "corpo": "**Internet** → a rede mundial de redes (TCP/IP)\n**Web** → um **serviço** sobre ela: páginas e hiperligações\n\nOutros serviços: email, videochamadas, jogos\n\nInternet = estradas · Web = autocarros",
+   "fala": "A internet e a web não são a mesma coisa. A internet é a rede mundial de redes: cabos, fibra, antenas. A web é um dos serviços que funcionam sobre ela: as páginas ligadas por hiperligações, que vês no browser. O email e as videochamadas também usam a internet, mas não são a web. A internet são as estradas; a web é um dos serviços que circula nelas.",
+   "inicio": 12.47,
+   "fim": 36.18,
+   "frases": [
+    [
+     12.47,
+     15.13
+    ],
+    [
+     15.38,
+     17.61
+    ],
+    [
+     17.86,
+     19.93
+    ],
+    [
+     20.18,
+     22.83
+    ],
+    [
+     23.08,
+     26.45
+    ],
+    [
+     26.7,
+     30.47
+    ],
+    [
+     30.72,
+     32.56
+    ],
+    [
+     32.81,
+     35.48
+    ]
+   ]
+  },
+  {
+   "titulo": "O que acontece num clique",
+   "corpo": "1. **DNS**: www.ipb.pt → endereço IP\n2. Ligação ao servidor\n3. Pedido **HTTPS**\n4. Resposta: HTML, imagens, estilos\n5. O browser mostra",
+   "fala": "Quando escreves um endereço, acontece isto em menos de um segundo. O DNS, a lista telefónica da internet, traduz o nome num endereço IP, porque os computadores só percebem números. O browser liga-se ao servidor, faz o pedido, recebe o HTML e as imagens, e mostra a página.",
+   "inicio": 36.18,
+   "fim": 52.6,
+   "frases": [
+    [
+     36.18,
+     39.35
+    ],
+    [
+     39.6,
+     45.94
+    ],
+    [
+     46.19,
+     51.9
     ]
    ]
   },
   {
    "titulo": "Anatomia de um URL",
-   "corpo": "`https://www.ipb.pt/esact/cursos?ano=2026`\n\n- **https**: protocolo cifrado\n- **www.ipb.pt**: domínio\n- **/esact/cursos**: caminho\n- **?ano=2026**: parâmetros",
-   "fala": "A internet é a rede de redes, e a web é um dos serviços que funcionam sobre ela. Cada página tem um URL. Primeiro o protocolo, https, que cifra a comunicação. Depois o domínio, o caminho dentro do site, e por vezes parâmetros.",
-   "inicio": 9.41,
-   "fim": 23.86,
+   "corpo": "```\nhttps://www.ipb.pt/esact/cursos?ano=2027#candidaturas\n```\n\n- **protocolo** · **domínio** · caminho · parâmetros · âncora\n- O domínio lê-se da **direita para a esquerda**",
+   "fala": "Um URL tem várias partes. O protocolo, https. O domínio, www ponto ipb ponto pt. O caminho, as pastas dentro do site. Os parâmetros, depois do ponto de interrogação. E a âncora, depois do cardinal. O domínio lê-se da direita para a esquerda: ponto pt, depois ipb. Saber ler o domínio protege-te de fraudes.",
+   "inicio": 52.6,
+   "fim": 75.03,
    "frases": [
     [
-     9.41,
-     13.67
+     52.6,
+     54.48
     ],
     [
-     13.92,
-     15.63
+     54.73,
+     56.89
     ],
     [
-     15.88,
-     19.3
+     57.14,
+     59.86
     ],
     [
-     19.55,
-     23.16
+     60.11,
+     62.43
+    ],
+    [
+     62.68,
+     65.24
+    ],
+    [
+     65.49,
+     67.52
+    ],
+    [
+     67.77,
+     70.1
+    ],
+    [
+     70.35,
+     71.98
+    ],
+    [
+     72.23,
+     74.33
+    ]
+   ]
+  },
+  {
+   "titulo": "O cadeado",
+   "corpo": "**HTTPS** → a ligação é **cifrada**\n\n✗ **não** garante que o site é honesto\n\nSites falsos também têm cadeado",
+   "fala": "O HTTPS cifra a ligação: ninguém pelo caminho consegue ler o que envias, mesmo numa rede Wi-Fi pública. É o que significa o cadeado. Mas atenção: o cadeado não garante que o site é honesto. Um site falso também pode ter HTTPS.",
+   "inicio": 75.03,
+   "fim": 90.72,
+   "frases": [
+    [
+     75.03,
+     76.99
+    ],
+    [
+     77.24,
+     81.04
+    ],
+    [
+     81.29,
+     82.95
+    ],
+    [
+     83.2,
+     84.36
+    ],
+    [
+     84.61,
+     87.03
+    ],
+    [
+     87.28,
+     90.02
+    ]
+   ]
+  },
+  {
+   "titulo": "O browser",
+   "corpo": "| | |\n|---|---|\n| **Ctrl + Shift + T** | reabrir separador |\n| Ctrl + clique | abrir noutro separador |\n| Ctrl + D | favorito |\n| **Ctrl + F** | procurar na página |\n| Ctrl + Shift + N | navegação privada |",
+   "fala": "Alguns atalhos do browser. Control shift T reabre o separador que fechaste sem querer. Control e clique abre uma ligação noutro separador. Control D guarda um favorito. Control F procura uma palavra na página, muito útil em textos longos. E control shift N abre a navegação privada.",
+   "inicio": 90.72,
+   "fim": 108.84,
+   "frases": [
+    [
+     90.72,
+     92.44
+    ],
+    [
+     92.69,
+     95.71
+    ],
+    [
+     95.96,
+     98.7
+    ],
+    [
+     98.95,
+     100.94
+    ],
+    [
+     101.19,
+     105.26
+    ],
+    [
+     105.51,
+     108.14
+    ]
+   ]
+  },
+  {
+   "titulo": "Cookies e navegação privada",
+   "corpo": "- **Cookies** → o site lembra-se de ti\n- De terceiros → seguem-te para publicidade\n- **Cache** → cópias para carregar mais depressa\n\nNavegação privada **não** te torna anónimo",
+   "fala": "Os cookies são pequenos ficheiros que os sites guardam para se lembrarem de ti: sessão, carrinho, preferências. Os de terceiros servem sobretudo para te seguir entre sites. A cache guarda cópias para carregar mais depressa. E a navegação privada só não guarda nada no teu computador. Não te torna anónimo: o site, o fornecedor de internet e a rede da escola continuam a ver.",
+   "inicio": 108.84,
+   "fim": 130.89,
+   "frases": [
+    [
+     108.84,
+     112.42
+    ],
+    [
+     112.67,
+     115.13
+    ],
+    [
+     115.38,
+     118.38
+    ],
+    [
+     118.63,
+     121.24
+    ],
+    [
+     121.49,
+     124.57
+    ],
+    [
+     124.82,
+     126.2
+    ],
+    [
+     126.45,
+     130.19
     ]
    ]
   },
   {
    "titulo": "Operadores de pesquisa",
-   "corpo": "| | |\n|---|---|\n| `\"frase exata\"` | aspas |\n| `-palavra` | excluir |\n| `site:ipb.pt` | só num site |\n| `filetype:pdf` | só PDFs |",
-   "fala": "Para pesquisar melhor, usa operadores. Aspas procuram a frase exata. O sinal menos exclui uma palavra. Site dois pontos limita a um site. E filetype dois pontos procura só um tipo de ficheiro, como PDF. E avalia sempre quem escreveu e quando.",
-   "inicio": 23.86,
-   "fim": 40.07,
+   "corpo": "| | |\n|---|---|\n| `\"...\"` | frase exata |\n| `-palavra` | excluir |\n| `site:ipb.pt` | só esse site |\n| `filetype:pdf` | só PDF |\n| `OR` | um ou outro |",
+   "fala": "Saber pesquisar é das competências mais valiosas de um informático. Aspas procuram a frase exata, ótimo para mensagens de erro. O menos exclui uma palavra. Site dois pontos restringe a um site. Filetype dois pontos, a um tipo de ficheiro. E OR, em maiúsculas, aceita um termo ou outro. Podes combiná-los.",
+   "inicio": 130.89,
+   "fim": 150.71,
    "frases": [
     [
-     23.86,
-     26.04
+     130.89,
+     134.39
     ],
     [
-     26.29,
-     28.36
+     134.64,
+     138.15
     ],
     [
-     28.61,
-     30.56
+     138.4,
+     140.13
     ],
     [
-     30.81,
-     32.84
+     140.38,
+     142.45
     ],
     [
-     33.09,
-     36.69
+     142.7,
+     145.1
     ],
     [
-     36.94,
-     39.37
+     145.35,
+     148.5
+    ],
+    [
+     148.75,
+     150.01
     ]
    ]
   },
   {
-   "titulo": "Campos do e-mail",
-   "corpo": "- **Para**: destinatários principais\n- **Cc**: cópia, todos veem\n- **Bcc**: cópia oculta\n- **Assunto** claro · anexos",
-   "fala": "Num e-mail, no campo Para vão os destinatários principais. Em Cc vão os que recebem uma cópia, e todos se veem. Em Bcc a cópia é oculta. Se enviares para muita gente que não se conhece, usa Bcc, para proteger os endereços. E escreve sempre um assunto claro.",
-   "inicio": 40.07,
-   "fim": 55.96,
+   "titulo": "Pesquisar bem",
+   "corpo": "- **Palavras-chave**, não perguntas\n- Erros **entre aspas**\n- Temas técnicos → **em inglês**\n- Vai à **fonte** oficial\n- IA: útil, mas **confirma** os factos",
+   "fala": "Algumas estratégias. Usa palavras-chave, não perguntas inteiras. Copia as mensagens de erro entre aspas. Para temas técnicos, pesquisa em inglês: há muito mais resultados. Vai à fonte oficial. E os assistentes de inteligência artificial são úteis para explicar, mas podem inventar com toda a confiança. Confirma sempre os factos.",
+   "inicio": 150.71,
+   "fim": 172.06,
    "frases": [
     [
-     40.07,
-     43.23
+     150.71,
+     152.26
     ],
     [
-     43.48,
-     46.36
+     152.51,
+     155.29
     ],
     [
-     46.61,
-     48.46
+     155.54,
+     157.77
     ],
     [
-     48.71,
-     53.13
+     158.02,
+     160.43
     ],
     [
-     53.38,
-     55.26
+     160.68,
+     162.41
+    ],
+    [
+     162.66,
+     163.98
+    ],
+    [
+     164.23,
+     169.43
+    ],
+    [
+     169.68,
+     171.36
     ]
    ]
   },
   {
-   "titulo": "Responder e protocolos",
-   "corpo": "- **Responder** · **Responder a todos** · **Reencaminhar**\n- Webmail no browser · cliente instalado\n- **SMTP** envia · **IMAP** sincroniza",
-   "fala": "Responder vai só para quem te escreveu. Responder a todos vai para toda a gente, por isso usa com cuidado. O webmail usa-se no browser, e um cliente é um programa instalado. Por baixo, o SMTP envia as mensagens, e o IMAP mantém tudo sincronizado entre os teus dispositivos.",
-   "inicio": 55.96,
-   "fim": 71.7,
+   "titulo": "Avaliar fontes: CRAAP",
+   "corpo": "- **Atualidade** → quando?\n- **Relevância** → responde à pergunta?\n- **Autoridade** → quem escreveu?\n- **Exatidão** → tem fontes?\n- **Propósito** → informar ou vender?",
+   "fala": "Nem tudo o que está na internet é verdade. Antes de usar uma informação, pergunta: quando foi publicada? Responde mesmo à minha pergunta? Quem escreveu, e tem competência? Indica fontes? E qual é o propósito: informar, ou vender? Um blog anónimo, sem data, a vender um produto, vale pouco.",
+   "inicio": 172.06,
+   "fim": 192.68,
    "frases": [
     [
-     55.96,
-     57.88
+     172.06,
+     174.39
     ],
     [
-     58.13,
-     61.57
+     174.64,
+     176.98
     ],
     [
-     61.82,
-     65.4
+     177.23,
+     178.74
     ],
     [
-     65.65,
-     71.0
+     178.99,
+     180.56
+    ],
+    [
+     180.81,
+     182.82
+    ],
+    [
+     183.07,
+     184.39
+    ],
+    [
+     184.64,
+     186.29
+    ],
+    [
+     186.54,
+     188.3
+    ],
+    [
+     188.55,
+     191.98
+    ]
+   ]
+  },
+  {
+   "titulo": "Email: os campos",
+   "corpo": "- **Para** → quem tem de agir\n- **Cc** → informar (todos veem)\n- **Bcc** → oculto (proteger endereços)\n\nResponder ≠ **Responder a todos**",
+   "fala": "No email, o campo Para é para quem tem de agir ou responder. O Cc, cópia, é para quem deve ficar informado, e todos veem quem lá está. O Bcc, cópia oculta, esconde os destinatários uns dos outros: usa-o para enviar a muitas pessoas que não se conhecem. E cuidado: responder a todos quando só o remetente precisava de saber é dos erros mais irritantes.",
+   "inicio": 192.68,
+   "fim": 214.14,
+   "frases": [
+    [
+     192.68,
+     195.73
+    ],
+    [
+     195.98,
+     200.43
+    ],
+    [
+     200.68,
+     204.71
+    ],
+    [
+     204.96,
+     207.59
+    ],
+    [
+     207.84,
+     209.0
+    ],
+    [
+     209.25,
+     213.44
+    ]
+   ]
+  },
+  {
+   "titulo": "O email profissional",
+   "corpo": "- Assunto **informativo**\n- Saudação: \"Exmo. Professor Doutor…\"\n- **Identifica-te**\n- Um assunto por mensagem\n- Anexos: refere-os e **verifica**\n- Relê antes de enviar",
+   "fala": "Um email profissional tem um assunto que diz do que se trata. Uma saudação adequada: em Portugal, com professores, Exmo. Senhor Professor, com o título se o conheces. Identifica-te logo no início. Um assunto por mensagem. Refere os anexos no texto e verifica que os anexaste. E relê antes de enviar: um email enviado não se apaga.",
+   "inicio": 214.14,
+   "fim": 236.31,
+   "frases": [
+    [
+     214.14,
+     216.93
+    ],
+    [
+     217.18,
+     218.79
+    ],
+    [
+     219.04,
+     221.6
+    ],
+    [
+     221.85,
+     224.55
+    ],
+    [
+     224.8,
+     226.71
+    ],
+    [
+     226.96,
+     228.51
+    ],
+    [
+     228.76,
+     231.87
+    ],
+    [
+     232.12,
+     233.58
+    ],
+    [
+     233.83,
+     235.61
     ]
    ]
   },
   {
    "titulo": "Phishing",
-   "corpo": "Sinais de alerta:\n\n- Urgência e ameaças\n- Remetente estranho\n- Link que não bate certo\n- Anexo inesperado",
-   "fala": "Por fim, o phishing: mensagens falsas que imitam bancos ou serviços para te roubar dados. Desconfia da urgência, de remetentes estranhos e de anexos inesperados. Antes de clicar num link, passa o rato por cima para ver para onde vai. E ativa a autenticação em dois passos. Até à próxima!",
-   "inicio": 71.7,
-   "fim": 88.39,
+   "corpo": "- **Urgência**: \"bloqueada em 24 h\"\n- **Remetente** e **ligações** falsas\n- Pede **dados**\n- Anexos inesperados\n\n`ctt-entregas-pt.info` ≠ `ctt.pt`",
+   "fala": "O phishing é a tentativa de te enganar, fazendo-se passar por alguém de confiança, para roubar dados. Sinais de alerta: urgência e ameaças. Remetentes e ligações com domínios estranhos: passa o rato por cima antes de clicar. Pedidos de palavras-passe ou do cartão. E anexos inesperados. Um SMS dos CTT com uma ligação para ctt traço entregas traço pt ponto info não é dos CTT.",
+   "inicio": 236.31,
+   "fim": 260.18,
    "frases": [
     [
-     71.7,
-     73.11
+     236.31,
+     241.35
     ],
     [
-     73.36,
-     76.7
+     241.6,
+     242.9
     ],
     [
-     76.95,
-     80.66
+     243.15,
+     245.02
     ],
     [
-     80.91,
-     84.31
+     245.27,
+     247.79
     ],
     [
-     84.56,
-     86.86
+     248.04,
+     250.05
     ],
     [
-     87.11,
-     88.39
+     250.3,
+     252.25
+    ],
+    [
+     252.5,
+     254.06
+    ],
+    [
+     254.31,
+     259.48
+    ]
+   ]
+  },
+  {
+   "titulo": "Proteger as contas",
+   "corpo": "- **Frase-passe** longa: `cavalo-bateria-agrafo-correto`\n- **Uma por serviço**\n- **Gestor** de palavras-passe\n- **2FA** no email e no banco\n- Atualizações e backups",
+   "fala": "Para proteger as contas: usa frases-passe longas, de várias palavras, que são mais seguras e fáceis de memorizar. Uma diferente por serviço, com um gestor de palavras-passe. E ativa a autenticação de dois fatores, pelo menos no email, que serve para recuperar todas as outras contas, e no banco. Mesmo que roubem a palavra-passe, não entram.",
+   "inicio": 260.18,
+   "fim": 279.96,
+   "frases": [
+    [
+     260.18,
+     261.84
+    ],
+    [
+     262.09,
+     266.95
+    ],
+    [
+     267.2,
+     270.41
+    ],
+    [
+     270.66,
+     276.7
+    ],
+    [
+     276.95,
+     279.26
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Internet ≠ web · DNS\n- URL: lê o **domínio**\n- Cadeado ≠ confiança\n- `\"...\"` · `site:` · `filetype:` · CRAAP\n- Para · Cc · **Bcc**\n- Phishing · frases-passe · **2FA**",
+   "fala": "Resumindo. A internet não é a web, e o DNS traduz nomes em endereços. Num URL, lê o domínio. O cadeado não é sinónimo de confiança. Pesquisa com operadores e avalia as fontes. Usa bem o Para, o Cc e o Bcc. E protege-te do phishing com frases-passe e dois fatores. No texto tens um modelo de email para os serviços académicos. Até à próxima!",
+   "inicio": 279.96,
+   "fim": 303.49,
+   "frases": [
+    [
+     279.96,
+     281.01
+    ],
+    [
+     281.26,
+     284.97
+    ],
+    [
+     285.22,
+     287.19
+    ],
+    [
+     287.44,
+     289.67
+    ],
+    [
+     289.92,
+     292.43
+    ],
+    [
+     292.68,
+     295.25
+    ],
+    [
+     295.5,
+     298.67
+    ],
+    [
+     298.92,
+     301.96
+    ],
+    [
+     302.21,
+     303.49
     ]
    ]
   }
  ],
- "origem": "c6ff601857493f423cab0f353ccb2df4a0f5ab8f"
+ "origem": "72886b5dd6cde43ec762dc2f46996a372f9524a8"
 }

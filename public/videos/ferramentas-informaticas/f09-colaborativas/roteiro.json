@@ -1,131 +1,431 @@
 {
- "duracao": 77.31,
+ "duracao": 262.87,
  "cenas": [
   {
    "titulo": "Ferramentas colaborativas",
-   "corpo": "Módulo 7 · Aula 9\n\n- Trabalhar na nuvem\n- Partilhar e coeditar\n- Importar e exportar dados",
-   "fala": "Olá! Esta é a última aula de Ferramentas Informáticas. Vamos ver como trabalhar em equipa na nuvem, e como passar dados de uma aplicação para outra.",
+   "corpo": "Módulo 7 · Aula 9\n\n- A nuvem\n- Sincronizar ≠ cópia de segurança\n- Partilhar com segurança\n- Edição em simultâneo\n- Importar e exportar dados (CSV)",
+   "fala": "Olá, e bem-vindo à última aula de Ferramentas Informáticas! Hoje vemos como trabalhar em equipa na nuvem, partilhando e editando documentos ao mesmo tempo. E vemos como trocar dados entre sistemas, com o formato CSV e os seus três problemas clássicos.",
    "inicio": 0.0,
-   "fim": 9.78,
+   "fim": 14.32,
    "frases": [
     [
      0.0,
-     0.86
+     3.59
     ],
     [
-     1.11,
-     3.94
+     3.84,
+     8.27
     ],
     [
-     4.19,
-     9.08
+     8.52,
+     13.62
     ]
    ]
   },
   {
    "titulo": "A nuvem",
-   "corpo": "- **Microsoft 365**: OneDrive, Teams\n- **Google Workspace**: Drive, Docs, Sheets\n- **Nextcloud**: alternativa livre",
-   "fala": "As ferramentas colaborativas guardam os ficheiros num servidor, na nuvem, e permitem que várias pessoas os editem ao mesmo tempo. As mais usadas são o Microsoft trezentos e sessenta e cinco e o Google Workspace. Muitas escolas dão licenças aos alunos.",
-   "inicio": 9.78,
-   "fim": 24.2,
+   "corpo": "Servidores **remotos** através da internet\n\n- **SaaS** → aplicação pronta (Microsoft 365, Google Docs)\n- **PaaS** → plataforma para as tuas apps\n- **IaaS** → servidores virtuais",
+   "fala": "A computação na nuvem é usar recursos de servidores remotos, através da internet. A nuvem não tem nada de mágico: são centros de dados enormes. Há três modelos. SaaS, a aplicação pronta a usar, como o Microsoft trezentos e sessenta e cinco. PaaS, uma plataforma para correres as tuas aplicações. E IaaS, servidores virtuais. Vais aprofundar em Administração de Sistemas.",
+   "inicio": 14.32,
+   "fim": 39.0,
    "frases": [
     [
-     9.78,
-     16.07
+     14.32,
+     18.61
     ],
     [
-     16.32,
+     18.86,
      20.91
     ],
     [
      21.16,
-     23.5
+     22.96
+    ],
+    [
+     23.21,
+     24.6
+    ],
+    [
+     24.85,
+     29.26
+    ],
+    [
+     29.51,
+     32.83
+    ],
+    [
+     33.08,
+     35.39
+    ],
+    [
+     35.64,
+     38.3
     ]
    ]
   },
   {
-   "titulo": "Partilhar",
-   "corpo": "| Permissão | |\n|---|---|\n| **Ver** | só ler |\n| **Comentar** | ler e comentar |\n| **Editar** | alterar |\n\nMínimo necessário",
-   "fala": "Ao partilhar, escolhes a permissão: ver, comentar ou editar. Regra de ouro: dá sempre o mínimo necessário. E aproveita a coedição em tempo real, os comentários com menções, e o histórico de versões, que permite voltar atrás se alguém estragar alguma coisa.",
-   "inicio": 24.2,
-   "fim": 40.03,
+   "titulo": "Sincronizar ≠ backup",
+   "corpo": "**Sincronizar** → a **mesma** versão em todo o lado\n→ apagar ou ransomware **propaga-se**\n\n**Cópia de segurança** → cópia **independente**\n\nReciclagem + histórico de versões ajudam",
+   "fala": "Atenção a uma distinção que pouca gente conhece. Sincronizar mantém a mesma versão em todo o lado. Se apagares um ficheiro, ou se ele for cifrado por um vírus, a alteração propaga-se para a nuvem e para os outros dispositivos. Uma cópia de segurança é independente. Os serviços de nuvem ajudam com a reciclagem e o histórico de versões, mas a regra três, dois, um continua a valer.",
+   "inicio": 39.0,
+   "fim": 60.86,
    "frases": [
     [
-     24.2,
-     26.17
+     39.0,
+     41.52
     ],
     [
-     26.42,
-     28.39
+     41.77,
+     44.51
     ],
     [
-     28.64,
-     29.9
+     44.76,
+     51.14
     ],
     [
-     30.15,
-     31.84
+     51.39,
+     53.68
     ],
     [
-     32.09,
-     39.33
+     53.93,
+     60.16
     ]
    ]
   },
   {
-   "titulo": "CSV",
-   "corpo": "```\nnumero;nome;nota\n12345;Ana Silva;15,5\n```\n\n- Codificação **UTF-8**\n- Delimitador `;`\n- Códigos postais como **texto**",
-   "fala": "Para trocar tabelas entre programas, o formato universal é o CSV: texto simples, uma linha por registo. Em Portugal os campos separam-se muitas vezes com ponto e vírgula, porque a vírgula é o separador decimal. Ao importar, escolhe a codificação UTF oito para os acentos, e define códigos postais e telefones como texto, para não perderem os zeros.",
-   "inicio": 40.03,
-   "fim": 59.91,
+   "titulo": "Permissões",
+   "corpo": "- **Ver**\n- **Comentar**\n- **Editar**\n- **Proprietário**\n\nDar a **permissão mínima** necessária",
+   "fala": "Partilhar na nuvem é dar acesso ao mesmo ficheiro, sem enviar cópias. Acaba-se o relatório versão três final corrigido a circular por email. As permissões: ver, comentar, editar, e proprietário. A regra é dar a permissão mínima necessária: quem só precisa de ler não precisa de editar.",
+   "inicio": 60.86,
+   "fim": 78.62,
    "frases": [
     [
-     40.03,
-     43.66
+     60.86,
+     64.85
     ],
     [
-     43.91,
-     46.03
+     65.1,
+     68.46
     ],
     [
-     46.28,
-     51.54
+     68.71,
+     70.05
     ],
     [
-     51.79,
-     59.21
+     70.3,
+     72.97
+    ],
+    [
+     73.22,
+     75.48
+    ],
+    [
+     75.73,
+     77.92
     ]
    ]
   },
   {
-   "titulo": "Entre aplicações",
-   "corpo": "- Folha → texto: tabela ou objeto ligado\n- Folha → impressão em série\n- Tudo → **PDF**\n- **Colar especial**: só valores",
-   "fala": "Os dados circulam entre aplicações: uma tabela do Excel pode ir para um relatório, servir de origem a uma impressão em série, ou ser exportada para uma base de dados. E o colar especial deixa-te colar só os valores, sem as fórmulas. Parabéns, terminaste as aulas! Agora pratica no computador e faz o exame.",
-   "inicio": 59.91,
-   "fim": 77.31,
+   "titulo": "Tipos de ligação",
+   "corpo": "- **Pessoas específicas** → trabalhos, dados pessoais\n- **Organização** → documentos internos\n- **Qualquer pessoa** → só material público\n\nDatas de **expiração** · rever o que partilhaste",
+   "fala": "E o tipo de ligação. Pessoas específicas, para trabalhos de grupo e tudo o que tenha dados pessoais. Pessoas da organização, para documentos internos. E qualquer pessoa com a ligação, só para material público. Partilhar dados pessoais de outros com uma ligação pública viola o RGPD. Usa datas de expiração, e revê de vez em quando o que partilhaste.",
+   "inicio": 78.62,
+   "fim": 99.09,
    "frases": [
     [
-     59.91,
-     62.1
+     78.62,
+     80.07
     ],
     [
-     62.35,
-     68.56
+     80.32,
+     84.33
     ],
     [
-     68.81,
-     72.27
+     84.58,
+     87.31
     ],
     [
-     72.52,
-     74.61
+     87.56,
+     90.89
     ],
     [
-     74.86,
-     77.31
+     91.14,
+     94.66
+    ],
+    [
+     94.91,
+     98.39
+    ]
+   ]
+  },
+  {
+   "titulo": "Coautoria",
+   "corpo": "- Várias pessoas **ao mesmo tempo**\n- Cursores com nomes\n- **Salvamento automático**\n- Comentários com **@menções**\n- Tarefas atribuídas",
+   "fala": "Nos documentos na nuvem, várias pessoas podem editar ao mesmo tempo. Vês os cursores dos colegas com os nomes, e as alterações aparecem em segundos. Tudo é guardado automaticamente. Nos comentários, arroba e o nome de um colega envia-lhe uma notificação. E uma menção pode virar uma tarefa atribuída.",
+   "inicio": 99.09,
+   "fim": 117.19,
+   "frases": [
+    [
+     99.09,
+     102.84
+    ],
+    [
+     103.09,
+     107.23
+    ],
+    [
+     107.48,
+     109.43
+    ],
+    [
+     109.68,
+     113.71
+    ],
+    [
+     113.96,
+     116.49
+    ]
+   ]
+  },
+  {
+   "titulo": "Histórico de versões",
+   "corpo": "Ficheiro → **Histórico de Versões**\n\n- Quem alterou o quê, e quando\n- **Restaurar** uma versão antiga\n\n+ modo **Sugestão** ≈ Controlar Alterações",
+   "fala": "O histórico de versões mostra as versões anteriores, quem alterou o quê e quando, e permite restaurar. Se um colega apagar meio relatório por engano, não há drama. E o modo de sugestão é o equivalente ao controlar alterações: quem revê sugere, e o autor aceita ou rejeita.",
+   "inicio": 117.19,
+   "fim": 132.68,
+   "frases": [
+    [
+     117.19,
+     122.29
+    ],
+    [
+     122.54,
+     125.64
+    ],
+    [
+     125.89,
+     128.98
+    ],
+    [
+     129.23,
+     131.98
+    ]
+   ]
+  },
+  {
+   "titulo": "Trabalho de grupo",
+   "corpo": "1. **Uma pasta** partilhada\n2. **Um** documento principal com **estilos**\n3. Tarefas com **responsável** e prazo\n4. Convenções (idioma PT-PT!)\n5. Revisão cruzada\n6. **Um** responsável pela versão final",
+   "fala": "Um método simples para trabalhos de grupo. Uma pasta partilhada, com subpastas. Um único documento principal, com os estilos definidos no início. Uma lista de tarefas com responsável e prazo. Convenções combinadas, como o idioma de revisão em português de Portugal. Revisão cruzada. E uma pessoa responsável pela versão final. E lembra-te: o histórico mostra quem escreveu o quê.",
+   "inicio": 132.68,
+   "fim": 156.53,
+   "frases": [
+    [
+     132.68,
+     134.84
+    ],
+    [
+     135.09,
+     137.75
+    ],
+    [
+     138.0,
+     141.21
+    ],
+    [
+     141.46,
+     144.1
+    ],
+    [
+     144.35,
+     147.89
+    ],
+    [
+     148.14,
+     149.54
+    ],
+    [
+     149.79,
+     152.0
+    ],
+    [
+     152.25,
+     153.39
+    ],
+    [
+     153.64,
+     155.83
+    ]
+   ]
+  },
+  {
+   "titulo": "O formato CSV",
+   "corpo": "```\nnumero;nome;curso;media\n1001;Ana Silva;Informática;15,4\n1002;Rui Costa;Informática;12,0\n```\n\nTexto simples · só **dados** (sem fórmulas nem formatação)",
+   "fala": "Muitas vezes os dados vêm de outros sistemas, e o formato de troca mais comum é o CSV: um ficheiro de texto, com uma linha por registo e os campos separados por um carácter. Já o usaste em Algoritmia. Qualquer programa o lê, mas só tem dados: sem fórmulas, sem formatação, sem várias folhas.",
+   "inicio": 156.53,
+   "fim": 174.14,
+   "frases": [
+    [
+     156.53,
+     160.79
+    ],
+    [
+     161.04,
+     165.27
+    ],
+    [
+     165.52,
+     167.27
+    ],
+    [
+     167.52,
+     170.08
+    ],
+    [
+     170.33,
+     173.44
+    ]
+   ]
+  },
+  {
+   "titulo": "Três problemas clássicos",
+   "corpo": "1. **Separador** → em PT muitas vezes `;` → tudo na coluna A\n2. **Codificação** → \"InformÃ¡tica\" → UTF-8\n3. **Tipos** → datas trocadas, `00123` → 123",
+   "fala": "O CSV tem três problemas clássicos. O separador: em Portugal usa-se muitas vezes o ponto e vírgula, e se for lido com outro, fica tudo na coluna A. A codificação: se os acentos aparecerem estragados, é a codificação, e a resposta é quase sempre UTF-8. E os tipos: datas no formato americano, e códigos que perdem os zeros à esquerda.",
+   "inicio": 174.14,
+   "fim": 196.2,
+   "frases": [
+    [
+     174.14,
+     176.62
+    ],
+    [
+     176.87,
+     178.08
+    ],
+    [
+     178.33,
+     183.32
+    ],
+    [
+     183.57,
+     185.04
+    ],
+    [
+     185.29,
+     190.03
+    ],
+    [
+     190.28,
+     191.47
+    ],
+    [
+     191.72,
+     195.5
+    ]
+   ]
+  },
+  {
+   "titulo": "Importar bem",
+   "corpo": "**Dados → Obter Dados → De Texto/CSV**\n\n- Origem: **65001 UTF-8**\n- Delimitador: **;**\n- **Transformar Dados** → tipo **Texto** para códigos\n- Atualizar Tudo",
+   "fala": "Em vez de abrires o CSV com duplo clique, usa Dados, Obter Dados, De Texto barra CSV. Na pré-visualização escolhes a codificação, UTF-8, e o delimitador. Em Transformar Dados podes definir colunas como texto, para não perder zeros. E se o ficheiro for atualizado, Atualizar Tudo volta a importá-lo. Para dados já colados numa coluna, há o Texto para Colunas.",
+   "inicio": 196.2,
+   "fim": 218.44,
+   "frases": [
+    [
+     196.2,
+     201.56
+    ],
+    [
+     201.81,
+     206.22
+    ],
+    [
+     206.47,
+     210.6
+    ],
+    [
+     210.85,
+     214.43
+    ],
+    [
+     214.68,
+     217.74
+    ]
+   ]
+  },
+  {
+   "titulo": "Exportar",
+   "corpo": "- **CSV UTF-8** → só a folha ativa, só valores\n- **PDF** → para ler e imprimir\n- **ODF** → norma aberta (LibreOffice)\n- **JSON** / **XML** → entre sistemas",
+   "fala": "Para exportar: CSV UTF-8, para enviar a outro sistema, mas lembra-te que só guarda a folha ativa e os valores. PDF, para ler e imprimir. ODF, a norma aberta do LibreOffice. E vais encontrar o JSON e o XML, formatos de texto estruturado usados entre sistemas, em Desenvolvimento Web.",
+   "inicio": 218.44,
+   "fim": 237.05,
+   "frases": [
+    [
+     218.44,
+     219.64
+    ],
+    [
+     219.89,
+     225.67
+    ],
+    [
+     225.92,
+     227.8
+    ],
+    [
+     228.05,
+     230.63
+    ],
+    [
+     230.88,
+     236.35
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo e despedida",
+   "corpo": "- Nuvem: SaaS, PaaS, IaaS\n- **Sincronizar ≠ backup**\n- Permissão **mínima** · ligações seguras\n- Coautoria · menções · versões\n- CSV: separador, **UTF-8**, tipos\n\nExame **prático** → faz os exercícios guiados!",
+   "fala": "Resumindo. A nuvem são servidores remotos, e sincronizar não é fazer cópia de segurança. Partilha com a permissão mínima. Trabalha em equipa com coautoria, menções e histórico de versões. E importa CSV com cuidado com o separador, a codificação e os tipos. Com isto terminámos Ferramentas Informáticas. O exame é prático: o melhor estudo é fazer todos os exercícios guiados no computador. Bom trabalho!",
+   "inicio": 237.05,
+   "fim": 262.87,
+   "frases": [
+    [
+     237.05,
+     238.14
+    ],
+    [
+     238.39,
+     242.57
+    ],
+    [
+     242.82,
+     244.69
+    ],
+    [
+     244.94,
+     248.79
+    ],
+    [
+     249.04,
+     253.39
+    ],
+    [
+     253.64,
+     256.29
+    ],
+    [
+     256.54,
+     258.05
+    ],
+    [
+     258.3,
+     261.5
+    ],
+    [
+     261.75,
+     262.87
     ]
    ]
   }
  ],
- "origem": "073661657ca31b37a2c8ce5401e6181b1624fc3c"
+ "origem": "536baa5fa8f0a864276370744bc24467f3df8be5"
 }

@@ -1,131 +1,445 @@
 {
- "duracao": 69.56,
+ "duracao": 270.14,
  "cenas": [
   {
    "titulo": "Estilos, campos e índices",
-   "corpo": "Módulo 5 · Aula 5\n\n- Estilos\n- Quebras de página e de secção\n- Campos automáticos\n- Índices",
-   "fala": "Olá! Vamos ver o segredo dos documentos profissionais no processador de texto: os estilos. E com eles, campos automáticos e índices que se fazem sozinhos.",
+   "corpo": "Módulo 5 · Aula 5\n\n- Porque é que os estilos importam\n- Aplicar, modificar, criar\n- Numeração e navegação\n- Secções e números de página\n- Campos e índices automáticos",
+   "fala": "Olá! Hoje é talvez a aula mais útil de todo o curso para os teus trabalhos escritos. Vamos aprender a formatar com estilos, a numerar capítulos e páginas automaticamente, e a gerar índices que se atualizam sozinhos. Nunca mais vais escrever um índice à mão.",
    "inicio": 0.0,
-   "fim": 10.31,
+   "fim": 14.89,
    "frases": [
     [
      0.0,
-     0.85
+     0.87
     ],
     [
-     1.1,
-     4.5
+     1.12,
+     4.95
     ],
     [
-     4.75,
-     5.91
+     5.2,
+     11.83
     ],
     [
-     6.16,
-     9.61
+     12.08,
+     14.19
     ]
    ]
   },
   {
-   "titulo": "Estilos",
-   "corpo": "*Título 1* · *Título 2* · *Normal* · *Citação*\n\n- Consistência\n- Muda **uma vez**, atualiza tudo\n- Dá **estrutura** ao documento",
-   "fala": "Um estilo é um conjunto de formatações com um nome, como Título um ou Normal. Em vez de pôr cada título a negrito e azul à mão, aplicas o estilo. Se mudares o estilo, todo o documento atualiza. E o programa passa a saber o que é um título, o que permite o índice automático.",
-   "inicio": 10.31,
-   "fim": 25.7,
+   "titulo": "O problema",
+   "corpo": "25 títulos formatados **à mão**\n\n\"Mudem todos para preto e 14 pt.\"\n\n→ 25 alterações… e escapa-te uma",
+   "fala": "Imagina um relatório com vinte e cinco títulos formatados à mão. O professor pede para mudar todos para preto e catorze pontos. Vais mudar vinte e cinco títulos um a um, e de certeza que te escapa algum. Com estilos, mudas um estilo, e os vinte e cinco mudam sozinhos.",
+   "inicio": 14.89,
+   "fim": 30.46,
    "frases": [
     [
-     10.31,
-     13.92
+     14.89,
+     18.08
     ],
     [
-     14.17,
-     18.0
+     18.33,
+     21.73
     ],
     [
-     18.25,
-     20.85
+     21.98,
+     25.77
     ],
     [
-     21.1,
-     25.0
+     26.02,
+     29.76
     ]
    ]
   },
   {
-   "titulo": "Quebras",
-   "corpo": "- **Ctrl+Enter**: quebra de página\n- **Quebra de secção**: orientação, margens e cabeçalhos diferentes\n\nNunca vários Enter seguidos",
-   "fala": "Para começar um capítulo numa nova página, usa uma quebra de página, com Control Enter, e nunca vários Enters seguidos. E se precisares de uma parte com outra orientação, como um anexo em paisagem, usa quebras de secção.",
-   "inicio": 25.7,
-   "fim": 38.05,
+   "titulo": "Estilos = estrutura",
+   "corpo": "Título 1 **é um título**, não só letra grande\n\n- Índice automático\n- Painel de Navegação\n- Numeração de capítulos\n- Referências cruzadas\n- PDF com marcadores · acessibilidade",
+   "fala": "Mas o mais importante não é poupar tempo. Um texto com o estilo Título um é, para o Word, um título, e não só letra grande. Isso permite gerar o índice automático, navegar pelo documento, numerar os capítulos, fazer referências cruzadas, e exportar um PDF com marcadores. Regra de ouro: formata com estilos, não à mão.",
+   "inicio": 30.46,
+   "fim": 49.5,
    "frases": [
     [
-     25.7,
-     32.08
+     30.46,
+     32.56
     ],
     [
-     32.33,
-     37.35
+     32.81,
+     37.26
+    ],
+    [
+     37.51,
+     45.22
+    ],
+    [
+     45.47,
+     46.69
+    ],
+    [
+     46.94,
+     48.8
     ]
    ]
   },
   {
-   "titulo": "Campos automáticos",
-   "corpo": "- Página **3** de **12**\n- Data\n- Legendas: *Figura 1*, *Tabela 2*\n- Referências cruzadas\n\n**F9** atualiza",
-   "fala": "Os campos são textos que o programa calcula sozinho: o número de página, a data, as legendas das figuras e as referências cruzadas, como ver figura três. Se acrescentares uma figura, a numeração ajusta-se. No Word, F9 atualiza os campos.",
-   "inicio": 38.05,
-   "fim": 53.48,
+   "titulo": "Mostrar tudo (¶)",
+   "corpo": "**Ctrl + Shift + 8**\n\n- ¶ fim de parágrafo · → tabulação · quebras\n\n✗ Enter repetido → **Ctrl + Enter**\n✗ Espaços para alinhar",
+   "fala": "Antes de mais, ativa o botão Mostrar Tudo, o símbolo de parágrafo, ou control shift oito. Passas a ver as marcas escondidas. E abandona dois maus hábitos: carregar Enter muitas vezes para mudar de página, em vez de usar control Enter, a quebra de página. E usar espaços para alinhar.",
+   "inicio": 49.5,
+   "fim": 66.82,
    "frases": [
     [
-     38.05,
-     40.77
+     49.5,
+     54.57
     ],
     [
-     41.02,
-     46.82
+     54.82,
+     56.93
     ],
     [
-     47.07,
-     50.0
+     57.18,
+     59.06
     ],
     [
-     50.25,
-     52.78
+     59.31,
+     64.28
+    ],
+    [
+     64.53,
+     66.12
     ]
    ]
   },
   {
-   "titulo": "Índices",
-   "corpo": "- **Índice**: a partir dos estilos de título\n- **Índice de figuras**: a partir das legendas\n- **Índice remissivo**: termos e páginas\n\nNunca à mão: **atualizar**",
-   "fala": "O índice gera-se a partir dos estilos de título. O índice de figuras, a partir das legendas. E o índice remissivo é a lista alfabética de termos no fim do documento. Nunca escrevas um índice à mão: quando o documento muda, basta atualizá-lo. Até à próxima!",
-   "inicio": 53.48,
-   "fim": 69.56,
+   "titulo": "Os estilos principais",
+   "corpo": "- **Normal** → texto corrido (base de quase tudo)\n- **Título 1, 2, 3** → capítulos, secções (entram no índice)\n- **Título** → o da capa (**não** entra)\n- **Legenda** → figuras e tabelas\n\nCtrl + Alt + 1 / 2 / 3",
+   "fala": "O estilo Normal é o do texto corrido, e é a base de quase todos os outros. Título um, dois e três são os níveis de títulos, e são estes que entram no índice. O estilo Título, sem número, é só para a capa, e não entra no índice. E a Legenda é para figuras e tabelas. Atalhos: control alt um, dois ou três.",
+   "inicio": 66.82,
+   "fim": 87.22,
    "frases": [
     [
-     53.48,
-     56.02
+     66.82,
+     71.13
     ],
     [
-     56.27,
-     59.08
+     71.38,
+     75.66
     ],
     [
-     59.33,
-     63.15
+     75.91,
+     79.92
     ],
     [
-     63.4,
-     65.25
+     80.17,
+     82.57
     ],
     [
-     65.5,
-     68.04
+     82.82,
+     83.82
     ],
     [
-     68.29,
-     69.56
+     84.07,
+     86.52
+    ]
+   ]
+  },
+  {
+   "titulo": "Modificar e criar",
+   "corpo": "Botão direito → **Modificar**\n- Letra, cor, espaçamento\n- **Manter com o seguinte**\n- **Quebra de página antes**\n\n**Baseado em** · **Estilo seguinte**",
+   "fala": "Para mudar um estilo, botão direito, Modificar. Escolhes a letra, a cor, o espaçamento. E duas opções muito úteis: manter com o seguinte, para um título nunca ficar sozinho no fundo da página, e quebra de página antes, para cada capítulo começar numa página nova. Ao criar um estilo, defines em que estilo se baseia, e qual vem a seguir.",
+   "inicio": 87.22,
+   "fim": 107.6,
+   "frases": [
+    [
+     87.22,
+     90.11
+    ],
+    [
+     90.36,
+     92.83
+    ],
+    [
+     93.08,
+     95.04
+    ],
+    [
+     95.29,
+     102.68
+    ],
+    [
+     102.93,
+     106.9
+    ]
+   ]
+  },
+  {
+   "titulo": "Numerar e navegar",
+   "corpo": "**Lista de Vários Níveis** → \"1 Título 1, 1.1 Título 2\"\n\n**Painel de Navegação** (Ctrl + F)\n→ clica para saltar\n→ **arrasta** para mover capítulos",
+   "fala": "Para numerar os capítulos automaticamente, usa a Lista de Vários Níveis e escolhe a opção ligada aos títulos. A numeração atualiza-se sozinha. Nunca escrevas os números à mão. E o Painel de Navegação mostra a árvore de títulos: clicas para saltar, e podes arrastar um título para mover o capítulo inteiro.",
+   "inicio": 107.6,
+   "fim": 125.54,
+   "frases": [
+    [
+     107.6,
+     113.3
+    ],
+    [
+     113.55,
+     115.42
+    ],
+    [
+     115.67,
+     117.59
+    ],
+    [
+     117.84,
+     120.61
+    ],
+    [
+     120.86,
+     124.84
+    ]
+   ]
+  },
+  {
+   "titulo": "Secções",
+   "corpo": "**Esquema → Quebras → Quebra de Secção**\n\n- Uma página **horizontal** no meio\n- Capa sem número, índice em romano, texto em 1\n- Cabeçalhos diferentes por capítulo",
+   "fala": "Uma secção é uma parte do documento com configuração de página própria. Cria-se com uma quebra de secção. Serve para pôr uma só página na horizontal, para ter a capa sem número, o índice em numeração romana e o texto a começar em um, ou para ter cabeçalhos diferentes em cada capítulo.",
+   "inicio": 125.54,
+   "fim": 141.14,
+   "frases": [
+    [
+     125.54,
+     128.89
+    ],
+    [
+     129.14,
+     130.9
+    ],
+    [
+     131.15,
+     140.44
+    ]
+   ]
+  },
+  {
+   "titulo": "Ligar ao Anterior",
+   "corpo": "Cabeçalho da secção 3 → igual ao da 2?\n\n**Desativar \"Ligar ao Anterior\"**\n→ cabeçalho / numeração **própria**\n\n**Formatar Números** → i, ii, iii · Começar em 1",
+   "fala": "Atenção a uma opção que causa noventa por cento das frustrações: Ligar ao Anterior. Por omissão, cada secção repete o cabeçalho da anterior. Para teres um cabeçalho ou uma numeração diferente, desativa-a nessa secção. Depois, em Formatar Números de Página, escolhes o formato, romano ou árabe, e o número inicial.",
+   "inicio": 141.14,
+   "fim": 160.21,
+   "frases": [
+    [
+     141.14,
+     144.51
+    ],
+    [
+     144.76,
+     146.09
+    ],
+    [
+     146.34,
+     149.49
+    ],
+    [
+     149.74,
+     153.77
+    ],
+    [
+     154.02,
+     159.51
+    ]
+   ]
+  },
+  {
+   "titulo": "Campos",
+   "corpo": "Código → valor calculado\n- Página · Data · **Legendas** · Referências\n\n**F9** atualizar · **Alt + F9** ver códigos",
+   "fala": "Um campo é um código que o Word substitui por um valor calculado: o número da página, a data, o número de uma figura. Aparecem com fundo cinzento. F nove atualiza, e control A seguido de F nove atualiza todos. Alt F nove mostra os códigos por trás.",
+   "inicio": 160.21,
+   "fim": 176.77,
+   "frases": [
+    [
+     160.21,
+     163.71
+    ],
+    [
+     163.96,
+     166.98
+    ],
+    [
+     167.23,
+     169.13
+    ],
+    [
+     169.38,
+     173.18
+    ],
+    [
+     173.43,
+     176.07
+    ]
+   ]
+  },
+  {
+   "titulo": "Legendas e referências cruzadas",
+   "corpo": "**Inserir Legenda** → \"Figura 3 – …\" (número automático)\n\n**Referência Cruzada** → \"ver Figura 3\"\n→ acompanha a numeração\n\nTabelas: legenda **por cima** · Figuras: **por baixo**",
+   "fala": "Para figuras e tabelas, usa Inserir Legenda: o número é um campo que se atualiza sozinho. E no texto, em vez de escreveres como se vê na figura três à mão, usa uma referência cruzada. Se acrescentares uma figura antes, tudo se renumera. A convenção habitual: legenda das tabelas por cima, das figuras por baixo.",
+   "inicio": 176.77,
+   "fim": 196.12,
+   "frases": [
+    [
+     176.77,
+     179.39
+    ],
+    [
+     179.64,
+     181.87
+    ],
+    [
+     182.12,
+     187.15
+    ],
+    [
+     187.4,
+     190.23
+    ],
+    [
+     190.48,
+     192.03
+    ],
+    [
+     192.28,
+     195.42
+    ]
+   ]
+  },
+  {
+   "titulo": "Índices automáticos",
+   "corpo": "**Referências → Índice**\n→ a partir dos estilos de título\n\n**Atualizar Índice** → índice inteiro\n(antes de entregar!)\n\nÍndice de figuras ← legendas",
+   "fala": "Agora o índice. Referências, Índice: o Word recolhe os títulos e cria o índice com os números de página e hiperligações. Mas não se atualiza sozinho. Antes de entregar, atualiza o índice inteiro. O índice de figuras e tabelas funciona da mesma forma, a partir das legendas.",
+   "inicio": 196.12,
+   "fim": 213.97,
+   "frases": [
+    [
+     196.12,
+     197.45
+    ],
+    [
+     197.7,
+     199.33
+    ],
+    [
+     199.58,
+     203.77
+    ],
+    [
+     204.02,
+     205.7
+    ],
+    [
+     205.95,
+     208.61
+    ],
+    [
+     208.86,
+     213.27
+    ]
+   ]
+  },
+  {
+   "titulo": "Citações e bibliografia",
+   "corpo": "- Estilo: **APA**\n- **Inserir Citação** → nova origem\n- **Bibliografia** → lista automática\n\nCopiar sem citar = **plágio**",
+   "fala": "E num trabalho académico, cada ideia que não é tua precisa de citação. O Word ajuda: escolhes o estilo, como o APA, inseres as citações com os dados de cada fonte, e no fim gera a bibliografia automaticamente. Copiar sem citar é plágio, uma falta grave em qualquer instituição.",
+   "inicio": 213.97,
+   "fim": 230.25,
+   "frases": [
+    [
+     213.97,
+     217.6
+    ],
+    [
+     217.85,
+     219.08
+    ],
+    [
+     219.33,
+     225.58
+    ],
+    [
+     225.83,
+     229.55
+    ]
+   ]
+  },
+  {
+   "titulo": "Estrutura de um relatório",
+   "corpo": "- Capa · (resumo) · índice\n- 1. Introdução\n- Desenvolvimento\n- Conclusão\n- Referências · Anexos\n\nJustificado · 11–12 pt · entrelinha 1,15–1,5",
+   "fala": "A estrutura recomendada de um relatório: capa, resumo se pedido, índice, introdução, os capítulos do desenvolvimento, a conclusão, as referências e os anexos. Texto justificado, onze a doze pontos, entrelinha de um vírgula quinze a um e meio. E se fazes muitos, guarda um modelo, ponto dotx.",
+   "inicio": 230.25,
+   "fim": 248.64,
+   "frases": [
+    [
+     230.25,
+     232.39
+    ],
+    [
+     232.64,
+     239.68
+    ],
+    [
+     239.93,
+     244.06
+    ],
+    [
+     244.31,
+     247.94
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- **Estilos**, não formatação manual\n- ¶ · Ctrl + Enter\n- Lista de vários níveis · Navegação\n- Secções · **Ligar ao Anterior**\n- F9 · legendas · referências\n- **Atualizar o índice**",
+   "fala": "Resumindo. Formata com estilos. Ativa o mostrar tudo e usa quebras de página. Numera os capítulos com a lista de vários níveis. Usa secções, e lembra-te do Ligar ao Anterior. Legendas e referências cruzadas em vez de números à mão. E atualiza o índice antes de entregar. No texto tens um exercício guiado completo. Até à próxima!",
+   "inicio": 248.64,
+   "fim": 270.14,
+   "frases": [
+    [
+     248.64,
+     249.71
+    ],
+    [
+     249.96,
+     251.58
+    ],
+    [
+     251.83,
+     254.46
+    ],
+    [
+     254.71,
+     257.58
+    ],
+    [
+     257.83,
+     260.57
+    ],
+    [
+     260.82,
+     263.58
+    ],
+    [
+     263.83,
+     265.87
+    ],
+    [
+     266.12,
+     268.62
+    ],
+    [
+     268.87,
+     270.14
     ]
    ]
   }
  ],
- "origem": "800fa76283401741d0427321cce896e72dc4b194"
+ "origem": "23ccbd6412700a0dd3a03db51e26690a3a944291"
 }

@@ -1,139 +1,477 @@
 {
- "duracao": 73.04,
+ "duracao": 286.34,
  "cenas": [
   {
-   "titulo": "Gráficos, séries e filtros",
-   "corpo": "Módulo 6 · Aula 8\n\n- Preenchimento automático\n- Ordenar e filtrar\n- Escolher o gráfico certo",
-   "fala": "Olá! Continuamos na folha de cálculo. Hoje vamos preencher séries automaticamente, ordenar e filtrar dados, e escolher o gráfico certo para cada pergunta.",
+   "titulo": "Séries, tabelas, filtros e gráficos",
+   "corpo": "Módulo 6 · Aula 8\n\n- Séries e preenchimento relâmpago\n- Tabelas formatadas\n- Ordenar e filtrar\n- Formatação condicional e validação\n- Gráficos e tabelas dinâmicas",
+   "fala": "Olá! Hoje passamos das fórmulas para a análise de dados: criar séries automaticamente, organizar dados em tabelas, ordenar e filtrar, destacar o que interessa, e transformar números em gráficos que se percebem de relance. No fim, uma introdução às tabelas dinâmicas.",
    "inicio": 0.0,
-   "fim": 10.27,
+   "fim": 15.81,
    "frases": [
     [
      0.0,
-     0.86
+     0.85
     ],
     [
-     1.11,
-     3.05
+     1.1,
+     3.57
     ],
     [
-     3.3,
-     9.57
+     3.82,
+     11.98
+    ],
+    [
+     12.23,
+     15.11
     ]
    ]
   },
   {
-   "titulo": "A alça de preenchimento",
-   "corpo": "- `jan` → fev, mar, abr\n- `1`, `2` → 3, 4, 5\n- `Aula 1` → Aula 2, Aula 3\n- uma fórmula → copiada\n\nDuplo clique: até ao fim",
-   "fala": "O pequeno quadrado no canto da célula é a alça de preenchimento. Arrastas e o programa continua o padrão: meses, dias, números, ou texto com números. Se arrastares uma fórmula, ela é copiada. E um duplo clique preenche até ao fim dos dados.",
-   "inicio": 10.27,
-   "fim": 24.94,
+   "titulo": "Séries",
+   "corpo": "| Escreves | Arrastas |\n|---|---|\n| 1 e 2 | 3, 4, 5… |\n| janeiro | fevereiro, março… |\n| seg | ter, qua… |\n| Aula 1 | Aula 2, Aula 3… |\n\n**Ctrl** a arrastar um número → série",
+   "fala": "A alça de preenchimento continua padrões. Um e dois dão três, quatro, cinco. Janeiro dá os meses seguintes, segunda dá os dias da semana, e Aula um dá Aula dois, três. Um número sozinho é copiado, mas com o control a arrastar vira série. E o menu Preencher, Série, permite controlo fino, como só dias úteis até uma data.",
+   "inicio": 15.81,
+   "fim": 34.31,
    "frases": [
     [
-     10.27,
-     13.44
+     15.81,
+     18.06
     ],
     [
-     13.69,
-     15.75
+     18.31,
+     20.4
     ],
     [
-     16.0,
-     18.66
+     20.65,
+     25.07
     ],
     [
-     18.91,
-     21.41
+     25.32,
+     28.94
     ],
     [
-     21.66,
-     24.24
+     29.19,
+     33.61
     ]
    ]
   },
   {
-   "titulo": "Ordenar e filtrar",
-   "corpo": "Tabela bem feita: **um cabeçalho, uma linha por registo**\n\n- Ordenar por várias colunas\n- **Filtro**: esconde, não apaga\n- Formatação condicional",
-   "fala": "Para ordenar e filtrar, os dados precisam de estar numa tabela bem feita: um cabeçalho e uma linha por registo, sem linhas vazias. O filtro automático mostra só as linhas que te interessam, e esconde as outras sem as apagar. E a formatação condicional pinta, por exemplo, as notas negativas de vermelho.",
-   "inicio": 24.94,
-   "fim": 42.12,
+   "titulo": "Preenchimento Relâmpago",
+   "corpo": "**Ctrl + E**\n\n\"Ana Silva\" → escreves \"Ana\" → Ctrl + E\n→ preenche os primeiros nomes de todos\n\n⚠ resultados **fixos**, não fórmulas",
+   "fala": "O preenchimento relâmpago deteta um padrão a partir de um exemplo. Se tens nomes completos numa coluna e escreves só o primeiro nome do primeiro, control E preenche os outros. Serve para separar, juntar e transformar. Atenção: os resultados são valores fixos, não se atualizam.",
+   "inicio": 34.31,
+   "fim": 51.02,
    "frases": [
     [
-     24.94,
-     28.62
+     34.31,
+     37.36
     ],
     [
-     28.87,
-     32.05
+     37.61,
+     43.12
     ],
     [
-     32.3,
-     36.72
+     43.37,
+     45.93
     ],
     [
-     36.97,
-     41.42
+     46.18,
+     47.24
+    ],
+    [
+     47.49,
+     50.32
+    ]
+   ]
+  },
+  {
+   "titulo": "Tabelas (Ctrl + T)",
+   "corpo": "- Formatação que se estende\n- Filtros nos cabeçalhos\n- Fórmulas que se **propagam**\n- **Linha de totais**\n- `=SOMA(Vendas[Valor])`",
+   "fala": "Transformar os dados numa Tabela, com control T, traz muitas vantagens. A formatação estende-se às linhas novas. Os filtros aparecem nos cabeçalhos. As fórmulas propagam-se sozinhas a toda a coluna. Há uma linha de totais. E podes usar referências pelo nome, como soma de Vendas Valor, que crescem com a tabela.",
+   "inicio": 51.02,
+   "fim": 70.48,
+   "frases": [
+    [
+     51.02,
+     55.34
+    ],
+    [
+     55.59,
+     57.91
+    ],
+    [
+     58.16,
+     60.4
+    ],
+    [
+     60.65,
+     63.21
+    ],
+    [
+     63.46,
+     65.14
+    ],
+    [
+     65.39,
+     69.78
+    ]
+   ]
+  },
+  {
+   "titulo": "Dados bem feitos",
+   "corpo": "✓ Uma linha de **cabeçalhos**\n✓ Uma linha por **registo**\n✓ Uma coluna por **campo**\n✗ Linhas vazias, células unidas, subtotais no meio",
+   "fala": "Tudo o que vem a seguir só funciona com dados bem feitos. Uma linha de cabeçalhos, uma linha por registo, uma coluna por campo. Sem linhas vazias, células unidas, nem subtotais escritos à mão no meio. Os totais calculam-se a partir dos dados, noutro sítio.",
+   "inicio": 70.48,
+   "fim": 85.83,
+   "frases": [
+    [
+     70.48,
+     73.29
+    ],
+    [
+     73.54,
+     77.3
+    ],
+    [
+     77.55,
+     81.66
+    ],
+    [
+     81.91,
+     85.13
+    ]
+   ]
+  },
+  {
+   "titulo": "Ordenar",
+   "corpo": "- **A→Z / Z→A**\n- **Vários níveis**: Região, depois Valor ↓\n- Por cor · por lista personalizada\n\n⚠ Expandir a seleção: **sempre sim**",
+   "fala": "Para ordenar, clica numa célula da coluna e usa A a Z ou Z a A. Para vários níveis, como por região e depois por valor dentro de cada região, usa Ordenar e adiciona níveis. E atenção: se o Excel perguntar se queres expandir a seleção, diz sempre que sim. Ordenar só uma coluna desalinha os dados de todos os registos.",
+   "inicio": 85.83,
+   "fim": 105.55,
+   "frases": [
+    [
+     85.83,
+     89.82
+    ],
+    [
+     90.07,
+     96.06
+    ],
+    [
+     96.31,
+     97.45
+    ],
+    [
+     97.7,
+     101.33
+    ],
+    [
+     101.58,
+     104.85
+    ]
+   ]
+  },
+  {
+   "titulo": "Filtrar",
+   "corpo": "**Ctrl + Shift + L**\n\n- Valores · texto (contém) · números (> , entre, 10 maiores) · datas\n- Filtros **acumulam-se**\n- Linhas **escondidas**, não apagadas\n\n`SUBTOTAL(109;…)` soma só o visível",
+   "fala": "Control shift L ativa os filtros. Podes filtrar por valores, por texto, como contém Silva, por números, como os dez maiores, ou por datas, como este mês. Os filtros em várias colunas acumulam-se. As linhas ficam escondidas, não apagadas. E cuidado: a SOMA normal soma também o que está escondido. Para somar só o visível, usa SUBTOTAL, ou a linha de totais da Tabela.",
+   "inicio": 105.55,
+   "fim": 129.56,
+   "frases": [
+    [
+     105.55,
+     107.62
+    ],
+    [
+     107.87,
+     114.92
+    ],
+    [
+     115.17,
+     117.47
+    ],
+    [
+     117.72,
+     120.4
+    ],
+    [
+     120.65,
+     121.83
+    ],
+    [
+     122.08,
+     124.46
+    ],
+    [
+     124.71,
+     128.86
+    ]
+   ]
+  },
+  {
+   "titulo": "Formatação condicional",
+   "corpo": "- Realçar: notas < 9,5 a vermelho\n- **Barras de dados** · **escalas de cores**\n- Ícones\n- Fórmula: linha inteira → `=$G3=\"Reprovado\"`",
+   "fala": "A formatação condicional muda o aspeto das células conforme o valor. Notas negativas a vermelho, barras de dados proporcionais, escalas de cores como um mapa de calor, ícones de semáforo. E com uma fórmula, podes pintar a linha inteira de um aluno reprovado: repara no cifrão G, uma referência mista que fixa a coluna da situação.",
+   "inicio": 129.56,
+   "fim": 148.14,
+   "frases": [
+    [
+     129.56,
+     133.04
+    ],
+    [
+     133.29,
+     139.55
+    ],
+    [
+     139.8,
+     143.41
+    ],
+    [
+     143.66,
+     147.44
+    ]
+   ]
+  },
+  {
+   "titulo": "Validação de dados",
+   "corpo": "- Número entre 0 e 20\n- **Lista pendente**: Norte; Centro; Sul\n- Datas · comprimento do texto\n- Mensagem de entrada · aviso de erro\n\n→ \"Norte\" sempre escrito igual",
+   "fala": "A validação de dados controla o que se pode escrever. Uma nota entre zero e vinte. Uma lista pendente com as regiões. Datas, comprimentos de texto. E mensagens de ajuda e de erro. As listas pendentes garantem que Norte aparece sempre escrito da mesma forma, o que é essencial para os filtros e para o CONTAR ponto SE funcionarem.",
+   "inicio": 148.14,
+   "fim": 167.12,
+   "frases": [
+    [
+     148.14,
+     150.91
+    ],
+    [
+     151.16,
+     153.03
+    ],
+    [
+     153.28,
+     155.23
+    ],
+    [
+     155.48,
+     157.43
+    ],
+    [
+     157.68,
+     159.47
+    ],
+    [
+     159.72,
+     166.42
     ]
    ]
   },
   {
    "titulo": "Que gráfico?",
-   "corpo": "| Pergunta | Gráfico |\n|---|---|\n| comparar categorias | **colunas** |\n| evolução no tempo | **linhas** |\n| partes de um todo | **circular** |\n| relação entre variáveis | **dispersão** |",
-   "fala": "O gráfico escolhe-se pela pergunta. Para comparar categorias, colunas ou barras. Para a evolução no tempo, linhas. Para partes de um todo, com poucas partes, o circular. E para a relação entre duas variáveis, a dispersão.",
-   "inicio": 42.12,
-   "fim": 56.62,
+   "corpo": "| Quero mostrar | Tipo |\n|---|---|\n| Comparar categorias | **Colunas** / barras |\n| Evolução no tempo | **Linhas** |\n| Partes de um todo | **Circular** (≤ 5–6 fatias) |\n| Relação entre 2 variáveis | **Dispersão** |",
+   "fala": "O gráfico escolhe-se pela mensagem. Para comparar categorias, colunas, ou barras se os nomes forem longos. Para a evolução no tempo, linhas. Para partes de um todo, o circular, mas só com poucas fatias. E para a relação entre duas variáveis, como horas de estudo e nota, a dispersão.",
+   "inicio": 167.12,
+   "fim": 185.28,
    "frases": [
     [
-     42.12,
-     44.13
+     167.12,
+     169.17
     ],
     [
-     44.38,
-     47.06
+     169.42,
+     173.45
     ],
     [
-     47.31,
-     49.34
+     173.7,
+     175.73
     ],
     [
-     49.59,
-     52.68
+     175.98,
+     179.71
     ],
     [
-     52.93,
-     55.92
+     179.96,
+     184.58
     ]
    ]
   },
   {
-   "titulo": "Um bom gráfico",
-   "corpo": "- Título com a **conclusão**\n- Eixos com unidades\n- Legenda só se houver várias séries\n\n✗ 3D · ✗ dez fatias · ✗ arco-íris",
-   "fala": "Um bom gráfico tem um título que diz a conclusão, eixos com unidades, e legenda só quando há mais de uma série. Evita o efeito três D, gráficos circulares com dez fatias e cores a mais. E lembra-te: o gráfico fica ligado aos dados e atualiza sozinho. Até à próxima!",
-   "inicio": 56.62,
-   "fim": 73.04,
+   "titulo": "Gráficos honestos",
+   "corpo": "- Colunas: eixo a partir de **zero**\n- **Sem 3D**\n- Linhas só para **tempo**\n- Circular só se soma **100 %**\n\nTítulo · eixos com **unidades** · destacar o importante",
+   "fala": "E faz gráficos honestos. Nas colunas, o eixo começa em zero: começar em noventa faz uma diferença pequena parecer enorme. Nada de 3D, que distorce. Linhas só quando o eixo é tempo. E o circular só quando as partes somam cem por cento. Põe um título, os eixos com unidades, e destaca a série importante com uma cor forte.",
+   "inicio": 185.28,
+   "fim": 204.63,
    "frases": [
     [
-     56.62,
-     62.01
+     185.28,
+     186.98
     ],
     [
-     62.26,
-     67.0
+     187.23,
+     189.46
     ],
     [
-     67.25,
-     68.4
+     189.71,
+     192.61
     ],
     [
-     68.65,
-     71.48
+     192.86,
+     194.59
     ],
     [
-     71.73,
-     73.04
+     194.84,
+     196.61
+    ],
+    [
+     196.86,
+     199.37
+    ],
+    [
+     199.62,
+     203.93
+    ]
+   ]
+  },
+  {
+   "titulo": "Criar e ajustar",
+   "corpo": "1. Selecionar **com cabeçalhos**\n2. Inserir → tipo (ou **Alt + F1**)\n3. **Mudar Linha/Coluna** se trocado\n4. Botão **+** → elementos\n5. Duplo clique → formatar",
+   "fala": "Para criar, seleciona os dados com os cabeçalhos, e escolhe o tipo em Inserir, ou alt F um. Se as séries aparecerem trocadas, usa Mudar Linha barra Coluna. O botão mais controla os elementos: título, eixos, legenda, rótulos. E duplo clique em qualquer elemento abre a formatação.",
+   "inicio": 204.63,
+   "fim": 221.94,
+   "frases": [
+    [
+     204.63,
+     209.78
+    ],
+    [
+     210.03,
+     213.45
+    ],
+    [
+     213.7,
+     215.87
+    ],
+    [
+     216.12,
+     218.23
+    ],
+    [
+     218.48,
+     221.24
+    ]
+   ]
+  },
+  {
+   "titulo": "Tabelas dinâmicas",
+   "corpo": "Inserir → Tabela Dinâmica\n\n- **Linhas**: Vendedor\n- **Colunas**: Região\n- **Valores**: Soma de Valor\n- Filtros: Produto\n\n⚠ **Atualizar** quando os dados mudam",
+   "fala": "A tabela dinâmica resume milhares de linhas em segundos, sem fórmulas. Arrastas os campos para as áreas: vendedor nas linhas, região nas colunas, valor nos valores. E tens o total por vendedor e por região. Podes mudar de soma para média, agrupar datas por mês, e criar um gráfico dinâmico. Mas não se atualiza sozinha: usa Atualizar. É uma das funções mais valiosas no mercado de trabalho.",
+   "inicio": 221.94,
+   "fim": 246.45,
+   "frases": [
+    [
+     221.94,
+     225.61
+    ],
+    [
+     225.86,
+     227.81
+    ],
+    [
+     228.06,
+     231.65
+    ],
+    [
+     231.9,
+     234.26
+    ],
+    [
+     234.51,
+     239.19
+    ],
+    [
+     239.44,
+     241.24
+    ],
+    [
+     241.49,
+     242.69
+    ],
+    [
+     242.94,
+     245.75
+    ]
+   ]
+  },
+  {
+   "titulo": "Imprimir",
+   "corpo": "- **Área de impressão**\n- **Ajustar**: largura 1 página\n- **Imprimir Títulos**: `$1:$1`\n- Quebras de página\n- Ver → **Fixar Linha de Cima** (ecrã)",
+   "fala": "Antes de imprimir uma folha: define a área de impressão, ajusta a largura a uma página, e repete a linha dos cabeçalhos em todas as páginas com Imprimir Títulos. Pré-visualiza sempre. E para o ecrã, Fixar Linha de Cima mantém os cabeçalhos visíveis quando desces numa lista longa.",
+   "inicio": 246.45,
+   "fim": 262.45,
+   "frases": [
+    [
+     246.45,
+     248.15
+    ],
+    [
+     248.4,
+     254.9
+    ],
+    [
+     255.15,
+     256.65
+    ],
+    [
+     256.9,
+     261.75
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Séries · **Ctrl + E**\n- Tabelas **Ctrl + T**\n- Ordenar (expandir!) · filtrar · SUBTOTAL\n- Formatação condicional · **listas pendentes**\n- Gráfico pela **mensagem**\n- Tabela dinâmica · imprimir",
+   "fala": "Resumindo. Cria séries com a alça, e usa o preenchimento relâmpago. Organiza os dados em Tabelas. Ordena expandindo a seleção, e filtra. Destaca com formatação condicional e controla com listas pendentes. Escolhe o gráfico pela mensagem, e faz gráficos honestos. Resume com tabelas dinâmicas. No texto tens um exercício guiado com uma lista de vendas completa. Até à próxima!",
+   "inicio": 262.45,
+   "fim": 286.34,
+   "frases": [
+    [
+     262.45,
+     263.51
+    ],
+    [
+     263.76,
+     266.66
+    ],
+    [
+     266.91,
+     268.84
+    ],
+    [
+     269.09,
+     271.55
+    ],
+    [
+     271.8,
+     275.29
+    ],
+    [
+     275.54,
+     278.93
+    ],
+    [
+     279.18,
+     281.23
+    ],
+    [
+     281.48,
+     284.8
+    ],
+    [
+     285.05,
+     286.34
     ]
    ]
   }
  ],
- "origem": "b775649e42950faa3f64662af95ee727de7f1f5c"
+ "origem": "34af8beb2d27f9dbb8f63e137e2790c21f3232a8"
 }

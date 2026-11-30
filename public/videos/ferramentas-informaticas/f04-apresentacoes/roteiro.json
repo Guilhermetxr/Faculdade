@@ -1,152 +1,484 @@
 {
- "duracao": 78.27,
+ "duracao": 279.95,
  "cenas": [
   {
-   "titulo": "Apresentações",
-   "corpo": "Módulo 4 · Aula 4\n\n- Storyboarding\n- Modelo global\n- Objetos, transições e animações\n- Hiperligações",
-   "fala": "Olá! Hoje vamos aprender a fazer apresentações que ajudam quem fala, em vez de o atrapalhar. Funciona igual no PowerPoint, no Impress e no Google Slides.",
+   "titulo": "Apresentações eletrónicas",
+   "corpo": "Módulo 4 · Aula 4\n\n- Planear e fazer o storyboard\n- Princípios de design\n- Temas, layouts e modelo global\n- Objetos, transições e animações\n- Hiperligações e apresentar",
+   "fala": "Olá! Hoje aprendemos a fazer apresentações que apoiam quem fala, em vez de o substituir. Começamos pelo planeamento, passamos pelo design, e dominamos as ferramentas do PowerPoint que caem no exame: o modelo global, as animações e as hiperligações.",
    "inicio": 0.0,
-   "fim": 10.2,
+   "fim": 14.94,
    "frases": [
     [
      0.0,
-     0.86
+     0.87
     ],
     [
-     1.11,
-     5.4
+     1.12,
+     5.25
     ],
     [
-     5.65,
-     9.5
+     5.5,
+     10.86
+    ],
+    [
+     11.11,
+     14.24
     ]
    ]
   },
   {
-   "titulo": "Primeiro o storyboard",
-   "corpo": "1. Mensagem principal numa frase\n2. Público e tempo\n3. Sequência das ideias\n4. Uma imagem por ideia\n\n≈ **1 diapositivo por minuto**",
-   "fala": "Antes de abrir o programa, faz um storyboard em papel. Qual é a mensagem principal? Quem é o público, e quanto tempo tens? Que sequência de ideias leva à conclusão? Conta com um diapositivo por minuto, e uma ideia por diapositivo.",
-   "inicio": 10.2,
-   "fim": 24.26,
+   "titulo": "Antes de abrir o programa",
+   "corpo": "1. **Objetivo** → o que deve o público saber ou fazer?\n2. **Público** → o que já sabe?\n3. **Mensagem** → uma frase\n4. **Tempo** → 1 a 2 min por diapositivo",
+   "fala": "O erro mais comum é abrir o PowerPoint e começar logo a escrever. Uma boa apresentação começa no papel, com quatro perguntas. Qual é o objetivo? Quem é o público? Se só se lembrarem de uma frase, qual é? E quanto tempo tenho? Uma referência: um a dois minutos por diapositivo. Para dez minutos, não faças trinta diapositivos.",
+   "inicio": 14.94,
+   "fim": 37.39,
    "frases": [
     [
-     10.2,
-     13.02
+     14.94,
+     18.69
     ],
     [
-     13.27,
-     15.01
+     18.94,
+     22.53
     ],
     [
-     15.26,
-     17.64
+     22.78,
+     24.19
     ],
     [
-     17.89,
-     19.84
+     24.44,
+     25.8
     ],
     [
-     20.09,
-     23.56
+     26.05,
+     28.26
+    ],
+    [
+     28.51,
+     29.81
+    ],
+    [
+     30.06,
+     31.28
+    ],
+    [
+     31.53,
+     33.49
+    ],
+    [
+     33.74,
+     36.69
+    ]
+   ]
+  },
+  {
+   "titulo": "Storyboard",
+   "corpo": "Esboço da sequência **antes** de criar\n\n- **Abertura** → prender a atenção\n- **Desenvolvimento** → 3 ideias + provas\n- **Fecho** → resumo, próximo passo, perguntas",
+   "fala": "O storyboard é o esboço da sequência de diapositivos, antes de os criar: uma folha com retângulos, um por diapositivo, com o título e um desenho rápido. Vês a história toda de uma vez, e mudas a ordem facilmente. Uma estrutura que funciona: abertura com um problema ou um número que prenda a atenção, três ideias principais com provas, e um fecho com o resumo.",
+   "inicio": 37.39,
+   "fim": 57.86,
+   "frases": [
+    [
+     37.39,
+     41.07
+    ],
+    [
+     41.32,
+     45.51
+    ],
+    [
+     45.76,
+     49.26
+    ],
+    [
+     49.51,
+     51.2
+    ],
+    [
+     51.45,
+     57.16
+    ]
+   ]
+  },
+  {
+   "titulo": "Princípios de design",
+   "corpo": "- **Uma ideia** por diapositivo\n- Pouco texto (regra 6 × 6)\n- Títulos que **afirmam**\n- Letra ≥ 24 pt\n- **Contraste** · 2 tipos de letra · consistência",
+   "fala": "Os diapositivos apoiam quem fala, não são um documento para ler. Uma ideia por diapositivo. Pouco texto: a regra seis por seis é uma boa referência. Títulos que afirmam: as vendas cresceram vinte por cento, em vez de vendas. Letra de pelo menos vinte e quatro pontos. Bom contraste, no máximo dois tipos de letra, e consistência. Teste: em três segundos, percebe-se a ideia?",
+   "inicio": 57.86,
+   "fim": 83.32,
+   "frases": [
+    [
+     57.86,
+     61.39
+    ],
+    [
+     61.64,
+     63.41
+    ],
+    [
+     63.66,
+     64.71
+    ],
+    [
+     64.96,
+     67.66
+    ],
+    [
+     67.91,
+     69.3
+    ],
+    [
+     69.55,
+     72.53
+    ],
+    [
+     72.78,
+     75.13
+    ],
+    [
+     75.38,
+     79.05
+    ],
+    [
+     79.3,
+     80.24
+    ],
+    [
+     80.49,
+     82.62
+    ]
+   ]
+  },
+  {
+   "titulo": "Temas e layouts",
+   "corpo": "**Tema** → cores + tipos de letra + efeitos\n**Layout** → a disposição dos **marcadores de posição**\n\nUsa os marcadores, não caixas de texto soltas",
+   "fala": "Um tema é um conjunto coordenado de cores, tipos de letra e efeitos. Um layout é a disposição dos marcadores de posição, as caixas pontilhadas para o título e o conteúdo. Usa sempre os marcadores em vez de caixas de texto soltas: o texto entra na estrutura de tópicos, na acessibilidade e segue o modelo global.",
+   "inicio": 83.32,
+   "fim": 101.48,
+   "frases": [
+    [
+     83.32,
+     87.25
+    ],
+    [
+     87.5,
+     92.69
+    ],
+    [
+     92.94,
+     96.03
+    ],
+    [
+     96.28,
+     100.78
     ]
    ]
   },
   {
    "titulo": "O modelo global",
-   "corpo": "Define **uma vez**, aplica a **todos**:\n\n- tipos de letra e cores\n- logótipo\n- posição dos títulos\n- numeração",
-   "fala": "O modelo global de diapositivos define a aparência de todos de uma só vez: letras, cores, logótipo e numeração. O erro mais comum é pôr o logótipo à mão em cada diapositivo. Põe-no no modelo global, e pronto.",
-   "inicio": 24.26,
-   "fim": 37.55,
+   "corpo": "**Ver → Modelo Global de Diapositivos**\n\n- Diapositivo **principal** → o que é comum a **todos**\n- **Layouts** → herdam do principal\n\nLogótipo · tipos de letra · cores · rodapé",
+   "fala": "O modelo global é o molde de todos os diapositivos. Abre-se no separador Ver. O diapositivo principal, no topo, define o que é comum a todos: o logótipo, os tipos de letra, as cores. Os layouts por baixo herdam dele. Regra de ouro: se precisas de mudar algo em todos os diapositivos, muda no modelo global, não em cada um. É uma pergunta clássica do exame prático.",
+   "inicio": 101.48,
+   "fim": 125.53,
    "frases": [
     [
-     24.26,
-     27.95
+     101.48,
+     104.55
     ],
     [
-     28.2,
-     30.89
+     104.8,
+     106.55
     ],
     [
-     31.14,
-     34.38
+     106.8,
+     110.51
     ],
     [
-     34.63,
-     36.85
+     110.76,
+     113.57
+    ],
+    [
+     113.82,
+     115.91
+    ],
+    [
+     116.16,
+     117.35
+    ],
+    [
+     117.6,
+     122.35
+    ],
+    [
+     122.6,
+     124.83
     ]
    ]
   },
   {
-   "titulo": "Transições e animações",
-   "corpo": "- **Transição**: entre diapositivos\n- **Animação**: num objeto\n\nPoucas, sempre do mesmo tipo",
-   "fala": "Uma transição é o efeito na passagem de um diapositivo para o seguinte. Uma animação é o efeito num objeto dentro do diapositivo. Usa-as com moderação, e sempre do mesmo tipo. Mostrar pontos um a um ajuda. Dez efeitos diferentes distraem.",
-   "inicio": 37.55,
-   "fim": 51.94,
+   "titulo": "Objetos",
+   "corpo": "- **Imagens** → recortar, comprimir\n- **Formas** e **SmartArt** → diagramas, organigramas\n- **Tabelas** e **gráficos**\n- **Vídeo** e áudio\n\nConverter lista → SmartArt",
+   "fala": "Podes inserir imagens, e comprimi-las para a apresentação não ficar gigante. Formas e SmartArt, com diagramas prontos de processos, ciclos e hierarquias: uma lista de tópicos pode ser convertida em SmartArt com o botão direito. E tabelas, gráficos e vídeos.",
+   "inicio": 125.53,
+   "fim": 141.94,
    "frases": [
     [
-     37.55,
-     41.01
+     125.53,
+     129.58
     ],
     [
-     41.26,
-     44.13
+     129.83,
+     134.52
     ],
     [
-     44.38,
-     47.04
+     134.77,
+     138.41
     ],
     [
-     47.29,
-     49.08
+     138.66,
+     141.24
+    ]
+   ]
+  },
+  {
+   "titulo": "Alinhar e organizar",
+   "corpo": "- **Alinhar** → esquerda, centro, topo\n- **Distribuir** → espaços iguais\n- **Agrupar** → Ctrl + G\n- Trazer para a frente / enviar para trás\n- **Painel de Seleção**",
+   "fala": "Para um aspeto profissional, alinha tudo. Seleciona vários objetos e usa Alinhar: à esquerda, ao centro, em cima. Distribuir põe espaços iguais entre eles. Agrupar junta objetos que andam juntos. E o Painel de Seleção permite escolher objetos escondidos atrás de outros, e dar-lhes nomes, muito útil para as animações.",
+   "inicio": 141.94,
+   "fim": 161.47,
+   "frases": [
+    [
+     141.94,
+     144.32
     ],
     [
-     49.33,
-     51.24
+     144.57,
+     146.96
+    ],
+    [
+     147.21,
+     149.52
+    ],
+    [
+     149.77,
+     152.35
+    ],
+    [
+     152.6,
+     154.77
+    ],
+    [
+     155.02,
+     160.77
+    ]
+   ]
+  },
+  {
+   "titulo": "Transições vs animações",
+   "corpo": "| | Aplica-se a |\n|---|---|\n| **Transição** | diapositivo inteiro, na passagem |\n| **Animação** | objetos, dentro do diapositivo |\n\nUma transição discreta, ou nenhuma",
+   "fala": "Não confundas. A transição aplica-se ao diapositivo inteiro, na passagem para o seguinte. A animação aplica-se a objetos, dentro de um diapositivo. Para as transições, a recomendação é simples: uma discreta, como desvanecer, aplicada a todos, ou nenhuma.",
+   "inicio": 161.47,
+   "fim": 177.79,
+   "frases": [
+    [
+     161.47,
+     162.83
+    ],
+    [
+     163.08,
+     166.83
+    ],
+    [
+     167.08,
+     170.27
+    ],
+    [
+     170.52,
+     173.21
+    ],
+    [
+     173.46,
+     177.09
+    ]
+   ]
+  },
+  {
+   "titulo": "Animações",
+   "corpo": "- **Entrada** (verde) · **Ênfase** (amarelo) · **Saída** (vermelho) · trajetória\n- **Painel de Animação**: ordem, início, duração\n- Ao Clicar · Com o Anterior · Após o Anterior\n- **Por parágrafo**",
+   "fala": "Há quatro tipos de animação: entrada, a verde; ênfase, a amarelo; saída, a vermelho; e trajetórias de movimento. O Painel de Animação mostra-as por ordem e define quando começam: ao clicar, com a anterior, ou após a anterior. A mais útil: animar uma lista por parágrafo, para os tópicos aparecerem à medida que falas deles. Evita as que só servem para enfeitar.",
+   "inicio": 177.79,
+   "fim": 202.35,
+   "frases": [
+    [
+     177.79,
+     179.5
+    ],
+    [
+     179.75,
+     181.27
+    ],
+    [
+     181.52,
+     183.1
+    ],
+    [
+     183.35,
+     184.87
+    ],
+    [
+     185.12,
+     186.87
+    ],
+    [
+     187.12,
+     190.45
+    ],
+    [
+     190.7,
+     193.46
+    ],
+    [
+     193.71,
+     194.88
+    ],
+    [
+     195.13,
+     199.35
+    ],
+    [
+     199.6,
+     201.65
     ]
    ]
   },
   {
    "titulo": "Hiperligações",
-   "corpo": "**Ctrl+K** para:\n\n- um site\n- outro diapositivo\n- um ficheiro ou e-mail",
-   "fala": "Com Control K crias uma hiperligação. Pode apontar para um site, para um ficheiro, ou para outro diapositivo da mesma apresentação, o que permite fazer menus e apresentações não lineares.",
-   "inicio": 51.94,
-   "fim": 62.93,
+   "corpo": "- **Ctrl + K** → site, ficheiro, **outro diapositivo**\n- **Botões de ação**\n- **Zoom** → menu com miniaturas\n\n→ apresentações **não lineares**",
+   "fala": "Com hiperligações, a apresentação deixa de ser linear. Control K liga a um site, a um ficheiro, ou a outro diapositivo. Os botões de ação levam ao seguinte, ao anterior, ou a um diapositivo específico. Assim podes ter um menu inicial, anexos que só mostras se perguntarem, ou um quiz. Testa sempre todas as ligações.",
+   "inicio": 202.35,
+   "fim": 221.96,
    "frases": [
     [
-     51.94,
-     54.39
+     202.35,
+     205.52
     ],
     [
-     54.64,
-     62.23
+     205.77,
+     209.6
+    ],
+    [
+     209.85,
+     214.01
+    ],
+    [
+     214.26,
+     218.74
+    ],
+    [
+     218.99,
+     221.26
     ]
    ]
   },
   {
    "titulo": "Apresentar",
-   "corpo": "- **F5**: do início\n- **Shift+F5**: do diapositivo atual\n- **Vista do orador**: notas só para ti\n- Exportar para **PDF**",
-   "fala": "Na hora de apresentar, F5 começa do início, e Shift F5 do diapositivo atual. A vista do orador mostra-te as notas e o diapositivo seguinte, só no teu ecrã. E para enviar, exporta para PDF, que abre igual em qualquer computador. Boas apresentações!",
-   "inicio": 62.93,
-   "fim": 78.27,
+   "corpo": "- **Notas** do orador\n- **Vista de Orador**: notas + próximo + cronómetro\n- **F5** início · **Shift + F5** atual\n- **B** ecrã preto\n- **Ensaiar Intervalos**",
+   "fala": "Escreve nas notas do orador o que vais dizer, para que o diapositivo não tenha texto a mais. Com dois ecrãs, a vista de orador mostra-te as notas, o próximo diapositivo e um cronómetro. F cinco começa do início, shift F cinco do diapositivo atual, e a tecla B põe o ecrã preto, para a atenção vir para ti. E ensaia em voz alta, pelo menos duas vezes.",
+   "inicio": 221.96,
+   "fim": 241.9,
    "frases": [
     [
-     62.93,
-     67.82
+     221.96,
+     226.25
     ],
     [
-     68.07,
-     72.28
+     226.5,
+     231.64
     ],
     [
-     72.53,
-     76.5
+     231.89,
+     238.3
     ],
     [
-     76.75,
-     78.27
+     238.55,
+     241.2
+    ]
+   ]
+  },
+  {
+   "titulo": "Exportar",
+   "corpo": "- **PDF** → leva sempre uma cópia\n- **Vídeo** MP4\n- **Folhetos** para o público",
+   "fala": "No fim, exporta. Em PDF, para enviar ou como plano B: o computador da sala pode não ter os teus tipos de letra. Em vídeo, com os tempos e a narração. Ou imprime folhetos, com vários diapositivos por página e linhas para notas.",
+   "inicio": 241.9,
+   "fim": 257.17,
+   "frases": [
+    [
+     241.9,
+     243.38
+    ],
+    [
+     243.63,
+     246.26
+    ],
+    [
+     246.51,
+     249.51
+    ],
+    [
+     249.76,
+     252.01
+    ],
+    [
+     252.26,
+     256.47
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Planear + **storyboard**\n- Uma ideia, pouco texto, contraste\n- **Modelo global** para mudar tudo\n- Transição ≠ animação · Painel de Animação\n- Hiperligações · F5 · PDF",
+   "fala": "Resumindo. Planeia e faz o storyboard primeiro. Uma ideia por diapositivo, pouco texto e bom contraste. Usa o modelo global para mudar tudo de uma vez. Distingue transições de animações. Usa hiperligações para apresentações não lineares. E ensaia e leva um PDF. No texto tens um exercício guiado e o desafio de criar um quiz. Até à próxima!",
+   "inicio": 257.17,
+   "fim": 279.95,
+   "frases": [
+    [
+     257.17,
+     258.24
+    ],
+    [
+     258.49,
+     260.77
+    ],
+    [
+     261.02,
+     264.38
+    ],
+    [
+     264.63,
+     267.21
+    ],
+    [
+     267.46,
+     269.54
+    ],
+    [
+     269.79,
+     272.49
+    ],
+    [
+     272.74,
+     274.76
+    ],
+    [
+     275.01,
+     278.4
+    ],
+    [
+     278.65,
+     279.95
     ]
    ]
   }
  ],
- "origem": "b636e446110fcbc4c2f0f25ccc5f190f9d993b7e"
+ "origem": "d14067dc814341b4f6e5b9ab7c8ef3e626146264"
 }

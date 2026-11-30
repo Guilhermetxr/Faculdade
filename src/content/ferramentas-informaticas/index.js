@@ -3,15 +3,15 @@
 // O exame da UC é prático; aqui treina-se a parte teórica. Os exercícios de cada aula são para fazer no computador.
 
 const aulas = [
-  { id: 'f01-sistemas-informaticos', m: 1, titulo: 'Hardware, software e unidades de informação', min: 11, video: true },
-  { id: 'f02-windows', m: 2, titulo: 'O sistema operativo Windows', min: 12, video: true },
-  { id: 'f03-internet-email', m: 3, titulo: 'Internet, pesquisa e correio eletrónico', min: 13, video: true },
-  { id: 'f04-apresentacoes', m: 4, titulo: 'Apresentações', min: 11, video: true },
-  { id: 'f05-texto-estilos-indices', m: 5, titulo: 'Processamento de texto: estilos, campos e índices', min: 12, video: true },
-  { id: 'f06-impressao-serie-revisao', m: 5, titulo: 'Impressão em série e revisão de documentos', min: 10, video: true },
-  { id: 'f07-folha-formulas', m: 6, titulo: 'Folha de cálculo: fórmulas, funções e referências', min: 15, video: true },
-  { id: 'f08-folha-graficos-filtros', m: 6, titulo: 'Folha de cálculo: gráficos, séries e filtros', min: 11, video: true },
-  { id: 'f09-colaborativas', m: 7, titulo: 'Ferramentas colaborativas, importação e exportação', min: 11, video: true },
+  { id: 'f01-sistemas-informaticos', m: 1, titulo: 'Hardware, software e unidades de informação', min: 50, video: true },
+  { id: 'f02-windows', m: 2, titulo: 'O sistema operativo Windows', min: 50, video: true },
+  { id: 'f03-internet-email', m: 3, titulo: 'Internet, pesquisa e correio eletrónico', min: 50, video: true },
+  { id: 'f04-apresentacoes', m: 4, titulo: 'Apresentações', min: 50, video: true },
+  { id: 'f05-texto-estilos-indices', m: 5, titulo: 'Processamento de texto: estilos, campos e índices', min: 50, video: true },
+  { id: 'f06-impressao-serie-revisao', m: 5, titulo: 'Impressão em série e revisão de documentos', min: 50, video: true },
+  { id: 'f07-folha-formulas', m: 6, titulo: 'Folha de cálculo: fórmulas, funções e referências', min: 55, video: true },
+  { id: 'f08-folha-graficos-filtros', m: 6, titulo: 'Folha de cálculo: gráficos, séries e filtros', min: 55, video: true },
+  { id: 'f09-colaborativas', m: 7, titulo: 'Ferramentas colaborativas, importação e exportação', min: 50, video: true },
 ]
 
 const questoes = [

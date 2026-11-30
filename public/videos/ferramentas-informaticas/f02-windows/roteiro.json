@@ -1,160 +1,432 @@
 {
- "duracao": 88.53,
+ "duracao": 268.96,
  "cenas": [
   {
    "titulo": "O sistema operativo Windows",
-   "corpo": "Módulo 2 · Aula 2\n\n- Ficheiros, pastas e caminhos\n- Atalhos essenciais\n- Compactação\n- Definições",
-   "fala": "Olá! Hoje vamos dominar o Windows: gerir ficheiros e pastas, os atalhos que te poupam horas, compactar ficheiros e configurar o sistema.",
+   "corpo": "Módulo 2 · Aula 2\n\n- O que faz um sistema operativo\n- Ficheiros, extensões e caminhos\n- Copiar, mover, renomear, eliminar\n- Compressão ZIP\n- Configurações e cópias de segurança",
+   "fala": "Olá! Hoje vamos dominar o Windows: perceber o que faz um sistema operativo, organizar ficheiros e pastas como um profissional, usar os atalhos que poupam horas, comprimir ficheiros, e configurar o sistema. Tudo isto cai no exame prático.",
    "inicio": 0.0,
-   "fim": 9.51,
+   "fim": 14.14,
    "frases": [
     [
      0.0,
-     0.87
+     0.86
     ],
     [
-     1.12,
-     2.92
+     1.11,
+     2.9
     ],
     [
-     3.17,
-     8.81
+     3.15,
+     11.53
+    ],
+    [
+     11.78,
+     13.44
     ]
    ]
   },
   {
-   "titulo": "Ficheiros e caminhos",
-   "corpo": "`relatorio.docx` · `foto.jpg` · `dados.xlsx`\n\n`C:\\Users\\Ana\\Documents\\EsACT\\relatorio.docx`\n\nProibidos: `\\ / : * ? \" < > |`",
-   "fala": "Um ficheiro tem um nome e uma extensão, que indica o tipo: docx para texto, jpg para imagem, xlsx para folha de cálculo. As pastas organizam os ficheiros numa árvore, e o caminho diz onde está cada um. Nos nomes, há alguns caracteres proibidos, como o ponto de interrogação e o asterisco.",
-   "inicio": 9.51,
-   "fim": 26.96,
+   "titulo": "O sistema operativo",
+   "corpo": "- **Processos** → quem usa o CPU\n- **Memória** → distribuir a RAM\n- **Ficheiros** → organizar o disco\n- **Dispositivos** → drivers\n- **Interface** e **segurança**",
+   "fala": "O sistema operativo gere os recursos do computador e serve de intermediário entre ti, os programas e o hardware. Decide que programa usa o processador, distribui a memória, organiza os ficheiros, comunica com os dispositivos através dos drivers, e trata da interface e da segurança. Windows, macOS, Linux, Android e iOS são sistemas operativos.",
+   "inicio": 14.14,
+   "fim": 33.61,
    "frases": [
     [
-     9.51,
-     12.62
+     14.14,
+     19.79
     ],
     [
-     12.87,
-     17.26
+     20.04,
+     28.53
     ],
     [
-     17.51,
-     21.47
-    ],
-    [
-     21.72,
-     26.26
+     28.78,
+     32.91
     ]
    ]
   },
   {
-   "titulo": "Atalhos essenciais",
-   "corpo": "| Ação | Atalho |\n|---|---|\n| Copiar · cortar · colar | Ctrl+C · X · V |\n| Desfazer | Ctrl+Z |\n| Mudar o nome | F2 |\n| Explorador | Windows+E |\n| Eliminar de vez | Shift+Delete |",
-   "fala": "Estes atalhos vais usar todos os dias. Control C, X e V para copiar, cortar e colar. Control Z para desfazer. F2 para mudar o nome. Windows E abre o Explorador. E Shift Delete elimina sem passar pela Reciclagem, por isso cuidado.",
-   "inicio": 26.96,
-   "fim": 43.9,
+   "titulo": "Extensões",
+   "corpo": "`Relatorio_Final`**`.docx`**\n\n| | |\n|---|---|\n| .docx | Word |\n| .xlsx | Excel |\n| .pdf | PDF |\n| .zip | arquivo |\n| .exe | programa |\n\n⚠ Ativa: **Ver → Mostrar → Extensões**",
+   "fala": "Um ficheiro tem nome e extensão, a parte depois do último ponto, que indica o tipo. Ponto docx é Word, ponto xlsx é Excel, ponto zip é um arquivo comprimido, ponto exe é um programa. O Windows esconde as extensões por omissão, o que é perigoso: um vírus chamado fatura ponto pdf ponto exe aparece só como fatura ponto pdf. Ativa as extensões no menu Ver.",
+   "inicio": 33.61,
+   "fim": 55.65,
    "frases": [
     [
-     26.96,
-     29.24
+     33.61,
+     38.22
     ],
     [
-     29.49,
-     32.88
+     38.47,
+     44.48
     ],
     [
-     33.13,
-     34.76
+     44.73,
+     48.05
     ],
     [
-     35.01,
-     36.72
+     48.3,
+     52.85
     ],
     [
-     36.97,
-     38.89
-    ],
-    [
-     39.14,
-     43.2
+     53.1,
+     54.95
     ]
    ]
   },
   {
-   "titulo": "Selecionar e arrastar",
-   "corpo": "- **Shift**+clique: intervalo seguido\n- **Ctrl**+clique: vários soltos\n- Arrastar na mesma unidade → **move**\n- Arrastar para outra unidade → **copia**",
-   "fala": "Para selecionar vários ficheiros seguidos, clica no primeiro e faz Shift clique no último. Para ficheiros soltos, usa Control clique. E repara: arrastar dentro da mesma unidade move o ficheiro, mas arrastar para uma pen copia-o.",
-   "inicio": 43.9,
-   "fim": 57.48,
+   "titulo": "Caminhos",
+   "corpo": "```\nC:\\Users\\Ana\\Documents\\CTeSP\\trabalho1.c\n```\n\n- `C:` → unidade\n- `\\` → separa as pastas (Linux e web: `/`)\n- O último → o ficheiro",
+   "fala": "As pastas formam uma árvore, e o caminho é o endereço completo de um ficheiro. Começa pela unidade, C dois pontos, e depois as pastas, separadas por barras invertidas, até ao ficheiro. No Linux, no macOS e nos endereços web, usa-se a barra normal.",
+   "inicio": 55.65,
+   "fim": 70.91,
    "frases": [
     [
-     43.9,
-     48.44
+     55.65,
+     59.38
     ],
     [
-     48.69,
-     50.98
+     59.63,
+     66.01
     ],
     [
-     51.23,
-     52.38
-    ],
-    [
-     52.63,
-     56.78
+     66.26,
+     70.21
     ]
    ]
   },
   {
-   "titulo": "Compactação",
-   "corpo": "Botão direito → **Comprimir para ZIP**\n\nBotão direito → **Extrair tudo**\n\nTexto comprime muito · JPG e MP4 quase nada",
-   "fala": "Compactar junta vários ficheiros num só arquivo ZIP, ótimo para enviar por e-mail. É só clicar com o botão direito e escolher comprimir. Para abrir, extrair tudo. Documentos de texto ficam muito mais pequenos, mas fotografias e vídeos quase não mudam, porque já vêm comprimidos.",
-   "inicio": 57.48,
-   "fim": 73.33,
+   "titulo": "Organizar e dar nomes",
+   "corpo": "✓ `TP1_Algoritmia_AnaSilva.pdf`\n✓ `2027-03-15_Relatorio.docx`\n✗ `doc1.pdf` · `final_final_agora_sim.docx`\n\nEm projetos de programação: sem acentos nem espaços",
+   "fala": "Uma boa organização poupa horas. Uma pasta por cadeira, com subpastas para aulas, exercícios e trabalhos. Nomes descritivos, nunca doc um. Se precisares de versões, põe a data no formato ano, mês, dia, para ficarem por ordem. E nas pastas de programação, evita acentos e espaços.",
+   "inicio": 70.91,
+   "fim": 89.6,
    "frases": [
     [
-     57.48,
-     61.51
+     70.91,
+     72.99
     ],
     [
-     61.76,
-     64.67
+     73.24,
+     77.46
     ],
     [
-     64.92,
-     66.63
+     77.71,
+     80.06
     ],
     [
-     66.88,
-     72.63
+     80.31,
+     85.26
+    ],
+    [
+     85.51,
+     88.9
     ]
    ]
   },
   {
-   "titulo": "Definições",
-   "corpo": "**Windows+I**\n\n- Personalização · Sistema\n- Aplicações predefinidas\n- Contas · Windows Update\n\n**Ctrl+Shift+Esc** → Gestor de Tarefas",
-   "fala": "As Definições abrem-se com Windows I. Aí personalizas o aspeto, escolhes as aplicações predefinidas, geres contas e manténs o Windows Update em dia. E se um programa bloquear, Control Shift Escape abre o Gestor de Tarefas, onde o podes terminar. Bom trabalho!",
-   "inicio": 73.33,
-   "fim": 88.53,
+   "titulo": "Selecionar",
+   "corpo": "- **Ctrl** + clique → vários, um a um\n- **Shift** + clique → um intervalo\n- **Ctrl + A** → todos",
+   "fala": "Para selecionar vários ficheiros, usa o control e clica em cada um. Para um intervalo seguido, clica no primeiro e usa o shift no último. E control A seleciona todos.",
+   "inicio": 89.6,
+   "fim": 99.82,
    "frases": [
     [
-     73.33,
-     75.51
+     89.6,
+     93.06
     ],
     [
-     75.76,
-     81.97
+     93.31,
+     97.02
     ],
     [
-     82.22,
-     87.13
+     97.27,
+     99.12
+    ]
+   ]
+  },
+  {
+   "titulo": "Os atalhos essenciais",
+   "corpo": "| | |\n|---|---|\n| Ctrl + C / V | copiar / colar |\n| Ctrl + X / V | mover |\n| **F2** | renomear |\n| Delete | → Reciclagem |\n| Shift + Delete | definitivo! |\n| **Ctrl + Z** | anular |",
+   "fala": "Os atalhos essenciais. Control C e control V para copiar. Control X e control V para mover. F dois para renomear, com cuidado para não mudar a extensão. Delete manda para a Reciclagem, de onde podes restaurar. Shift Delete elimina definitivamente. E control Z anula a última operação, até uma eliminação.",
+   "inicio": 99.82,
+   "fim": 119.81,
+   "frases": [
+    [
+     99.82,
+     101.45
     ],
     [
-     87.38,
-     88.53
+     101.7,
+     104.12
+    ],
+    [
+     104.37,
+     106.69
+    ],
+    [
+     106.94,
+     110.14
+    ],
+    [
+     110.39,
+     113.21
+    ],
+    [
+     113.46,
+     115.58
+    ],
+    [
+     115.83,
+     119.11
+    ]
+   ]
+  },
+  {
+   "titulo": "Arrastar com o rato",
+   "corpo": "- Mesma unidade → **move**\n- Outra unidade (pen) → **copia**\n\n**Ctrl** a arrastar → copiar\n**Shift** a arrastar → mover\nBotão direito → pergunta",
+   "fala": "Arrastar com o rato tem uma regra que engana muita gente. Para uma pasta na mesma unidade, o ficheiro é movido. Para outra unidade, como uma pen, é copiado. Para forçar, segura o control para copiar ou o shift para mover. E se arrastares com o botão direito, o Windows pergunta-te o que queres.",
+   "inicio": 119.81,
+   "fim": 137.27,
+   "frases": [
+    [
+     119.81,
+     122.8
+    ],
+    [
+     123.05,
+     125.98
+    ],
+    [
+     126.23,
+     129.03
+    ],
+    [
+     129.28,
+     132.96
+    ],
+    [
+     133.21,
+     136.57
+    ]
+   ]
+  },
+  {
+   "titulo": "Atalhos do Windows",
+   "corpo": "| | |\n|---|---|\n| Win + E | Explorador |\n| **Win + L** | bloquear |\n| Alt + Tab | alternar janelas |\n| Win + ← / → | metade do ecrã |\n| Win + Shift + S | captura |\n| Ctrl + Shift + Esc | Gestor de Tarefas |",
+   "fala": "Mais alguns atalhos que vale a pena saber. Windows E abre o Explorador. Windows L bloqueia o computador: faz isto sempre que te levantas. Alt Tab alterna entre janelas. Windows e uma seta encaixa a janela em metade do ecrã. Windows shift S faz uma captura. E control shift escape abre o Gestor de Tarefas, para terminar um programa bloqueado.",
+   "inicio": 137.27,
+   "fim": 158.86,
+   "frases": [
+    [
+     137.27,
+     139.48
+    ],
+    [
+     139.73,
+     141.64
+    ],
+    [
+     141.89,
+     143.92
+    ],
+    [
+     144.17,
+     146.15
+    ],
+    [
+     146.4,
+     148.41
+    ],
+    [
+     148.66,
+     151.39
+    ],
+    [
+     151.64,
+     153.63
+    ],
+    [
+     153.88,
+     158.16
+    ]
+   ]
+  },
+  {
+   "titulo": "Compressão",
+   "corpo": "**Sem perdas** → ZIP, PNG: fica **igual**\n**Com perdas** → JPEG, MP3: descarta o que não se nota\n\n`AAAAAAAABBBB` → `8A4B`\n\nJPEG num ZIP → quase **não** diminui",
+   "fala": "Comprimir é reduzir o tamanho de um ficheiro. A compressão sem perdas, como o ZIP, recupera o ficheiro exatamente igual. A ideia é aproveitar as repetições: em vez de oito A e quatro B, guarda oito A quatro B. A compressão com perdas, como o JPEG e o MP3, descarta informação que quase não se nota. Por isso, um ficheiro já comprimido, como uma fotografia, quase não diminui dentro de um ZIP.",
+   "inicio": 158.86,
+   "fim": 182.95,
+   "frases": [
+    [
+     158.86,
+     161.32
+    ],
+    [
+     161.57,
+     165.65
+    ],
+    [
+     165.9,
+     168.03
+    ],
+    [
+     168.28,
+     171.46
+    ],
+    [
+     171.71,
+     177.16
+    ],
+    [
+     177.41,
+     182.25
+    ]
+   ]
+  },
+  {
+   "titulo": "ZIP no Windows",
+   "corpo": "**Comprimir**: botão direito → Comprimir para ficheiro ZIP\n\n**Extrair**: botão direito → Extrair tudo…\n\n⚠ Extrai **antes** de editar\n7-Zip: .7z, .rar, palavra-passe",
+   "fala": "No Windows, para comprimir, seleciona e usa o botão direito: comprimir para ficheiro ZIP. Para extrair: botão direito, extrair tudo. Atenção: extrai sempre antes de trabalhar nos ficheiros, porque as alterações feitas dentro do ZIP podem perder-se. Para outros formatos, ou para pôr palavra-passe, usa o 7-Zip, que é gratuito.",
+   "inicio": 182.95,
+   "fim": 204.2,
+   "frases": [
+    [
+     182.95,
+     186.41
+    ],
+    [
+     186.66,
+     188.42
+    ],
+    [
+     188.67,
+     189.8
+    ],
+    [
+     190.05,
+     192.01
+    ],
+    [
+     192.26,
+     193.36
+    ],
+    [
+     193.61,
+     198.76
+    ],
+    [
+     199.01,
+     203.5
+    ]
+   ]
+  },
+  {
+   "titulo": "Definições (Win + I)",
+   "corpo": "- Sistema → ecrã, som, armazenamento\n- Personalização\n- Aplicações → **predefinidas**, arranque\n- Contas\n- Hora e idioma → **teclado PT-PT**\n- Windows Update · Segurança",
+   "fala": "As configurações estão nas Definições, com Windows I. Lá ajustas o ecrã e o som, a aparência, que programa abre cada tipo de ficheiro, e os programas que arrancam com o Windows. Configuras as contas, o idioma e o esquema de teclado. Atenção: o teclado português de Portugal e o do Brasil têm o ç e os acentos em sítios diferentes. E não esqueças as atualizações e a segurança.",
+   "inicio": 204.2,
+   "fim": 227.66,
+   "frases": [
+    [
+     204.2,
+     207.25
+    ],
+    [
+     207.5,
+     214.17
+    ],
+    [
+     214.42,
+     217.74
+    ],
+    [
+     217.99,
+     219.04
+    ],
+    [
+     219.29,
+     224.32
+    ],
+    [
+     224.57,
+     226.96
+    ]
+   ]
+  },
+  {
+   "titulo": "Cópias de segurança: 3-2-1",
+   "corpo": "- **3** cópias\n- em **2** suportes diferentes\n- **1** fora de casa (nuvem)\n\nOneDrive · Histórico de Ficheiros",
+   "fala": "E as cópias de segurança. A regra é três, dois, um: três cópias dos dados importantes, em dois suportes diferentes, com uma fora de casa, por exemplo na nuvem. No Windows, sincroniza os Documentos com o OneDrive, ou usa o Histórico de Ficheiros com um disco externo. Perder o trabalho na véspera da entrega não é desculpa que algum professor aceite.",
+   "inicio": 227.66,
+   "fim": 247.06,
+   "frases": [
+    [
+     227.66,
+     229.3
+    ],
+    [
+     229.55,
+     231.46
+    ],
+    [
+     231.71,
+     237.11
+    ],
+    [
+     237.36,
+     242.3
+    ],
+    [
+     242.55,
+     246.36
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- SO gere processos, memória, ficheiros, dispositivos\n- **Extensões visíveis** · caminhos\n- Ctrl + C / X / V / Z · F2 · Delete\n- ZIP sem perdas · JPEG com perdas\n- Win + I · cópias 3-2-1",
+   "fala": "Resumindo. O sistema operativo gere tudo. Ativa as extensões e organiza bem as pastas. Domina os atalhos de copiar, mover, renomear e anular. O ZIP comprime sem perdas, e não adianta comprimir fotografias. E faz cópias de segurança. No texto tens um exercício guiado, passo a passo, para fazeres já no teu computador. Até à próxima!",
+   "inicio": 247.06,
+   "fim": 268.96,
+   "frases": [
+    [
+     247.06,
+     248.12
+    ],
+    [
+     248.37,
+     250.12
+    ],
+    [
+     250.37,
+     253.27
+    ],
+    [
+     253.52,
+     256.86
+    ],
+    [
+     257.11,
+     260.71
+    ],
+    [
+     260.96,
+     262.59
+    ],
+    [
+     262.84,
+     267.43
+    ],
+    [
+     267.68,
+     268.96
     ]
    ]
   }
  ],
- "origem": "b82a4b2c59a269ff3984bb3ce815afe9be93eff4"
+ "origem": "1635a67f6420e4b877c25173e1b5b3a20b3df366"
 }

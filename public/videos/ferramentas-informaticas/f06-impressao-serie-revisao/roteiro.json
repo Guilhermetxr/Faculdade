@@ -1,127 +1,437 @@
 {
- "duracao": 69.6,
+ "duracao": 260.58,
  "cenas": [
   {
    "titulo": "Impressão em série e revisão",
-   "corpo": "Módulo 5 · Aula 6\n\n- Impressão em série\n- Registo de alterações e comentários\n- Imprimir e exportar",
-   "fala": "Olá! Hoje vamos ver duas ferramentas que poupam horas: a impressão em série, para cartas personalizadas, e a revisão de documentos, para trabalhar em equipa.",
+   "corpo": "Módulo 5 · Aula 6\n\n- Impressão em série\n- Regras e formatos\n- Verificação e idioma\n- Controlar alterações e comentários\n- Proteger e exportar",
+   "fala": "Olá! Hoje vemos duas ferramentas do Word que poupam horas: a impressão em série, para criar centenas de documentos personalizados de uma vez, e a revisão de documentos, para trabalhar em equipa sem perder o controlo do que cada um mudou.",
    "inicio": 0.0,
-   "fim": 10.17,
+   "fim": 12.62,
    "frases": [
     [
      0.0,
-     0.87
+     0.85
     ],
     [
-     1.12,
-     3.72
+     1.1,
+     3.76
     ],
     [
-     3.97,
-     9.47
+     4.01,
+     11.92
     ]
    ]
   },
   {
-   "titulo": "Três ingredientes",
-   "corpo": "1. **Documento principal**: a carta\n2. **Origem de dados**: a tabela\n3. **Campos de união**: «Nome», «Morada»",
-   "fala": "Imagina enviar a mesma carta a oitenta empresas. A impressão em série junta três coisas. O documento principal, com o texto comum. Uma origem de dados, como uma folha de Excel com uma linha por destinatário. E campos de união, que são substituídos pelos dados de cada linha.",
-   "inicio": 10.17,
-   "fim": 26.5,
+   "titulo": "O problema",
+   "corpo": "200 cartas, cada uma com:\n- nome\n- data do exame\n- sala\n\nÀ mão? Copiar e colar 200 vezes?",
+   "fala": "A escola tem de enviar uma carta a duzentos alunos, com o nome, a data e a sala de exame de cada um. À mão é impensável. Copiar e colar duzentas vezes é lento e vai ter erros. É para isto que serve a impressão em série.",
+   "inicio": 12.62,
+   "fim": 25.95,
    "frases": [
     [
-     10.17,
-     13.01
+     12.62,
+     17.62
     ],
     [
-     13.26,
-     15.57
+     17.87,
+     19.45
     ],
     [
-     15.82,
-     18.15
+     19.7,
+     22.84
     ],
     [
-     18.4,
-     22.09
-    ],
-    [
-     22.34,
-     25.8
+     23.09,
+     25.25
     ]
    ]
   },
   {
-   "titulo": "Para que serve",
-   "corpo": "- Cartas e e-mails personalizados\n- Etiquetas e envelopes\n- Certificados\n\nFiltros · regras *Se… Então… Senão*",
-   "fala": "Serve para cartas, etiquetas, envelopes e certificados. Podes filtrar os destinatários, por exemplo só os de Bragança, e usar regras, como escrever Exmo Senhor ou Exma Senhora conforme uma coluna da tabela. Pré-visualiza sempre antes de imprimir.",
-   "inicio": 26.5,
-   "fim": 41.34,
+   "titulo": "Os três elementos",
+   "corpo": "- **Documento principal** → o texto comum\n- **Origem de dados** → a lista (Excel)\n- **Campos** → «Nome», «Data», «Sala»\n\n1 documento + 1 lista = 1 documento **por linha**",
+   "fala": "A impressão em série junta três elementos. O documento principal, com o texto comum a todos. A origem de dados, normalmente uma folha de Excel, com uma linha por destinatário. E os campos, marcadores no documento que dizem onde entra cada coluna. O resultado é um documento por cada linha da lista.",
+   "inicio": 25.95,
+   "fim": 43.85,
    "frases": [
     [
-     26.5,
-     29.74
+     25.95,
+     28.35
     ],
     [
-     29.99,
-     38.17
+     28.6,
+     31.34
     ],
     [
-     38.42,
-     40.64
+     31.59,
+     36.04
+    ],
+    [
+     36.29,
+     40.08
+    ],
+    [
+     40.33,
+     43.15
     ]
    ]
   },
   {
-   "titulo": "Revisão",
-   "corpo": "- **Registar alterações**: aceitar ou rejeitar\n- **Comentários** na margem\n- **Comparar** versões\n- **F7**: ortografia em Português (Portugal)",
-   "fala": "Quando várias pessoas trabalham no mesmo documento, liga o registo de alterações. Cada mudança fica marcada com o autor, e depois aceita-se ou rejeita-se. Os comentários deixam notas sem mexer no texto. E confirma que o idioma é Português de Portugal, para a ortografia europeia.",
-   "inicio": 41.34,
-   "fim": 57.3,
+   "titulo": "A origem de dados",
+   "corpo": "✓ Cabeçalhos na **1.ª linha**\n✓ Uma linha por destinatário\n✓ Um dado por coluna (nome ≠ apelido)\n✗ Títulos por cima, linhas vazias, células unidas\n✓ Códigos postais como **texto**",
+   "fala": "A maior parte dos problemas vem de uma origem de dados mal feita. A primeira linha tem de ter os cabeçalhos. Uma linha por destinatário, sem linhas vazias. Um dado por coluna: separa o nome do apelido. Sem títulos por cima, nem células unidas. E os códigos postais guardados como texto.",
+   "inicio": 43.85,
+   "fim": 62.96,
    "frases": [
     [
-     41.34,
-     45.21
+     43.85,
+     47.11
     ],
     [
-     45.46,
-     49.47
+     47.36,
+     49.73
     ],
     [
-     49.72,
-     52.41
+     49.98,
+     52.79
     ],
     [
-     52.66,
-     56.6
-    ]
-   ]
-  },
-  {
-   "titulo": "Imprimir e exportar",
-   "corpo": "- Intervalo: `1-3, 5`\n- Frente e verso · A4\n- **Exportar para PDF** para entregar",
-   "fala": "Para imprimir só algumas páginas, escreve, por exemplo, um hífen três, vírgula, cinco. E para entregar trabalhos, exporta sempre para PDF: o documento fica igual em qualquer computador. Bom estudo!",
-   "inicio": 57.3,
-   "fim": 69.6,
-   "frases": [
+     53.04,
+     54.58
+    ],
     [
-     57.3,
+     54.83,
+     56.39
+    ],
+    [
+     56.64,
+     59.49
+    ],
+    [
+     59.74,
      62.26
+    ]
+   ]
+  },
+  {
+   "titulo": "Os passos",
+   "corpo": "1. **Iniciar Impressão em Série** → Cartas\n2. **Selecionar Destinatários** → Excel\n3. Editar lista: ordenar, **filtrar**\n4. **Inserir Campos**\n5. **Pré-visualizar**\n6. **Concluir e Unir**",
+   "fala": "No separador Correspondência: iniciar a impressão em série e escolher o tipo, como cartas. Selecionar os destinatários, a partir do Excel. Editar a lista, se quiseres ordenar ou filtrar. Inserir os campos no texto. Pré-visualizar com os dados reais, e verifica alguns registos. E concluir: criar os documentos, imprimir, ou enviar por email.",
+   "inicio": 62.96,
+   "fim": 85.5,
+   "frases": [
+    [
+     62.96,
+     64.8
     ],
     [
-     62.51,
-     65.53
+     65.05,
+     68.6
     ],
     [
-     65.78,
-     68.3
+     68.85,
+     71.62
     ],
     [
-     68.55,
-     69.6
+     71.87,
+     74.31
+    ],
+    [
+     74.56,
+     76.42
+    ],
+    [
+     76.67,
+     80.07
+    ],
+    [
+     80.32,
+     81.58
+    ],
+    [
+     81.83,
+     84.8
+    ]
+   ]
+  },
+  {
+   "titulo": "Regras",
+   "corpo": "**Se…Então…Senão**\n\nSe `Genero` = `F` → \"Cara\" · senão → \"Caro\"\n\nSe `Nota` ≥ 9,5 → \"Parabéns!\" · senão → \"Época de recurso\"",
+   "fala": "Às vezes o texto muda conforme os dados. Nas Regras, o Se Então Senão resolve: se o género for F, escreve Cara, senão Caro. Ou se a nota for maior ou igual a nove e meio, escreve parabéns, senão, fala da época de recurso.",
+   "inicio": 85.5,
+   "fim": 100.79,
+   "frases": [
+    [
+     85.5,
+     87.85
+    ],
+    [
+     88.1,
+     90.47
+    ],
+    [
+     90.72,
+     93.79
+    ],
+    [
+     94.04,
+     100.09
+    ]
+   ]
+  },
+  {
+   "titulo": "Números e datas",
+   "corpo": "No Excel: `14,5` → na carta: `14,500000001`?\n\n`{ MERGEFIELD Nota \\# \"0,0\" }`\n`{ MERGEFIELD Data \\@ \"dd/MM/yyyy\" }`\n\nAlt + F9 para ver o código",
+   "fala": "Um problema clássico: os números e as datas do Excel aparecem com formatos estranhos na carta. A solução é editar o código do campo, com alt F nove, e acrescentar um formato: barra cardinal para números, barra arroba para datas. Ou preparar uma coluna de texto já formatada no Excel.",
+   "inicio": 100.79,
+   "fim": 118.21,
+   "frases": [
+    [
+     100.79,
+     102.35
+    ],
+    [
+     102.6,
+     106.19
+    ],
+    [
+     106.44,
+     111.04
+    ],
+    [
+     111.29,
+     114.37
+    ],
+    [
+     114.62,
+     117.51
+    ]
+   ]
+  },
+  {
+   "titulo": "Envelopes e etiquetas",
+   "corpo": "- **Envelopes** → tamanho DL, bloco de endereço\n- **Etiquetas** → a referência da caixa\n  → campos na 1.ª → **Atualizar Etiquetas**",
+   "fala": "A impressão em série também faz envelopes e etiquetas. Para os envelopes, escolhes o tamanho e inseres o bloco de endereço. Para as etiquetas, escolhes a referência das folhas, que vem na caixa, preenches a primeira etiqueta, e clicas em Atualizar Etiquetas para replicar em todas.",
+   "inicio": 118.21,
+   "fim": 133.5,
+   "frases": [
+    [
+     118.21,
+     121.2
+    ],
+    [
+     121.45,
+     124.54
+    ],
+    [
+     124.79,
+     132.8
+    ]
+   ]
+  },
+  {
+   "titulo": "Verificação e idioma",
+   "corpo": "**F7** → revisão\n\n⚠ **Português (Brasil)** → \"fato\", \"recepção\"\n→ **Rever → Idioma → Português (Portugal)**\n\nO corretor não apanha \"sessão\" vs \"secção\"",
+   "fala": "Agora a revisão. F sete abre a verificação ortográfica. E um pormenor importante para ti: o idioma de revisão. Se o documento estiver em português do Brasil, o Word vai marcar facto como erro e sugerir fato. Para trabalhos em Portugal, seleciona tudo e define o idioma como português de Portugal. E lê sempre: o corretor não distingue sessão de secção.",
+   "inicio": 133.5,
+   "fim": 155.2,
+   "frases": [
+    [
+     133.5,
+     134.77
+    ],
+    [
+     135.02,
+     137.51
+    ],
+    [
+     137.76,
+     139.67
+    ],
+    [
+     139.92,
+     141.38
+    ],
+    [
+     141.63,
+     146.47
+    ],
+    [
+     146.72,
+     150.94
+    ],
+    [
+     151.19,
+     152.38
+    ],
+    [
+     152.63,
+     154.5
+    ]
+   ]
+  },
+  {
+   "titulo": "Localizar e substituir",
+   "corpo": "**Ctrl + H** → Mais >>\n\n- Só palavras **inteiras**\n- **Formatação**\n- Especial: `^p` parágrafo · `^t` tabulação\n- `^p^p` → `^p`",
+   "fala": "Control H abre o localizar e substituir. Nas opções avançadas, podes procurar só palavras inteiras, procurar por formatação, ou procurar marcas especiais, como acento circunflexo p, o fim de parágrafo. Substituir dois fins de parágrafo por um elimina as linhas vazias duplicadas de uma vez.",
+   "inicio": 155.2,
+   "fim": 171.85,
+   "frases": [
+    [
+     155.2,
+     157.76
+    ],
+    [
+     158.01,
+     166.69
+    ],
+    [
+     166.94,
+     171.15
+    ]
+   ]
+  },
+  {
+   "titulo": "Controlar alterações",
+   "corpo": "**Ctrl + Shift + E**\n\n- Inserido → **sublinhado a cor**\n- Eliminado → **riscado**\n- Autor e data\n\n**Aceitar** / **Rejeitar**",
+   "fala": "Quando várias pessoas trabalham num documento, ativa o Controlar Alterações, com control shift E. Tudo o que for inserido aparece sublinhado e a cor, o que for eliminado aparece riscado, com o autor e a data. Depois, quem decide percorre as alterações e aceita ou rejeita cada uma.",
+   "inicio": 171.85,
+   "fim": 187.74,
+   "frases": [
+    [
+     171.85,
+     176.66
+    ],
+    [
+     176.91,
+     182.53
+    ],
+    [
+     182.78,
+     187.04
+    ]
+   ]
+  },
+  {
+   "titulo": "Cuidado com a marcação",
+   "corpo": "\"Sem Marcação\" = só **esconde**\n\nEntregar com alterações por aceitar → mostra o que não querias\n\n+ **Comentários** (Ctrl + Alt + M) · **Comparar**",
+   "fala": "Cuidado: escolher Sem Marcação só esconde as alterações, não as aceita. Um documento entregue assim pode mostrar coisas que não querias. Os comentários servem para sugerir sem alterar. E se recebeste uma versão alterada sem controlo de alterações, a função Comparar mostra as diferenças.",
+   "inicio": 187.74,
+   "fim": 205.15,
+   "frases": [
+    [
+     187.74,
+     188.87
+    ],
+    [
+     189.12,
+     192.53
+    ],
+    [
+     192.78,
+     195.86
+    ],
+    [
+     196.11,
+     198.86
+    ],
+    [
+     199.11,
+     204.45
+    ]
+   ]
+  },
+  {
+   "titulo": "Proteger e inspecionar",
+   "corpo": "- **Restringir Edição** → só comentários\n- **Cifrar** com palavra-passe (não a esqueças!)\n- **Inspecionar Documento** → metadados, comentários\n- **Verificar Acessibilidade**",
+   "fala": "Podes restringir a edição, permitindo só comentários. Podes cifrar o documento com palavra-passe, mas se a esqueceres não há recuperação. Antes de enviar para fora, usa Inspecionar Documento, que remove metadados, comentários escondidos e alterações por aceitar. E verifica a acessibilidade.",
+   "inicio": 205.15,
+   "fim": 221.67,
+   "frases": [
+    [
+     205.15,
+     208.17
+    ],
+    [
+     208.42,
+     212.35
+    ],
+    [
+     212.6,
+     218.81
+    ],
+    [
+     219.06,
+     220.97
+    ]
+   ]
+  },
+  {
+   "titulo": "Imprimir e PDF",
+   "corpo": "- Páginas: `1-3, 7, 10-12`\n- Frente e verso · agrupar\n- **PDF** com **marcadores** de títulos\n- **PDF/A** para arquivo\n\nEntrega em **PDF**",
+   "fala": "Ao imprimir, podes escolher páginas, como um a três vírgula sete, frente e verso, e cópias agrupadas. E exporta para PDF, com a opção de criar marcadores a partir dos títulos. O PDF barra A serve para arquivo a longo prazo. E entrega sempre os trabalhos em PDF, a menos que peçam o ficheiro editável.",
+   "inicio": 221.67,
+   "fim": 239.85,
+   "frases": [
+    [
+     221.67,
+     227.8
+    ],
+    [
+     228.05,
+     232.04
+    ],
+    [
+     232.29,
+     234.93
+    ],
+    [
+     235.18,
+     239.15
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Principal + **dados** + campos\n- Regras **Se…Então…Senão**\n- Idioma **Português (Portugal)**\n- **Controlar Alterações** · aceitar / rejeitar\n- Inspecionar · **PDF**",
+   "fala": "Resumindo. A impressão em série junta um documento principal, uma lista de dados e campos. As regras tornam o texto condicional. Revê no idioma certo. Controla as alterações e aceita ou rejeita no fim. E inspeciona e exporta para PDF. No texto tens um exercício guiado com cartas de notas personalizadas. Até à próxima!",
+   "inicio": 239.85,
+   "fim": 260.58,
+   "frases": [
+    [
+     239.85,
+     240.88
+    ],
+    [
+     241.13,
+     245.01
+    ],
+    [
+     245.26,
+     247.49
+    ],
+    [
+     247.74,
+     249.26
+    ],
+    [
+     249.51,
+     252.54
+    ],
+    [
+     252.79,
+     254.84
+    ],
+    [
+     255.09,
+     259.01
+    ],
+    [
+     259.26,
+     260.58
     ]
    ]
   }
  ],
- "origem": "43e70af0406a3ea86481dc74b0f1dc64462b39fa"
+ "origem": "c747c34ebd96f7555dbfa4679c6eb1254721a3e1"
 }

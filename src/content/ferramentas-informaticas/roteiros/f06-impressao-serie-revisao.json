@@ -2,28 +2,78 @@
  "cenas": [
   {
    "titulo": "Impressão em série e revisão",
-   "corpo": "Módulo 5 · Aula 6\n\n- Impressão em série\n- Registo de alterações e comentários\n- Imprimir e exportar",
-   "fala": "Olá! Hoje vamos ver duas ferramentas que poupam horas: a impressão em série, para cartas personalizadas, e a revisão de documentos, para trabalhar em equipa."
+   "corpo": "Módulo 5 · Aula 6\n\n- Impressão em série\n- Regras e formatos\n- Verificação e idioma\n- Controlar alterações e comentários\n- Proteger e exportar",
+   "fala": "Olá! Hoje vemos duas ferramentas do Word que poupam horas: a impressão em série, para criar centenas de documentos personalizados de uma vez, e a revisão de documentos, para trabalhar em equipa sem perder o controlo do que cada um mudou."
   },
   {
-   "titulo": "Três ingredientes",
-   "corpo": "1. **Documento principal**: a carta\n2. **Origem de dados**: a tabela\n3. **Campos de união**: «Nome», «Morada»",
-   "fala": "Imagina enviar a mesma carta a oitenta empresas. A impressão em série junta três coisas. O documento principal, com o texto comum. Uma origem de dados, como uma folha de Excel com uma linha por destinatário. E campos de união, que são substituídos pelos dados de cada linha."
+   "titulo": "O problema",
+   "corpo": "200 cartas, cada uma com:\n- nome\n- data do exame\n- sala\n\nÀ mão? Copiar e colar 200 vezes?",
+   "fala": "A escola tem de enviar uma carta a duzentos alunos, com o nome, a data e a sala de exame de cada um. À mão é impensável. Copiar e colar duzentas vezes é lento e vai ter erros. É para isto que serve a impressão em série."
   },
   {
-   "titulo": "Para que serve",
-   "corpo": "- Cartas e e-mails personalizados\n- Etiquetas e envelopes\n- Certificados\n\nFiltros · regras *Se… Então… Senão*",
-   "fala": "Serve para cartas, etiquetas, envelopes e certificados. Podes filtrar os destinatários, por exemplo só os de Bragança, e usar regras, como escrever Exmo Senhor ou Exma Senhora conforme uma coluna da tabela. Pré-visualiza sempre antes de imprimir."
+   "titulo": "Os três elementos",
+   "corpo": "- **Documento principal** → o texto comum\n- **Origem de dados** → a lista (Excel)\n- **Campos** → «Nome», «Data», «Sala»\n\n1 documento + 1 lista = 1 documento **por linha**",
+   "fala": "A impressão em série junta três elementos. O documento principal, com o texto comum a todos. A origem de dados, normalmente uma folha de Excel, com uma linha por destinatário. E os campos, marcadores no documento que dizem onde entra cada coluna. O resultado é um documento por cada linha da lista."
   },
   {
-   "titulo": "Revisão",
-   "corpo": "- **Registar alterações**: aceitar ou rejeitar\n- **Comentários** na margem\n- **Comparar** versões\n- **F7**: ortografia em Português (Portugal)",
-   "fala": "Quando várias pessoas trabalham no mesmo documento, liga o registo de alterações. Cada mudança fica marcada com o autor, e depois aceita-se ou rejeita-se. Os comentários deixam notas sem mexer no texto. E confirma que o idioma é Português de Portugal, para a ortografia europeia."
+   "titulo": "A origem de dados",
+   "corpo": "✓ Cabeçalhos na **1.ª linha**\n✓ Uma linha por destinatário\n✓ Um dado por coluna (nome ≠ apelido)\n✗ Títulos por cima, linhas vazias, células unidas\n✓ Códigos postais como **texto**",
+   "fala": "A maior parte dos problemas vem de uma origem de dados mal feita. A primeira linha tem de ter os cabeçalhos. Uma linha por destinatário, sem linhas vazias. Um dado por coluna: separa o nome do apelido. Sem títulos por cima, nem células unidas. E os códigos postais guardados como texto."
   },
   {
-   "titulo": "Imprimir e exportar",
-   "corpo": "- Intervalo: `1-3, 5`\n- Frente e verso · A4\n- **Exportar para PDF** para entregar",
-   "fala": "Para imprimir só algumas páginas, escreve, por exemplo, um hífen três, vírgula, cinco. E para entregar trabalhos, exporta sempre para PDF: o documento fica igual em qualquer computador. Bom estudo!"
+   "titulo": "Os passos",
+   "corpo": "1. **Iniciar Impressão em Série** → Cartas\n2. **Selecionar Destinatários** → Excel\n3. Editar lista: ordenar, **filtrar**\n4. **Inserir Campos**\n5. **Pré-visualizar**\n6. **Concluir e Unir**",
+   "fala": "No separador Correspondência: iniciar a impressão em série e escolher o tipo, como cartas. Selecionar os destinatários, a partir do Excel. Editar a lista, se quiseres ordenar ou filtrar. Inserir os campos no texto. Pré-visualizar com os dados reais, e verifica alguns registos. E concluir: criar os documentos, imprimir, ou enviar por email."
+  },
+  {
+   "titulo": "Regras",
+   "corpo": "**Se…Então…Senão**\n\nSe `Genero` = `F` → \"Cara\" · senão → \"Caro\"\n\nSe `Nota` ≥ 9,5 → \"Parabéns!\" · senão → \"Época de recurso\"",
+   "fala": "Às vezes o texto muda conforme os dados. Nas Regras, o Se Então Senão resolve: se o género for F, escreve Cara, senão Caro. Ou se a nota for maior ou igual a nove e meio, escreve parabéns, senão, fala da época de recurso."
+  },
+  {
+   "titulo": "Números e datas",
+   "corpo": "No Excel: `14,5` → na carta: `14,500000001`?\n\n`{ MERGEFIELD Nota \\# \"0,0\" }`\n`{ MERGEFIELD Data \\@ \"dd/MM/yyyy\" }`\n\nAlt + F9 para ver o código",
+   "fala": "Um problema clássico: os números e as datas do Excel aparecem com formatos estranhos na carta. A solução é editar o código do campo, com alt F nove, e acrescentar um formato: barra cardinal para números, barra arroba para datas. Ou preparar uma coluna de texto já formatada no Excel."
+  },
+  {
+   "titulo": "Envelopes e etiquetas",
+   "corpo": "- **Envelopes** → tamanho DL, bloco de endereço\n- **Etiquetas** → a referência da caixa\n  → campos na 1.ª → **Atualizar Etiquetas**",
+   "fala": "A impressão em série também faz envelopes e etiquetas. Para os envelopes, escolhes o tamanho e inseres o bloco de endereço. Para as etiquetas, escolhes a referência das folhas, que vem na caixa, preenches a primeira etiqueta, e clicas em Atualizar Etiquetas para replicar em todas."
+  },
+  {
+   "titulo": "Verificação e idioma",
+   "corpo": "**F7** → revisão\n\n⚠ **Português (Brasil)** → \"fato\", \"recepção\"\n→ **Rever → Idioma → Português (Portugal)**\n\nO corretor não apanha \"sessão\" vs \"secção\"",
+   "fala": "Agora a revisão. F sete abre a verificação ortográfica. E um pormenor importante para ti: o idioma de revisão. Se o documento estiver em português do Brasil, o Word vai marcar facto como erro e sugerir fato. Para trabalhos em Portugal, seleciona tudo e define o idioma como português de Portugal. E lê sempre: o corretor não distingue sessão de secção."
+  },
+  {
+   "titulo": "Localizar e substituir",
+   "corpo": "**Ctrl + H** → Mais >>\n\n- Só palavras **inteiras**\n- **Formatação**\n- Especial: `^p` parágrafo · `^t` tabulação\n- `^p^p` → `^p`",
+   "fala": "Control H abre o localizar e substituir. Nas opções avançadas, podes procurar só palavras inteiras, procurar por formatação, ou procurar marcas especiais, como acento circunflexo p, o fim de parágrafo. Substituir dois fins de parágrafo por um elimina as linhas vazias duplicadas de uma vez."
+  },
+  {
+   "titulo": "Controlar alterações",
+   "corpo": "**Ctrl + Shift + E**\n\n- Inserido → **sublinhado a cor**\n- Eliminado → **riscado**\n- Autor e data\n\n**Aceitar** / **Rejeitar**",
+   "fala": "Quando várias pessoas trabalham num documento, ativa o Controlar Alterações, com control shift E. Tudo o que for inserido aparece sublinhado e a cor, o que for eliminado aparece riscado, com o autor e a data. Depois, quem decide percorre as alterações e aceita ou rejeita cada uma."
+  },
+  {
+   "titulo": "Cuidado com a marcação",
+   "corpo": "\"Sem Marcação\" = só **esconde**\n\nEntregar com alterações por aceitar → mostra o que não querias\n\n+ **Comentários** (Ctrl + Alt + M) · **Comparar**",
+   "fala": "Cuidado: escolher Sem Marcação só esconde as alterações, não as aceita. Um documento entregue assim pode mostrar coisas que não querias. Os comentários servem para sugerir sem alterar. E se recebeste uma versão alterada sem controlo de alterações, a função Comparar mostra as diferenças."
+  },
+  {
+   "titulo": "Proteger e inspecionar",
+   "corpo": "- **Restringir Edição** → só comentários\n- **Cifrar** com palavra-passe (não a esqueças!)\n- **Inspecionar Documento** → metadados, comentários\n- **Verificar Acessibilidade**",
+   "fala": "Podes restringir a edição, permitindo só comentários. Podes cifrar o documento com palavra-passe, mas se a esqueceres não há recuperação. Antes de enviar para fora, usa Inspecionar Documento, que remove metadados, comentários escondidos e alterações por aceitar. E verifica a acessibilidade."
+  },
+  {
+   "titulo": "Imprimir e PDF",
+   "corpo": "- Páginas: `1-3, 7, 10-12`\n- Frente e verso · agrupar\n- **PDF** com **marcadores** de títulos\n- **PDF/A** para arquivo\n\nEntrega em **PDF**",
+   "fala": "Ao imprimir, podes escolher páginas, como um a três vírgula sete, frente e verso, e cópias agrupadas. E exporta para PDF, com a opção de criar marcadores a partir dos títulos. O PDF barra A serve para arquivo a longo prazo. E entrega sempre os trabalhos em PDF, a menos que peçam o ficheiro editável."
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Principal + **dados** + campos\n- Regras **Se…Então…Senão**\n- Idioma **Português (Portugal)**\n- **Controlar Alterações** · aceitar / rejeitar\n- Inspecionar · **PDF**",
+   "fala": "Resumindo. A impressão em série junta um documento principal, uma lista de dados e campos. As regras tornam o texto condicional. Revê no idioma certo. Controla as alterações e aceita ou rejeita no fim. E inspeciona e exporta para PDF. No texto tens um exercício guiado com cartas de notas personalizadas. Até à próxima!"
   }
  ]
 }
