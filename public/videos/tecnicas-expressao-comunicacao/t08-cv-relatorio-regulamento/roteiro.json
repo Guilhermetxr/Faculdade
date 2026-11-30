@@ -1,12 +1,12 @@
 {
- "duracao": 76.79,
+ "duracao": 210.68,
  "cenas": [
   {
-   "titulo": "Currículo, relatório e regulamento",
-   "corpo": "Módulo 5 · Aula 8\n\n- O curriculum vitae\n- O relatório\n- O regulamento",
-   "fala": "Olá! Hoje vamos ver três textos que vais usar muito: o currículo, para te candidatares a estágios, o relatório, que vais escrever no fim do curso, e o regulamento, que vais ter de ler logo que chegares.",
+   "titulo": "CV, relatório e regulamento",
+   "corpo": "Módulo 5 · Aula 8\n\n- O curriculum vitae\n- Verbos de ação e resultados\n- A carta de apresentação\n- O relatório e o relatório de estágio\n- O regulamento",
+   "fala": "Olá! Hoje vemos três textos que vão acompanhar a tua vida académica e profissional: o currículo, que te abre portas; o relatório, que vais escrever no fim do estágio; e o regulamento, que define as regras do jogo, a começar pelas da avaliação.",
    "inicio": 0.0,
-   "fim": 11.9,
+   "fim": 15.19,
    "frases": [
     [
      0.0,
@@ -14,110 +14,345 @@
     ],
     [
      1.12,
-     3.5
+     5.07
     ],
     [
-     3.75,
-     11.2
+     5.32,
+     7.36
+    ],
+    [
+     7.61,
+     10.28
+    ],
+    [
+     10.53,
+     14.49
     ]
    ]
   },
   {
-   "titulo": "O currículo",
-   "corpo": "1. Dados pessoais · e-mail profissional\n2. Perfil\n3. Experiência: **mais recente primeiro**\n4. Formação\n5. Competências · línguas (A1–C2)\n6. **Projetos**",
-   "fala": "O currículo tem os teus dados, com um e-mail profissional, um perfil curto, a experiência e a formação, sempre da mais recente para a mais antiga, as competências e as línguas. Em informática, uma secção de projetos com ligações para o teu trabalho vale muito.",
-   "inicio": 11.9,
-   "fim": 25.75,
+   "titulo": "O CV: segundos",
+   "corpo": "Quem recruta lê em **poucos segundos**\n\n- Dados · perfil\n- Experiência e formação → **mais recente primeiro**\n- Competências · línguas (QECR)\n- **Projetos**",
+   "fala": "Quem recruta passa poucos segundos na primeira leitura de um CV. O teu tem de mostrar depressa quem és e o que sabes fazer. As secções: dados pessoais, um perfil de duas linhas, experiência e formação, da mais recente para a mais antiga, competências, com as línguas pelo quadro europeu, e projetos.",
+   "inicio": 15.19,
+   "fim": 32.89,
    "frases": [
     [
-     11.9,
-     20.69
+     15.19,
+     18.71
     ],
     [
-     20.94,
-     25.05
+     18.96,
+     22.08
+    ],
+    [
+     22.33,
+     23.56
+    ],
+    [
+     23.81,
+     32.19
     ]
    ]
   },
   {
-   "titulo": "Regras do CV",
-   "corpo": "- Máximo **2 páginas**\n- Verbos de ação: *desenvolvi, configurei*\n- Adaptado a cada vaga\n- Em **PDF**: `CV_Nome_Apelido.pdf`\n- \\+ carta de apresentação",
-   "fala": "No máximo duas páginas, com verbos de ação, sem erros, e adaptado a cada candidatura. Envia em PDF, com um nome de ficheiro claro. E junta uma carta de apresentação a explicar porque queres aquela vaga. Em Portugal é muito usado o modelo Europass.",
-   "inicio": 25.75,
-   "fim": 40.76,
+   "titulo": "Verbos de ação",
+   "corpo": "✗ \"Responsável pelo apoio informático.\"\n✓ \"**Resolvi** cerca de 30 pedidos por semana para 80 utilizadores.\"\n\n✗ \"Conhecimentos de C.\"\n✓ \"**Desenvolvi** em C uma aplicação de gestão de notas (17 valores).\"",
+   "fala": "A diferença entre um CV fraco e um forte está na forma de descrever. Responsável pelo apoio informático é vago. Resolvi cerca de trinta pedidos por semana para oitenta utilizadores mostra o que fizeste e o resultado. Usa verbos de ação: desenvolvi, configurei, coordenei, otimizei. E números sempre que possível.",
+   "inicio": 32.89,
+   "fim": 52.54,
    "frases": [
     [
-     25.75,
-     30.84
+     32.89,
+     37.0
     ],
     [
-     31.09,
-     33.6
+     37.25,
+     39.68
     ],
     [
-     33.85,
-     37.26
+     39.93,
+     44.95
     ],
     [
-     37.51,
-     40.06
+     45.2,
+     46.66
+    ],
+    [
+     46.91,
+     50.01
+    ],
+    [
+     50.26,
+     51.84
+    ]
+   ]
+  },
+  {
+   "titulo": "Projetos e GitHub",
+   "corpo": "Pouca experiência? Valoriza:\n- **Projetos** com resultados\n- **Formação** e média\n- Link para o **GitHub**",
+   "fala": "No início da carreira, com pouca experiência profissional, valoriza os projetos, com resultados concretos, e a formação. E põe o link para o GitHub, onde quem recruta pode ver o teu código. Um projeto teu vale mais do que uma lista de tecnologias.",
+   "inicio": 52.54,
+   "fim": 66.29,
+   "frases": [
+    [
+     52.54,
+     58.75
+    ],
+    [
+     59.0,
+     62.4
+    ],
+    [
+     62.65,
+     65.59
+    ]
+   ]
+  },
+  {
+   "titulo": "CV em Portugal",
+   "corpo": "- Fotografia e data de nascimento: **opcionais**\n- Línguas: **A1 a C2**\n- Europass ou CV próprio\n- Máx. **2 páginas** · **PDF**\n- Português de **Portugal**",
+   "fala": "Algumas particularidades em Portugal. A fotografia e a data de nascimento são opcionais. As línguas indicam-se de A um a C dois. Podes usar o modelo Europass ou um CV próprio bem desenhado. No máximo duas páginas, em PDF. E escreve no português de Portugal: utilizador, ficheiro, equipa.",
+   "inicio": 66.29,
+   "fim": 85.87,
+   "frases": [
+    [
+     66.29,
+     68.48
+    ],
+    [
+     68.73,
+     71.61
+    ],
+    [
+     71.86,
+     74.1
+    ],
+    [
+     74.35,
+     77.84
+    ],
+    [
+     78.09,
+     80.48
+    ],
+    [
+     80.73,
+     82.69
+    ],
+    [
+     82.94,
+     85.17
+    ]
+   ]
+  },
+  {
+   "titulo": "A carta de apresentação",
+   "corpo": "1. A que te candidatas\n2. O que sabes, com **exemplos**\n3. Porquê **esta** organização\n4. Disponibilidade\n\nUma carta genérica **nota-se**",
+   "fala": "A carta de apresentação acompanha o CV, mas não o repete. Diz a que te candidatas, o que sabes fazer, com um ou dois exemplos, porque escolheste aquela organização, e a tua disponibilidade para uma entrevista. Adapta-a sempre: uma carta genérica, que serve para qualquer empresa, nota-se logo.",
+   "inicio": 85.87,
+   "fim": 103.27,
+   "frases": [
+    [
+     85.87,
+     89.39
+    ],
+    [
+     89.64,
+     97.01
+    ],
+    [
+     97.26,
+     98.45
+    ],
+    [
+     98.7,
+     102.57
     ]
    ]
   },
   {
    "titulo": "O relatório",
-   "corpo": "1. Capa\n2. Índice\n3. Introdução\n4. Desenvolvimento\n5. Conclusão\n6. Referências · Anexos",
-   "fala": "O relatório apresenta e analisa uma atividade. Tem capa, índice automático, introdução com o objetivo, desenvolvimento em capítulos, conclusão com uma reflexão crítica, referências e anexos. No fim do curso vais escrever o relatório de estágio, por isso vale a pena treinar já.",
-   "inicio": 40.76,
-   "fim": 57.09,
+   "corpo": "- **Introdução** → objetivo, contexto, organização\n- **Desenvolvimento** → o que, como, resultados\n- **Conclusão** → síntese, reflexão, **sem informação nova**\n\nA introdução escreve-se **no fim**",
+   "fala": "O relatório apresenta e analisa uma atividade. A introdução diz o objetivo, o contexto e como está organizado. O desenvolvimento descreve o que foi feito, como, e com que resultados. A conclusão sintetiza e reflete, sem trazer informação nova. E um truque: escreve a introdução no fim, quando já sabes o que está no relatório.",
+   "inicio": 103.27,
+   "fim": 123.23,
    "frases": [
     [
-     40.76,
-     43.28
+     103.27,
+     105.79
     ],
     [
-     43.53,
-     51.83
+     106.04,
+     109.73
     ],
     [
-     52.08,
-     56.39
+     109.98,
+     113.74
+    ],
+    [
+     113.99,
+     117.67
+    ],
+    [
+     117.92,
+     118.95
+    ],
+    [
+     119.2,
+     122.53
+    ]
+   ]
+  },
+  {
+   "titulo": "O relatório de estágio",
+   "corpo": "1. A entidade (organigrama!)\n2. O plano de estágio\n3. As atividades\n4. **Reflexão crítica**\n5. Conclusão\n\n→ **Diário de estágio** desde o 1.º dia",
+   "fala": "No fim do curso vais escrever um relatório de estágio. Apresenta a entidade, com o organigrama que aprendeste em Organizacional, o plano de estágio, as atividades realizadas, e uma reflexão crítica sobre o que aprendeste. E o conselho de todos os orientadores: escreve um diário de estágio desde o primeiro dia. No fim, o relatório escreve-se quase sozinho.",
+   "inicio": 123.23,
+   "fim": 143.12,
+   "frases": [
+    [
+     123.23,
+     125.94
+    ],
+    [
+     126.19,
+     134.54
+    ],
+    [
+     134.79,
+     137.02
+    ],
+    [
+     137.27,
+     139.62
+    ],
+    [
+     139.87,
+     142.42
     ]
    ]
   },
   {
    "titulo": "O regulamento",
-   "corpo": "**Artigo 4.º — Assiduidade**\n\n1 — A frequência é obrigatória.\n2 — Considera-se que…\na) …\nb) …",
-   "fala": "O regulamento é um conjunto de normas, organizado em capítulos e artigos numerados, que se dividem em números e alíneas. A linguagem é objetiva: os estudantes devem, a avaliação compreende. Quando chegares à escola, lê o regulamento de avaliação: lá estão as regras das frequências, dos exames e da época de recurso. Bom estudo!",
-   "inicio": 57.09,
-   "fim": 76.79,
+   "corpo": "**Artigo 4.º — Assiduidade**\n1 — A frequência das aulas práticas é obrigatória.\n2 — Considera-se que…\na) …\nb) …",
+   "fala": "O regulamento é um conjunto de normas. Organiza-se em capítulos e artigos numerados: artigo primeiro, segundo, até ao nono, e depois artigo décimo. Cada artigo divide-se em números, com travessão, e alíneas, com letras. Os primeiros artigos definem o objeto, e os últimos a entrada em vigor e os casos omissos.",
+   "inicio": 143.12,
+   "fim": 162.29,
    "frases": [
     [
-     57.09,
-     63.17
+     143.12,
+     145.34
     ],
     [
-     63.42,
-     65.03
+     145.59,
+     148.26
     ],
     [
-     65.28,
-     68.03
+     148.51,
+     152.37
     ],
     [
-     68.28,
-     71.34
+     152.62,
+     156.72
     ],
     [
-     71.59,
-     75.48
+     156.97,
+     161.59
+    ]
+   ]
+  },
+  {
+   "titulo": "Citar um regulamento",
+   "corpo": "\"…nos termos da alínea **b)** do **n.º 2** do **artigo 4.º** do Regulamento de Avaliação…\"\n\n= a forma de citar as **leis** portuguesas",
+   "fala": "Para citar uma regra, diz: nos termos da alínea b do número dois do artigo quarto do Regulamento de Avaliação. É exatamente a forma como se citam as leis portuguesas. Uma competência que te vai servir muito para além da escola.",
+   "inicio": 162.29,
+   "fim": 174.97,
+   "frases": [
+    [
+     162.29,
+     164.14
     ],
     [
-     75.73,
-     76.79
+     164.39,
+     168.02
+    ],
+    [
+     168.27,
+     171.2
+    ],
+    [
+     171.45,
+     174.27
+    ]
+   ]
+  },
+  {
+   "titulo": "Linguagem normativa",
+   "corpo": "- Frases **curtas**, uma regra por número\n- \"O estudante **deve**…\"\n- \"Para efeitos do presente regulamento, entende-se por…\"\n- Sem exemplos nem justificações",
+   "fala": "A linguagem de um regulamento é normativa. Frases curtas, uma regra por número. O presente ou o futuro com valor de obrigação: o estudante deve. Definições no início, quando os termos podem ser ambíguos. E sem exemplos nem justificações, que vão no preâmbulo.",
+   "inicio": 174.97,
+   "fim": 191.75,
+   "frases": [
+    [
+     174.97,
+     177.34
+    ],
+    [
+     177.59,
+     179.89
+    ],
+    [
+     180.14,
+     182.73
+    ],
+    [
+     182.98,
+     184.38
+    ],
+    [
+     184.63,
+     187.77
+    ],
+    [
+     188.02,
+     191.05
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- CV: **ação + resultado** · projetos · 1–2 páginas\n- Carta: adaptada a **cada** vaga\n- Relatório: intro (no fim) · desenvolvimento · conclusão\n- Estágio: **diário**\n- Regulamento: artigos · números · alíneas",
+   "fala": "Resumindo. No CV, descreve com verbos de ação e resultados, e valoriza os projetos. Adapta a carta a cada vaga. Estrutura o relatório em introdução, desenvolvimento e conclusão, e escreve um diário durante o estágio. E lê os regulamentos com atenção, começando pelo de avaliação da tua escola. Até à próxima!",
+   "inicio": 191.75,
+   "fim": 210.68,
+   "frases": [
+    [
+     191.75,
+     192.81
+    ],
+    [
+     193.06,
+     198.07
+    ],
+    [
+     198.32,
+     199.99
+    ],
+    [
+     200.24,
+     205.23
+    ],
+    [
+     205.48,
+     209.15
+    ],
+    [
+     209.4,
+     210.68
     ]
    ]
   }
  ],
- "origem": "ef48d109af3dd61e3ab29cd5334c701ff3b20365"
+ "origem": "7e4c43ead0e550d385a70e1bbec58c26a4762ee1"
 }

@@ -1,184 +1,459 @@
 {
- "duracao": 89.91,
+ "duracao": 241.81,
  "cenas": [
   {
    "titulo": "Pontuação e problemas críticos",
-   "corpo": "Módulo 4 · Aula 6\n\n- A vírgula\n- Outros sinais\n- Os erros mais frequentes",
-   "fala": "Olá! Hoje vamos ver a pontuação e os erros que aparecem em quase todos os relatórios e e-mails. Se os evitares, a tua escrita melhora logo muito.",
+   "corpo": "Módulo 4 · Aula 6\n\n- A vírgula\n- Os outros sinais\n- há, à, a · porque, porquê\n- haver e fazer impessoais\n- Pleonasmos e muletas",
+   "fala": "Olá! Hoje tratamos dos erros pequenos que mais se notam num texto: a pontuação e os chamados problemas críticos. Um email com houveram problemas à duas semanas destrói a credibilidade de quem o escreve. A boa notícia é que são poucos, repetem-se sempre, e aprendem-se com regras simples.",
    "inicio": 0.0,
-   "fim": 9.18,
+   "fim": 16.17,
    "frases": [
     [
      0.0,
-     0.86
+     0.87
     ],
     [
-     1.11,
-     5.22
+     1.12,
+     4.03
     ],
     [
-     5.47,
-     8.48
+     4.28,
+     6.83
+    ],
+    [
+     7.08,
+     10.82
+    ],
+    [
+     11.07,
+     15.47
     ]
    ]
   },
   {
-   "titulo": "A vírgula",
-   "corpo": "Sim:\n\n- enumerações · vocativo · intercaladas\n- antes de **mas**\n\n**Nunca** entre sujeito e verbo:\n\n✗ *O diretor do departamento, aprovou.*",
-   "fala": "A vírgula usa-se nas enumerações, para isolar o vocativo, como em Ana, envia-me o ficheiro, e para isolar expressões intercaladas. Também antes de mas. Mas há uma regra que nunca podes quebrar: não se põe vírgula entre o sujeito e o verbo, mesmo que o sujeito seja comprido.",
-   "inicio": 9.18,
-   "fim": 25.43,
+   "titulo": "A vírgula: quando sim",
+   "corpo": "- Enumerações: *o Word, o Excel e o PowerPoint*\n- Vocativo: *Ana, envia-me o ficheiro.*\n- Intercaladas: *O servidor, que é novo, falhou.*\n- Antes de **mas**, **no entanto**, **por isso**\n- Subordinada antes: *Quando reiniciou, voltou.*",
+   "fala": "A vírgula usa-se nas enumerações, mas não antes do e final. A isolar o vocativo: Ana, envia-me o ficheiro. A isolar expressões intercaladas. Antes de mas, no entanto e por isso. E quando uma oração subordinada vem antes da principal: quando o servidor reiniciou, os serviços voltaram.",
+   "inicio": 16.17,
+   "fim": 34.6,
    "frases": [
     [
-     9.18,
-     16.15
+     16.17,
+     19.25
     ],
     [
-     16.4,
-     17.83
+     19.5,
+     21.01
     ],
     [
-     18.08,
-     20.16
+     21.26,
+     23.18
     ],
     [
-     20.41,
-     24.73
+     23.43,
+     25.57
+    ],
+    [
+     25.82,
+     27.88
+    ],
+    [
+     28.13,
+     31.0
+    ],
+    [
+     31.25,
+     33.9
     ]
    ]
   },
   {
-   "titulo": "Outros sinais",
-   "corpo": "- **;** partes longas de uma enumeração\n- **:** antes de lista, explicação, citação\n- **\"…\"** citações, títulos\n- **( )** informação acessória",
-   "fala": "O ponto e vírgula separa partes longas. Os dois pontos anunciam uma lista, uma explicação ou uma citação. As aspas marcam citações e títulos. E os parênteses guardam informação acessória.",
-   "inicio": 25.43,
-   "fim": 37.7,
+   "titulo": "A vírgula: nunca",
+   "corpo": "✗ *O diretor do departamento de informática**,** aprovou o projeto.*\n✓ *O diretor do departamento de informática aprovou o projeto.*\n\n**Nunca** entre o **sujeito** e o **verbo**",
+   "fala": "E agora o erro mais frequente e mais penalizado. Nunca se põe vírgula entre o sujeito e o verbo, nem entre o verbo e o complemento. Quando o sujeito é longo, dá vontade de respirar antes do verbo, mas não se pode. Pergunta: quem aprovou? O diretor do departamento de informática. Tudo isso é o sujeito, e não leva vírgula.",
+   "inicio": 34.6,
+   "fim": 54.92,
    "frases": [
     [
-     25.43,
-     27.92
+     34.6,
+     37.23
     ],
     [
-     28.17,
-     31.7
+     37.48,
+     41.91
     ],
     [
-     31.95,
-     34.39
+     42.16,
+     46.35
     ],
     [
-     34.64,
-     37.0
+     46.6,
+     47.53
+    ],
+    [
+     47.78,
+     48.84
+    ],
+    [
+     49.09,
+     51.5
+    ],
+    [
+     51.75,
+     54.22
     ]
    ]
   },
   {
-   "titulo": "Há, à, a",
-   "corpo": "- **há** = existe · tempo passado: *há duas horas*\n- **à** = a + a: *vou à reunião*\n- **a** = tempo futuro: *daqui a duas horas*",
-   "fala": "Agora os erros mais comuns. Há é o verbo haver: há três erros, cheguei há duas horas. À, com acento grave, é a preposição mais o artigo: vou à reunião. E a, sem nada, usa-se para o futuro: daqui a duas horas.",
-   "inicio": 37.7,
-   "fim": 53.47,
+   "titulo": "A vírgula muda o sentido",
+   "corpo": "*Os alunos que faltaram reprovaram.*\n→ só os que faltaram\n\n*Os alunos, que faltaram, reprovaram.*\n→ **todos** faltaram",
+   "fala": "A vírgula pode mudar o sentido de uma frase. Os alunos que faltaram reprovaram: só os que faltaram. Os alunos, vírgula, que faltaram, vírgula, reprovaram: todos faltaram, e todos reprovaram. Com vírgulas, a oração acrescenta uma informação sobre todos. Sem vírgulas, identifica quais.",
+   "inicio": 54.92,
+   "fim": 74.74,
    "frases": [
     [
-     37.7,
-     39.5
+     54.92,
+     57.3
     ],
     [
-     39.75,
-     41.12
+     57.55,
+     59.57
     ],
     [
-     41.37,
-     43.52
+     59.82,
+     61.17
     ],
     [
-     43.77,
-     46.96
+     61.42,
+     65.2
     ],
     [
-     47.21,
-     48.42
+     65.45,
+     67.75
     ],
     [
-     48.67,
-     51.0
+     68.0,
+     71.47
     ],
     [
-     51.25,
-     52.77
+     71.72,
+     74.04
     ]
    ]
   },
   {
-   "titulo": "Porque, porquê, por que",
-   "corpo": "- **Porque** é que não vieste? **Porque** estava doente.\n- Não vieste **porquê**?\n- O motivo **por que** saiu · **Por que** razão?",
-   "fala": "Em Portugal, porque, junto, usa-se na pergunta e na resposta: porque é que não vieste? Porque estava doente. Porquê, com acento, aparece no fim da frase. E por que, separado, quando quer dizer pelo qual, ou antes de razão e motivo.",
-   "inicio": 53.47,
-   "fim": 69.6,
+   "titulo": "Os outros sinais",
+   "corpo": "- **;** → partes longas: *O João trata das redes; a Ana, das bases de dados.*\n- **:** → enumeração, explicação (minúscula a seguir)\n- **\" \"** → citações\n- **( )** → informação acessória\n- **…** e **!** → com moderação",
+   "fala": "O ponto e vírgula separa partes longas ou orações relacionadas. Os dois pontos introduzem uma enumeração ou uma explicação, e a seguir usa-se minúscula. As aspas servem para citações. Os parênteses, para informação acessória. E nos textos formais, usa reticências e pontos de exclamação com muita moderação.",
+   "inicio": 74.74,
+   "fim": 93.24,
    "frases": [
     [
-     53.47,
-     57.42
+     74.74,
+     78.53
     ],
     [
-     57.67,
-     59.14
+     78.78,
+     83.1
     ],
     [
-     59.39,
-     60.88
+     83.35,
+     85.45
     ],
     [
-     61.13,
-     64.31
+     85.7,
+     87.89
     ],
     [
-     64.56,
-     68.9
+     88.14,
+     92.54
     ]
    ]
   },
   {
-   "titulo": "O verbo haver e outros",
-   "corpo": "✗ Houveram · ✓ **Houve** problemas\n\n✗ Fazem dois anos · ✓ **Faz** dois anos\n\n✗ tu fizestes · ✓ **tu fizeste**\n\n-**ram** passado · -**rão** futuro",
-   "fala": "O verbo haver, quando quer dizer existir, não vai para o plural: houve problemas, nunca houveram. O mesmo com fazer, no sentido de tempo: faz dois anos. Tu fizeste, sem s no fim. E cuidado com ram, que é passado, e rão, que é futuro. Faz os exercícios para treinar. Até já!",
-   "inicio": 69.6,
-   "fim": 89.91,
+   "titulo": "há · à · a",
+   "corpo": "- **há** → existe · tempo **passado**: *Cheguei **há** duas horas.*\n- **à** → a + a: *Vou **à** reunião.*\n- **a** → tempo **futuro**: *daqui **a** duas horas*",
+   "fala": "Três palavras que se confundem muito. Há, com h, é o verbo haver: quer dizer existe, ou indica tempo passado. Cheguei há duas horas. À, com acento grave, é a junção de a com a: vou à reunião. E a, sozinho, indica tempo futuro: daqui a duas horas.",
+   "inicio": 93.24,
+   "fim": 112.01,
    "frases": [
     [
-     69.6,
-     73.16
+     93.24,
+     95.45
     ],
     [
-     73.41,
-     75.37
+     95.7,
+     98.03
     ],
     [
-     75.62,
-     78.16
+     98.28,
+     100.87
     ],
     [
-     78.41,
-     79.76
+     101.12,
+     102.52
     ],
     [
-     80.01,
-     82.38
+     102.77,
+     105.64
     ],
     [
-     82.63,
-     86.39
+     105.89,
+     107.1
     ],
     [
-     86.64,
-     88.61
+     107.35,
+     109.52
     ],
     [
-     88.86,
-     89.91
+     109.77,
+     111.31
+    ]
+   ]
+  },
+  {
+   "titulo": "porque · porquê · por que",
+   "corpo": "- **porque** → pergunta e resposta: *Porque é que não vieste? Porque estava doente.*\n- **porquê** → fim de frase, nome: *Não vieste porquê? O porquê.*\n- **por que** → = pelo qual, antes de razão: *Por que razão?*",
+   "fala": "Na norma europeia: porque, numa palavra sem acento, usa-se na pergunta e na resposta. Porque é que não vieste? Porque estava doente. Porquê, com acento, usa-se no fim da frase ou como nome. E por que, separado, quando quer dizer pelo qual, ou antes de razão e motivo.",
+   "inicio": 112.01,
+   "fim": 129.13,
+   "frases": [
+    [
+     112.01,
+     113.49
+    ],
+    [
+     113.74,
+     117.17
+    ],
+    [
+     117.42,
+     118.86
+    ],
+    [
+     119.11,
+     120.51
+    ],
+    [
+     120.76,
+     123.94
+    ],
+    [
+     124.19,
+     128.43
+    ]
+   ]
+  },
+  {
+   "titulo": "haver e fazer: singular",
+   "corpo": "✗ *Houveram problemas.* → ✓ ***Houve*** *problemas.*\n✗ *Devem haver soluções.* → ✓ ***Deve*** *haver soluções.*\n✗ *Fazem dois anos.* → ✓ ***Faz*** *dois anos.*",
+   "fala": "Haver, no sentido de existir, não vai para o plural. Houve problemas, e nunca houveram problemas. Deve haver soluções. E o verbo fazer, a indicar tempo, também fica no singular: faz dois anos. São dos erros mais penalizados em qualquer exame ou recrutamento.",
+   "inicio": 129.13,
+   "fim": 146.61,
+   "frases": [
+    [
+     129.13,
+     132.07
+    ],
+    [
+     132.32,
+     134.79
+    ],
+    [
+     135.04,
+     136.67
+    ],
+    [
+     136.92,
+     140.57
+    ],
+    [
+     140.82,
+     142.13
+    ],
+    [
+     142.38,
+     145.91
+    ]
+   ]
+  },
+  {
+   "titulo": "Mais armadilhas",
+   "corpo": "- **tu fizeste** (✗ fizestes)\n- **-ram** passado · **-rão** futuro\n- **senão** (caso contrário) · **se não** (caso não)\n- **onde** (em que lugar) · **aonde** (a que lugar)",
+   "fala": "Mais algumas armadilhas. Na segunda pessoa do pretérito perfeito, diz tu fizeste, e nunca fizestes. Ram é passado, e rão é futuro: entregaram ontem, entregarão amanhã. Senão, junto, quer dizer caso contrário; se não, separado, quer dizer caso não. E onde é em que lugar, e aonde é a que lugar.",
+   "inicio": 146.61,
+   "fim": 166.83,
+   "frases": [
+    [
+     146.61,
+     148.32
+    ],
+    [
+     148.57,
+     152.85
+    ],
+    [
+     153.1,
+     155.3
+    ],
+    [
+     155.55,
+     157.88
+    ],
+    [
+     158.13,
+     160.79
+    ],
+    [
+     161.04,
+     163.54
+    ],
+    [
+     163.79,
+     166.13
+    ]
+   ]
+  },
+  {
+   "titulo": "Concordâncias",
+   "corpo": "- *A maioria dos alunos passou / passaram* ✓\n- *É proibid**a** **a** entrada* · *É proibido entrada*\n- *meio-dia e **meia***\n- *Seguem **anexas** as faturas.*",
+   "fala": "Algumas concordâncias. A maioria dos alunos pode concordar com maioria ou com alunos. É proibido concorda se houver artigo: é proibida a entrada. É meio-dia e meia, porque é meia hora. E anexo concorda com o que está anexo: seguem anexas as faturas. Mais simples: envio em anexo.",
+   "inicio": 166.83,
+   "fim": 187.61,
+   "frases": [
+    [
+     166.83,
+     168.57
+    ],
+    [
+     168.82,
+     172.28
+    ],
+    [
+     172.53,
+     174.64
+    ],
+    [
+     174.89,
+     176.39
+    ],
+    [
+     176.64,
+     179.08
+    ],
+    [
+     179.33,
+     181.57
+    ],
+    [
+     181.82,
+     183.7
+    ],
+    [
+     183.95,
+     185.15
+    ],
+    [
+     185.4,
+     186.91
+    ]
+   ]
+  },
+  {
+   "titulo": "Pleonasmos e muletas",
+   "corpo": "✗ subir para cima · há anos atrás · elo de ligação · planear antecipadamente\n\n✗ **a nível de** → ✓ quanto a, em\n✗ **no sentido de** → ✓ para",
+   "fala": "Evita os pleonasmos: subir para cima, há anos atrás, elo de ligação, planear antecipadamente. E as muletas dos textos formais. A nível de, no sentido de quanto a, é das mais criticadas: diz quanto a, ou simplesmente em. E no sentido de pode quase sempre ser substituído por para.",
+   "inicio": 187.61,
+   "fim": 206.35,
+   "frases": [
+    [
+     187.61,
+     189.19
+    ],
+    [
+     189.44,
+     193.77
+    ],
+    [
+     194.02,
+     196.2
+    ],
+    [
+     196.45,
+     200.18
+    ],
+    [
+     200.43,
+     202.58
+    ],
+    [
+     202.83,
+     205.65
+    ]
+   ]
+  },
+  {
+   "titulo": "A lista de verificação",
+   "corpo": "| | |\n|---|---|\n| 1. vírgula sujeito–verbo | 6. -ram / -rão |\n| 2. há / à / a | 7. embora + conjuntivo |\n| 3. houve · faz | 8. pronomes |\n| 4. porque / porquê | 9. acentos |\n| 5. fizeste | 10. pleonasmos |",
+   "fala": "Antes de entregar qualquer texto, faz uma passagem só para estes dez erros. E usa o control F para procurar rapidamente palavras suspeitas, como houveram, fizestes, porquê, ou a nível. Cinco minutos de revisão evitam os erros que mais penalizam.",
+   "inicio": 206.35,
+   "fim": 220.46,
+   "frases": [
+    [
+     206.35,
+     210.42
+    ],
+    [
+     210.67,
+     216.83
+    ],
+    [
+     217.08,
+     219.76
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Vírgula: **nunca** entre sujeito e verbo\n- **há** passado · **à** = a + a · **a** futuro\n- porque · porquê · por que\n- **Houve** · **Faz** · tu **fizeste**\n- Sem pleonasmos nem \"a nível de\"",
+   "fala": "Resumindo. Nunca ponhas vírgula entre o sujeito e o verbo. Há é tempo passado, à é a mais a, e a é tempo futuro. Domina porque, porquê e por que. Haver e fazer impessoais ficam no singular, e tu fizeste não leva s. E evita pleonasmos e muletas. No texto tens um email com dez erros para encontrares. Até à próxima!",
+   "inicio": 220.46,
+   "fim": 241.81,
+   "frases": [
+    [
+     220.46,
+     221.51
+    ],
+    [
+     221.76,
+     224.36
+    ],
+    [
+     224.61,
+     227.91
+    ],
+    [
+     228.16,
+     230.08
+    ],
+    [
+     230.33,
+     234.51
+    ],
+    [
+     234.76,
+     237.06
+    ],
+    [
+     237.31,
+     240.27
+    ],
+    [
+     240.52,
+     241.81
     ]
    ]
   }
  ],
- "origem": "de0c4908a0ffa8e5c8414df3352508257964bd31"
+ "origem": "d2ac37cec9b96c81362608b2c802cb1c4f237099"
 }

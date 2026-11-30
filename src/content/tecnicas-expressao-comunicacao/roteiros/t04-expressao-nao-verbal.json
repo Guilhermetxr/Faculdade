@@ -2,33 +2,73 @@
  "cenas": [
   {
    "titulo": "Expressão não verbal",
-   "corpo": "Módulo 3 · Aula 4\n\n- Os canais não verbais\n- Sinais de insegurança\n- Preparar uma apresentação oral",
-   "fala": "Olá! Quando falas, as pessoas não ouvem só as palavras: veem o teu corpo e ouvem a tua voz. Hoje vamos ver como usar isso a teu favor, sobretudo numa apresentação oral."
+   "corpo": "Módulo 3 · Aula 4\n\n- Os canais não verbais\n- A voz\n- Sinais de insegurança\n- A apresentação oral\n- A entrevista e o método STAR",
+   "fala": "Olá! Hoje falamos do que comunicamos sem palavras: o corpo, o espaço, a voz. E aplicamos isso a duas situações que vais viver muitas vezes: as apresentações orais, e as entrevistas, a começar pela do estágio no fim do curso."
   },
   {
-   "titulo": "O corpo fala",
-   "corpo": "- **Postura**: direito, peso nos dois pés\n- **Gestos**: abertos, à altura da cintura\n- **Olhar**: 3 a 5 segundos por pessoa\n- **Voz**: devagar, com pausas",
-   "fala": "A postura deve ser direita, com o peso nos dois pés. Os gestos, abertos e à altura da cintura. O olhar passa por várias pessoas da sala, três a cinco segundos cada. E a voz um pouco mais lenta do que o normal, com pausas antes das ideias importantes."
+   "titulo": "Os canais",
+   "corpo": "- **Corpo** → olhar, rosto, gestos, postura\n- **Espaço** → distâncias\n- **Voz** → volume, ritmo, pausas\n- **Aparência** · **toque** · **tempo**",
+   "fala": "A comunicação não verbal acompanha, reforça ou contradiz as palavras. Tem vários canais. O corpo: o olhar, a expressão do rosto, os gestos, a postura. O espaço: a distância entre as pessoas. A voz. A aparência. O toque, como o aperto de mão. E o tempo: chegar atrasado também comunica."
   },
   {
-   "titulo": "Distâncias",
-   "corpo": "| | |\n|---|---|\n| íntima | até 45 cm |\n| pessoal | até 1,2 m |\n| social | até 3,5 m |\n| pública | mais de 3,5 m |",
-   "fala": "A proxémia estuda a distância entre as pessoas. Edward Hall definiu quatro zonas: íntima, pessoal, social e pública. No contexto profissional, respeita pelo menos a distância de um braço."
+   "titulo": "Olhar e gestos",
+   "corpo": "- **Contacto visual** → atenção, confiança\n- **Gestos abertos** → palmas visíveis\n- **Gestos fechados** → braços cruzados, mãos escondidas\n- **Postura direita**, inclinar para a frente ao ouvir",
+   "fala": "O contacto visual mostra atenção e confiança; a falta dele lê-se como insegurança. Os gestos abertos, com as mãos visíveis, transmitem confiança. Os fechados, como braços cruzados, transmitem defesa. Uma postura direita mostra segurança, e inclinar-se um pouco para a frente mostra interesse."
   },
   {
-   "titulo": "Sinais de insegurança",
-   "corpo": "- balançar o corpo\n- mexer no cabelo, na cara\n- ler os diapositivos de costas\n- \"pronto\", \"tipo\", \"ééé\"\n- falar depressa demais",
-   "fala": "Há sinais que transmitem insegurança: balançar o corpo, mexer no cabelo, ler os diapositivos de costas para o público, muletas como pronto e tipo, e falar depressa para despachar. Se o corpo contradiz as palavras, o público acredita no corpo."
+   "titulo": "As distâncias",
+   "corpo": "| Zona | Distância |\n|---|---|\n| Íntima | até 45 cm |\n| Pessoal | 45 cm – 1,2 m |\n| **Social** | 1,2 – 3,5 m |\n| Pública | + 3,5 m |",
+   "fala": "O antropólogo Edward Hall definiu quatro zonas de distância. A íntima, até quarenta e cinco centímetros, para a família. A pessoal, para amigos. A social, para relações profissionais e entrevistas. E a pública, para apresentações. Invadir a zona pessoal de um desconhecido provoca desconforto."
   },
   {
-   "titulo": "Preparar",
-   "corpo": "1. Público e tempo\n2. Abertura · 3 ideias · conclusão\n3. Ensaiar **de pé**, com cronómetro\n4. Gravar-se em vídeo\n5. Preparar as perguntas",
-   "fala": "Para preparar uma apresentação, conhece o público e o tempo. Estrutura-a com uma abertura que prenda, três ideias e uma conclusão. Ensaia de pé, em voz alta, com cronómetro. Grava-te e vê o vídeo. E prepara respostas para as perguntas prováveis."
+   "titulo": "Portugal e Brasil",
+   "corpo": "- **Dois beijinhos** (informal) · **aperto de mão** (profissional)\n- Mais **reserva** nos primeiros contactos\n- **Pontualidade** no trabalho e na escola\n- Voz mais baixa em público",
+   "fala": "Algumas diferenças que vais notar em Portugal. Em contextos informais, dão-se dois beijinhos; no profissional, o aperto de mão é a regra. Os portugueses tendem a ser mais reservados nos primeiros contactos profissionais. Espera-se pontualidade no trabalho e na escola. E falar alto em público pode ser visto como menos educado."
   },
   {
-   "titulo": "Durante",
-   "corpo": "- Esperar pelo silêncio\n- Respirar fundo\n- Olhar para o público, não para o ecrã\n- Não sabes? **\"Posso confirmar e enviar depois.\"**",
-   "fala": "No momento, espera que a sala fique em silêncio antes de começar, e respira fundo. Olha para as pessoas, não para o ecrã. E se não souberes responder a uma pergunta, não inventes: diz que vais confirmar e envias a resposta depois. O nervosismo é normal e passa no primeiro minuto. Força!"
+   "titulo": "A voz",
+   "corpo": "- **Volume** → a última fila ouve\n- **Ritmo** → mais lento\n- **Entoação** → variar\n- **Pausas** → as tuas aliadas\n- ✗ \"hum\", \"pronto\", \"tipo\"",
+   "fala": "A voz é um instrumento. O volume deve chegar à última fila. O ritmo deve ser mais lento do que numa conversa, porque o nervosismo acelera-nos. Varia a entoação, para não adormecer o público. Usa as pausas: dois segundos de silêncio parecem longos a quem fala, e normais a quem ouve. E substitui as muletas, como pronto e tipo, por pausas."
+  },
+  {
+   "titulo": "Insegurança ou confiança?",
+   "corpo": "| ✗ | ✓ |\n|---|---|\n| olhar o chão | olhar o público |\n| mexer na caneta | mãos calmas |\n| balançar | peso nas duas pernas |\n| \"desculpem, estou nervoso\" | frase preparada |\n| ler os diapositivos | falar de tópicos |",
+   "fala": "Compara os sinais de insegurança com os de confiança. Olhar para o chão, ou para o público. Mexer na caneta, ou mãos calmas. Balançar o corpo, ou o peso nas duas pernas. Começar a pedir desculpa, ou começar com uma frase preparada. Ler os diapositivos, ou falar a partir de tópicos."
+  },
+  {
+   "titulo": "Preparar a apresentação",
+   "corpo": "- **Abertura**: um **gancho** + o que vais falar\n- **Desenvolvimento**: **3 pontos** + exemplos\n- **Fecho**: resumo + frase forte\n- ✗ \"pronto, é isto\"\n\nEnsaiar **3 vezes**, em voz alta, de pé",
+   "fala": "Para preparar uma apresentação: abre com um gancho, como uma pergunta ou um número surpreendente, e diz o que vais falar. No desenvolvimento, três pontos com exemplos. No fecho, resume e termina com uma frase forte, e nunca com pronto, é isto. Ensaia pelo menos três vezes, em voz alta e de pé. E decora a abertura e o fecho: são os momentos de mais nervosismo."
+  },
+  {
+   "titulo": "O nervosismo",
+   "corpo": "- **Preparação** e ensaio\n- **Respiração**: inspirar 4, expirar 6\n- Chegar **cedo**\n- Foco na **mensagem**\n- Esqueceste-te? **Pausa**, notas, continua",
+   "fala": "O nervosismo é normal, e em doses moderadas dá energia. O melhor remédio é a preparação: a maior parte da ansiedade vem de não saber o que dizer. Respira devagar antes de começar. Chega cedo. Foca-te na mensagem e no público, não em ti. E se te esqueceres de algo, faz uma pausa, olha para as notas, e continua. Ninguém sabe o que ias dizer."
+  },
+  {
+   "titulo": "Perguntas",
+   "corpo": "- Ouvir **até ao fim**\n- Reformular: \"Se percebi bem…\"\n- Resposta **curta**\n- Não sabes? **\"Vou confirmar e envio-lhe.\"**\n- Nunca inventar",
+   "fala": "Nas perguntas, ouve até ao fim, e reformula se for preciso. Responde de forma curta e direta. E se não souberes, não inventes. Diz não tenho a certeza, vou confirmar e envio-lhe a resposta. É uma resposta profissional."
+  },
+  {
+   "titulo": "Online",
+   "corpo": "- Câmara à **altura dos olhos**\n- Luz **de frente**\n- Olhar para a **câmara**\n- Fundo arrumado · notificações desligadas\n- Mais **devagar**",
+   "fala": "Nas apresentações online, põe a câmara à altura dos olhos, e a luz de frente, não atrás de ti. Quando falas, olha para a câmara, que é onde estão os olhos do público, e não para o teu rosto no ecrã. Arruma o fundo, desliga as notificações, e fala um pouco mais devagar."
+  },
+  {
+   "titulo": "A entrevista",
+   "corpo": "**Antes**: pesquisar a empresa · preparar respostas · 2–3 perguntas · chegar 10 min antes\n\n\"Fale-me de si\" → 1–2 min, organizado\n\"Pontos fracos?\" → real + o que fazes para melhorar",
+   "fala": "O curso termina com um estágio, e a entrevista é uma apresentação em que o tema és tu. Antes, pesquisa a empresa, prepara as respostas em voz alta, e prepara duas ou três perguntas para fazer no fim. A fale-me de si, responde em um ou dois minutos, organizado. E num ponto fraco, sê honesto, e diz o que estás a fazer para o melhorar."
+  },
+  {
+   "titulo": "O método STAR",
+   "corpo": "- **S**ituação → o contexto\n- **T**arefa → o teu papel\n- **A**ção → o que **tu** fizeste\n- **R**esultado → com números",
+   "fala": "Para as perguntas do tipo conte uma situação em que, usa o método STAR. Situação: o contexto. Tarefa: o teu papel. Ação: o que tu fizeste, na primeira pessoa. E Resultado, de preferência com números, e o que aprendeste. Por exemplo: o programa perdia os dados, fiquei responsável pelo erro, fiz o traçado e corrigi o modo de abertura do ficheiro, e entregámos a tempo com dezassete valores."
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Corpo · espaço · voz · aparência · tempo\n- Confiança: olhar, gestos abertos, pausas\n- **Gancho** → **3 pontos** → **fecho forte**\n- Ensaiar · respirar · não inventar\n- Entrevista: pesquisar · **STAR** · agradecer",
+   "fala": "Resumindo. Comunicamos com o corpo, o espaço, a voz, a aparência e o tempo. Mostra confiança com o olhar, gestos abertos e pausas. Estrutura as apresentações com um gancho, três pontos e um fecho forte. Ensaia, respira, e não inventes respostas. E nas entrevistas, pesquisa, usa o STAR e agradece no fim. No texto tens uma entrevista simulada para preparar. Até à próxima!"
   }
  ]
 }

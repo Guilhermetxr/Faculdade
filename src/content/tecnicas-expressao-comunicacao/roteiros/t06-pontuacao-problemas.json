@@ -2,33 +2,68 @@
  "cenas": [
   {
    "titulo": "Pontuação e problemas críticos",
-   "corpo": "Módulo 4 · Aula 6\n\n- A vírgula\n- Outros sinais\n- Os erros mais frequentes",
-   "fala": "Olá! Hoje vamos ver a pontuação e os erros que aparecem em quase todos os relatórios e e-mails. Se os evitares, a tua escrita melhora logo muito."
+   "corpo": "Módulo 4 · Aula 6\n\n- A vírgula\n- Os outros sinais\n- há, à, a · porque, porquê\n- haver e fazer impessoais\n- Pleonasmos e muletas",
+   "fala": "Olá! Hoje tratamos dos erros pequenos que mais se notam num texto: a pontuação e os chamados problemas críticos. Um email com houveram problemas à duas semanas destrói a credibilidade de quem o escreve. A boa notícia é que são poucos, repetem-se sempre, e aprendem-se com regras simples."
   },
   {
-   "titulo": "A vírgula",
-   "corpo": "Sim:\n\n- enumerações · vocativo · intercaladas\n- antes de **mas**\n\n**Nunca** entre sujeito e verbo:\n\n✗ *O diretor do departamento, aprovou.*",
-   "fala": "A vírgula usa-se nas enumerações, para isolar o vocativo, como em Ana, envia-me o ficheiro, e para isolar expressões intercaladas. Também antes de mas. Mas há uma regra que nunca podes quebrar: não se põe vírgula entre o sujeito e o verbo, mesmo que o sujeito seja comprido."
+   "titulo": "A vírgula: quando sim",
+   "corpo": "- Enumerações: *o Word, o Excel e o PowerPoint*\n- Vocativo: *Ana, envia-me o ficheiro.*\n- Intercaladas: *O servidor, que é novo, falhou.*\n- Antes de **mas**, **no entanto**, **por isso**\n- Subordinada antes: *Quando reiniciou, voltou.*",
+   "fala": "A vírgula usa-se nas enumerações, mas não antes do e final. A isolar o vocativo: Ana, envia-me o ficheiro. A isolar expressões intercaladas. Antes de mas, no entanto e por isso. E quando uma oração subordinada vem antes da principal: quando o servidor reiniciou, os serviços voltaram."
   },
   {
-   "titulo": "Outros sinais",
-   "corpo": "- **;** partes longas de uma enumeração\n- **:** antes de lista, explicação, citação\n- **\"…\"** citações, títulos\n- **( )** informação acessória",
-   "fala": "O ponto e vírgula separa partes longas. Os dois pontos anunciam uma lista, uma explicação ou uma citação. As aspas marcam citações e títulos. E os parênteses guardam informação acessória."
+   "titulo": "A vírgula: nunca",
+   "corpo": "✗ *O diretor do departamento de informática**,** aprovou o projeto.*\n✓ *O diretor do departamento de informática aprovou o projeto.*\n\n**Nunca** entre o **sujeito** e o **verbo**",
+   "fala": "E agora o erro mais frequente e mais penalizado. Nunca se põe vírgula entre o sujeito e o verbo, nem entre o verbo e o complemento. Quando o sujeito é longo, dá vontade de respirar antes do verbo, mas não se pode. Pergunta: quem aprovou? O diretor do departamento de informática. Tudo isso é o sujeito, e não leva vírgula."
   },
   {
-   "titulo": "Há, à, a",
-   "corpo": "- **há** = existe · tempo passado: *há duas horas*\n- **à** = a + a: *vou à reunião*\n- **a** = tempo futuro: *daqui a duas horas*",
-   "fala": "Agora os erros mais comuns. Há é o verbo haver: há três erros, cheguei há duas horas. À, com acento grave, é a preposição mais o artigo: vou à reunião. E a, sem nada, usa-se para o futuro: daqui a duas horas."
+   "titulo": "A vírgula muda o sentido",
+   "corpo": "*Os alunos que faltaram reprovaram.*\n→ só os que faltaram\n\n*Os alunos, que faltaram, reprovaram.*\n→ **todos** faltaram",
+   "fala": "A vírgula pode mudar o sentido de uma frase. Os alunos que faltaram reprovaram: só os que faltaram. Os alunos, vírgula, que faltaram, vírgula, reprovaram: todos faltaram, e todos reprovaram. Com vírgulas, a oração acrescenta uma informação sobre todos. Sem vírgulas, identifica quais."
   },
   {
-   "titulo": "Porque, porquê, por que",
-   "corpo": "- **Porque** é que não vieste? **Porque** estava doente.\n- Não vieste **porquê**?\n- O motivo **por que** saiu · **Por que** razão?",
-   "fala": "Em Portugal, porque, junto, usa-se na pergunta e na resposta: porque é que não vieste? Porque estava doente. Porquê, com acento, aparece no fim da frase. E por que, separado, quando quer dizer pelo qual, ou antes de razão e motivo."
+   "titulo": "Os outros sinais",
+   "corpo": "- **;** → partes longas: *O João trata das redes; a Ana, das bases de dados.*\n- **:** → enumeração, explicação (minúscula a seguir)\n- **\" \"** → citações\n- **( )** → informação acessória\n- **…** e **!** → com moderação",
+   "fala": "O ponto e vírgula separa partes longas ou orações relacionadas. Os dois pontos introduzem uma enumeração ou uma explicação, e a seguir usa-se minúscula. As aspas servem para citações. Os parênteses, para informação acessória. E nos textos formais, usa reticências e pontos de exclamação com muita moderação."
   },
   {
-   "titulo": "O verbo haver e outros",
-   "corpo": "✗ Houveram · ✓ **Houve** problemas\n\n✗ Fazem dois anos · ✓ **Faz** dois anos\n\n✗ tu fizestes · ✓ **tu fizeste**\n\n-**ram** passado · -**rão** futuro",
-   "fala": "O verbo haver, quando quer dizer existir, não vai para o plural: houve problemas, nunca houveram. O mesmo com fazer, no sentido de tempo: faz dois anos. Tu fizeste, sem s no fim. E cuidado com ram, que é passado, e rão, que é futuro. Faz os exercícios para treinar. Até já!"
+   "titulo": "há · à · a",
+   "corpo": "- **há** → existe · tempo **passado**: *Cheguei **há** duas horas.*\n- **à** → a + a: *Vou **à** reunião.*\n- **a** → tempo **futuro**: *daqui **a** duas horas*",
+   "fala": "Três palavras que se confundem muito. Há, com h, é o verbo haver: quer dizer existe, ou indica tempo passado. Cheguei há duas horas. À, com acento grave, é a junção de a com a: vou à reunião. E a, sozinho, indica tempo futuro: daqui a duas horas."
+  },
+  {
+   "titulo": "porque · porquê · por que",
+   "corpo": "- **porque** → pergunta e resposta: *Porque é que não vieste? Porque estava doente.*\n- **porquê** → fim de frase, nome: *Não vieste porquê? O porquê.*\n- **por que** → = pelo qual, antes de razão: *Por que razão?*",
+   "fala": "Na norma europeia: porque, numa palavra sem acento, usa-se na pergunta e na resposta. Porque é que não vieste? Porque estava doente. Porquê, com acento, usa-se no fim da frase ou como nome. E por que, separado, quando quer dizer pelo qual, ou antes de razão e motivo."
+  },
+  {
+   "titulo": "haver e fazer: singular",
+   "corpo": "✗ *Houveram problemas.* → ✓ ***Houve*** *problemas.*\n✗ *Devem haver soluções.* → ✓ ***Deve*** *haver soluções.*\n✗ *Fazem dois anos.* → ✓ ***Faz*** *dois anos.*",
+   "fala": "Haver, no sentido de existir, não vai para o plural. Houve problemas, e nunca houveram problemas. Deve haver soluções. E o verbo fazer, a indicar tempo, também fica no singular: faz dois anos. São dos erros mais penalizados em qualquer exame ou recrutamento."
+  },
+  {
+   "titulo": "Mais armadilhas",
+   "corpo": "- **tu fizeste** (✗ fizestes)\n- **-ram** passado · **-rão** futuro\n- **senão** (caso contrário) · **se não** (caso não)\n- **onde** (em que lugar) · **aonde** (a que lugar)",
+   "fala": "Mais algumas armadilhas. Na segunda pessoa do pretérito perfeito, diz tu fizeste, e nunca fizestes. Ram é passado, e rão é futuro: entregaram ontem, entregarão amanhã. Senão, junto, quer dizer caso contrário; se não, separado, quer dizer caso não. E onde é em que lugar, e aonde é a que lugar."
+  },
+  {
+   "titulo": "Concordâncias",
+   "corpo": "- *A maioria dos alunos passou / passaram* ✓\n- *É proibid**a** **a** entrada* · *É proibido entrada*\n- *meio-dia e **meia***\n- *Seguem **anexas** as faturas.*",
+   "fala": "Algumas concordâncias. A maioria dos alunos pode concordar com maioria ou com alunos. É proibido concorda se houver artigo: é proibida a entrada. É meio-dia e meia, porque é meia hora. E anexo concorda com o que está anexo: seguem anexas as faturas. Mais simples: envio em anexo."
+  },
+  {
+   "titulo": "Pleonasmos e muletas",
+   "corpo": "✗ subir para cima · há anos atrás · elo de ligação · planear antecipadamente\n\n✗ **a nível de** → ✓ quanto a, em\n✗ **no sentido de** → ✓ para",
+   "fala": "Evita os pleonasmos: subir para cima, há anos atrás, elo de ligação, planear antecipadamente. E as muletas dos textos formais. A nível de, no sentido de quanto a, é das mais criticadas: diz quanto a, ou simplesmente em. E no sentido de pode quase sempre ser substituído por para."
+  },
+  {
+   "titulo": "A lista de verificação",
+   "corpo": "| | |\n|---|---|\n| 1. vírgula sujeito–verbo | 6. -ram / -rão |\n| 2. há / à / a | 7. embora + conjuntivo |\n| 3. houve · faz | 8. pronomes |\n| 4. porque / porquê | 9. acentos |\n| 5. fizeste | 10. pleonasmos |",
+   "fala": "Antes de entregar qualquer texto, faz uma passagem só para estes dez erros. E usa o control F para procurar rapidamente palavras suspeitas, como houveram, fizestes, porquê, ou a nível. Cinco minutos de revisão evitam os erros que mais penalizam."
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Vírgula: **nunca** entre sujeito e verbo\n- **há** passado · **à** = a + a · **a** futuro\n- porque · porquê · por que\n- **Houve** · **Faz** · tu **fizeste**\n- Sem pleonasmos nem \"a nível de\"",
+   "fala": "Resumindo. Nunca ponhas vírgula entre o sujeito e o verbo. Há é tempo passado, à é a mais a, e a é tempo futuro. Domina porque, porquê e por que. Haver e fazer impessoais ficam no singular, e tu fizeste não leva s. E evita pleonasmos e muletas. No texto tens um email com dez erros para encontrares. Até à próxima!"
   }
  ]
 }

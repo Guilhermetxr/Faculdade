@@ -1,127 +1,423 @@
 {
- "duracao": 72.45,
+ "duracao": 237.59,
  "cenas": [
   {
-   "titulo": "Ata, carta, circular e comunicado",
-   "corpo": "Módulo 5 · Aula 7\n\n- A ata\n- A carta formal\n- Circular e comunicado",
-   "fala": "Olá! Os textos administrativos seguem modelos fixos. Não se espera criatividade, espera-se rigor. Hoje vamos ver a ata, a carta formal, a circular e o comunicado.",
+   "titulo": "Ata, carta, circular, comunicado",
+   "corpo": "Módulo 5 · Aula 7\n\n- O que têm em comum\n- A ata\n- A carta formal\n- Circular e comunicado\n- O requerimento",
+   "fala": "Olá! Hoje entramos nos textos administrativos: ata, carta, circular, comunicado, e um texto extra que vais usar muitas vezes na vida académica, o requerimento. São textos com modelos fixos. Não se espera criatividade: espera-se rigor e respeito pela forma.",
    "inicio": 0.0,
-   "fim": 11.61,
+   "fim": 17.82,
    "frases": [
     [
      0.0,
-     0.88
+     0.87
     ],
     [
-     1.13,
-     3.9
+     1.12,
+     3.59
     ],
     [
-     4.15,
-     6.76
+     3.84,
+     10.45
     ],
     [
-     7.01,
-     10.91
+     10.7,
+     12.65
+    ],
+    [
+     12.9,
+     14.69
+    ],
+    [
+     14.94,
+     17.12
+    ]
+   ]
+  },
+  {
+   "titulo": "Características comuns",
+   "corpo": "- **Registo cuidado**, objetivo\n- **Estrutura fixa**\n- **Fórmulas** consagradas\n- Datas, nomes, referências **precisos**\n- **Correção** total\n\n*Exmo.* · *V. Ex.ª* · *n.º* · *c/c*",
+   "fala": "Os textos administrativos ficam registados, podem ter valor legal, e são lidos por quem precisa de encontrar a informação depressa. Por isso usam o registo cuidado, uma estrutura fixa, fórmulas consagradas, e identificação precisa de datas e referências. E têm abreviaturas próprias: Exmo., Vossa Excelência, número.",
+   "inicio": 17.82,
+   "fim": 37.35,
+   "frases": [
+    [
+     17.82,
+     24.39
+    ],
+    [
+     24.64,
+     31.38
+    ],
+    [
+     31.63,
+     33.54
+    ],
+    [
+     33.79,
+     36.65
     ]
    ]
   },
   {
    "titulo": "A ata",
-   "corpo": "1. Número da ata\n2. Data, hora e local\n3. Presenças\n4. **Ordem de trabalhos**\n5. **Deliberações**\n6. Encerramento e assinaturas",
-   "fala": "A ata é o registo oficial de uma reunião. Tem um número, a data, a hora e o local, quem esteve presente, a ordem de trabalhos, e, sobretudo, as deliberações, ou seja, o que se decidiu. Termina com o encerramento e as assinaturas.",
-   "inicio": 11.61,
-   "fim": 25.5,
+   "corpo": "Registo **oficial** de uma reunião:\n- quem esteve\n- o que se discutiu\n- o que se **deliberou**\n\nAprovada e assinada → **valor legal**",
+   "fala": "A ata é o registo oficial de uma reunião: quem esteve, o que se discutiu, e sobretudo o que se deliberou, ou seja, decidiu. Depois de aprovada e assinada, tem valor legal. Quem a redige é o secretário, a partir das notas tiradas durante a reunião.",
+   "inicio": 37.35,
+   "fim": 52.76,
    "frases": [
     [
-     11.61,
-     13.9
+     37.35,
+     39.46
     ],
     [
-     14.15,
-     22.05
+     39.71,
+     44.49
     ],
     [
-     22.3,
-     24.8
+     44.74,
+     47.84
+    ],
+    [
+     48.09,
+     52.06
     ]
    ]
   },
   {
-   "titulo": "Regras da ata",
-   "corpo": "- Texto **seguido**, sem parágrafos\n- Números e datas **por extenso**\n- Verbos no **pretérito**\n\n> Aos doze dias do mês de março de dois mil e vinte e seis…",
-   "fala": "A ata escreve-se em texto seguido, sem parágrafos nem espaços, para que ninguém possa acrescentar nada depois. Os números e as datas vão por extenso, e os verbos no passado. Começa muitas vezes assim: aos doze dias do mês de março.",
-   "inicio": 25.5,
-   "fim": 39.48,
+   "titulo": "As regras da ata",
+   "corpo": "- Texto **seguido**, sem parágrafos nem espaços\n- Números e datas **por extenso**\n- **Pretérito**, 3.ª pessoa\n- Resultado das **votações**\n- Sem rasuras: \"Em tempo…\"",
+   "fala": "A ata tem regras rígidas, todas para impedir alterações depois de assinada. O texto é seguido, sem parágrafos nem espaços em branco. Os números e as datas escrevem-se por extenso, porque um um passa facilmente a sete, mas a palavra um não. Usa o pretérito. Regista o resultado de cada votação. E os erros corrigem-se no fim, com a fórmula em tempo.",
+   "inicio": 52.76,
+   "fim": 73.24,
    "frases": [
     [
-     25.5,
-     30.85
+     52.76,
+     56.75
     ],
     [
-     31.1,
-     34.64
+     57.0,
+     60.06
     ],
     [
-     34.89,
-     36.68
+     60.31,
+     65.51
     ],
     [
-     36.93,
-     38.78
+     65.76,
+     67.18
+    ],
+    [
+     67.43,
+     69.53
+    ],
+    [
+     69.78,
+     72.54
+    ]
+   ]
+  },
+  {
+   "titulo": "Fórmulas da ata",
+   "corpo": "**Abertura**: \"Aos doze dias do mês de março de dois mil e vinte e sete, pelas catorze horas, reuniu…\"\n\n**Votação**: \"…foi aprovado por unanimidade\" · \"por maioria, com quatro votos a favor e uma abstenção\"\n\n**Fecho**: \"Nada mais havendo a tratar…\"",
+   "fala": "A ata usa fórmulas fixas. Abre com aos doze dias do mês de março de dois mil e vinte e sete, pelas catorze horas, reuniu. Regista as votações: aprovado por unanimidade, ou por maioria, com quatro votos a favor e uma abstenção. E fecha com nada mais havendo a tratar, foi encerrada a reunião, da qual se lavrou a presente ata.",
+   "inicio": 73.24,
+   "fim": 92.7,
+   "frases": [
+    [
+     73.24,
+     75.19
+    ],
+    [
+     75.44,
+     79.86
+    ],
+    [
+     80.11,
+     81.71
+    ],
+    [
+     81.96,
+     86.72
+    ],
+    [
+     86.97,
+     92.0
     ]
    ]
   },
   {
    "titulo": "A carta formal",
-   "corpo": "Remetente · Destinatário · Local e data\n\n**Assunto**: Pedido de estágio\n\n**Exmo. Senhor Diretor,**\n\nVenho por este meio solicitar…\n\n**Com os melhores cumprimentos,**",
-   "fala": "A carta formal tem o remetente, o destinatário, o local e a data, e um assunto claro. Começa com um vocativo, como Excelentíssimo Senhor Diretor. No corpo, diz logo o motivo: venho por este meio solicitar. E termina com uma despedida, como com os melhores cumprimentos, e a assinatura.",
-   "inicio": 39.48,
-   "fim": 57.45,
+   "corpo": "1. Remetente\n2. Destinatário\n3. Local e data\n4. **Assunto**\n5. **Vocativo**: *Exmo. Senhor Diretor,*\n6. Corpo\n7. Despedida\n8. Assinatura · anexos",
+   "fala": "A carta formal tem uma disposição fixa. O remetente em cima, à esquerda. O destinatário à direita. O local e a data. O assunto. O vocativo, como Exmo. Senhor Diretor. O corpo, com introdução, desenvolvimento e o pedido. A despedida, como com os melhores cumprimentos. E a assinatura, com a indicação dos anexos.",
+   "inicio": 92.7,
+   "fim": 116.22,
    "frases": [
     [
-     39.48,
-     44.49
+     92.7,
+     95.03
     ],
     [
-     44.74,
-     48.0
+     95.28,
+     97.43
     ],
     [
-     48.25,
-     50.29
+     97.68,
+     99.27
     ],
     [
-     50.54,
-     52.38
+     99.52,
+     101.08
     ],
     [
-     52.63,
-     56.75
+     101.33,
+     102.36
+    ],
+    [
+     102.61,
+     104.65
+    ],
+    [
+     104.9,
+     106.18
+    ],
+    [
+     106.43,
+     109.57
+    ],
+    [
+     109.82,
+     112.42
+    ],
+    [
+     112.67,
+     115.52
     ]
    ]
   },
   {
-   "titulo": "Circular e comunicado",
-   "corpo": "| | Para quem | Para quê |\n|---|---|---|\n| **Circular** | vários destinatários | informar, instruir |\n| **Comunicado** | o público, a imprensa | tornar público |",
-   "fala": "A circular é o mesmo texto enviado a vários destinatários, para os informar ou dar instruções, como uma circular da direção a todos os professores. O comunicado dirige-se ao público ou à imprensa, para tornar pública uma informação, como uma falha nos serviços de uma empresa. Até à próxima!",
-   "inicio": 57.45,
-   "fim": 72.45,
+   "titulo": "Tipos de carta",
+   "corpo": "- **Pedido** → \"Venho solicitar a V. Ex.ª…\"\n- **Reclamação** → factos, datas, referências\n- **Candidatura** → o que sei, porquê aqui\n- **Resposta** → \"Em resposta à carta de…\"",
+   "fala": "Há vários tipos de carta. A de pedido: venho solicitar a Vossa Excelência. A de reclamação, que deve ser calma e factual, com datas e números de referência: a raiva tira força ao texto, os factos dão-lha. A de candidatura, que liga o que sabes fazer à vaga. E a de resposta.",
+   "inicio": 116.22,
+   "fim": 134.82,
    "frases": [
     [
-     57.45,
-     64.23
+     116.22,
+     117.84
     ],
     [
-     64.48,
-     70.93
+     118.09,
+     119.27
     ],
     [
-     71.18,
-     72.45
+     119.52,
+     121.51
+    ],
+    [
+     121.76,
+     126.54
+    ],
+    [
+     126.79,
+     129.65
+    ],
+    [
+     129.9,
+     132.7
+    ],
+    [
+     132.95,
+     134.12
+    ]
+   ]
+  },
+  {
+   "titulo": "A circular",
+   "corpo": "**CIRCULAR N.º 4/2027**\nPara: todos os docentes e funcionários\nAssunto: alteração das palavras-passe\n\n- **Numerada**\n- O **mesmo texto** para vários destinatários\n- **Impessoal**: \"Informa-se que…\"",
+   "fala": "A circular é um texto com o mesmo conteúdo, enviado a vários destinatários, para informar ou dar instruções. É numerada, para se poder referir e arquivar. É impessoal: informa-se que, deverão. E é curta e clara. É o equivalente formal do memorando que viste em Inglês Técnico.",
+   "inicio": 134.82,
+   "fim": 152.5,
+   "frases": [
+    [
+     134.82,
+     140.33
+    ],
+    [
+     140.58,
+     143.28
+    ],
+    [
+     143.53,
+     144.81
+    ],
+    [
+     145.06,
+     146.77
+    ],
+    [
+     147.02,
+     148.44
+    ],
+    [
+     148.69,
+     151.8
+    ]
+   ]
+  },
+  {
+   "titulo": "O comunicado",
+   "corpo": "Dirigido ao **público** ou à imprensa\n\n1.º parágrafo: **o quê, quem, quando, onde, porquê**\n\nTom **objetivo e responsável**",
+   "fala": "O comunicado é dirigido ao público ou à comunicação social. Segue a lógica da notícia: o mais importante no primeiro parágrafo, respondendo a o quê, quem, quando, onde e porquê. Numa falha de serviço, por exemplo, o tom deve ser objetivo e responsável: assumir o problema, explicar o que se fez, e como se compensa.",
+   "inicio": 152.5,
+   "fim": 171.36,
+   "frases": [
+    [
+     152.5,
+     155.86
+    ],
+    [
+     156.11,
+     157.85
+    ],
+    [
+     158.1,
+     162.63
+    ],
+    [
+     162.88,
+     167.09
+    ],
+    [
+     167.34,
+     170.66
+    ]
+   ]
+  },
+  {
+   "titulo": "Circular ou comunicado?",
+   "corpo": "| | Para quem |\n|---|---|\n| **Circular** | destinatários **definidos** (internos ou clientes) |\n| **Comunicado** | o **público**, a imprensa |",
+   "fala": "Não confundas. A circular vai para destinatários definidos, como todos os funcionários ou todos os clientes. O comunicado é público: qualquer pessoa o pode ler, e é muitas vezes enviado à imprensa.",
+   "inicio": 171.36,
+   "fim": 183.8,
+   "frases": [
+    [
+     171.36,
+     172.76
+    ],
+    [
+     173.01,
+     177.65
+    ],
+    [
+     177.9,
+     179.64
+    ],
+    [
+     179.89,
+     183.1
+    ]
+   ]
+  },
+  {
+   "titulo": "O requerimento",
+   "corpo": "*Exmo. Senhor Presidente do IPB*\n*Ana Maria Silva, estudante n.º 12345…,*\n*vem requerer a V. Ex.ª…*\n*Pede deferimento.*",
+   "fala": "O requerimento é o pedido formal a uma autoridade, quando depende de uma decisão. Vais usá-lo para pedir equivalências, revisão de provas ou estatutos especiais. Tem uma particularidade: o requerente fala de si na terceira pessoa. Ana Maria Silva, estudante número tal, vem requerer a Vossa Excelência. E termina com a fórmula pede deferimento.",
+   "inicio": 183.8,
+   "fim": 203.51,
+   "frases": [
+    [
+     183.8,
+     187.51
+    ],
+    [
+     187.76,
+     191.9
+    ],
+    [
+     192.15,
+     193.81
+    ],
+    [
+     194.06,
+     196.18
+    ],
+    [
+     196.43,
+     200.32
+    ],
+    [
+     200.57,
+     202.81
+    ]
+   ]
+  },
+  {
+   "titulo": "Deferido ou indeferido",
+   "corpo": "- **Deferido** → aceite\n- **Indeferido** → recusado\n\nA decisão chama-se **despacho**",
+   "fala": "A resposta a um requerimento chama-se despacho. Se o pedido for aceite, diz-se deferido. Se for recusado, indeferido. Muitas instituições têm hoje formulários próprios, mas a estrutura é a mesma.",
+   "inicio": 203.51,
+   "fim": 215.63,
+   "frases": [
+    [
+     203.51,
+     205.84
+    ],
+    [
+     206.09,
+     208.63
+    ],
+    [
+     208.88,
+     210.86
+    ],
+    [
+     211.11,
+     214.93
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- **Ata** → seguida, por extenso, votações\n- **Carta** → assunto, vocativo, fórmulas\n- **Circular** → numerada, vários destinatários\n- **Comunicado** → público, essencial no início\n- **Requerimento** → 3.ª pessoa, \"Pede deferimento\"",
+   "fala": "Resumindo. A ata é seguida, por extenso, e regista as votações. A carta tem assunto, vocativo e fórmulas. A circular é numerada e vai para vários destinatários. O comunicado é público, com o essencial no início. E o requerimento é escrito na terceira pessoa e termina com pede deferimento. No texto tens exemplos completos de todos. Até à próxima!",
+   "inicio": 215.63,
+   "fim": 237.59,
+   "frases": [
+    [
+     215.63,
+     216.7
+    ],
+    [
+     216.95,
+     220.19
+    ],
+    [
+     220.44,
+     223.31
+    ],
+    [
+     223.56,
+     226.32
+    ],
+    [
+     226.57,
+     229.27
+    ],
+    [
+     229.52,
+     233.11
+    ],
+    [
+     233.36,
+     236.0
+    ],
+    [
+     236.25,
+     237.59
     ]
    ]
   }
  ],
- "origem": "03b0feadd18941f05927839c4d2c476b65346bb4"
+ "origem": "934ac3ae7f3d17ce88c915deca6e8208b16f2713"
 }

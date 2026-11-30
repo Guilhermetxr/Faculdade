@@ -1,12 +1,12 @@
 {
- "duracao": 72.46,
+ "duracao": 256.3,
  "cenas": [
   {
    "titulo": "Figuras de retórica",
-   "corpo": "Módulo 1 · Aula 2\n\n- Figuras de significado\n- Figuras de construção e de som\n- Como usá-las numa apresentação",
-   "fala": "Olá! As figuras de retórica não são só coisa de poetas. Estão nos slogans, nos discursos e nas apresentações. Hoje vamos conhecê-las e ver como as podes usar.",
+   "corpo": "Módulo 1 · Aula 2\n\n- O que são e onde estão\n- Figuras de significado\n- Figuras de construção\n- Figuras de som\n- Como as usar",
+   "fala": "Olá! Hoje falamos de figuras de retórica. Não são só para a poesia: estão na publicidade, nos discursos, na conversa de todos os dias, e até nos nomes da informática. Vamos aprender a identificá-las, a perceber o efeito que produzem, e a usá-las nas tuas apresentações.",
    "inicio": 0.0,
-   "fim": 10.75,
+   "fim": 17.39,
    "frases": [
     [
      0.0,
@@ -14,142 +14,475 @@
     ],
     [
      1.11,
-     3.87
+     3.11
     ],
     [
-     4.12,
-     7.23
+     3.36,
+     4.92
     ],
     [
-     7.48,
-     10.05
+     5.17,
+     10.97
+    ],
+    [
+     11.22,
+     16.69
+    ]
+   ]
+  },
+  {
+   "titulo": "A informática é feita de metáforas",
+   "corpo": "rato · janela · nuvem · vírus · *firewall* · pasta · ambiente de trabalho · área de transferência",
+   "fala": "Repara: rato, janela, nuvem, vírus, pasta, ambiente de trabalho. São todas metáforas! A informática explica conceitos abstratos comparando-os com coisas do mundo físico. As figuras de retórica são formas de usar a linguagem fora do sentido literal, para obter um efeito: clareza, força, beleza, ou memorização.",
+   "inicio": 17.39,
+   "fim": 37.24,
+   "frases": [
+    [
+     17.39,
+     18.35
+    ],
+    [
+     18.6,
+     22.3
+    ],
+    [
+     22.55,
+     24.26
+    ],
+    [
+     24.51,
+     28.4
+    ],
+    [
+     28.65,
+     33.79
+    ],
+    [
+     34.04,
+     36.54
     ]
    ]
   },
   {
    "titulo": "Comparação e metáfora",
-   "corpo": "**Comparação**: leve **como** uma pena\n\n**Metáfora**: a firewall **é** o porteiro da rede",
-   "fala": "A comparação aproxima duas coisas com um conector, como o como: leve como uma pena. A metáfora faz o mesmo, mas sem conector: a firewall é o porteiro da rede. Uma boa metáfora torna uma ideia técnica fácil de perceber.",
-   "inicio": 10.75,
-   "fim": 25.16,
+   "corpo": "**Comparação** (com *como*):\n\"Esta aplicação é leve **como** uma pena.\"\n\n**Metáfora** (sem *como*):\n\"A *firewall* **é** o porteiro da rede.\"",
+   "fala": "A comparação aproxima duas realidades com um elemento comparativo, como o como: esta aplicação é leve como uma pena. A metáfora faz o mesmo, mas sem o como: diz que uma coisa é a outra. A firewall é o porteiro da rede. A forma de as distinguir é simples: procura o como.",
+   "inicio": 37.24,
+   "fim": 55.17,
    "frases": [
     [
-     10.75,
-     14.41
+     37.24,
+     41.46
     ],
     [
-     14.66,
-     16.04
+     41.71,
+     44.01
     ],
     [
-     16.29,
-     19.02
+     44.26,
+     46.83
     ],
     [
-     19.27,
-     21.09
+     47.08,
+     48.82
     ],
     [
-     21.34,
-     24.46
+     49.07,
+     50.9
+    ],
+    [
+     51.15,
+     53.12
+    ],
+    [
+     53.37,
+     54.47
     ]
    ]
   },
   {
-   "titulo": "Exagerar, suavizar, ironizar",
-   "corpo": "- **Hipérbole**: um milhão de vezes\n- **Eufemismo**: reajustar a equipa\n- **Ironia**: que bela altura para o servidor falhar!\n- **Personificação**: o computador recusou-se",
-   "fala": "A hipérbole exagera: já te disse um milhão de vezes. O eufemismo suaviza uma ideia desagradável: a empresa vai reajustar a equipa, que quer dizer despedir pessoas. A ironia diz o contrário do que pensa. E a personificação dá vida às coisas: o computador recusou-se a arrancar.",
-   "inicio": 25.16,
-   "fim": 42.85,
+   "titulo": "Personificação e hipérbole",
+   "corpo": "**Personificação** → objeto age como pessoa\n\"O computador **recusou-se** a arrancar.\"\n\n**Hipérbole** → exagero\n\"Já te disse isto **um milhão de vezes**.\"",
+   "fala": "A personificação dá características humanas a objetos: o computador recusou-se a arrancar, a impressora odeia-me. A hipérbole é um exagero intencional: já te disse isto um milhão de vezes, esta atualização demorou uma eternidade. Dá ênfase, mas num relatório tira credibilidade.",
+   "inicio": 55.17,
+   "fim": 71.32,
    "frases": [
     [
-     25.16,
-     26.59
+     55.17,
+     58.11
     ],
     [
-     26.84,
-     28.56
+     58.36,
+     61.26
     ],
     [
-     28.81,
-     31.26
+     61.51,
+     63.69
     ],
     [
-     31.51,
-     35.07
+     63.94,
+     67.66
     ],
     [
-     35.32,
-     37.39
-    ],
-    [
-     37.64,
-     39.97
-    ],
-    [
-     40.22,
-     42.15
+     67.91,
+     70.62
     ]
    ]
   },
   {
-   "titulo": "Construção e som",
-   "corpo": "- **Anáfora**: **Mais** velocidade. **Mais** memória.\n- **Enumeração** e **gradação**\n- **Pergunta retórica**: quem nunca perdeu um ficheiro?\n- **Aliteração**: pouco preço, potência pura",
-   "fala": "A anáfora repete uma palavra no início das frases. A enumeração junta vários elementos, e a gradação põe-nos em crescendo. A pergunta retórica não espera resposta. E a aliteração repete sons, como em pouco preço, potência pura.",
-   "inicio": 42.85,
-   "fim": 56.3,
+   "titulo": "Eufemismo e ironia",
+   "corpo": "**Eufemismo** → suaviza\n\"Vai **abraçar novos desafios**.\" (foi despedido)\n\n**Ironia** → diz o contrário\n\"Que **maravilha**, o servidor foi abaixo.\"",
+   "fala": "O eufemismo suaviza uma ideia desagradável: o colaborador vai abraçar novos desafios, quando foi despedido. A ironia diz o contrário do que se quer dizer: que maravilha, o servidor foi abaixo na véspera da entrega. Cuidado com a ironia nos emails: sem o tom de voz, é facilmente mal interpretada.",
+   "inicio": 71.32,
+   "fim": 89.75,
    "frases": [
     [
-     42.85,
-     45.4
+     71.32,
+     73.77
     ],
     [
-     45.65,
-     49.42
+     74.02,
+     77.45
     ],
     [
-     49.67,
-     51.9
+     77.7,
+     80.11
     ],
     [
-     52.15,
-     55.6
+     80.36,
+     83.66
+    ],
+    [
+     83.91,
+     85.9
+    ],
+    [
+     86.15,
+     89.05
     ]
    ]
   },
   {
-   "titulo": "Na tua apresentação",
-   "corpo": "- Abrir com uma **pergunta retórica**\n- Explicar com uma **metáfora**\n- Fechar com uma **enumeração de três**\n\nNos relatórios e atas: **clareza**",
-   "fala": "Numa apresentação, abre com uma pergunta retórica para prender a atenção. Explica o difícil com uma metáfora. E fecha com três ideias, que ficam na memória. Mas nos relatórios e nas atas, deixa as figuras de lado: aí o que conta é a clareza. Até à próxima!",
-   "inicio": 56.3,
-   "fim": 72.46,
+   "titulo": "Metonímia",
+   "corpo": "Uma palavra no lugar de outra com **ligação real**\n\n- \"Estou a ler **Saramago**.\" → um livro dele\n- \"**Bruxelas** aprovou a lei.\" → a UE\n- \"Faz um **Google**.\" → uma pesquisa\n- \"Precisamos de **mais cabeças**.\" → pessoas",
+   "fala": "A metonímia troca uma palavra por outra com a qual tem uma ligação real. O autor pela obra: estou a ler Saramago. O lugar pela instituição: Bruxelas aprovou a lei. A marca pelo produto. A parte pelo todo: precisamos de mais cabeças. A diferença para a metáfora: na metáfora há semelhança; na metonímia há uma ligação real.",
+   "inicio": 89.75,
+   "fim": 112.78,
    "frases": [
     [
-     56.3,
-     60.05
+     89.75,
+     93.36
     ],
     [
-     60.3,
-     62.26
+     93.61,
+     95.11
     ],
     [
-     62.51,
-     65.09
+     95.36,
+     96.69
     ],
     [
-     65.34,
-     68.77
+     96.94,
+     98.65
     ],
     [
-     69.02,
-     70.95
+     98.9,
+     100.43
     ],
     [
-     71.2,
-     72.46
+     100.68,
+     102.23
+    ],
+    [
+     102.48,
+     103.91
+    ],
+    [
+     104.16,
+     105.99
+    ],
+    [
+     106.24,
+     107.97
+    ],
+    [
+     108.22,
+     109.84
+    ],
+    [
+     110.09,
+     112.08
+    ]
+   ]
+  },
+  {
+   "titulo": "Antítese e paradoxo",
+   "corpo": "**Antítese** → opostos lado a lado\n\"Fácil de **aprender**, difícil de **dominar**.\"\n\n**Paradoxo** → contradição com sentido\n\"**Menos é mais**.\"",
+   "fala": "A antítese aproxima ideias opostas: fácil de aprender, difícil de dominar. O paradoxo junta ideias que parecem contraditórias, mas que fazem sentido: menos é mais, ou só sei que nada sei. Na antítese, os opostos convivem. No paradoxo, contradizem-se aparentemente.",
+   "inicio": 112.78,
+   "fim": 130.0,
+   "frases": [
+    [
+     112.78,
+     114.9
+    ],
+    [
+     115.15,
+     117.64
+    ],
+    [
+     117.89,
+     121.82
+    ],
+    [
+     122.07,
+     124.43
+    ],
+    [
+     124.68,
+     126.7
+    ],
+    [
+     126.95,
+     129.3
+    ]
+   ]
+  },
+  {
+   "titulo": "Enumeração e gradação",
+   "corpo": "**Enumeração** → lista\n\"Processador, memória, disco: tudo foi atualizado.\"\n\n**Gradação** → lista que **sobe**\n\"Funcionou, convenceu, conquistou.\"",
+   "fala": "Passamos às figuras de construção. A enumeração é uma sucessão de elementos: processador, memória, disco. A enumeração de três é muito eficaz nas apresentações. A gradação é uma enumeração que vai subindo de intensidade: primeiro funcionou, depois convenceu, por fim conquistou.",
+   "inicio": 130.0,
+   "fim": 147.63,
+   "frases": [
+    [
+     130.0,
+     131.93
+    ],
+    [
+     132.18,
+     134.37
+    ],
+    [
+     134.62,
+     136.42
+    ],
+    [
+     136.67,
+     140.02
+    ],
+    [
+     140.27,
+     143.32
+    ],
+    [
+     143.57,
+     146.93
+    ]
+   ]
+  },
+  {
+   "titulo": "Anáfora e pergunta retórica",
+   "corpo": "**Anáfora** → repetição no **início**\n\"**Mais** velocidade. **Mais** memória. **Mais** autonomia.\"\n\n**Pergunta retórica** → sem esperar resposta\n\"Quem nunca perdeu um trabalho por não o guardar?\"",
+   "fala": "A anáfora repete a mesma palavra no início de frases seguidas: mais velocidade, mais memória, mais autonomia. Dá ritmo e ajuda a memorizar, e é a figura preferida das apresentações de produtos. A pergunta retórica é feita sem esperar resposta, para envolver o público: quem nunca perdeu um trabalho por não o guardar?",
+   "inicio": 147.63,
+   "fim": 166.14,
+   "frases": [
+    [
+     147.63,
+     150.76
+    ],
+    [
+     151.01,
+     153.7
+    ],
+    [
+     153.95,
+     158.58
+    ],
+    [
+     158.83,
+     162.89
+    ],
+    [
+     163.14,
+     165.44
+    ]
+   ]
+  },
+  {
+   "titulo": "Pleonasmo",
+   "corpo": "**Expressivo** (ênfase): \"Vi-o **com os meus próprios olhos**.\"\n\n**Vicioso** (erro):\n✗ subir para cima · ✗ há anos atrás · ✗ elo de ligação",
+   "fala": "O pleonasmo repete uma ideia já expressa. Pode ser expressivo, para dar ênfase: vi-o com os meus próprios olhos. Mas muitas vezes é um erro, o pleonasmo vicioso: subir para cima, há três anos atrás, elo de ligação. Na escrita formal, evita-os.",
+   "inicio": 166.14,
+   "fim": 183.15,
+   "frases": [
+    [
+     166.14,
+     168.39
+    ],
+    [
+     168.64,
+     170.92
+    ],
+    [
+     171.17,
+     173.02
+    ],
+    [
+     173.27,
+     176.34
+    ],
+    [
+     176.59,
+     179.92
+    ],
+    [
+     180.17,
+     182.45
+    ]
+   ]
+  },
+  {
+   "titulo": "Figuras de som",
+   "corpo": "**Aliteração** → sons repetidos\n\"**R**ápido, **r**obusto, **r**evolucionário.\"\n\n**Onomatopeia** → imita sons\n*clique · bip · tic-tac*",
+   "fala": "Por fim, as figuras de som. A aliteração repete sons consonânticos: rápido, robusto, revolucionário. A onomatopeia imita um som: clique, bip, tic-tac. Curiosidade: o verbo clicar vem da onomatopeia inglesa click.",
+   "inicio": 183.15,
+   "fim": 198.79,
+   "frases": [
+    [
+     183.15,
+     185.09
+    ],
+    [
+     185.34,
+     187.6
+    ],
+    [
+     187.85,
+     190.0
+    ],
+    [
+     190.25,
+     192.03
+    ],
+    [
+     192.28,
+     193.91
+    ],
+    [
+     194.16,
+     195.25
+    ],
+    [
+     195.5,
+     198.09
+    ]
+   ]
+  },
+  {
+   "titulo": "Um anúncio",
+   "corpo": "*\"Cansado de esperar? O NovaBook arranca num piscar de olhos. Mais leve. Mais rápido. Mais seu. Porque o seu tempo vale ouro.\"*",
+   "fala": "Vamos analisar um anúncio. Cansado de esperar? é uma pergunta retórica. Arranca num piscar de olhos é uma hipérbole. Mais leve, mais rápido, mais seu é uma anáfora, numa enumeração de três. E o seu tempo vale ouro é uma metáfora. Quatro figuras em quatro frases.",
+   "inicio": 198.79,
+   "fim": 217.0,
+   "frases": [
+    [
+     198.79,
+     200.71
+    ],
+    [
+     200.96,
+     202.18
+    ],
+    [
+     202.43,
+     204.0
+    ],
+    [
+     204.25,
+     206.77
+    ],
+    [
+     207.02,
+     211.22
+    ],
+    [
+     211.47,
+     214.03
+    ],
+    [
+     214.28,
+     216.3
+    ]
+   ]
+  },
+  {
+   "titulo": "Para que te servem",
+   "corpo": "**Apresentação oral**\n- Abrir com **pergunta retórica**\n- Explicar com **metáfora**\n- Organizar em **3**\n- Fechar com **anáfora** ou **antítese**\n\n**Relatórios**: quase nenhuma",
+   "fala": "Para que te servem? Numa apresentação, abre com uma pergunta retórica, explica um conceito técnico com uma metáfora, como a RAM é a secretária onde trabalhas, organiza os argumentos em três, e fecha com uma anáfora ou uma antítese. Mas nos relatórios e textos técnicos, evita-as: pedem objetividade.",
+   "inicio": 217.0,
+   "fim": 234.71,
+   "frases": [
+    [
+     217.0,
+     218.18
+    ],
+    [
+     218.43,
+     229.07
+    ],
+    [
+     229.32,
+     232.35
+    ],
+    [
+     232.6,
+     234.01
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Significado: comparação · metáfora · personificação · hipérbole · eufemismo · ironia · metonímia · antítese\n- Construção: enumeração · gradação · **anáfora** · pergunta retórica\n- Som: aliteração · onomatopeia",
+   "fala": "Resumindo. As figuras de significado jogam com o sentido; as de construção, com a organização; e as de som, com a sonoridade. Para as identificar, lê no sentido literal, procura o como, os exageros, as repetições e os opostos. E usa-as nas apresentações, com moderação. No texto tens o desafio de criar um anúncio. Até à próxima!",
+   "inicio": 234.71,
+   "fim": 256.3,
+   "frases": [
+    [
+     234.71,
+     235.78
+    ],
+    [
+     236.03,
+     238.57
+    ],
+    [
+     238.82,
+     241.26
+    ],
+    [
+     241.51,
+     243.4
+    ],
+    [
+     243.65,
+     249.19
+    ],
+    [
+     249.44,
+     252.05
+    ],
+    [
+     252.3,
+     254.75
+    ],
+    [
+     255.0,
+     256.3
     ]
    ]
   }
  ],
- "origem": "d1e6dd7576f8a501616e14163544f95455b30279"
+ "origem": "d72edffe307fb8b6b29cfc877bf765fbe1ea5d7a"
 }

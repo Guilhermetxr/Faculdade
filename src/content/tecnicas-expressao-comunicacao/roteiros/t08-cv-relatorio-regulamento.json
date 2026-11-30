@@ -1,29 +1,64 @@
 {
  "cenas": [
   {
-   "titulo": "Currículo, relatório e regulamento",
-   "corpo": "Módulo 5 · Aula 8\n\n- O curriculum vitae\n- O relatório\n- O regulamento",
-   "fala": "Olá! Hoje vamos ver três textos que vais usar muito: o currículo, para te candidatares a estágios, o relatório, que vais escrever no fim do curso, e o regulamento, que vais ter de ler logo que chegares."
+   "titulo": "CV, relatório e regulamento",
+   "corpo": "Módulo 5 · Aula 8\n\n- O curriculum vitae\n- Verbos de ação e resultados\n- A carta de apresentação\n- O relatório e o relatório de estágio\n- O regulamento",
+   "fala": "Olá! Hoje vemos três textos que vão acompanhar a tua vida académica e profissional: o currículo, que te abre portas; o relatório, que vais escrever no fim do estágio; e o regulamento, que define as regras do jogo, a começar pelas da avaliação."
   },
   {
-   "titulo": "O currículo",
-   "corpo": "1. Dados pessoais · e-mail profissional\n2. Perfil\n3. Experiência: **mais recente primeiro**\n4. Formação\n5. Competências · línguas (A1–C2)\n6. **Projetos**",
-   "fala": "O currículo tem os teus dados, com um e-mail profissional, um perfil curto, a experiência e a formação, sempre da mais recente para a mais antiga, as competências e as línguas. Em informática, uma secção de projetos com ligações para o teu trabalho vale muito."
+   "titulo": "O CV: segundos",
+   "corpo": "Quem recruta lê em **poucos segundos**\n\n- Dados · perfil\n- Experiência e formação → **mais recente primeiro**\n- Competências · línguas (QECR)\n- **Projetos**",
+   "fala": "Quem recruta passa poucos segundos na primeira leitura de um CV. O teu tem de mostrar depressa quem és e o que sabes fazer. As secções: dados pessoais, um perfil de duas linhas, experiência e formação, da mais recente para a mais antiga, competências, com as línguas pelo quadro europeu, e projetos."
   },
   {
-   "titulo": "Regras do CV",
-   "corpo": "- Máximo **2 páginas**\n- Verbos de ação: *desenvolvi, configurei*\n- Adaptado a cada vaga\n- Em **PDF**: `CV_Nome_Apelido.pdf`\n- \\+ carta de apresentação",
-   "fala": "No máximo duas páginas, com verbos de ação, sem erros, e adaptado a cada candidatura. Envia em PDF, com um nome de ficheiro claro. E junta uma carta de apresentação a explicar porque queres aquela vaga. Em Portugal é muito usado o modelo Europass."
+   "titulo": "Verbos de ação",
+   "corpo": "✗ \"Responsável pelo apoio informático.\"\n✓ \"**Resolvi** cerca de 30 pedidos por semana para 80 utilizadores.\"\n\n✗ \"Conhecimentos de C.\"\n✓ \"**Desenvolvi** em C uma aplicação de gestão de notas (17 valores).\"",
+   "fala": "A diferença entre um CV fraco e um forte está na forma de descrever. Responsável pelo apoio informático é vago. Resolvi cerca de trinta pedidos por semana para oitenta utilizadores mostra o que fizeste e o resultado. Usa verbos de ação: desenvolvi, configurei, coordenei, otimizei. E números sempre que possível."
+  },
+  {
+   "titulo": "Projetos e GitHub",
+   "corpo": "Pouca experiência? Valoriza:\n- **Projetos** com resultados\n- **Formação** e média\n- Link para o **GitHub**",
+   "fala": "No início da carreira, com pouca experiência profissional, valoriza os projetos, com resultados concretos, e a formação. E põe o link para o GitHub, onde quem recruta pode ver o teu código. Um projeto teu vale mais do que uma lista de tecnologias."
+  },
+  {
+   "titulo": "CV em Portugal",
+   "corpo": "- Fotografia e data de nascimento: **opcionais**\n- Línguas: **A1 a C2**\n- Europass ou CV próprio\n- Máx. **2 páginas** · **PDF**\n- Português de **Portugal**",
+   "fala": "Algumas particularidades em Portugal. A fotografia e a data de nascimento são opcionais. As línguas indicam-se de A um a C dois. Podes usar o modelo Europass ou um CV próprio bem desenhado. No máximo duas páginas, em PDF. E escreve no português de Portugal: utilizador, ficheiro, equipa."
+  },
+  {
+   "titulo": "A carta de apresentação",
+   "corpo": "1. A que te candidatas\n2. O que sabes, com **exemplos**\n3. Porquê **esta** organização\n4. Disponibilidade\n\nUma carta genérica **nota-se**",
+   "fala": "A carta de apresentação acompanha o CV, mas não o repete. Diz a que te candidatas, o que sabes fazer, com um ou dois exemplos, porque escolheste aquela organização, e a tua disponibilidade para uma entrevista. Adapta-a sempre: uma carta genérica, que serve para qualquer empresa, nota-se logo."
   },
   {
    "titulo": "O relatório",
-   "corpo": "1. Capa\n2. Índice\n3. Introdução\n4. Desenvolvimento\n5. Conclusão\n6. Referências · Anexos",
-   "fala": "O relatório apresenta e analisa uma atividade. Tem capa, índice automático, introdução com o objetivo, desenvolvimento em capítulos, conclusão com uma reflexão crítica, referências e anexos. No fim do curso vais escrever o relatório de estágio, por isso vale a pena treinar já."
+   "corpo": "- **Introdução** → objetivo, contexto, organização\n- **Desenvolvimento** → o que, como, resultados\n- **Conclusão** → síntese, reflexão, **sem informação nova**\n\nA introdução escreve-se **no fim**",
+   "fala": "O relatório apresenta e analisa uma atividade. A introdução diz o objetivo, o contexto e como está organizado. O desenvolvimento descreve o que foi feito, como, e com que resultados. A conclusão sintetiza e reflete, sem trazer informação nova. E um truque: escreve a introdução no fim, quando já sabes o que está no relatório."
+  },
+  {
+   "titulo": "O relatório de estágio",
+   "corpo": "1. A entidade (organigrama!)\n2. O plano de estágio\n3. As atividades\n4. **Reflexão crítica**\n5. Conclusão\n\n→ **Diário de estágio** desde o 1.º dia",
+   "fala": "No fim do curso vais escrever um relatório de estágio. Apresenta a entidade, com o organigrama que aprendeste em Organizacional, o plano de estágio, as atividades realizadas, e uma reflexão crítica sobre o que aprendeste. E o conselho de todos os orientadores: escreve um diário de estágio desde o primeiro dia. No fim, o relatório escreve-se quase sozinho."
   },
   {
    "titulo": "O regulamento",
-   "corpo": "**Artigo 4.º — Assiduidade**\n\n1 — A frequência é obrigatória.\n2 — Considera-se que…\na) …\nb) …",
-   "fala": "O regulamento é um conjunto de normas, organizado em capítulos e artigos numerados, que se dividem em números e alíneas. A linguagem é objetiva: os estudantes devem, a avaliação compreende. Quando chegares à escola, lê o regulamento de avaliação: lá estão as regras das frequências, dos exames e da época de recurso. Bom estudo!"
+   "corpo": "**Artigo 4.º — Assiduidade**\n1 — A frequência das aulas práticas é obrigatória.\n2 — Considera-se que…\na) …\nb) …",
+   "fala": "O regulamento é um conjunto de normas. Organiza-se em capítulos e artigos numerados: artigo primeiro, segundo, até ao nono, e depois artigo décimo. Cada artigo divide-se em números, com travessão, e alíneas, com letras. Os primeiros artigos definem o objeto, e os últimos a entrada em vigor e os casos omissos."
+  },
+  {
+   "titulo": "Citar um regulamento",
+   "corpo": "\"…nos termos da alínea **b)** do **n.º 2** do **artigo 4.º** do Regulamento de Avaliação…\"\n\n= a forma de citar as **leis** portuguesas",
+   "fala": "Para citar uma regra, diz: nos termos da alínea b do número dois do artigo quarto do Regulamento de Avaliação. É exatamente a forma como se citam as leis portuguesas. Uma competência que te vai servir muito para além da escola."
+  },
+  {
+   "titulo": "Linguagem normativa",
+   "corpo": "- Frases **curtas**, uma regra por número\n- \"O estudante **deve**…\"\n- \"Para efeitos do presente regulamento, entende-se por…\"\n- Sem exemplos nem justificações",
+   "fala": "A linguagem de um regulamento é normativa. Frases curtas, uma regra por número. O presente ou o futuro com valor de obrigação: o estudante deve. Definições no início, quando os termos podem ser ambíguos. E sem exemplos nem justificações, que vão no preâmbulo."
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- CV: **ação + resultado** · projetos · 1–2 páginas\n- Carta: adaptada a **cada** vaga\n- Relatório: intro (no fim) · desenvolvimento · conclusão\n- Estágio: **diário**\n- Regulamento: artigos · números · alíneas",
+   "fala": "Resumindo. No CV, descreve com verbos de ação e resultados, e valoriza os projetos. Adapta a carta a cada vaga. Estrutura o relatório em introdução, desenvolvimento e conclusão, e escreve um diário durante o estágio. E lê os regulamentos com atenção, começando pelo de avaliação da tua escola. Até à próxima!"
   }
  ]
 }

@@ -2,33 +2,73 @@
  "cenas": [
   {
    "titulo": "Linguagem e comunicação",
-   "corpo": "Módulo 1 · Aula 1\n\n- Elementos da comunicação\n- Funções da linguagem\n- Língua falada e escrita\n- Registos",
-   "fala": "Olá! Bem-vindo a Técnicas de Expressão e Comunicação. Nesta primeira aula vamos ver como funciona a comunicação, as funções da linguagem, e porque escrever não é o mesmo que falar."
+   "corpo": "Módulo 1 · Aula 1\n\n- O processo de comunicação\n- Ruído e feedback\n- As funções da linguagem\n- Língua falada e escrita\n- Registos e formas de tratamento",
+   "fala": "Olá, e bem-vindo a Técnicas de Expressão e Comunicação. As competências técnicas arranjam-te o primeiro emprego; as de comunicação fazem-te progredir nele. Nesta aula vemos como funciona a comunicação, onde falha, e como adequar a forma de falar e escrever a cada situação, com atenção especial ao português de Portugal."
   },
   {
    "titulo": "Os elementos",
-   "corpo": "**Emissor** → mensagem → **Recetor**\n\n- código · canal · contexto\n- **ruído**\n- **feedback**",
-   "fala": "Em qualquer comunicação há um emissor, que envia uma mensagem a um recetor. A mensagem usa um código, como a língua portuguesa, e passa por um canal, como o e-mail. Há sempre um contexto. E o recetor responde com feedback."
+   "corpo": "- **Emissor** → codifica\n- **Recetor** → descodifica\n- **Mensagem** · **código** · **canal**\n- **Contexto**\n- **Ruído** · **feedback**",
+   "fala": "Comunicar é transmitir uma mensagem de um emissor a um recetor, de forma a que este a compreenda. O emissor codifica a ideia em palavras. A mensagem segue num código, a língua, por um canal, como o email. O recetor descodifica. Tudo acontece num contexto. Pelo meio há ruído, e a resposta do recetor é o feedback."
   },
   {
-   "titulo": "O ruído",
-   "corpo": "Não é só barulho:\n\n- assunto vago\n- termo técnico desconhecido\n- frase ambígua\n- tom agressivo",
-   "fala": "O ruído é tudo o que perturba a mensagem. Não é só barulho. Um e-mail com o assunto olá, uma palavra técnica que o outro não conhece, ou um tom agressivo, também são ruído."
+   "titulo": "Partilhar o código",
+   "corpo": "✗ \"Tem de limpar a *cache* do *browser*.\"\n✓ \"Tem de apagar os ficheiros temporários do navegador. Eu explico-lhe como.\"",
+   "fala": "Para a comunicação resultar, o emissor e o recetor têm de partilhar o código. Não basta falar a mesma língua: é preciso partilhar o vocabulário. Um técnico que diz a um cliente idoso tem de limpar a cache do browser está a usar um código que o cliente não domina. A mesma ideia, dita em linguagem comum, chega ao destino."
   },
   {
-   "titulo": "Funções da linguagem",
-   "corpo": "| Função | Centrada em |\n|---|---|\n| **Referencial** | o assunto |\n| **Expressiva** | o emissor |\n| **Apelativa** | o recetor |\n| **Fática** | o canal |\n| **Metalinguística** | o código |\n| **Poética** | a mensagem |",
-   "fala": "Roman Jakobson associou a cada elemento uma função. A referencial informa. A expressiva mostra o que o emissor sente. A apelativa quer levar o recetor a agir. A fática testa o canal, como quando perguntas estás a ouvir-me? A metalinguística fala sobre a própria língua. E a poética trabalha a forma da mensagem, como nos slogans."
+   "titulo": "Tipos de ruído",
+   "corpo": "- **Físico** → barulho, má ligação, *spam*\n- **Semântico** → jargão, ambiguidade\n- **Psicológico** → cansaço, emoções\n- **Cultural** → normas diferentes\n- **Organizacional** → o \"telefone estragado\"",
+   "fala": "O ruído é tudo o que perturba a comunicação. Físico, como o barulho ou uma má ligação. Semântico, como o jargão técnico ou as diferenças entre o português de Portugal e do Brasil. Psicológico, como o cansaço. Cultural. E organizacional, quando a mensagem passa por tantas pessoas que se deforma."
   },
   {
-   "titulo": "Falar e escrever",
-   "corpo": "| Falada | Escrita |\n|---|---|\n| espontânea | planeada e revista |\n| gestos e entoação | só palavras e pontuação |\n| correção imediata | o leitor não pode perguntar |",
-   "fala": "A língua falada é espontânea, apoia-se nos gestos e na entoação, e o outro pode interromper-te para perguntar. A escrita é planeada e revista, e só tem as palavras e a pontuação. Por isso, escrever não é falar para o papel: tens de dizer tudo o que os gestos diriam por ti."
+   "titulo": "Feedback e escuta ativa",
+   "corpo": "- Prestar **atenção**\n- **Não interromper**\n- Mostrar que ouves\n- **Reformular**: \"Se percebi bem…\"\n- Perguntar",
+   "fala": "Sem feedback, o emissor não sabe se foi compreendido. Quando és tu a ouvir, pratica a escuta ativa. Presta atenção a sério, não interrompas, mostra que estás a ouvir, e reformula para confirmar: então, se percebi bem, o problema aparece só quando imprime? No apoio informático, isto evita metade dos mal-entendidos."
   },
   {
-   "titulo": "Registos",
-   "corpo": "- **Cuidado**: Venho por este meio solicitar…\n- **Corrente**: o do dia a dia\n- **Familiar**: Manda-me isso, pá.",
-   "fala": "Há três registos: o cuidado, para relatórios e cartas; o corrente, do dia a dia; e o familiar, entre amigos. Usar o registo errado também é ruído. Um e-mail ao diretor a começar com olá, tudo bem, causa má impressão. Faz agora os exercícios da aula. Até já!"
+   "titulo": "Verbal e não verbal",
+   "corpo": "**Verbal** → palavras\n**Não verbal** → gestos, rosto, postura, tom, distância\n\nSe contradizem → acredita-se na **não verbal**",
+   "fala": "A comunicação verbal usa palavras. A não verbal usa gestos, expressões, postura, tom de voz. Funcionam juntas. E quando se contradizem, como alguém que diz estou ótimo de braços cruzados e olhar no chão, as pessoas acreditam na não verbal. É o tema da aula quatro."
+  },
+  {
+   "titulo": "Funções da linguagem (1)",
+   "corpo": "| Função | Centrada em | Exemplo |\n|---|---|---|\n| **Informativa** | contexto | manual, notícia |\n| **Expressiva** | emissor | \"Adorei!\" |\n| **Apelativa** | recetor | \"Inscreve-te já!\" |",
+   "fala": "O linguista Roman Jakobson mostrou que usamos a língua com funções diferentes. A informativa transmite factos com objetividade, como um manual. A expressiva exprime os sentimentos do emissor, com exclamações e primeira pessoa. A apelativa quer levar o recetor a agir, com o imperativo, como na publicidade."
+  },
+  {
+   "titulo": "Funções da linguagem (2)",
+   "corpo": "| Função | Centrada em | Exemplo |\n|---|---|---|\n| **Fática** | canal | \"Está a ouvir-me?\" |\n| **Metalinguística** | código | \"Byte significa…\" |\n| **Poética** | mensagem | *slogans*, poesia |",
+   "fala": "A função fática estabelece ou testa o contacto: está a ouvir-me? A metalinguística fala da própria língua, como um dicionário. E a poética trabalha a forma da mensagem, a sua beleza e o seu ritmo, como na poesia e nos slogans. Um texto tem normalmente uma função predominante, mas pode ter várias."
+  },
+  {
+   "titulo": "Identificar a função",
+   "corpo": "\"Guarde o documento antes de fechar.\" → **apelativa**\n\"Que frustração, perdi tudo!\" → **expressiva**\n\"Consegue ver o meu ecrã?\" → **fática**\n\"Navega, descobre, cresce.\" → **poética** + apelativa",
+   "fala": "Vamos treinar. Guarde o documento antes de fechar: o imperativo mostra a função apelativa. Que frustração, perdi tudo: expressiva. Consegue ver o meu ecrã: fática, testa o canal. E um slogan como navega, descobre, cresce, trabalha a forma ao serviço da venda: poética e apelativa."
+  },
+  {
+   "titulo": "Falada e escrita",
+   "corpo": "| Falada | Escrita |\n|---|---|\n| espontânea | planeada |\n| feedback imediato | sem feedback |\n| tom e gestos ajudam | só palavras |\n| efémera | **permanente** |",
+   "fala": "A língua falada é espontânea, tem feedback imediato, e o tom e os gestos ajudam. A escrita é planeada, sem feedback, só tem as palavras, e fica registada. Por isso, a escrita tem de ser mais clara e completa. Não escrevas como falas: tipo, não deu, então tentei outra vez e pronto, não serve num relatório."
+  },
+  {
+   "titulo": "Registos de língua",
+   "corpo": "- **Cuidado** → textos oficiais, exames\n- **Corrente** → a maioria das situações\n- **Familiar** → amigos, família\n- **Popular** / calão\n- **Técnico** → especialistas",
+   "fala": "O registo é a variedade de língua que escolhemos conforme a situação. O cuidado, para textos oficiais e para falar com superiores. O corrente, para a maioria das situações. O familiar, para amigos e família. O popular. E o técnico, entre especialistas. Nenhum é errado em si: é adequado ou inadequado à situação."
+  },
+  {
+   "titulo": "Tratamento em Portugal",
+   "corpo": "- **tu** → família, amigos, colegas\n- **você** → pode soar **mal**\n- **o senhor / a senhora** → respeito\n- **o senhor professor** → com título\n\nNa dúvida: **\"Pode ajudar-me?\"**",
+   "fala": "Para quem vem do Brasil, isto é muito importante. Em Portugal, o tu usa-se com família, amigos e colegas. O você pode soar pouco educado, sobretudo com professores e superiores. Para respeito, usa o senhor ou a senhora, ou o senhor professor. E a forma mais segura de todas é o verbo na terceira pessoa, sem pronome: pode ajudar-me?"
+  },
+  {
+   "titulo": "Comunicação assertiva",
+   "corpo": "- **Passiva** → cala e acumula\n- **Agressiva** → ataca a pessoa\n- **Assertiva** → facto + efeito + sentimento + proposta\n\n\"Quando a tua parte chega atrasada, fico sem tempo para rever. Podemos combinar quarta-feira?\"",
+   "fala": "Perante um conflito, há três estilos. O passivo cala e acumula. O agressivo ataca a pessoa: tu nunca fazes nada a tempo. O assertivo diz o que pensa com clareza e respeito. Descreve o facto, diz o efeito, exprime o que precisa, e propõe uma solução. Quando a tua parte chega atrasada, fico sem tempo para rever. Podemos combinar quarta-feira?"
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Emissor → mensagem → recetor\n- Ruído · **feedback** · escuta ativa\n- 6 funções de Jakobson\n- Falada ≠ escrita\n- Registo **adequado** · cuidado com o \"você\"\n- Assertividade",
+   "fala": "Resumindo. A comunicação vai do emissor ao recetor, com ruído pelo meio e feedback de volta. Pratica a escuta ativa. Reconhece as seis funções da linguagem. Não escrevas como falas. Escolhe o registo adequado, e cuidado com o você em Portugal. E comunica de forma assertiva. No texto tens exercícios para treinar tudo isto. Até à próxima!"
   }
  ]
 }

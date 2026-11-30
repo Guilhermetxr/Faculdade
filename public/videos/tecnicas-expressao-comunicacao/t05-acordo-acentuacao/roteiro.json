@@ -1,201 +1,488 @@
 {
- "duracao": 114.19,
+ "duracao": 275.96,
  "cenas": [
   {
    "titulo": "Acordo Ortográfico e português de Portugal",
-   "corpo": "Módulo 4 · Aula 5\n\n- O que mudou com o Acordo\n- Regras de acentuação\n- Portugal e Brasil",
-   "fala": "Olá! Esta aula é especial, sobretudo se aprendeste a escrever no Brasil. Vamos ver o Acordo Ortográfico, as regras de acentuação, e as diferenças entre o português de Portugal e o do Brasil.",
+   "corpo": "Módulo 4 · Aula 5\n\n- O que mudou com o AO90\n- Regras de acentuação\n- Portugal e Brasil: acentos e vocabulário\n- A colocação dos pronomes\n- Adaptar um texto",
+   "fala": "Olá! Esta aula é especial para ti. O português de Portugal e o do Brasil são a mesma língua, mas têm diferenças de ortografia, vocabulário e construção. Num trabalho em Portugal, escrever fato, tela ou me envia não está errado no absoluto, mas é inadequado à norma que te pedem. Vamos dominar as duas, e saber usar a certa.",
    "inicio": 0.0,
-   "fim": 11.41,
+   "fim": 19.61,
    "frases": [
     [
      0.0,
-     0.85
+     0.87
     ],
     [
-     1.1,
-     4.46
+     1.12,
+     2.94
     ],
     [
-     4.71,
-     10.71
+     3.19,
+     9.36
+    ],
+    [
+     9.61,
+     15.73
+    ],
+    [
+     15.98,
+     18.91
     ]
    ]
   },
   {
    "titulo": "Consoantes mudas",
-   "corpo": "| Antes | Agora |\n|---|---|\n| acção · director | **ação · diretor** |\n| óptimo · exacto | **ótimo · exato** |\n| recepção · aspecto | **receção · aspeto** |\n\nMantêm-se: **facto · contacto**",
-   "fala": "Com o Acordo de mil novecentos e noventa, caem as consoantes que não se pronunciam. Acção passa a ação, óptimo a ótimo, recepção a receção. Mas atenção: em Portugal o c de facto e de contacto pronuncia-se, por isso mantém-se. No Brasil escreve-se fato e contato.",
-   "inicio": 11.41,
-   "fim": 27.22,
+   "corpo": "| Antes | Agora |\n|---|---|\n| acção · actual | **ação · atual** |\n| óptimo | **ótimo** |\n| recepção | **receção** |\n\nMantêm-se se **se pronunciam**: **facto · contacto · ficção**",
+   "fala": "O Acordo Ortográfico de mil novecentos e noventa tirou as consoantes que não se pronunciam. Acção passou a ação, óptimo a ótimo, recepção a receção. Mas atenção: mantêm-se quando se pronunciam em Portugal. Por isso, em Portugal escreve-se facto e contacto, e no Brasil fato e contato.",
+   "inicio": 19.61,
+   "fim": 36.52,
    "frases": [
     [
-     11.41,
-     15.14
+     19.61,
+     23.6
     ],
     [
-     15.39,
-     18.64
+     23.85,
+     27.03
     ],
     [
-     18.89,
-     20.08
+     27.28,
+     28.47
     ],
     [
-     20.33,
-     24.02
+     28.72,
+     30.87
     ],
     [
-     24.27,
-     26.52
+     31.12,
+     35.82
     ]
    ]
   },
   {
-   "titulo": "Outras mudanças",
-   "corpo": "- **janeiro**, **primavera** com minúscula\n- **fim de semana**, **dia a dia** sem hífen\n- **hei de**, **há de** sem hífen\n- **micro-ondas**, **autoestrada**, **contrarregra**",
-   "fala": "Os meses e as estações passam a escrever-se com minúscula. As locuções como fim de semana e dia a dia perdem o hífen, e o mesmo acontece a hei de e há de. Nos prefixos, junta-se, como em autoestrada, ou duplica-se o r, como em contrarregra. Mas se as vogais forem iguais, há hífen: micro-ondas.",
-   "inicio": 27.22,
-   "fim": 45.14,
+   "titulo": "Maiúsculas e hífen",
+   "corpo": "- **janeiro**, **segunda-feira** → minúscula\n- **fim de semana**, **dia a dia** → sem hífen\n- **hei de**, **há de** → sem hífen\n- auto**estrada**, anti**vírus**, micro**-ondas**\n- pára → **para** · lêem → **leem**",
+   "fala": "Outras mudanças. Os meses e os dias da semana escrevem-se com minúscula. As locuções perderam o hífen: fim de semana, dia a dia. Hei de e há de também. Os prefixos juntam-se, como em autoestrada e antivírus, exceto se as letras forem iguais, como em micro-ondas. E caíram alguns acentos: pára passou a para, e lêem a leem.",
+   "inicio": 36.52,
+   "fim": 58.65,
    "frases": [
     [
-     27.22,
-     30.38
+     36.52,
+     37.96
     ],
     [
-     30.63,
-     35.41
+     38.21,
+     41.19
     ],
     [
-     35.66,
-     40.38
+     41.44,
+     43.29
     ],
     [
-     40.63,
-     42.97
+     43.54,
+     45.55
     ],
     [
-     43.22,
-     44.44
+     45.8,
+     47.11
+    ],
+    [
+     47.36,
+     53.5
+    ],
+    [
+     53.75,
+     55.45
+    ],
+    [
+     55.7,
+     57.95
     ]
    ]
   },
   {
-   "titulo": "Acentuação",
-   "corpo": "- **Esdrúxulas**: sempre · *página, código*\n- **Graves**: em -l, -r, -x, -i, -us, -ão… · *fácil, vírus*\n- **Agudas**: em -a, -e, -o, -em · *café, também*\n\n*imagem* ✗ acento",
-   "fala": "A sílaba tónica decide o acento. As esdrúxulas, com a força na antepenúltima, levam sempre acento: página, código. As graves só em certas terminações, como fácil e vírus. As agudas, quando terminam em a, e, o, ou em, como café e também. Por isso, imagem, que é grave, não tem acento.",
-   "inicio": 45.14,
-   "fim": 65.12,
+   "titulo": "A sílaba tónica",
+   "corpo": "- **Esdrúxula** → **sempre** acento: página, código\n- **Grave** → se acaba em l, n, r, x, i, us, ã, ão…: fácil, hífen, vírus\n- **Aguda** → se acaba em a, e, o, em, ens: café, também",
+   "fala": "Para acentuar, encontra a sílaba tónica, a mais forte. As esdrúxulas, com a tónica na antepenúltima, levam sempre acento: página, código. As graves, na penúltima, levam acento se terminarem em l, n, r, x, i, us, ã ou ão: fácil, hífen, vírus. As agudas, na última, levam acento se terminarem em a, e, o, em ou ens: café, também.",
+   "inicio": 58.65,
+   "fim": 84.01,
    "frases": [
     [
-     45.14,
-     47.28
+     58.65,
+     61.94
     ],
     [
-     47.53,
-     51.19
+     62.19,
+     65.91
     ],
     [
-     51.44,
-     52.84
+     66.16,
+     67.59
     ],
     [
-     53.09,
-     56.53
+     67.84,
+     74.26
     ],
     [
-     56.78,
-     61.04
+     74.51,
+     76.6
     ],
     [
-     61.29,
-     64.42
+     76.85,
+     81.75
+    ],
+    [
+     82.0,
+     83.31
     ]
    ]
   },
   {
-   "titulo": "Portugal e Brasil: acentos",
-   "corpo": "| Portugal | Brasil |\n|---|---|\n| António | Antônio |\n| económico | econômico |\n| ténis · bebé | tênis · bebê |\n\nhoje fal**a**mos · ontem fal**á**mos",
-   "fala": "Em Portugal, estas vogais são abertas, e por isso levam acento agudo: António, económico, ténis, bebé. No Brasil, levam circunflexo. E no passado, em Portugal escreve-se falámos com acento, para distinguir do presente, falamos.",
-   "inicio": 65.12,
-   "fim": 80.56,
+   "titulo": "Também sim, imagem não",
+   "corpo": "tam-**bém** → aguda em -em → **acento**\ni-**ma**-gem → grave em -em → **sem acento**\n\nru-**í**-do · pa-**ís** → hiato",
+   "fala": "Por isso, também leva acento: é aguda terminada em e m. E imagem não leva: é grave terminada em e m, e as graves com esta terminação não se acentuam. E nos hiatos, o i e o u tónicos sozinhos na sílaba levam acento: ruído, país. O método é sempre o mesmo: dividir em sílabas, encontrar a tónica, classificar, e aplicar a regra.",
+   "inicio": 84.01,
+   "fim": 106.74,
    "frases": [
     [
-     65.12,
-     69.3
+     84.01,
+     85.96
     ],
     [
-     69.55,
-     71.78
+     86.21,
+     88.11
     ],
     [
-     72.03,
-     74.4
+     88.36,
+     89.8
     ],
     [
-     74.65,
-     79.86
+     90.05,
+     94.08
+    ],
+    [
+     94.33,
+     97.91
+    ],
+    [
+     98.16,
+     99.52
+    ],
+    [
+     99.77,
+     101.5
+    ],
+    [
+     101.75,
+     106.04
     ]
    ]
   },
   {
-   "titulo": "Vocabulário",
-   "corpo": "| Portugal | Brasil |\n|---|---|\n| ecrã · rato | tela · mouse |\n| ficheiro · utilizador | arquivo · usuário |\n| telemóvel · equipa | celular · time |\n| propinas · cadeira | mensalidade · disciplina |",
-   "fala": "No vocabulário, usa sempre os termos europeus nos trabalhos: ecrã, rato, ficheiro, utilizador, telemóvel, equipa. E na faculdade vais ouvir falar de propinas, que é o valor que se paga pelo curso, e de cadeiras, que são as disciplinas.",
-   "inicio": 80.56,
-   "fim": 95.25,
+   "titulo": "Acentos: Portugal e Brasil",
+   "corpo": "| Portugal | Brasil |\n|---|---|\n| Ant**ó**nio · g**é**nero | Ant**ô**nio · g**ê**nero |\n| econ**ó**mico · acad**é**mico | econ**ô**mico · acad**ê**mico |\n| t**é**nis · beb**é** | t**ê**nis · beb**ê** |\n| ontem fal**á**mos | ontem falamos |",
+   "fala": "Há acentos diferentes. Em Portugal, o e e o o tónicos antes de m e n são abertos, e levam acento agudo: António, género, económico. No Brasil, são fechados e levam circunflexo. E no pretérito perfeito, Portugal usa o acento para distinguir do presente: hoje falamos, ontem falámos.",
+   "inicio": 106.74,
+   "fim": 125.9,
    "frases": [
     [
-     80.56,
-     83.91
+     106.74,
+     108.24
     ],
     [
-     84.16,
-     87.94
+     108.49,
+     113.46
     ],
     [
-     88.19,
-     94.55
+     113.71,
+     115.57
+    ],
+    [
+     115.82,
+     118.64
+    ],
+    [
+     118.89,
+     122.82
+    ],
+    [
+     123.07,
+     125.2
     ]
    ]
   },
   {
-   "titulo": "A frase",
-   "corpo": "- **Estou a estudar** (não *estudando*)\n- **Envia-me** · **Chamo-me** (pronome depois)\n- **Não me** diz · **já se** sabe\n- Formal: **o senhor / a senhora**",
-   "fala": "Na construção da frase, em Portugal diz-se estou a estudar. O pronome vai normalmente depois do verbo, com hífen: envia-me, chamo-me. Só vai antes depois de palavras como não ou já. E em contexto formal, em vez de você, usa o nome ou o senhor, a senhora. Com prática, vai sair naturalmente. Até à próxima!",
-   "inicio": 95.25,
-   "fim": 114.19,
+   "titulo": "Vocabulário de informática",
+   "corpo": "| Portugal | Brasil |\n|---|---|\n| ecrã | tela |\n| rato | mouse |\n| ficheiro | arquivo |\n| utilizador | usuário |\n| palavra-passe | senha |\n| transferir | baixar |\n| guardar | salvar |\n| aplicação | aplicativo |",
+   "fala": "No vocabulário da informática há muitas diferenças. Em Portugal diz-se ecrã, rato, ficheiro, utilizador, palavra-passe. Transferir ou descarregar, em vez de baixar. Guardar um ficheiro, em vez de salvar. E aplicação, em vez de aplicativo. Nos trabalhos em Portugal, usa sempre a coluna da esquerda.",
+   "inicio": 125.9,
+   "fim": 145.72,
    "frases": [
     [
-     95.25,
-     98.1
+     125.9,
+     128.87
     ],
     [
-     98.35,
-     101.31
+     129.12,
+     133.65
     ],
     [
-     101.56,
-     102.9
+     133.9,
+     136.53
     ],
     [
-     103.15,
-     105.55
+     136.78,
+     139.12
     ],
     [
-     105.8,
-     110.08
+     139.37,
+     141.59
     ],
     [
-     110.33,
-     112.63
+     141.84,
+     145.02
+    ]
+   ]
+  },
+  {
+   "titulo": "Palavras traiçoeiras",
+   "corpo": "| | Portugal | Brasil |\n|---|---|---|\n| **fato** | roupa | facto |\n| **apelido** | nome de família | alcunha |\n| **propina** | taxa de estudante | suborno |\n| **rapariga** | moça (neutro) | ofensivo |",
+   "fala": "Cuidado com palavras que existem nas duas variantes com sentidos diferentes. Em Portugal, um fato é roupa, um apelido é o nome de família, e as propinas são a taxa que os estudantes pagam. E rapariga é simplesmente uma moça, uma palavra neutra e muito usada. No Brasil, algumas destas palavras têm sentidos muito diferentes.",
+   "inicio": 145.72,
+   "fim": 164.42,
+   "frases": [
+    [
+     145.72,
+     149.46
     ],
     [
-     112.88,
-     114.19
+     149.71,
+     155.41
+    ],
+    [
+     155.66,
+     159.63
+    ],
+    [
+     159.88,
+     163.72
+    ]
+   ]
+  },
+  {
+   "titulo": "Construção da frase",
+   "corpo": "- **estou a estudar** (≠ estou estudando)\n- **o meu** computador\n- **tenho de** estudar\n- **Já almoçaste?**",
+   "fala": "Também há diferenças de construção. Em Portugal diz-se estou a estudar, e não estou estudando. Usa-se o artigo antes do possessivo: o meu computador. Prefere-se tenho de estudar. E usa-se muito o pretérito perfeito: já almoçaste?",
+   "inicio": 164.42,
+   "fim": 179.28,
+   "frases": [
+    [
+     164.42,
+     166.33
+    ],
+    [
+     166.58,
+     169.48
+    ],
+    [
+     169.73,
+     171.61
+    ],
+    [
+     171.86,
+     173.09
+    ],
+    [
+     173.34,
+     174.78
+    ],
+    [
+     175.03,
+     177.18
+    ],
+    [
+     177.43,
+     178.58
+    ]
+   ]
+  },
+  {
+   "titulo": "Pronomes: a regra geral",
+   "corpo": "✓ *Chamo-**me** Ana.* · *Envia-**me** o ficheiro.*\n✗ *Me chamo Ana.* · *Me envia o arquivo.*\n\nUma frase **nunca começa** com me, te, se…",
+   "fala": "A diferença mais visível na escrita é a colocação dos pronomes. Em Portugal, numa frase afirmativa, o pronome vai depois do verbo, ligado por hífen: chamo-me Ana, envia-me o ficheiro. E uma frase nunca começa com me, te ou se. Me envia o arquivo é a construção brasileira.",
+   "inicio": 179.28,
+   "fim": 196.42,
+   "frases": [
+    [
+     179.28,
+     182.74
+    ],
+    [
+     182.99,
+     187.93
+    ],
+    [
+     188.18,
+     190.37
+    ],
+    [
+     190.62,
+     193.03
+    ],
+    [
+     193.28,
+     195.72
+    ]
+   ]
+  },
+  {
+   "titulo": "Quando o pronome vai antes",
+   "corpo": "- **Negação** → *Não **me** enviaste.*\n- **Advérbios** → *Já **te** disse.*\n- **que, quem, onde** → *O ficheiro que **me** enviaste.*\n- **Conjunções** → *Se **me** ligares…*",
+   "fala": "Mas o pronome passa para antes do verbo quando há uma palavra que o atrai. A negação: não me enviaste. Alguns advérbios, como já, ainda, também: já te disse. Os pronomes relativos e interrogativos: o ficheiro que me enviaste. E conjunções como se, quando, embora: se me ligares, atendo.",
+   "inicio": 196.42,
+   "fim": 217.3,
+   "frases": [
+    [
+     196.42,
+     199.74
+    ],
+    [
+     199.99,
+     201.15
+    ],
+    [
+     201.4,
+     202.64
+    ],
+    [
+     202.89,
+     206.05
+    ],
+    [
+     206.3,
+     207.42
+    ],
+    [
+     207.67,
+     210.02
+    ],
+    [
+     210.27,
+     211.91
+    ],
+    [
+     212.16,
+     214.6
+    ],
+    [
+     214.85,
+     216.6
+    ]
+   ]
+  },
+  {
+   "titulo": "Mesóclise e -lo",
+   "corpo": "*Enviar-**te**-ei o relatório.* (futuro)\n*Dir-**lhe**-ia que sim.* (condicional)\n\nenviar + o → **enviá-lo** · fazes + o → **fá-lo**\nenviam + o → **enviam-no**",
+   "fala": "Com o futuro e o condicional, o pronome vai no meio do verbo: enviar-te-ei, dir-lhe-ia. Soa formal, mas é correto nos textos administrativos. E o pronome o muda de forma depois de certas terminações: enviar mais o dá enviá-lo, e enviam mais o dá enviam-no. Por isso, na escrita formal, diz vou enviá-lo, e não vou enviar ele.",
+   "inicio": 217.3,
+   "fim": 237.47,
+   "frases": [
+    [
+     217.3,
+     220.63
+    ],
+    [
+     220.88,
+     222.65
+    ],
+    [
+     222.9,
+     226.19
+    ],
+    [
+     226.44,
+     229.5
+    ],
+    [
+     229.75,
+     232.53
+    ],
+    [
+     232.78,
+     236.77
+    ]
+   ]
+  },
+  {
+   "titulo": "Adaptar um texto",
+   "corpo": "✗ *Estou enviando o arquivo. Me falem se tiverem dúvida. Vocês precisam baixar o aplicativo.*\n\n✓ *Estou **a enviar** o **ficheiro**. **Digam-me** se tiverem dúvidas. **Têm de descarregar** a **aplicação**.*",
+   "fala": "Vamos adaptar um texto. Estou enviando o arquivo passa a estou a enviar o ficheiro. Me falem passa a digam-me. Vocês precisam baixar o aplicativo passa a têm de descarregar a aplicação. Mudámos a construção, o vocabulário e o pronome. No texto da aula tens o exemplo completo, com cada mudança explicada.",
+   "inicio": 237.47,
+   "fim": 255.45,
+   "frases": [
+    [
+     237.47,
+     239.18
+    ],
+    [
+     239.43,
+     242.05
+    ],
+    [
+     242.3,
+     243.9
+    ],
+    [
+     244.15,
+     247.77
+    ],
+    [
+     248.02,
+     250.82
+    ],
+    [
+     251.07,
+     254.75
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- AO90: ação · ótimo · **facto** · **contacto**\n- Esdrúxulas · graves · agudas\n- António · económico · falámos\n- ecrã · ficheiro · guardar · palavra-passe\n- **Envia-me** · Não **me** envies · enviá-**lo**",
+   "fala": "Resumindo. Aplica o Acordo Ortográfico, lembrando que em Portugal se escreve facto e contacto. Acentua a partir da sílaba tónica. Usa os acentos e o vocabulário de Portugal. E coloca os pronomes depois do verbo, exceto quando há uma palavra que os atrai. Configura o corretor para português de Portugal, e ouve rádio portuguesa. Até à próxima!",
+   "inicio": 255.45,
+   "fim": 275.96,
+   "frases": [
+    [
+     255.45,
+     256.58
+    ],
+    [
+     256.83,
+     261.39
+    ],
+    [
+     261.64,
+     263.86
+    ],
+    [
+     264.11,
+     266.46
+    ],
+    [
+     266.71,
+     270.61
+    ],
+    [
+     270.86,
+     274.39
+    ],
+    [
+     274.64,
+     275.96
     ]
    ]
   }
  ],
- "origem": "fa4b282ea504ee99f4446d7c3330ba24aeb18e67"
+ "origem": "72fdf172f8c29dce2fff25bb05a740879e58c5fd"
 }

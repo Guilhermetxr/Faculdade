@@ -54,6 +54,21 @@ Firebase Console → Authentication → Settings → User actions → desmarcar 
 2. Escrever cada aula em `src/content/<id-da-uc>/aulas/<id-da-aula>.md`.
 3. Cada questão: `{ m: módulo, p: 'pergunta', o: ['certa', 'errada', …], c: 0, e: 'explicação' }`. A ordem das opções é baralhada em cada tentativa.
 
+### Modelo de aula
+
+Cada aula tem entre 2000 e 3000 palavras e segue esta ordem:
+
+1. Caixa de objetivos (`> **No fim desta aula consegues:**`).
+2. Motivação: porque é que o tema importa.
+3. Explicação por secções, com tabelas e exemplos resolvidos passo a passo (traçados, cálculos, antes/depois).
+4. Figuras em SVG inline dentro de `<figure>`, sem linhas em branco no meio. Usam as classes `.f` (caixa), `.d` (destaque com a cor da UC), `.l` (linha) e `.r` (texto secundário), e um `id` de marcador único por figura.
+5. Erros comuns.
+6. Resumo.
+7. Exercícios em três níveis (Aquecer, Treinar, Desafio), com a resolução dentro de `<details>`.
+8. Para ir mais longe (bibliografia da ficha e recursos).
+
+O campo `min` de cada aula estima o tempo de estudo: palavras ÷ 130, mais a duração do vídeo, mais 25 minutos de exercícios, arredondado aos 5 minutos.
+
 ## Videoaulas
 
 Cada videoaula é um roteiro (`src/content/<uc>/roteiros/<aula>.json`: diapositivos + texto narrado). A narração é gerada localmente com o Piper (voz portuguesa):

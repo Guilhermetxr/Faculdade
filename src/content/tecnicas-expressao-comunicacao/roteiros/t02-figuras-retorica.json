@@ -2,28 +2,73 @@
  "cenas": [
   {
    "titulo": "Figuras de retórica",
-   "corpo": "Módulo 1 · Aula 2\n\n- Figuras de significado\n- Figuras de construção e de som\n- Como usá-las numa apresentação",
-   "fala": "Olá! As figuras de retórica não são só coisa de poetas. Estão nos slogans, nos discursos e nas apresentações. Hoje vamos conhecê-las e ver como as podes usar."
+   "corpo": "Módulo 1 · Aula 2\n\n- O que são e onde estão\n- Figuras de significado\n- Figuras de construção\n- Figuras de som\n- Como as usar",
+   "fala": "Olá! Hoje falamos de figuras de retórica. Não são só para a poesia: estão na publicidade, nos discursos, na conversa de todos os dias, e até nos nomes da informática. Vamos aprender a identificá-las, a perceber o efeito que produzem, e a usá-las nas tuas apresentações."
+  },
+  {
+   "titulo": "A informática é feita de metáforas",
+   "corpo": "rato · janela · nuvem · vírus · *firewall* · pasta · ambiente de trabalho · área de transferência",
+   "fala": "Repara: rato, janela, nuvem, vírus, pasta, ambiente de trabalho. São todas metáforas! A informática explica conceitos abstratos comparando-os com coisas do mundo físico. As figuras de retórica são formas de usar a linguagem fora do sentido literal, para obter um efeito: clareza, força, beleza, ou memorização."
   },
   {
    "titulo": "Comparação e metáfora",
-   "corpo": "**Comparação**: leve **como** uma pena\n\n**Metáfora**: a firewall **é** o porteiro da rede",
-   "fala": "A comparação aproxima duas coisas com um conector, como o como: leve como uma pena. A metáfora faz o mesmo, mas sem conector: a firewall é o porteiro da rede. Uma boa metáfora torna uma ideia técnica fácil de perceber."
+   "corpo": "**Comparação** (com *como*):\n\"Esta aplicação é leve **como** uma pena.\"\n\n**Metáfora** (sem *como*):\n\"A *firewall* **é** o porteiro da rede.\"",
+   "fala": "A comparação aproxima duas realidades com um elemento comparativo, como o como: esta aplicação é leve como uma pena. A metáfora faz o mesmo, mas sem o como: diz que uma coisa é a outra. A firewall é o porteiro da rede. A forma de as distinguir é simples: procura o como."
   },
   {
-   "titulo": "Exagerar, suavizar, ironizar",
-   "corpo": "- **Hipérbole**: um milhão de vezes\n- **Eufemismo**: reajustar a equipa\n- **Ironia**: que bela altura para o servidor falhar!\n- **Personificação**: o computador recusou-se",
-   "fala": "A hipérbole exagera: já te disse um milhão de vezes. O eufemismo suaviza uma ideia desagradável: a empresa vai reajustar a equipa, que quer dizer despedir pessoas. A ironia diz o contrário do que pensa. E a personificação dá vida às coisas: o computador recusou-se a arrancar."
+   "titulo": "Personificação e hipérbole",
+   "corpo": "**Personificação** → objeto age como pessoa\n\"O computador **recusou-se** a arrancar.\"\n\n**Hipérbole** → exagero\n\"Já te disse isto **um milhão de vezes**.\"",
+   "fala": "A personificação dá características humanas a objetos: o computador recusou-se a arrancar, a impressora odeia-me. A hipérbole é um exagero intencional: já te disse isto um milhão de vezes, esta atualização demorou uma eternidade. Dá ênfase, mas num relatório tira credibilidade."
   },
   {
-   "titulo": "Construção e som",
-   "corpo": "- **Anáfora**: **Mais** velocidade. **Mais** memória.\n- **Enumeração** e **gradação**\n- **Pergunta retórica**: quem nunca perdeu um ficheiro?\n- **Aliteração**: pouco preço, potência pura",
-   "fala": "A anáfora repete uma palavra no início das frases. A enumeração junta vários elementos, e a gradação põe-nos em crescendo. A pergunta retórica não espera resposta. E a aliteração repete sons, como em pouco preço, potência pura."
+   "titulo": "Eufemismo e ironia",
+   "corpo": "**Eufemismo** → suaviza\n\"Vai **abraçar novos desafios**.\" (foi despedido)\n\n**Ironia** → diz o contrário\n\"Que **maravilha**, o servidor foi abaixo.\"",
+   "fala": "O eufemismo suaviza uma ideia desagradável: o colaborador vai abraçar novos desafios, quando foi despedido. A ironia diz o contrário do que se quer dizer: que maravilha, o servidor foi abaixo na véspera da entrega. Cuidado com a ironia nos emails: sem o tom de voz, é facilmente mal interpretada."
   },
   {
-   "titulo": "Na tua apresentação",
-   "corpo": "- Abrir com uma **pergunta retórica**\n- Explicar com uma **metáfora**\n- Fechar com uma **enumeração de três**\n\nNos relatórios e atas: **clareza**",
-   "fala": "Numa apresentação, abre com uma pergunta retórica para prender a atenção. Explica o difícil com uma metáfora. E fecha com três ideias, que ficam na memória. Mas nos relatórios e nas atas, deixa as figuras de lado: aí o que conta é a clareza. Até à próxima!"
+   "titulo": "Metonímia",
+   "corpo": "Uma palavra no lugar de outra com **ligação real**\n\n- \"Estou a ler **Saramago**.\" → um livro dele\n- \"**Bruxelas** aprovou a lei.\" → a UE\n- \"Faz um **Google**.\" → uma pesquisa\n- \"Precisamos de **mais cabeças**.\" → pessoas",
+   "fala": "A metonímia troca uma palavra por outra com a qual tem uma ligação real. O autor pela obra: estou a ler Saramago. O lugar pela instituição: Bruxelas aprovou a lei. A marca pelo produto. A parte pelo todo: precisamos de mais cabeças. A diferença para a metáfora: na metáfora há semelhança; na metonímia há uma ligação real."
+  },
+  {
+   "titulo": "Antítese e paradoxo",
+   "corpo": "**Antítese** → opostos lado a lado\n\"Fácil de **aprender**, difícil de **dominar**.\"\n\n**Paradoxo** → contradição com sentido\n\"**Menos é mais**.\"",
+   "fala": "A antítese aproxima ideias opostas: fácil de aprender, difícil de dominar. O paradoxo junta ideias que parecem contraditórias, mas que fazem sentido: menos é mais, ou só sei que nada sei. Na antítese, os opostos convivem. No paradoxo, contradizem-se aparentemente."
+  },
+  {
+   "titulo": "Enumeração e gradação",
+   "corpo": "**Enumeração** → lista\n\"Processador, memória, disco: tudo foi atualizado.\"\n\n**Gradação** → lista que **sobe**\n\"Funcionou, convenceu, conquistou.\"",
+   "fala": "Passamos às figuras de construção. A enumeração é uma sucessão de elementos: processador, memória, disco. A enumeração de três é muito eficaz nas apresentações. A gradação é uma enumeração que vai subindo de intensidade: primeiro funcionou, depois convenceu, por fim conquistou."
+  },
+  {
+   "titulo": "Anáfora e pergunta retórica",
+   "corpo": "**Anáfora** → repetição no **início**\n\"**Mais** velocidade. **Mais** memória. **Mais** autonomia.\"\n\n**Pergunta retórica** → sem esperar resposta\n\"Quem nunca perdeu um trabalho por não o guardar?\"",
+   "fala": "A anáfora repete a mesma palavra no início de frases seguidas: mais velocidade, mais memória, mais autonomia. Dá ritmo e ajuda a memorizar, e é a figura preferida das apresentações de produtos. A pergunta retórica é feita sem esperar resposta, para envolver o público: quem nunca perdeu um trabalho por não o guardar?"
+  },
+  {
+   "titulo": "Pleonasmo",
+   "corpo": "**Expressivo** (ênfase): \"Vi-o **com os meus próprios olhos**.\"\n\n**Vicioso** (erro):\n✗ subir para cima · ✗ há anos atrás · ✗ elo de ligação",
+   "fala": "O pleonasmo repete uma ideia já expressa. Pode ser expressivo, para dar ênfase: vi-o com os meus próprios olhos. Mas muitas vezes é um erro, o pleonasmo vicioso: subir para cima, há três anos atrás, elo de ligação. Na escrita formal, evita-os."
+  },
+  {
+   "titulo": "Figuras de som",
+   "corpo": "**Aliteração** → sons repetidos\n\"**R**ápido, **r**obusto, **r**evolucionário.\"\n\n**Onomatopeia** → imita sons\n*clique · bip · tic-tac*",
+   "fala": "Por fim, as figuras de som. A aliteração repete sons consonânticos: rápido, robusto, revolucionário. A onomatopeia imita um som: clique, bip, tic-tac. Curiosidade: o verbo clicar vem da onomatopeia inglesa click."
+  },
+  {
+   "titulo": "Um anúncio",
+   "corpo": "*\"Cansado de esperar? O NovaBook arranca num piscar de olhos. Mais leve. Mais rápido. Mais seu. Porque o seu tempo vale ouro.\"*",
+   "fala": "Vamos analisar um anúncio. Cansado de esperar? é uma pergunta retórica. Arranca num piscar de olhos é uma hipérbole. Mais leve, mais rápido, mais seu é uma anáfora, numa enumeração de três. E o seu tempo vale ouro é uma metáfora. Quatro figuras em quatro frases."
+  },
+  {
+   "titulo": "Para que te servem",
+   "corpo": "**Apresentação oral**\n- Abrir com **pergunta retórica**\n- Explicar com **metáfora**\n- Organizar em **3**\n- Fechar com **anáfora** ou **antítese**\n\n**Relatórios**: quase nenhuma",
+   "fala": "Para que te servem? Numa apresentação, abre com uma pergunta retórica, explica um conceito técnico com uma metáfora, como a RAM é a secretária onde trabalhas, organiza os argumentos em três, e fecha com uma anáfora ou uma antítese. Mas nos relatórios e textos técnicos, evita-as: pedem objetividade."
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Significado: comparação · metáfora · personificação · hipérbole · eufemismo · ironia · metonímia · antítese\n- Construção: enumeração · gradação · **anáfora** · pergunta retórica\n- Som: aliteração · onomatopeia",
+   "fala": "Resumindo. As figuras de significado jogam com o sentido; as de construção, com a organização; e as de som, com a sonoridade. Para as identificar, lê no sentido literal, procura o como, os exageros, as repetições e os opostos. E usa-as nas apresentações, com moderação. No texto tens o desafio de criar um anúncio. Até à próxima!"
   }
  ]
 }

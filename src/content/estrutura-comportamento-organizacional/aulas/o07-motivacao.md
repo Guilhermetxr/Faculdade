@@ -38,7 +38,7 @@ Abraham Maslow (1943) propôs que as pessoas têm cinco tipos de necessidades, o
 <figure>
 <svg viewBox="0 0 540 260" role="img" aria-label="Pirâmide de Maslow, da base para o topo: fisiológicas, segurança, sociais, estima, autorrealização">
 <g font-size="13" text-anchor="middle">
-<polygon class="d" points="270,10 318,58 222,58"/><text x="270" y="50">Autorrealização</text>
+<polygon class="d" points="270,10 318,58 222,58"/><line class="l" x1="300" y1="40" x2="340" y2="40"/><text x="345" y="45" text-anchor="start">Autorrealização</text>
 <polygon class="f" points="222,58 318,58 366,106 174,106"/><text x="270" y="88">Estima</text>
 <polygon class="f" points="174,106 366,106 414,154 126,154"/><text x="270" y="136">Sociais (pertença)</text>
 <polygon class="f" points="126,154 414,154 462,202 78,202"/><text x="270" y="184">Segurança</text>

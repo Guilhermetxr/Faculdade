@@ -1,160 +1,524 @@
 {
- "duracao": 80.91,
+ "duracao": 285.64,
  "cenas": [
   {
    "titulo": "Oficina de leitura e de escrita",
-   "corpo": "Módulo 2 · Aula 3\n\n- Ler com método\n- Resumo e síntese\n- Planificar, textualizar, rever",
-   "fala": "Olá! Hoje vamos à oficina: aprender a ler um texto de estudo com método, a resumir, e a escrever textos claros em três etapas.",
+   "corpo": "Módulo 2 · Aula 3\n\n- Ler com método\n- Resumo, síntese, paráfrase, citação\n- Planificar, textualizar, rever\n- Coesão e clareza\n- O texto argumentativo",
+   "fala": "Olá! Hoje é uma aula de oficina: vamos aprender a ler para estudar, a resumir, a escrever com método, e a tornar os textos claros e convincentes. São competências que vais usar em todas as cadeiras, em todos os trabalhos e relatórios.",
    "inicio": 0.0,
-   "fim": 8.72,
+   "fim": 14.57,
    "frases": [
     [
      0.0,
-     0.86
+     0.91
     ],
     [
-     1.11,
-     2.51
+     1.16,
+     2.89
     ],
     [
-     2.76,
-     8.02
+     3.14,
+     9.1
+    ],
+    [
+     9.35,
+     13.87
     ]
    ]
   },
   {
-   "titulo": "Ler em três fases",
-   "corpo": "1. **Pré-leitura**: título, subtítulos, imagens\n2. **Leitura**: sublinhar a ideia principal de cada parágrafo\n3. **Pós-leitura**: qual é a tese? concordo?",
-   "fala": "Um texto de estudo lê-se em três fases. Antes, olhas para o título, os subtítulos e as imagens. Durante, sublinhas só a ideia principal de cada parágrafo. E depois, sem olhar, perguntas a ti próprio qual é a tese do autor, e se concordas.",
-   "inicio": 8.72,
-   "fim": 23.68,
+   "titulo": "Ler com método",
+   "corpo": "1. **Pré-leitura** → objetivo, reconhecimento\n2. **Leitura** → por partes, **sublinhar pouco**, notas na margem\n3. **Pós-leitura** → **recuperar sem olhar**, organizar",
+   "fala": "Ler para estudar é uma leitura ativa, em três fases. Antes, define o objetivo e faz uma leitura de reconhecimento: títulos, primeiro e último parágrafo. Durante, lê por partes, sublinha pouco, no máximo uma frase por parágrafo, e escreve notas na margem. Depois, fecha o texto e escreve as ideias principais de memória. É a técnica de estudo mais eficaz que existe.",
+   "inicio": 14.57,
+   "fim": 36.99,
    "frases": [
     [
-     8.72,
-     10.88
+     14.57,
+     17.6
     ],
     [
-     11.13,
-     14.37
+     17.85,
+     21.09
     ],
     [
-     14.62,
-     17.83
+     21.34,
+     23.65
     ],
     [
-     18.08,
-     22.98
+     23.9,
+     29.59
+    ],
+    [
+     29.84,
+     33.54
+    ],
+    [
+     33.79,
+     36.29
+    ]
+   ]
+  },
+  {
+   "titulo": "Tipos de texto",
+   "corpo": "- **Narrativo** → contar (ata, notícia)\n- **Descritivo** → caracterizar\n- **Expositivo** → explicar (manual)\n- **Argumentativo** → convencer\n- **Injuntivo** → levar a fazer (instruções)",
+   "fala": "Reconhecer o tipo de texto ajuda a perceber o objetivo e a estrutura. O narrativo conta acontecimentos, como uma ata. O descritivo caracteriza, como a descrição de um produto. O expositivo explica, como um manual. O argumentativo quer convencer. E o injuntivo leva a fazer, como as instruções.",
+   "inicio": 36.99,
+   "fim": 55.78,
+   "frases": [
+    [
+     36.99,
+     40.58
+    ],
+    [
+     40.83,
+     43.48
+    ],
+    [
+     43.73,
+     47.04
+    ],
+    [
+     47.29,
+     49.58
+    ],
+    [
+     49.83,
+     51.71
+    ],
+    [
+     51.96,
+     55.08
     ]
    ]
   },
   {
    "titulo": "Resumo e síntese",
-   "corpo": "**Resumo**: ¼ a ⅓ do texto, ordem do autor, sem opiniões\n\n**Síntese**: o essencial de um ou vários textos, numa nova organização",
-   "fala": "O resumo reduz o texto a um quarto ou um terço, mantendo as ideias e a ordem do autor, e sem a tua opinião. A síntese junta o essencial de um ou de vários textos numa organização nova. Para resumir, elimina exemplos e repetições, e troca enumerações por um termo geral.",
-   "inicio": 23.68,
-   "fim": 37.88,
+   "corpo": "**Resumo** → **um** texto, pela **ordem**, ~¼\n**Síntese** → **vários** textos, por **temas**\n**Paráfrase** → uma ideia, por palavras tuas\n**Citação** → palavras exatas, **entre aspas**",
+   "fala": "Quatro formas de usar o texto de outros, que se confundem. O resumo condensa um texto, mantendo as ideias principais pela ordem, em cerca de um quarto. A síntese junta vários textos, organizados por temas. A paráfrase reescreve uma ideia por palavras tuas. E a citação reproduz as palavras exatas, entre aspas.",
+   "inicio": 55.78,
+   "fim": 74.46,
    "frases": [
     [
-     23.68,
-     29.04
+     55.78,
+     58.62
     ],
     [
-     29.29,
-     32.68
+     58.87,
+     63.57
     ],
     [
-     32.93,
-     37.18
+     63.82,
+     67.06
+    ],
+    [
+     67.31,
+     70.08
+    ],
+    [
+     70.33,
+     73.76
     ]
    ]
   },
   {
-   "titulo": "Planificar e textualizar",
-   "corpo": "- **Introdução**: tema\n- **Desenvolvimento**: um parágrafo por ideia\n- **Conclusão**: retomar, sem nada novo\n\nConectores: além disso · contudo · por isso · em suma",
-   "fala": "Para escrever, começa por planificar: objetivo, leitor e um esquema. Depois textualiza: uma introdução que apresenta o tema, um parágrafo por ideia no desenvolvimento, e uma conclusão que retoma o essencial sem informação nova. Liga as ideias com conectores, como além disso, contudo, por isso, e em suma.",
-   "inicio": 37.88,
-   "fim": 56.54,
+   "titulo": "As regras do resumo",
+   "corpo": "- Ideias **principais**; elimina exemplos e pormenores\n- **Ordem** do original\n- **Palavras tuas**, texto corrido\n- **3.ª pessoa**: \"O texto explica…\"\n- **Sem opiniões**",
+   "fala": "As regras do resumo. Fica só com as ideias principais, normalmente uma por parágrafo, e elimina os exemplos, as repetições e os pormenores. Respeita a ordem do original. Escreve por palavras tuas, em texto corrido. Usa a terceira pessoa: o texto explica que. E não acrescentes opiniões tuas.",
+   "inicio": 74.46,
+   "fim": 94.0,
    "frases": [
     [
-     37.88,
-     40.41
+     74.46,
+     75.96
     ],
     [
-     40.66,
-     42.76
+     76.21,
+     82.54
     ],
     [
-     43.01,
-     44.47
+     82.79,
+     84.5
     ],
     [
-     44.72,
-     51.07
+     84.75,
+     87.58
     ],
     [
-     51.32,
-     55.84
+     87.83,
+     89.41
+    ],
+    [
+     89.66,
+     91.15
+    ],
+    [
+     91.4,
+     93.3
     ]
    ]
   },
   {
-   "titulo": "Rever",
-   "corpo": "- Cumpre o objetivo?\n- Frases com mais de 30 palavras?\n- Ortografia e pontuação\n- Ler em **voz alta**",
-   "fala": "Por fim, revê. O texto cumpre o objetivo? Há frases longas demais? Está bem escrito? A melhor dica é ler em voz alta: onde tropeças, há um problema.",
-   "inicio": 56.54,
-   "fim": 68.52,
+   "titulo": "Plágio",
+   "corpo": "Palavras exatas → **aspas + fonte**\nIdeia por palavras tuas → **fonte**\nConhecimento comum → sem fonte\n\nSem fonte = **plágio** (falta grave)",
+   "fala": "Usar ideias ou palavras de outros sem indicar a fonte é plágio, e no ensino superior é uma falta grave. Se usas as palavras exatas, põe aspas e a fonte. Se usas a ideia por palavras tuas, indica a fonte. Só o conhecimento comum dispensa fonte. E quanto aos textos gerados por inteligência artificial, segue as regras do professor.",
+   "inicio": 94.0,
+   "fim": 113.83,
    "frases": [
     [
-     56.54,
-     57.88
+     94.0,
+     99.36
     ],
     [
-     58.13,
-     59.8
+     99.61,
+     102.81
     ],
     [
-     60.05,
-     61.69
+     103.06,
+     106.1
     ],
     [
-     61.94,
-     63.19
+     106.35,
+     108.46
     ],
     [
-     63.44,
-     65.63
+     108.71,
+     113.13
+    ]
+   ]
+  },
+  {
+   "titulo": "Escrever em 3 fases",
+   "corpo": "1. **Planificar** → objetivo, destinatário, ideias, plano\n2. **Textualizar** → escrever sem parar a corrigir\n3. **Rever** → deixar arrefecer, reler, ler **em voz alta**",
+   "fala": "Os bons escritores não escrevem melhor à primeira: reescrevem mais. Planifica: objetivo, destinatário, lista de ideias, e um plano. Dez minutos de plano poupam uma hora de reescrita. Depois escreve, sem parar a corrigir. E no fim revê, de preferência no dia seguinte. Ler o texto em voz alta é um truque excelente: tropeças onde a frase está mal construída.",
+   "inicio": 113.83,
+   "fim": 137.09,
+   "frases": [
+    [
+     113.83,
+     116.32
     ],
     [
-     65.88,
-     67.82
+     116.57,
+     118.01
+    ],
+    [
+     118.26,
+     119.46
+    ],
+    [
+     119.71,
+     122.85
+    ],
+    [
+     123.1,
+     125.6
+    ],
+    [
+     125.85,
+     128.16
+    ],
+    [
+     128.41,
+     131.01
+    ],
+    [
+     131.26,
+     133.62
+    ],
+    [
+     133.87,
+     136.39
+    ]
+   ]
+  },
+  {
+   "titulo": "O parágrafo",
+   "corpo": "- **Frase-tópico** → a ideia principal\n- **Desenvolvimento** → explicar, exemplificar\n- **Ligação** ao seguinte\n\n**Uma ideia** por parágrafo · 3 a 6 frases",
+   "fala": "O parágrafo é a unidade de base de um texto. Começa normalmente com a frase-tópico, que diz a ideia principal. Seguem-se frases que a explicam e exemplificam. E termina com uma ligação ao parágrafo seguinte. Uma ideia por parágrafo, com três a seis frases.",
+   "inicio": 137.09,
+   "fim": 152.71,
+   "frases": [
+    [
+     137.09,
+     139.44
+    ],
+    [
+     139.69,
+     143.46
+    ],
+    [
+     143.71,
+     146.24
+    ],
+    [
+     146.49,
+     148.92
+    ],
+    [
+     149.17,
+     152.01
+    ]
+   ]
+  },
+  {
+   "titulo": "Coesão: conectores",
+   "corpo": "- Adição → além disso\n- Oposição → **no entanto**, **embora**\n- Causa → **uma vez que**, devido a\n- Consequência → **por isso**, portanto\n- Conclusão → **em suma**",
+   "fala": "A coesão são os mecanismos que ligam o texto, e os principais são os conectores. Além disso, para acrescentar. No entanto e embora, para opor. Uma vez que e devido a, para a causa. Por isso e portanto, para a consequência. E em suma, para concluir. Sem eles, um texto é uma lista de frases soltas.",
+   "inicio": 152.71,
+   "fim": 171.77,
+   "frases": [
+    [
+     152.71,
+     156.78
+    ],
+    [
+     157.03,
+     158.82
+    ],
+    [
+     159.07,
+     160.93
+    ],
+    [
+     161.18,
+     163.4
+    ],
+    [
+     163.65,
+     165.87
+    ],
+    [
+     166.12,
+     167.92
+    ],
+    [
+     168.17,
+     171.07
+    ]
+   ]
+  },
+  {
+   "titulo": "Embora e caso: conjuntivo",
+   "corpo": "✗ *Embora o sistema **é** antigo…*\n✓ *Embora o sistema **seja** antigo…*\n\n✗ *Caso **tens** dúvidas…*\n✓ *Caso **tenhas** dúvidas…*",
+   "fala": "Atenção a um pormenor de gramática do português europeu. Embora e caso exigem o modo conjuntivo. Diz embora o sistema seja antigo, e não embora o sistema é antigo. Diz caso tenhas dúvidas, e não caso tens dúvidas. É um erro frequente, e muito penalizado nos textos formais.",
+   "inicio": 171.77,
+   "fim": 188.66,
+   "frases": [
+    [
+     171.77,
+     174.56
+    ],
+    [
+     174.81,
+     177.11
+    ],
+    [
+     177.36,
+     180.97
+    ],
+    [
+     181.22,
+     184.29
+    ],
+    [
+     184.54,
+     187.96
     ]
    ]
   },
   {
    "titulo": "Clareza",
-   "corpo": "✗ Procedeu-se à realização da instalação do software\n\n✓ **O técnico instalou o software.**",
-   "fala": "E lembra-te da regra de ouro: uma ideia por frase, ordem direta, palavras simples. Procedeu-se à realização da instalação do software diz o mesmo que o técnico instalou o software, só que pior. Bom trabalho!",
-   "inicio": 68.52,
-   "fim": 80.91,
+   "corpo": "- **Frases curtas** (até 25–30 palavras)\n- **Voz ativa**: \"A direção decidiu…\"\n- **Verbos**, não nominalizações\n  ✗ \"Procedeu-se à realização da instalação\"\n  ✓ \"Instalámos\"\n- Cortar \"**a nível de**\", \"basicamente\"\n- **Números** em vez de \"muitos\"",
+   "fala": "Regras práticas de clareza. Frases curtas. Voz ativa: a direção decidiu, em vez de foi decidido pela direção. Verbos em vez de nominalizações: instalámos, em vez de procedeu-se à realização da instalação. Corta o que não acrescenta, como a nível de e basicamente. E usa números em vez de vaguezas: trinta e sete utilizadores, em vez de muitos.",
+   "inicio": 188.66,
+   "fim": 212.24,
    "frases": [
     [
-     68.52,
-     70.19
+     188.66,
+     190.49
     ],
     [
-     70.44,
-     73.67
+     190.74,
+     192.08
     ],
     [
-     73.92,
-     79.48
+     192.33,
+     193.5
     ],
     [
-     79.73,
-     80.91
+     193.75,
+     197.1
+    ],
+    [
+     197.35,
+     199.53
+    ],
+    [
+     199.78,
+     203.0
+    ],
+    [
+     203.25,
+     206.24
+    ],
+    [
+     206.49,
+     208.63
+    ],
+    [
+     208.88,
+     211.54
+    ]
+   ]
+  },
+  {
+   "titulo": "O texto argumentativo",
+   "corpo": "1. **Introdução** + **tese**\n2. **Argumentos** (2–3) com exemplos\n3. **Contra-argumento** refutado\n4. **Conclusão** que retoma a tese",
+   "fala": "Muitos textos pedem que defendas uma posição. A estrutura clássica: uma introdução que apresenta o tema e a tua tese. Dois ou três argumentos, um por parágrafo, cada um com exemplos ou dados. Um contra-argumento, que reconheces e refutas, e que valoriza muito o texto. E uma conclusão que retoma a tese, reforçada.",
+   "inicio": 212.24,
+   "fim": 231.89,
+   "frases": [
+    [
+     212.24,
+     214.57
+    ],
+    [
+     214.82,
+     216.42
+    ],
+    [
+     216.67,
+     219.36
+    ],
+    [
+     219.61,
+     223.67
+    ],
+    [
+     223.92,
+     228.26
+    ],
+    [
+     228.51,
+     231.19
+    ]
+   ]
+  },
+  {
+   "titulo": "Exemplo de plano",
+   "corpo": "**Tese**: o modelo híbrido é o melhor\n**Arg. 1**: concentração, menos deslocações\n**Arg. 2**: presença ajuda a aprender\n**Contra**: \"as ferramentas digitais chegam\" → refutar\n**Conclusão**: 2–3 dias presenciais",
+   "fala": "Um exemplo de plano, sobre o teletrabalho. A tese: o modelo híbrido é o melhor equilíbrio. Primeiro argumento: o teletrabalho aumenta a concentração e poupa deslocações. Segundo: a presença ajuda os mais novos a aprender. Contra-argumento: as ferramentas digitais substituem a presença. Refutação: substituem a reunião, não a conversa informal. Conclusão: dois a três dias presenciais por semana.",
+   "inicio": 231.89,
+   "fim": 259.37,
+   "frases": [
+    [
+     231.89,
+     233.94
+    ],
+    [
+     234.19,
+     235.23
+    ],
+    [
+     235.48,
+     237.35
+    ],
+    [
+     237.6,
+     238.83
+    ],
+    [
+     239.08,
+     242.24
+    ],
+    [
+     242.49,
+     243.52
+    ],
+    [
+     243.77,
+     246.09
+    ],
+    [
+     246.34,
+     247.53
+    ],
+    [
+     247.78,
+     250.24
+    ],
+    [
+     250.49,
+     251.57
+    ],
+    [
+     251.82,
+     254.57
+    ],
+    [
+     254.82,
+     256.06
+    ],
+    [
+     256.31,
+     258.67
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Leitura **ativa** em 3 fases\n- Resumo: um texto, ordem, palavras tuas, ¼\n- **Fontes** sempre\n- Planificar → textualizar → **rever**\n- Conectores · conjuntivo · clareza\n- Tese → argumentos → contra → conclusão",
+   "fala": "Resumindo. Lê de forma ativa, em três fases. Resume um texto pela ordem, por palavras tuas. Indica sempre as fontes. Escreve em três fases: planificar, textualizar e rever. Liga as ideias com conectores, e usa o conjuntivo depois de embora. Escreve com clareza. E num texto argumentativo, defende uma tese com argumentos. No texto tens um resumo resolvido passo a passo. Até à próxima!",
+   "inicio": 259.37,
+   "fim": 285.64,
+   "frases": [
+    [
+     259.37,
+     260.46
+    ],
+    [
+     260.71,
+     262.95
+    ],
+    [
+     263.2,
+     266.16
+    ],
+    [
+     266.41,
+     268.01
+    ],
+    [
+     268.26,
+     269.73
+    ],
+    [
+     269.98,
+     271.99
+    ],
+    [
+     272.24,
+     275.97
+    ],
+    [
+     276.22,
+     277.64
+    ],
+    [
+     277.89,
+     281.26
+    ],
+    [
+     281.51,
+     284.11
+    ],
+    [
+     284.36,
+     285.64
     ]
    ]
   }
  ],
- "origem": "ae6ec5b2e4f15ccf54ac8f954da3042c25fdb665"
+ "origem": "c7b27d52cc7209940bc06fe44867ba0c9accf516"
 }

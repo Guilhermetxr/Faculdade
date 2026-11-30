@@ -2,33 +2,73 @@
  "cenas": [
   {
    "titulo": "Protocolo empresarial",
-   "corpo": "Módulo 6 · Aula 9\n\n- Formas de tratamento\n- Cumprimentos e apresentações\n- Reuniões e comunicação",
-   "fala": "Olá! Esta é a última aula da cadeira. Vamos falar de protocolo: as regras de comportamento nas situações formais. Em Portugal há costumes diferentes dos do Brasil, e vale a pena conhecê-los."
+   "corpo": "Módulo 6 · Aula 9\n\n- Protocolo e etiqueta\n- Formas de tratamento\n- Cumprimentos e apresentações\n- Reuniões e refeições\n- Telefone, e-mail e imagem digital",
+   "fala": "Olá, e bem-vindo à última aula de Técnicas de Expressão e Comunicação! Hoje falamos de protocolo empresarial: as regras de comportamento nas situações profissionais. Para quem chega de outro país, conhecer as normas locais é uma forma de respeito, e facilita muito a integração."
   },
   {
-   "titulo": "Formas de tratamento",
-   "corpo": "| | |\n|---|---|\n| Licenciado | **Senhor Doutor** |\n| Engenheiro | **Senhor Engenheiro** |\n| Professor | **Senhor Professor** |\n| Altas entidades | **Vossa Excelência** |",
-   "fala": "Portugal usa muito os títulos. Um licenciado é tratado por senhor doutor, um engenheiro por senhor engenheiro. Na faculdade, trata os professores por professor ou professora. E para altas entidades, como um presidente de câmara, usa-se Vossa Excelência."
+   "titulo": "Protocolo e etiqueta",
+   "corpo": "**Protocolo** → regras formais (cerimónias, precedências)\n**Etiqueta** → cortesia do dia a dia\n\nAs primeiras impressões formam-se em **segundos**",
+   "fala": "O protocolo são as regras formais: quem se senta onde, por que ordem se fala, como se tratam as autoridades. A etiqueta é a cortesia do dia a dia. E porque importam? Porque as primeiras impressões formam-se em segundos. Um técnico excelente que trata um cliente por você e atende o telemóvel na reunião deixa uma impressão difícil de apagar."
   },
   {
-   "titulo": "Cumprimentar e apresentar",
-   "corpo": "- **Aperto de mão** firme, com olhar\n- Quem estende a mão: o de **maior** hierarquia\n- Apresenta-se o de **menor** ao de **maior**",
-   "fala": "No contexto profissional, cumprimenta-se com um aperto de mão firme e breve, olhando nos olhos. Os beijinhos ficam para contextos de confiança. Quem estende a mão é a pessoa de maior hierarquia. E ao apresentar duas pessoas, apresenta-se a de menor hierarquia à de maior."
+   "titulo": "Os títulos em Portugal",
+   "corpo": "- Licenciado → **Senhor Doutor** (Dr.)\n- Engenheiro → **Senhor Engenheiro** (Eng.)\n- Professor → **Senhor Professor**\n- Altas entidades → **Vossa Excelência**",
+   "fala": "Portugal usa muito os títulos académicos e profissionais. Um licenciado é tratado por senhor doutor. Um engenheiro, por senhor engenheiro. Um professor, por senhor professor. E as altas entidades, como ministros e presidentes de câmara, por Vossa Excelência. Na faculdade, trata os professores por professor ou professora."
+  },
+  {
+   "titulo": "Notas para quem vem do Brasil",
+   "corpo": "- \"Doutor\" para **qualquer licenciado**\n- Evita o **\"você\"** com superiores\n- O **tu** com superiores: espera o convite\n- Na dúvida: **título** ou **\"Pode ajudar-me?\"**",
+   "fala": "Algumas notas para ti. Em Portugal, doutor é usado para qualquer licenciado, e não só para médicos e advogados. Evita o você com superiores, professores e clientes. Com superiores, espera que sejam eles a propor o tu. E na dúvida, usa o título, ou o verbo na terceira pessoa: pode ajudar-me? Ninguém se ofende por ser tratado com deferência a mais."
+  },
+  {
+   "titulo": "Cumprimentar",
+   "corpo": "- Profissional → **aperto de mão** firme, olhar nos olhos\n- Social → dois beijinhos\n- Quem estende a mão: **maior hierarquia** ou anfitrião",
+   "fala": "Em contexto profissional, o cumprimento é o aperto de mão: firme, breve, com contacto visual. Os dois beijinhos ficam para os contextos sociais e de confiança. E quem estende a mão primeiro é a pessoa de maior hierarquia, ou o anfitrião."
+  },
+  {
+   "titulo": "Apresentar pessoas",
+   "corpo": "Apresenta-se…\n- o **menor** ao **maior** (hierarquia)\n- o mais **novo** ao mais **velho**\n- o da **casa** ao **convidado**\n\n*\"Senhor Engenheiro Costa, apresento-lhe a Ana Silva, a nossa nova estagiária.\"*",
+   "fala": "Ao apresentar pessoas, apresenta-se a de menor hierarquia à de maior, o mais novo ao mais velho, e o colega da casa ao convidado. Senhor engenheiro Costa, apresento-lhe a Ana Silva, a nossa nova estagiária. E acrescenta uma informação que ajude a conversa a começar."
+  },
+  {
+   "titulo": "A tua apresentação de 30 segundos",
+   "corpo": "**Nome** → **o que fazes** → **o que procuras**\n\n*\"Chamo-me Ana Silva, sou estudante do CTeSP em Informática em Mirandela, e interessa-me a área de redes. Estou à procura de estágio.\"*",
+   "fala": "Em eventos e feiras de emprego vais ter de te apresentar muitas vezes. Prepara uma apresentação de trinta segundos: o teu nome, o que fazes ou estudas, e o que te interessa ou procuras. Chamo-me Ana Silva, sou estudante do CTeSP em Informática em Mirandela, interessa-me a área de redes, e estou à procura de estágio."
   },
   {
    "titulo": "Reuniões",
-   "corpo": "- Chegar **5 minutos antes**\n- Ordem de trabalhos lida\n- Telemóvel em silêncio\n- Convidado de honra **à direita** do anfitrião",
-   "fala": "Nas reuniões, chega cinco minutos antes, com a ordem de trabalhos lida e o telemóvel em silêncio. Fala na tua vez e não interrompas. À mesa, o convidado mais importante fica à direita do anfitrião."
+   "corpo": "- Chegar **5 minutos antes**\n- Ordem de trabalhos **lida**\n- Telemóvel **guardado**\n- Convidado de honra à **direita** do anfitrião\n- Decisões e responsáveis **registados**",
+   "fala": "Nas reuniões, chega cinco minutos antes, com a ordem de trabalhos lida. O telemóvel fica em silêncio e guardado. O convidado de honra senta-se à direita do anfitrião. Fala na tua vez, de forma breve. E no fim, as decisões e os responsáveis ficam registados. Se fores tu a organizar, envia um resumo nas vinte e quatro horas seguintes."
   },
   {
-   "titulo": "Telefone e e-mail",
-   "corpo": "- **Bom dia, fala João Pereira, da empresa X.**\n- E-mail: assunto · saudação · texto curto · assinatura\n- Responder em 24 a 48 horas",
-   "fala": "Ao telefone, identifica-te logo: bom dia, fala João Pereira, da empresa X. No e-mail, assunto claro, saudação, texto curto e assinatura completa. E responde em vinte e quatro a quarenta e oito horas, nem que seja para dizer que vais tratar do assunto."
+   "titulo": "Refeições de negócios",
+   "corpo": "- Quem **convida, paga**\n- Esperar pelo anfitrião\n- Talheres de **fora para dentro**\n- Negócios **depois** do prato principal\n- Sem telemóvel na mesa",
+   "fala": "Numa refeição de negócios, quem convida paga. Espera que o anfitrião se sente e comece a comer. Os talheres usam-se de fora para dentro. Em Portugal, os negócios costumam abordar-se só depois do prato principal: a refeição é também um momento de relação. E o telemóvel não vai para a mesa."
   },
   {
-   "titulo": "Fim da cadeira",
-   "corpo": "- Exame: 50%\n- Trabalhos práticos: 50%\n\nRevê os módulos 4 e 5",
-   "fala": "E com isto terminaste as aulas de Técnicas de Expressão e Comunicação. A avaliação tem um exame e um portefólio de trabalhos práticos, cada um com metade da nota. Revê bem a ortografia e os textos administrativos, que são o que mais conta. Parabéns, e bom trabalho!"
+   "titulo": "Telefone e mensagens",
+   "corpo": "**Atender**: *\"NordSoft, bom dia, fala Ana Silva. Em que posso ajudar?\"*\n\n**Mensagens**: curtas mas educadas · respeitar **horários** · sem áudios longos",
+   "fala": "Ao telefone, identifica-te logo: NordSoft, bom dia, fala Ana Silva, em que posso ajudar? Se tiveres de transferir, pede autorização. Nas mensagens de trabalho, sê breve mas educado, respeita os horários, sem mensagens à noite nem ao fim de semana, salvo urgência, e evita áudios longos."
+  },
+  {
+   "titulo": "E-mail e assinatura",
+   "corpo": "Assunto · saudação · texto curto · despedida\n\n```\nAna Silva\nEstagiária · Departamento de Informática\nNordSoft, Lda. · Bragança\n+351 912 345 678\n```\n\nResponder em **24–48 h**",
+   "fala": "Num email, assunto claro, saudação adequada, texto curto, e despedida. E uma assinatura profissional: nome, função, organização e contactos, sem frases motivacionais nem imagens pesadas. Responde em vinte e quatro a quarenta e oito horas, nem que seja para dizer que vais tratar do assunto."
+  },
+  {
+   "titulo": "A tua imagem digital",
+   "corpo": "Quem recruta **procura-te** na internet\n\n- **LinkedIn** completo, foto profissional\n- **GitHub** organizado, com README\n- Redes sociais: **privacidade**",
+   "fala": "Antes de uma entrevista, quem recruta procura-te muitas vezes na internet. Cuida da tua pegada digital. Um perfil de LinkedIn completo, com fotografia profissional. Um GitHub organizado, com a explicação de cada projeto. E revê a privacidade das tuas redes sociais pessoais."
+  },
+  {
+   "titulo": "Gafes a evitar",
+   "corpo": "✗ \"Oi, você pode me ajudar?\" → ✓ \"Bom dia, Professor. Pode ajudar-me?\"\n✗ Chegar atrasado sem avisar\n✗ Dois beijinhos ao chefe → ✓ aperto de mão\n✗ \"Olá, tudo bem?\" num e-mail formal",
+   "fala": "Algumas gafes comuns de quem chega a Portugal. Oi, você pode me ajudar, em vez de bom dia, professor, pode ajudar-me. Chegar atrasado sem avisar. Dar dois beijinhos a um superior, quando o aperto de mão é a regra. E começar um email formal com olá, tudo bem. Ninguém espera que saibas tudo no primeiro dia, mas mostrar que conheces as normas ajuda muito."
+  },
+  {
+   "titulo": "Resumo e despedida",
+   "corpo": "- Títulos · V. Ex.ª · sem \"você\"\n- Aperto de mão · menor ao maior\n- Pontualidade · telemóvel guardado\n- Identificar-te ao telefone · assinatura\n- LinkedIn e GitHub cuidados",
+   "fala": "Resumindo. Usa os títulos e evita o você. Cumprimenta com aperto de mão, e apresenta o menor ao maior. Sê pontual e guarda o telemóvel. Identifica-te ao telefone e usa uma assinatura profissional. E cuida da tua imagem digital. Com isto terminámos Técnicas de Expressão e Comunicação, e todo o primeiro semestre. Parabéns pelo caminho até aqui, e boa chegada a Mirandela!"
   }
  ]
 }

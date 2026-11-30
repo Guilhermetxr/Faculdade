@@ -3,15 +3,15 @@
 // Gerado a partir da ficha ECTS (conteúdo detalhado); rever com o material das aulas.
 
 const aulas = [
-  { id: 't01-comunicacao', m: 1, titulo: 'Linguagem e comunicação', min: 11, video: true },
-  { id: 't02-figuras-retorica', m: 1, titulo: 'Figuras de retórica', min: 9, video: true },
-  { id: 't03-oficina-leitura-escrita', m: 2, titulo: 'Oficina de leitura e de escrita', min: 13, video: true },
-  { id: 't04-expressao-nao-verbal', m: 3, titulo: 'Expressão não verbal e apresentações orais', min: 11, video: true },
-  { id: 't05-acordo-acentuacao', m: 4, titulo: 'Acordo Ortográfico, acentuação e português de Portugal', min: 14, video: true },
-  { id: 't06-pontuacao-problemas', m: 4, titulo: 'Pontuação e problemas críticos da língua', min: 12, video: true },
-  { id: 't07-ata-carta-circular-comunicado', m: 5, titulo: 'Ata, carta, circular e comunicado', min: 13, video: true },
-  { id: 't08-cv-relatorio-regulamento', m: 5, titulo: 'Currículo, relatório e regulamento', min: 13, video: true },
-  { id: 't09-protocolo', m: 6, titulo: 'Protocolo empresarial', min: 11, video: true },
+  { id: 't01-comunicacao', m: 1, titulo: 'Linguagem e comunicação', min: 50, video: true },
+  { id: 't02-figuras-retorica', m: 1, titulo: 'Figuras de retórica', min: 45, video: true },
+  { id: 't03-oficina-leitura-escrita', m: 2, titulo: 'Oficina de leitura e de escrita', min: 50, video: true },
+  { id: 't04-expressao-nao-verbal', m: 3, titulo: 'Expressão não verbal e apresentações orais', min: 50, video: true },
+  { id: 't05-acordo-acentuacao', m: 4, titulo: 'Acordo Ortográfico, acentuação e português de Portugal', min: 50, video: true },
+  { id: 't06-pontuacao-problemas', m: 4, titulo: 'Pontuação e problemas críticos da língua', min: 45, video: true },
+  { id: 't07-ata-carta-circular-comunicado', m: 5, titulo: 'Ata, carta, circular e comunicado', min: 50, video: true },
+  { id: 't08-cv-relatorio-regulamento', m: 5, titulo: 'Currículo, relatório e regulamento', min: 45, video: true },
+  { id: 't09-protocolo', m: 6, titulo: 'Protocolo empresarial', min: 45, video: true },
 ]
 
 const questoes = [
