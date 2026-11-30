@@ -1,148 +1,549 @@
 {
- "duracao": 83.99,
+ "duracao": 312.3,
  "cenas": [
   {
-   "titulo": "Cultura e gestão da mudança",
-   "corpo": "Módulo 6 · Aula 9\n\n- Os níveis da cultura\n- Fatores de mudança\n- Lewin e Kotter\n- Resistência à mudança",
-   "fala": "Olá! Nesta aula vamos falar da cultura organizacional, aquilo a que muitos chamam a personalidade de uma empresa, e de como se gere a mudança.",
+   "titulo": "Cultura e mudança",
+   "corpo": "Módulo 6 · Aula 9\n\n- O que é a cultura organizacional\n- Os três níveis de Schein\n- Tipos de cultura e cultura nacional\n- Lewin e Kotter\n- A resistência à mudança",
+   "fala": "Olá! Hoje falamos de duas coisas profundamente ligadas: a cultura das organizações, aquilo que ninguém escreve mas toda a gente sabe, e a mudança, que é sempre, no fundo, uma mudança de cultura. Vamos ver os modelos de referência e o que fazer quando as pessoas resistem.",
    "inicio": 0.0,
-   "fim": 7.74,
+   "fim": 15.92,
    "frases": [
     [
      0.0,
-     0.86
+     0.87
     ],
     [
-     1.11,
-     7.04
+     1.12,
+     4.06
+    ],
+    [
+     4.31,
+     11.7
+    ],
+    [
+     11.95,
+     15.22
     ]
    ]
   },
   {
-   "titulo": "O icebergue de Schein",
-   "corpo": "1. **Artefactos**: o que se vê\n2. **Valores declarados**: o que se diz\n3. **Pressupostos básicos**: o que se acredita sem pensar",
-   "fala": "A cultura é o conjunto de valores e hábitos partilhados que define como se fazem as coisas aqui. Edgar Schein compara-a a um icebergue. À superfície estão os artefactos: o espaço, o vestuário, a linguagem. Depois, os valores declarados. E lá no fundo, os pressupostos básicos, crenças tão enraizadas que ninguém as questiona.",
-   "inicio": 7.74,
-   "fim": 27.35,
+   "titulo": "\"A forma como as coisas se fazem aqui\"",
+   "corpo": "- Tu ou senhor engenheiro?\n- Sair às 18h: normal ou mal visto?\n- Discordar do chefe numa reunião?\n- Erros: escondem-se ou discutem-se?",
+   "fala": "Quando começas numa organização nova, percebes depressa coisas que ninguém te explicou. Se as pessoas se tratam por tu ou por senhor engenheiro. Se é normal sair às seis da tarde. Se se pode discordar do chefe. Se os erros se escondem ou se discutem. Isto é cultura: os pressupostos, valores e comportamentos partilhados. É aprendida, partilhada, e muda devagar.",
+   "inicio": 15.92,
+   "fim": 38.21,
    "frases": [
     [
-     7.74,
-     12.1
+     15.92,
+     20.1
     ],
     [
-     12.35,
-     14.23
+     20.35,
+     22.86
     ],
     [
-     14.48,
-     16.45
+     23.11,
+     25.05
     ],
     [
-     16.7,
-     19.25
+     25.3,
+     26.96
     ],
     [
-     19.5,
-     21.61
+     27.21,
+     29.44
     ],
     [
-     21.86,
-     26.65
+     29.69,
+     31.06
+    ],
+    [
+     31.31,
+     34.53
+    ],
+    [
+     34.78,
+     37.51
     ]
    ]
   },
   {
-   "titulo": "Quando o discurso não bate certo",
-   "corpo": "Valor declarado: **\"valorizamos a inovação\"**\n\nPressuposto real: **\"errar é inaceitável\"**\n\n→ ninguém arrisca",
-   "fala": "Quando o que se diz não bate certo com o que se acredita, ganha sempre o pressuposto. Se uma empresa diz que valoriza a inovação mas castiga todos os erros, ninguém vai arriscar.",
-   "inicio": 27.35,
-   "fim": 36.68,
+   "titulo": "Os três níveis de Schein",
+   "corpo": "- **Artefactos** → o que se vê: espaço, roupa, rituais\n- **Valores declarados** → o que se diz\n- **Pressupostos básicos** → crenças inconscientes\n\nComo um **icebergue**",
+   "fala": "Edgar Schein comparou a cultura a um icebergue. À superfície, os artefactos: o que se vê, como o open space, a roupa informal, os rituais. Logo abaixo, os valores declarados: o que a organização diz que valoriza. E no fundo, os pressupostos básicos: crenças inconscientes, que ninguém discute.",
+   "inicio": 38.21,
+   "fim": 57.92,
    "frases": [
     [
-     27.35,
-     31.12
+     38.21,
+     40.52
     ],
     [
-     31.37,
-     35.98
+     40.77,
+     42.78
+    ],
+    [
+     43.03,
+     47.11
+    ],
+    [
+     47.36,
+     49.57
+    ],
+    [
+     49.82,
+     51.94
+    ],
+    [
+     52.19,
+     54.54
+    ],
+    [
+     54.79,
+     57.22
     ]
    ]
   },
   {
-   "titulo": "Porque mudam as organizações",
-   "corpo": "- **Externos**: tecnologia, leis, concorrência, crises\n- **Internos**: nova estratégia, nova gestão, crescimento",
-   "fala": "A mudança pode vir de fora, como uma nova tecnologia, uma nova lei ou uma crise, ou de dentro, como uma nova estratégia ou uma nova administração. A pandemia obrigou milhares de empresas a passar ao teletrabalho numa semana.",
-   "inicio": 36.68,
-   "fim": 49.1,
+   "titulo": "Os pressupostos mandam",
+   "corpo": "Diz: \"erros são oportunidades de aprender\"\nFaz: quem erra é afastado dos projetos\n\n→ pressuposto real: **\"errar é perigoso\"**\n→ as pessoas **escondem** os erros",
+   "fala": "O nível mais importante é o mais profundo. Quando os valores declarados contradizem os pressupostos, ganham os pressupostos. Uma empresa diz que os erros são oportunidades de aprender, mas afasta dos projetos quem erra. O pressuposto real é que errar é perigoso. E as pessoas vão esconder os erros.",
+   "inicio": 57.92,
+   "fim": 74.51,
    "frases": [
     [
-     36.68,
-     44.65
+     57.92,
+     60.31
     ],
     [
-     44.9,
-     48.4
+     60.56,
+     64.37
+    ],
+    [
+     64.62,
+     68.97
+    ],
+    [
+     69.22,
+     71.58
+    ],
+    [
+     71.83,
+     73.81
     ]
    ]
   },
   {
-   "titulo": "Lewin e Kotter",
-   "corpo": "**Lewin**: descongelar → mudar → recongelar\n\n**Kotter**: urgência · coligação · visão · comunicar · remover obstáculos · vitórias rápidas · consolidar · ancorar",
-   "fala": "Kurt Lewin propôs três fases: descongelar, criando a necessidade de mudar; mudar, com formação e apoio; e recongelar, para não se voltar atrás. John Kotter detalhou o processo em oito passos, que começam por criar um sentido de urgência e acabam por ancorar a mudança na cultura.",
-   "inicio": 49.1,
-   "fim": 66.31,
+   "titulo": "Como se transmite",
+   "corpo": "- Histórias\n- Rituais e cerimónias\n- Símbolos\n- Linguagem\n- **O comportamento dos líderes**",
+   "fala": "A cultura transmite-se por histórias, rituais, símbolos e linguagem. Mas o sinal mais forte de todos é o comportamento dos líderes: o que fazem, premeiam, toleram e castigam. Os valores não se transmitem pelo que se diz, mas pelo que se faz.",
+   "inicio": 74.51,
+   "fim": 89.49,
    "frases": [
     [
-     49.1,
-     51.02
+     74.51,
+     78.48
     ],
     [
-     51.27,
-     53.63
+     78.73,
+     82.09
     ],
     [
-     53.88,
-     56.28
+     82.34,
+     85.2
     ],
     [
-     56.53,
-     58.91
-    ],
-    [
-     59.16,
-     65.61
+     85.45,
+     88.79
     ]
    ]
   },
   {
-   "titulo": "Resistência à mudança",
-   "corpo": "**Causas**: medo, hábito, falta de informação, interesses\n\n**Respostas**: comunicar, envolver, apoiar, negociar",
-   "fala": "A resistência à mudança é normal. Nasce do medo do desconhecido, do hábito, da falta de informação, ou de interesses afetados. Reduz-se comunicando, envolvendo as pessoas, dando formação e negociando. Ao introduzir um novo sistema informático, envolver os utilizadores na escolha faz toda a diferença. Bom estudo!",
-   "inicio": 66.31,
-   "fim": 83.99,
+   "titulo": "Tipos de cultura",
+   "corpo": "| | Interno | Externo |\n|---|---|---|\n| **Flexível** | Clã | Adhocracia |\n| **Estável** | Hierarquia | Mercado |",
+   "fala": "Cameron e Quinn classificaram as culturas em quatro tipos. O clã, como uma família, com colaboração e lealdade. A adhocracia, com inovação e risco, típica das empresas tecnológicas. A hierarquia, com regras e previsibilidade, como a administração pública. E o mercado, com competição e resultados. Nenhum é melhor em absoluto: uma central nuclear precisa de hierarquia; uma startup morre com ela.",
+   "inicio": 89.49,
+   "fim": 115.71,
    "frases": [
     [
-     66.31,
-     68.09
+     89.49,
+     92.52
     ],
     [
-     68.34,
-     73.52
+     92.77,
+     95.99
     ],
     [
-     73.77,
-     77.73
+     96.24,
+     100.78
     ],
     [
-     77.98,
-     82.67
+     101.03,
+     105.49
     ],
     [
-     82.92,
-     83.99
+     105.74,
+     108.44
+    ],
+    [
+     108.69,
+     110.29
+    ],
+    [
+     110.54,
+     112.98
+    ],
+    [
+     113.23,
+     115.01
+    ]
+   ]
+  },
+  {
+   "titulo": "Cultura nacional: Hofstede",
+   "corpo": "Portugal:\n- Distância ao poder **relativamente alta**\n- Mais **coletivista**\n- Aversão à incerteza **muito alta**\n- Mais \"feminina\": consenso\n\n⚠ médias de países, não pessoas",
+   "fala": "A cultura de uma organização está inserida na do país. Hofstede comparou dezenas de países. Portugal tem uma distância ao poder relativamente alta, com respeito pelos títulos. É mais coletivista do que a média europeia. Tem uma aversão à incerteza muito alta: gosta de regras e segurança. E valoriza o consenso. Brasil e Portugal partilham a língua, mas não toda a cultura. Lembra-te só que são médias, não pessoas.",
+   "inicio": 115.71,
+   "fim": 140.83,
+   "frases": [
+    [
+     115.71,
+     118.7
+    ],
+    [
+     118.95,
+     120.94
+    ],
+    [
+     121.19,
+     125.34
+    ],
+    [
+     125.59,
+     127.98
+    ],
+    [
+     128.23,
+     130.39
+    ],
+    [
+     130.64,
+     132.43
+    ],
+    [
+     132.68,
+     134.25
+    ],
+    [
+     134.5,
+     137.65
+    ],
+    [
+     137.9,
+     140.13
+    ]
+   ]
+  },
+  {
+   "titulo": "Fatores de mudança",
+   "corpo": "**Externos**: tecnologia, concorrência, leis, clientes, crises\n\n**Internos**: nova estratégia, crescimento, desempenho, fusões\n\nNovo ERP = projeto de **mudança**, não só técnico",
+   "fala": "As organizações mudam por fatores externos, como novas tecnologias, leis ou crises, e internos, como uma nova estratégia ou o crescimento. E em informática estás no centro disto. Implementar um novo sistema numa empresa não é um projeto técnico, é um projeto de mudança. A maior parte dos sistemas que falham, falham porque as pessoas não os adotaram.",
+   "inicio": 140.83,
+   "fim": 160.0,
+   "frases": [
+    [
+     140.83,
+     148.09
+    ],
+    [
+     148.34,
+     150.7
+    ],
+    [
+     150.95,
+     155.37
+    ],
+    [
+     155.62,
+     159.3
+    ]
+   ]
+  },
+  {
+   "titulo": "Lewin: três fases",
+   "corpo": "1. **Descongelar** → criar a perceção de que é **necessário**\n2. **Mudar** → implementar, com formação e apoio\n3. **Recongelar** → consolidar, para não voltar atrás",
+   "fala": "Kurt Lewin propôs três fases. Descongelar: criar a perceção de que a mudança é necessária, porque sem isso ninguém sai da zona de conforto. Mudar: implementar, com formação e apoio. E recongelar: consolidar, integrando a mudança nas regras e na cultura, para não se voltar ao antigo. Por exemplo, desligar o sistema antigo.",
+   "inicio": 160.0,
+   "fim": 180.93,
+   "frases": [
+    [
+     160.0,
+     161.89
+    ],
+    [
+     162.14,
+     163.27
+    ],
+    [
+     163.52,
+     167.84
+    ],
+    [
+     168.09,
+     169.09
+    ],
+    [
+     169.34,
+     171.62
+    ],
+    [
+     171.87,
+     173.11
+    ],
+    [
+     173.36,
+     177.79
+    ],
+    [
+     178.04,
+     180.23
+    ]
+   ]
+  },
+  {
+   "titulo": "Campo de forças",
+   "corpo": "**Impulsionadoras** → ← **Restritivas**\n\nPara mudar:\n- aumentar as impulsionadoras\n- **reduzir as restritivas** (mais eficaz)",
+   "fala": "Lewin explicava a mudança com um campo de forças. Há forças que empurram para a mudança e forças que a travam. A situação fica estável quando se equilibram. Para mudar, podes aumentar as que empurram, ou reduzir as que travam. A segunda é geralmente mais eficaz: aumentar a pressão tende a aumentar também a resistência.",
+   "inicio": 180.93,
+   "fim": 199.78,
+   "frases": [
+    [
+     180.93,
+     183.71
+    ],
+    [
+     183.96,
+     187.05
+    ],
+    [
+     187.3,
+     189.76
+    ],
+    [
+     190.01,
+     193.47
+    ],
+    [
+     193.72,
+     195.83
+    ],
+    [
+     196.08,
+     199.08
+    ]
+   ]
+  },
+  {
+   "titulo": "Os 8 passos de Kotter",
+   "corpo": "1. Urgência\n2. Coligação\n3. Visão\n4. **Comunicar**\n5. Remover obstáculos\n6. Vitórias rápidas\n7. Consolidar\n8. Ancorar na cultura",
+   "fala": "John Kotter estudou dezenas de mudanças e propôs oito passos. Criar urgência. Formar uma coligação forte. Criar uma visão. Comunicá-la, repetidamente: é o erro mais comum. Remover obstáculos. Gerar vitórias rápidas. Consolidar sem declarar vitória cedo demais. E ancorar na cultura. Os primeiros quatro são o descongelar de Lewin, e o último o recongelar.",
+   "inicio": 199.78,
+   "fim": 224.94,
+   "frases": [
+    [
+     199.78,
+     203.03
+    ],
+    [
+     203.28,
+     204.59
+    ],
+    [
+     204.84,
+     206.63
+    ],
+    [
+     206.88,
+     208.12
+    ],
+    [
+     208.37,
+     210.32
+    ],
+    [
+     210.57,
+     212.03
+    ],
+    [
+     212.28,
+     213.9
+    ],
+    [
+     214.15,
+     215.99
+    ],
+    [
+     216.24,
+     218.73
+    ],
+    [
+     218.98,
+     220.46
+    ],
+    [
+     220.71,
+     224.24
+    ]
+   ]
+  },
+  {
+   "titulo": "Porque resistimos",
+   "corpo": "- **Interesse próprio** → vou perder algo\n- **Medo** do desconhecido\n- **Desconfiança**\n- **Avaliação diferente** (às vezes com razão!)\n- Hábito · pressão do grupo",
+   "fala": "As pessoas resistem, e não por maldade. Por interesse próprio: vou perder poder ou estatuto. Por medo do desconhecido. Por desconfiança: já ouvi promessas destas. Por acharem mesmo que a mudança é má ideia, e às vezes têm razão. Por hábito, e por pressão do grupo. Ouvir os resistentes é muitas vezes a melhor forma de melhorar a mudança.",
+   "inicio": 224.94,
+   "fim": 247.11,
+   "frases": [
+    [
+     224.94,
+     227.44
+    ],
+    [
+     227.69,
+     229.09
+    ],
+    [
+     229.34,
+     231.43
+    ],
+    [
+     231.68,
+     233.18
+    ],
+    [
+     233.43,
+     234.78
+    ],
+    [
+     235.03,
+     236.87
+    ],
+    [
+     237.12,
+     240.55
+    ],
+    [
+     240.8,
+     242.85
+    ],
+    [
+     243.1,
+     246.41
+    ]
+   ]
+  },
+  {
+   "titulo": "A curva da mudança",
+   "corpo": "Choque → resistência → exploração → aceitação\n\nO desempenho **baixa** antes de subir\n\n→ não desistir na quebra\n→ não ver as pessoas como \"do contra\"",
+   "fala": "Perante uma grande mudança, as pessoas passam por uma curva: choque e negação, resistência, exploração, e finalmente aceitação. O desempenho costuma baixar antes de subir. Saber isto evita dois erros: desistir da mudança na fase da quebra, e achar que as pessoas são do contra quando estão a passar por uma fase normal.",
+   "inicio": 247.11,
+   "fim": 265.6,
+   "frases": [
+    [
+     247.11,
+     250.25
+    ],
+    [
+     250.5,
+     254.66
+    ],
+    [
+     254.91,
+     257.14
+    ],
+    [
+     257.39,
+     259.31
+    ],
+    [
+     259.56,
+     264.9
+    ]
+   ]
+  },
+  {
+   "titulo": "Reduzir a resistência",
+   "corpo": "1. Educação e comunicação\n2. Participação e envolvimento\n3. Facilitação e apoio\n4. Negociação\n5. Manipulação e cooptação\n6. Coerção\n\n1–3: **preferíveis** · 5–6: último recurso",
+   "fala": "Kotter e Schlesinger propuseram seis estratégias. Educação e comunicação, quando falta informação. Participação, quando os resistentes têm conhecimento útil. Facilitação e apoio, quando há medo. Negociação, quando alguém vai perder e tem poder. E, como último recurso, manipulação e coerção, que destroem a confiança. As três primeiras são as preferíveis.",
+   "inicio": 265.6,
+   "fim": 288.57,
+   "frases": [
+    [
+     265.6,
+     268.27
+    ],
+    [
+     268.52,
+     271.62
+    ],
+    [
+     271.87,
+     275.0
+    ],
+    [
+     275.25,
+     277.61
+    ],
+    [
+     277.86,
+     280.88
+    ],
+    [
+     281.13,
+     285.26
+    ],
+    [
+     285.51,
+     287.87
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Cultura: artefactos · valores · **pressupostos**\n- Clã · adhocracia · hierarquia · mercado\n- Lewin: descongelar → mudar → recongelar\n- Kotter: 8 passos\n- Resistência: diagnosticar e comunicar",
+   "fala": "Resumindo. A cultura tem artefactos, valores e pressupostos, e são estes que mandam. Há culturas de clã, adhocracia, hierarquia e mercado. A mudança, segundo Lewin, é descongelar, mudar e recongelar, e Kotter dá oito passos. E a resistência diagnostica-se antes de se combater. No texto tens o caso de uma cooperativa agrícola que vai trocar o papel por um sistema informático. Até à próxima!",
+   "inicio": 288.57,
+   "fim": 312.3,
+   "frases": [
+    [
+     288.57,
+     289.61
+    ],
+    [
+     289.86,
+     294.23
+    ],
+    [
+     294.48,
+     297.99
+    ],
+    [
+     298.24,
+     303.05
+    ],
+    [
+     303.3,
+     305.99
+    ],
+    [
+     306.24,
+     310.79
+    ],
+    [
+     311.04,
+     312.3
     ]
    ]
   }
  ],
- "origem": "02af105cf1db74e48ec9f886e63608fbc4e42541"
+ "origem": "7d48e3cb46d7b1e5217570abd05d7b336ad72057"
 }

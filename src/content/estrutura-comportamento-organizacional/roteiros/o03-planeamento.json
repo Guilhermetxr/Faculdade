@@ -2,33 +2,78 @@
  "cenas": [
   {
    "titulo": "Missão, visão, objetivos e planos",
-   "corpo": "Módulo 2 · Aula 3\n\n- Missão, visão e valores\n- Objetivos SMART\n- Tipos de planos",
-   "fala": "Olá! Entramos no módulo do planeamento, a primeira função da gestão. Vamos ver a diferença entre missão e visão, como escrever bons objetivos, e que tipos de planos existem."
+   "corpo": "Módulo 2 · Aula 3\n\n- O que é planear\n- Missão, visão e valores\n- Objetivos SMART e a sua hierarquia\n- Tipos de planos\n- Vantagens e limites",
+   "fala": "Olá! Começamos o módulo do planeamento. Hoje vemos como uma organização define a sua identidade, com a missão, a visão e os valores, como transforma isso em objetivos que se podem medir, e que tipos de planos existem para os atingir."
   },
   {
-   "titulo": "Missão e visão",
-   "corpo": "- **Missão**: o que fazemos, para quem, porquê\n- **Visão**: o que queremos ser\n- **Valores**: como nos comportamos\n\n> Ser a referência em software para PME do Norte até 2030",
-   "fala": "A missão é a razão de ser da organização: o que faz, para quem e porquê. A visão é o futuro que quer alcançar, ambicioso e inspirador. E os valores são os princípios que guiam o comportamento. A frase no ecrã, ser a referência em software para PME do Norte até dois mil e trinta, é uma visão."
+   "titulo": "Planear",
+   "corpo": "> Decidir **antecipadamente** o quê, como, quando e quem\n\n1. Onde estamos? (SWOT)\n2. Onde queremos chegar? (objetivos)\n3. Como? (estratégia)\n4. Com quê e quando?\n5. Executar e controlar",
+   "fala": "Planear é decidir antecipadamente o que fazer, como, quando e por quem. É a primeira função da gestão, porque as outras dependem dela: não se organiza sem saber para quê, nem se controla sem ter com que comparar. O processo tem sempre os mesmos passos: onde estamos, onde queremos chegar, como, com que recursos, e depois executar e controlar."
+  },
+  {
+   "titulo": "Missão",
+   "corpo": "**Razão de ser**: o que faz, para quem, como, **hoje**\n\n✗ \"Ser a melhor empresa de software.\"\n✓ \"Desenvolvemos software de gestão simples para as microempresas do interior.\"",
+   "fala": "A missão é a razão de ser da organização: o que faz, para quem e como, hoje. Uma boa missão distingue a organização das outras. Ser a melhor empresa de software não diz nada: qualquer empresa podia assinar. Desenvolvemos software de gestão simples para as microempresas do interior já diz o que faz, e para quem."
+  },
+  {
+   "titulo": "Visão e valores",
+   "corpo": "**Visão** → o futuro desejado (5–10 anos)\n\"Ser, em 2032, a referência nacional em software agroalimentar.\"\n\n**Valores** → princípios que orientam as decisões\nSó contam se **se notarem na prática**",
+   "fala": "A visão é o futuro desejado: onde queremos estar daqui a cinco ou dez anos. Deve ser ambiciosa, mas credível. A missão é o presente, a visão é o futuro. E os valores são os princípios que orientam as decisões, como rigor ou transparência. Atenção: os valores só contam se se notarem na prática. Uma empresa que proclama transparência e esconde problemas aos clientes tem valores no papel."
   },
   {
    "titulo": "Objetivos SMART",
-   "corpo": "| | |\n|---|---|\n| **S** | Específico |\n| **M** | Mensurável |\n| **A** | Atingível |\n| **R** | Relevante |\n| **T** | Temporal |",
-   "fala": "Os objetivos concretizam a missão e a visão. E um bom objetivo é SMART: específico, mensurável, atingível, relevante e com prazo."
+   "corpo": "- **S**pecific → específico\n- **M**easurable → mensurável\n- **A**chievable → alcançável\n- **R**elevant → relevante\n- **T**ime-bound → com prazo",
+   "fala": "Um objetivo é um resultado concreto que se quer atingir num prazo. E deve ser SMART. Específico: é claro o que se quer? Mensurável: há um número? Alcançável: é realista? Relevante: contribui para a missão? E com prazo: até quando?"
   },
   {
-   "titulo": "Exemplo",
-   "corpo": "✗ Melhorar o apoio ao cliente\n\n✓ Reduzir o tempo médio de resposta de **48 h** para **24 h** até ao **fim de junho**",
-   "fala": "Repara na diferença. Melhorar o apoio ao cliente é uma intenção, não um objetivo. Reduzir o tempo médio de resposta de quarenta e oito para vinte e quatro horas até ao fim de junho já é SMART: diz o quê, quanto e até quando."
+   "titulo": "De vago a SMART",
+   "corpo": "✗ \"Melhorar o apoio ao cliente.\"\n✓ \"Reduzir o tempo médio de resposta de 48 h para 24 h até 30 de junho.\"\n\n✗ \"Estudar mais.\"\n✓ \"Concluir as 14 aulas de AP, com quiz acima de 70 %, até 15 de março.\"",
+   "fala": "Vamos transformar objetivos vagos. Melhorar o apoio ao cliente não se mede. Reduzir o tempo médio de resposta de quarenta e oito para vinte e quatro horas até trinta de junho, sim. E repara no segundo exemplo: estudar mais é vago. Concluir as catorze aulas de Algoritmia, com quiz acima de setenta por cento, até quinze de março, é SMART. A técnica serve para objetivos pessoais também."
   },
   {
-   "titulo": "Tipos de planos",
-   "corpo": "| Plano | Nível | Horizonte |\n|---|---|---|\n| **Estratégico** | Topo | 3 a 5 anos |\n| **Tático** | Intermédio | 1 ano |\n| **Operacional** | Equipas | dias a meses |",
-   "fala": "Os planos acompanham os níveis de gestão. O estratégico é do topo e olha a três a cinco anos. O tático é dos departamentos, normalmente a um ano. E o operacional é das equipas, para dias ou meses."
+   "titulo": "Erros ao escrever objetivos",
+   "corpo": "- Sem **número**: \"melhorar\", \"otimizar\"\n- Sem **prazo**\n- **Irrealistas**: desmotivam\n- **Ação** em vez de resultado:\n  \"fazer uma campanha\" ≠ \"+20 % de visitas\"",
+   "fala": "Os erros mais comuns: objetivos sem número, como melhorar ou otimizar. Sem prazo: um objetivo sem data nunca falha, mas também nunca se cumpre. Irrealistas, que desmotivam em vez de puxar. E confundir uma ação com um resultado. Fazer uma campanha no Instagram é uma ação. O objetivo é o resultado que a campanha deve produzir."
   },
   {
-   "titulo": "Permanentes ou de uso único",
-   "corpo": "- **Permanentes**: políticas, procedimentos, regras\n- **De uso único**: projetos, programas, orçamentos\n- **Contingência**: e se correr mal?",
-   "fala": "Os planos podem ainda ser permanentes, como as regras e os procedimentos usados sempre que surge a situação, ou de uso único, como um projeto ou um orçamento. E como o ambiente muda, convém ter planos de contingência para os cenários mais prováveis. Faz agora os exercícios da aula. Até já!"
+   "titulo": "A hierarquia de objetivos",
+   "corpo": "- **Estratégicos** → topo, 3–5 anos\n- **Táticos** → por área, 1 ano\n- **Operacionais** → por equipa, semanas\n\nCada nível é o **meio** para o de cima",
+   "fala": "Os objetivos encadeiam-se. Os estratégicos, do topo, para três a cinco anos. Os táticos, de cada departamento, para um ano. E os operacionais, de cada equipa, para semanas ou meses. Cada nível é o meio para atingir o de cima. Se um objetivo operacional não contribui para nada acima, alguém está a trabalhar em algo que não interessa."
+  },
+  {
+   "titulo": "OKR",
+   "corpo": "**Objetivo** (inspirador)\n\"Tornar o produto indispensável para as adegas\"\n\n**Resultados-chave** (mensuráveis)\n- 40 adegas a usar o módulo de enoturismo\n- Renovação anual ≥ 85 %",
+   "fala": "Uma abordagem moderna, popularizada pela Google, são os OKR: um objetivo qualitativo e inspirador, acompanhado de dois a cinco resultados-chave mensuráveis. É a mesma lógica SMART, organizada de outra forma. Muitas empresas de tecnologia usam OKR trimestrais."
+  },
+  {
+   "titulo": "Planos por nível",
+   "corpo": "| Plano | Exemplo |\n|---|---|\n| **Estratégico** | Expansão para Espanha (5 anos) |\n| **Tático** | Plano anual de marketing |\n| **Operacional** | Escala de turnos; plano do sprint |",
+   "fala": "Os planos dizem como se atingem os objetivos. Também têm níveis. Estratégicos, como um plano de expansão a cinco anos. Táticos, como o plano anual de marketing ou o orçamento de um departamento. E operacionais, como a escala de turnos do suporte ou o plano do sprint das próximas duas semanas."
+  },
+  {
+   "titulo": "Únicos e permanentes",
+   "corpo": "**Únicos**: programas · projetos · orçamentos\n\n**Permanentes**:\n- **Política** → orientação geral\n- **Procedimento** → passos a seguir\n- **Regra** → pode / não pode",
+   "fala": "Os planos também se distinguem pelo uso. Os únicos fazem-se para uma situação que não se repete: programas, projetos e orçamentos. Os permanentes usam-se repetidamente. A política é uma orientação geral. O procedimento é uma sequência de passos, como dar entrada a um pedido de suporte. E a regra diz o que se pode ou não fazer, sem margem: é proibido instalar software sem autorização."
+  },
+  {
+   "titulo": "Planos de contingência",
+   "corpo": "**E se correr mal?**\n\n\"Se o servidor principal falhar, o sistema passa para o de reserva e o piquete é avisado.\"\n\nEm informática: continuidade de negócio e recuperação de desastres",
+   "fala": "E há os planos de contingência, que dizem o que fazer se algo correr mal. Se o servidor principal falhar, o sistema passa para o de reserva e a equipa de piquete é avisada. Em informática, são obrigatórios: chamam-se planos de continuidade de negócio e de recuperação de desastres, e vais estudá-los em Administração de Sistemas."
+  },
+  {
+   "titulo": "Vantagens e limites",
+   "corpo": "✓ Direção · antecipação · menos desperdício · base do controlo\n\n✗ Rigidez · falsa segurança · custo · paralisia por análise",
+   "fala": "O planeamento dá direção, obriga a antecipar problemas, reduz o desperdício, e cria a base para o controlo. Mas tem limites. Um plano seguido à risca num ambiente que mudou leva a sítio nenhum. Ninguém prevê o futuro. Planear custa tempo. E há o risco de planear tanto que nunca se começa."
+  },
+  {
+   "titulo": "\"O planeamento é tudo\"",
+   "corpo": "> \"Os planos não valem nada; o planeamento é tudo.\" *(Eisenhower)*\n\n→ ciclos **curtos** e revisão constante (métodos ágeis)",
+   "fala": "O general Eisenhower resumiu o equilíbrio: os planos não valem nada, o planeamento é tudo. O valor não está no documento, mas no processo de pensar e preparar, que te deixa pronto para reagir. Por isso os métodos ágeis planeiam em ciclos curtos, com revisão constante."
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Missão (hoje) · visão (amanhã) · valores\n- Objetivos **SMART**\n- Estratégicos → táticos → operacionais\n- Planos únicos e permanentes\n- Contingência\n- Planear sem rigidez",
+   "fala": "Resumindo. A missão é o presente, a visão o futuro, e os valores orientam as decisões. Os objetivos devem ser SMART e encadear-se do topo à base. Há planos únicos e permanentes, e de contingência. E planear não é ser rígido. No texto tens o caso da AgroTech Douro, e um desafio: aplicar tudo isto aos teus próprios estudos. Até à próxima!"
   }
  ]
 }

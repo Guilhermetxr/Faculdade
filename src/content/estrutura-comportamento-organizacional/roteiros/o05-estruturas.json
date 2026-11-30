@@ -1,39 +1,84 @@
 {
  "cenas": [
   {
-   "titulo": "Estrutura, poder e autoridade",
-   "corpo": "Módulo 3 · Aula 5\n\n- Formal e informal\n- Elementos da estrutura\n- Funcional, divisional, matricial\n- Poder e autoridade",
-   "fala": "Olá! Organizar é dividir o trabalho e definir quem responde a quem. Nesta aula vamos ver os tipos de estrutura organizacional, como se coordena o trabalho, e a diferença entre poder e autoridade."
+   "titulo": "Estrutura, coordenação, poder e autoridade",
+   "corpo": "Módulo 3 · Aula 5\n\n- O organigrama\n- Formal e informal\n- Os elementos da estrutura\n- Tipos de estrutura\n- Coordenação, poder e delegação",
+   "fala": "Olá! Hoje estudamos a função de organizar: como uma organização divide, agrupa e coordena o trabalho. Vamos ler organigramas, comparar tipos de estrutura, e perceber a diferença entre ter autoridade e ter poder."
+  },
+  {
+   "titulo": "O que é a estrutura",
+   "corpo": "- Quem faz o quê?\n- Como se agrupam as pessoas?\n- Quem manda em quem? Quem decide?\n- Como se coordenam as partes?\n\n→ representa-se no **organigrama**",
+   "fala": "A estrutura organizacional é a forma como as tarefas estão divididas, agrupadas e coordenadas, e quem responde a quem. Responde a perguntas práticas: quem faz o quê, como se agrupam as pessoas, quem decide, e como se coordenam as partes. A estrutura formal representa-se num organigrama: caixas para os cargos e linhas para as relações de autoridade."
   },
   {
    "titulo": "Formal e informal",
-   "corpo": "- **Formal**: o organograma oficial\n- **Informal**: as relações pessoais\n\nA informação muitas vezes corre mais depressa pela informal",
-   "fala": "A estrutura formal é a oficial, desenhada no organograma. A informal é a rede de relações que nasce sozinha: quem almoça com quem, a quem se pede ajuda quando o sistema falha. Não se consegue eliminar, e um bom gestor aproveita-a."
+   "corpo": "**Formal** → a oficial, no organigrama\n\n**Informal** → relações espontâneas: amizades, \"rádio corredor\", quem pede ajuda a quem\n\nLíderes informais = aliados preciosos",
+   "fala": "A estrutura formal é a oficial, a do organigrama. A informal é a rede de relações espontâneas: amizades, quem pede ajuda a quem, a rádio corredor. Não é necessariamente má: muitas vezes é ela que faz as coisas andar. Um bom gestor conhece as duas, e conta com os líderes informais, pessoas sem cargo mas muito respeitadas."
   },
   {
-   "titulo": "Elementos da estrutura",
-   "corpo": "- Especialização\n- Departamentalização\n- Cadeia de comando\n- **Amplitude de controlo**\n- Centralização · formalização",
-   "fala": "Uma estrutura define-se por vários elementos: como se especializa e agrupa o trabalho, quem responde a quem, quantos subordinados tem cada chefe, onde se tomam as decisões e quanto está escrito em regras. Muitos subordinados por chefe dão uma estrutura achatada, com poucos níveis. Poucos subordinados dão uma estrutura alta."
+   "titulo": "Departamentalização",
+   "corpo": "Agrupar por:\n\n- **Função** → Desenvolvimento, Comercial\n- **Produto** → Saúde, Educação\n- **Região** → Norte, Sul\n- **Cliente** → Particulares, Empresas\n- **Processo** → Receção, Produção",
+   "fala": "Uma das decisões é como agrupar as tarefas em unidades: a departamentalização. Por função, como desenvolvimento e comercial. Por produto, como uma divisão de software para a saúde e outra para a educação. Por região, por tipo de cliente, ou pelas fases de um processo."
   },
   {
-   "titulo": "Tipos de estrutura",
-   "corpo": "| Tipo | Agrupa por | Atenção |\n|---|---|---|\n| **Funcional** | função | departamentos fechados |\n| **Divisional** | produto, região | duplicação |\n| **Matricial** | função × projeto | dois chefes |",
-   "fala": "Há três tipos clássicos. A funcional agrupa por função, como comercial, financeiro e informática. A divisional agrupa por produto ou região. E a matricial cruza funções com projetos. É muito comum em empresas de informática, mas cada pessoa passa a ter dois chefes, o que gera conflitos."
+   "titulo": "Amplitude de controlo",
+   "corpo": "Quantos subordinados **diretos** tem cada chefe?\n\n| Pequena | Grande |\n|---|---|\n| estrutura **alta** | estrutura **achatada** |\n| supervisão próxima | mais autonomia |\n| comunicação lenta | comunicação rápida |",
+   "fala": "A amplitude de controlo é o número de subordinados diretos de cada chefe. Com amplitudes pequenas, a estrutura fica alta, com muitos níveis: supervisão próxima, mas comunicação lenta e mais cara. Com amplitudes grandes, fica achatada: mais autonomia e comunicação rápida. Em tecnologia, a tendência tem sido achatar."
   },
   {
-   "titulo": "Coordenação",
-   "corpo": "- **Ajustamento mútuo**: combinar entre todos\n- **Supervisão direta**: um chefe dá ordens\n- **Normalização**: processos, resultados, qualificações",
-   "fala": "Dividir o trabalho obriga a coordená-lo. Numa equipa pequena, as pessoas combinam entre si: é o ajustamento mútuo. Quando cresce, aparece a supervisão direta. E nas organizações grandes, normalizam-se os processos, os resultados ou as qualificações."
+   "titulo": "Centralização e formalização",
+   "corpo": "**Centralizada** → decide o topo: coerência, lentidão\n**Descentralizada** → decide quem está perto: rapidez, risco de incoerência\n\n**Formalização** → quanto está escrito em regras",
+   "fala": "Outra decisão: onde se decide. Numa estrutura centralizada, decide o topo: há coerência, mas é lento. Numa descentralizada, decide quem está perto do problema: é rápido, mas há risco de incoerência. E a formalização mede quanto do trabalho está regulado por regras escritas: muita num banco, pouca numa startup."
   },
   {
-   "titulo": "Poder e autoridade",
-   "corpo": "- **Autoridade**: direito formal, vem do cargo\n- **Poder**: capacidade real de influenciar\n\nFontes: legítimo · recompensa · coercivo · **perito** · referência",
-   "fala": "Autoridade é o direito formal de dar ordens, e vem do cargo. Poder é a capacidade real de influenciar, e pode existir sem cargo nenhum. French e Raven identificaram cinco fontes de poder. O técnico que é o único que sabe configurar o servidor tem poder de perito, mesmo sem ser chefe de ninguém."
+   "titulo": "Simples e funcional",
+   "corpo": "**Simples** → o dono decide tudo\n✓ rápida ✗ não aguenta o crescimento\n\n**Funcional** → por função\n✓ especialização ✗ \"silos\", ninguém responde pelo produto",
+   "fala": "Agora os tipos de estrutura. A simples, típica das microempresas: o dono decide quase tudo. É rápida e barata, mas deixa de funcionar quando a empresa cresce. A funcional agrupa por função: desenvolvimento, comercial, financeiro. Favorece a especialização, mas cada departamento fecha-se no seu silo, e abaixo do topo ninguém é responsável pelo resultado de um produto."
   },
   {
-   "titulo": "Delegar",
-   "corpo": "Transferir **autoridade**\n\nA **responsabilidade** final fica com quem delega",
-   "fala": "Por fim, delegar é transferir autoridade para um subordinado. Mas a responsabilidade final continua com quem delegou. Faz agora os exercícios. Até à próxima!"
+   "titulo": "Divisional",
+   "corpo": "Divisões **autónomas** por produto, região ou cliente, cada uma com as suas funções\n\n✓ responsável pelos resultados, adaptada ao mercado\n✗ duplicação de recursos",
+   "fala": "A divisional organiza a empresa em divisões autónomas, por produto, região ou cliente, cada uma com as suas próprias funções. Cada divisão responde pelos seus resultados e adapta-se ao seu mercado. O preço é a duplicação: cada divisão tem, por exemplo, o seu próprio departamento financeiro."
+  },
+  {
+   "titulo": "Matricial",
+   "corpo": "**Funções** × **Projetos**\n\nCada pessoa tem **dois chefes**: o diretor funcional e o gestor de projeto\n\n✓ partilha de especialistas\n✗ viola a **unidade de comando**",
+   "fala": "A matricial combina duas dimensões: funções e projetos. Cada pessoa pertence a um departamento técnico e trabalha em projetos, respondendo a dois chefes. Permite partilhar especialistas entre projetos, e é muito comum em consultoria e software. Mas viola a unidade de comando de Fayol: dois chefes podem dar ordens contraditórias."
+  },
+  {
+   "titulo": "Por equipas e em rede",
+   "corpo": "**Equipas** multidisciplinares autónomas\n→ típica das empresas ágeis\n\n**Rede** → mantém o núcleo, subcontrata o resto\n✓ flexível ✗ menos controlo",
+   "fala": "Nas estruturas por equipas, a empresa funciona com equipas multidisciplinares e autónomas, cada uma responsável por um produto. É a estrutura típica das empresas de tecnologia ágeis. Na estrutura em rede, a organização mantém só o essencial e subcontrata o resto. É muito flexível, mas perde controlo."
+  },
+  {
+   "titulo": "Qual é a melhor?",
+   "corpo": "**Depende** (contingência)\n\n- Ambiente estável → **mecanicista**\n- Ambiente instável → **orgânica**\n\n\"A estrutura segue a estratégia\" *(Chandler)*",
+   "fala": "Qual é a melhor? Nenhuma. Depende da situação. Num ambiente estável, funcionam estruturas mais formais e centralizadas, chamadas mecanicistas. Num ambiente instável e inovador, estruturas flexíveis, chamadas orgânicas. E, como disse Chandler, a estrutura segue a estratégia: quando a estratégia muda, a estrutura deve mudar com ela."
+  },
+  {
+   "titulo": "Coordenação (Mintzberg)",
+   "corpo": "- **Ajustamento mútuo** → falam entre si\n- **Supervisão direta** → o chefe manda\n- Normalização dos **processos** → procedimentos\n- Normalização dos **resultados** → \"entrega X até dia 15\"\n- Normalização das **qualificações** e das **normas**",
+   "fala": "Dividir o trabalho é fácil; o difícil é juntá-lo. Mintzberg identificou os mecanismos de coordenação. O ajustamento mútuo: as pessoas falam diretamente. A supervisão direta: um chefe dá instruções. A normalização dos processos: seguir procedimentos. A dos resultados: define-se o que entregar, não como. E a das qualificações e normas: as pessoas sabem o que fazer pela formação ou pelos valores partilhados."
+  },
+  {
+   "titulo": "Poder ≠ autoridade",
+   "corpo": "**Autoridade** → direito formal, vem do **cargo**\n**Poder** → capacidade **real** de influenciar\n\nChefe sem respeito: autoridade sem poder\nSénior consultado por todos: poder sem autoridade",
+   "fala": "Autoridade e poder não são o mesmo. A autoridade é o direito formal de decidir, e vem do cargo. O poder é a capacidade real de influenciar. Um chefe que ninguém respeita tem autoridade sem poder. Um programador sénior que todos consultam tem poder sem autoridade."
+  },
+  {
+   "titulo": "As cinco bases de poder",
+   "corpo": "**Posicionais**: legítimo · recompensa · coercivo\n**Pessoais**: competência · referência\n\nPessoais → **empenho**\nCoercivo → obediência mínima",
+   "fala": "French e Raven identificaram cinco bases de poder. Três posicionais, que vêm do cargo: legítimo, de recompensa e coercivo. E duas pessoais: de competência, pelo conhecimento, e de referência, pela admiração. As pessoais geram empenho; a coerciva gera obediência mínima e resistência. Em informática, o poder de competência é muito forte."
+  },
+  {
+   "titulo": "Linha, staff, delegação",
+   "corpo": "**Linha** → dá ordens · **Staff** → aconselha\n\n**Delegar** = tarefa + autoridade + responsabilidade\nAutoridade = responsabilidade\nA responsabilidade **final** não se delega",
+   "fala": "A autoridade de linha dá ordens pela cadeia de comando; o staff, como a assessoria jurídica, aconselha mas não manda. E delegar é atribuir uma tarefa, dar a autoridade para a executar, e exigir responsabilidade pelo resultado. A regra de ouro: a autoridade dada deve corresponder à responsabilidade exigida. E o chefe continua a responder pelo resultado final."
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Organigrama · formal e informal\n- Departamentalização, amplitude, centralização\n- Simples · funcional · divisional · matricial · equipas · rede\n- Coordenação de Mintzberg\n- Autoridade ≠ poder · delegar bem",
+   "fala": "Resumindo. A estrutura vê-se no organigrama, mas há também a informal. Decide-se como agrupar, a amplitude de controlo e onde se decide. Há estruturas simples, funcionais, divisionais, matriciais, por equipas e em rede, e a melhor depende da situação. E autoridade não é poder. No texto tens o caso da NordSoft, que cresceu sem mudar de estrutura. Até à próxima!"
   }
  ]
 }

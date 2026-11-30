@@ -1,189 +1,558 @@
 {
- "duracao": 111.54,
+ "duracao": 336.22,
  "cenas": [
   {
    "titulo": "A organização e o meio envolvente",
-   "corpo": "Módulo 1 · Aula 1\n\n- O que é uma organização\n- Sistema aberto\n- Ambiente interno e externo\n- Eficácia e eficiência",
-   "fala": "Olá! Bem-vindo a Estrutura e Comportamento Organizacional. Nesta primeira aula vamos perceber o que é uma organização, porque se diz que é um sistema aberto, e como se analisa o ambiente à sua volta.",
+   "corpo": "Módulo 1 · Aula 1\n\n- Porque é que um informático estuda gestão\n- O que é uma organização\n- O sistema aberto\n- Ambiente interno, transacional e PESTAL\n- Eficácia e eficiência",
+   "fala": "Olá, e bem-vindo a Estrutura e Comportamento Organizacional. Nesta primeira aula vamos perceber o que é uma organização, como ela se relaciona com o mundo à sua volta, e duas palavras que vais ouvir em todas as cadeiras de gestão: eficácia e eficiência.",
    "inicio": 0.0,
-   "fim": 11.29,
+   "fim": 14.11,
    "frases": [
     [
      0.0,
-     0.86
+     3.55
     ],
     [
-     1.11,
-     3.9
+     3.8,
+     11.41
     ],
     [
-     4.15,
-     10.59
+     11.66,
+     13.41
+    ]
+   ]
+  },
+  {
+   "titulo": "Porquê gestão num curso de informática?",
+   "corpo": "- Vais fazer software **para** organizações\n- Vais trabalhar **dentro** de uma\n- Talvez venhas a **criar** a tua\n\nQuem percebe o negócio do cliente faz perguntas melhores",
+   "fala": "Porque é que um informático estuda gestão? Porque vais desenvolver software para organizações, vais trabalhar dentro de uma, e talvez venhas a criar a tua. Um programador que percebe como funciona a empresa do cliente faz perguntas melhores e propõe soluções mais úteis. E quando quiseres passar de técnico a responsável de equipa, são estas as competências que vão pesar.",
+   "inicio": 14.11,
+   "fim": 33.82,
+   "frases": [
+    [
+     14.11,
+     16.33
+    ],
+    [
+     16.58,
+     22.29
+    ],
+    [
+     22.54,
+     28.09
+    ],
+    [
+     28.34,
+     33.12
     ]
    ]
   },
   {
    "titulo": "O que é uma organização",
-   "corpo": "Pessoas **+** objetivos **+** estrutura\n\n- Empresa de software\n- Hospital, câmara municipal\n- Associação desportiva\n- O politécnico",
-   "fala": "Uma organização é um grupo de pessoas que trabalham de forma coordenada para atingir objetivos comuns. Repara que há sempre três ingredientes: pessoas, objetivos e uma estrutura que diz quem faz o quê. Uma empresa, um hospital ou o próprio politécnico são organizações.",
-   "inicio": 11.29,
-   "fim": 26.65,
+   "corpo": "> Pessoas que trabalham **em conjunto**, de forma **coordenada**, para **objetivos comuns**\n\n- **Pessoas**\n- **Objetivos**\n- **Estrutura**\n- **Recursos**",
+   "fala": "Uma organização é um grupo de pessoas que trabalham em conjunto, de forma coordenada, para atingir objetivos comuns. Tem quatro elementos: pessoas, objetivos, uma estrutura que define quem faz o quê, e recursos. Uma empresa, um hospital, uma câmara municipal e o politécnico são todos organizações. Já as pessoas numa fila de autocarro não são: não têm objetivos comuns nem coordenação.",
+   "inicio": 33.82,
+   "fim": 56.66,
    "frases": [
     [
-     11.29,
-     16.11
+     33.82,
+     39.6
     ],
     [
-     16.36,
-     18.46
+     39.85,
+     41.27
     ],
     [
-     18.71,
-     21.81
+     41.52,
+     45.46
     ],
     [
-     22.06,
-     25.95
+     45.71,
+     50.69
+    ],
+    [
+     50.94,
+     53.26
+    ],
+    [
+     53.51,
+     55.96
+    ]
+   ]
+  },
+  {
+   "titulo": "Tipos de organização",
+   "corpo": "- **Fim**: lucrativas · não lucrativas\n- **Propriedade**: privadas · públicas · cooperativas\n- **Dimensão**: micro · pequenas · médias · grandes\n- **Setor**: primário · secundário · terciário",
+   "fala": "As organizações classificam-se de várias formas. Pelo fim: com ou sem fins lucrativos. Pela propriedade: privadas, públicas, ou do setor cooperativo e social. Pela dimensão: micro, pequenas, médias e grandes. E pelo setor: agricultura, indústria ou serviços.",
+   "inicio": 56.66,
+   "fim": 77.46,
+   "frases": [
+    [
+     56.66,
+     59.38
+    ],
+    [
+     59.63,
+     60.67
+    ],
+    [
+     60.92,
+     62.82
+    ],
+    [
+     63.07,
+     64.5
+    ],
+    [
+     64.75,
+     68.41
+    ],
+    [
+     68.66,
+     69.91
+    ],
+    [
+     70.16,
+     72.31
+    ],
+    [
+     72.56,
+     73.91
+    ],
+    [
+     74.16,
+     76.76
+    ]
+   ]
+  },
+  {
+   "titulo": "As PME em Portugal",
+   "corpo": "| | Trabalhadores |\n|---|---|\n| Micro | < 10 |\n| Pequena | < 50 |\n| Média | < 250 |\n| Grande | ≥ 250 |\n\n**> 99 %** das empresas portuguesas são PME",
+   "fala": "Na União Europeia, uma microempresa tem menos de dez trabalhadores, uma pequena menos de cinquenta, e uma média menos de duzentos e cinquenta. Em Portugal, mais de noventa e nove por cento das empresas são PME, a maioria microempresas. O teu primeiro emprego será provavelmente numa empresa pequena, onde cada pessoa acumula funções.",
+   "inicio": 77.46,
+   "fim": 95.71,
+   "frases": [
+    [
+     77.46,
+     84.36
+    ],
+    [
+     84.61,
+     89.86
+    ],
+    [
+     90.11,
+     95.01
     ]
    ]
   },
   {
    "titulo": "Um sistema aberto",
-   "corpo": "**Entradas** → transformação → **Saídas**\n\n| Entradas | Saídas |\n|---|---|\n| Pessoas, capital | Produtos e serviços |\n| Matérias-primas | Salários e impostos |\n| Informação | Resíduos |",
-   "fala": "Nenhuma organização vive isolada. Recebe entradas do exterior, como pessoas, dinheiro e informação, transforma-as, e devolve saídas: produtos, serviços, salários, impostos. Por isso é um sistema aberto. O que acontece lá fora afeta-a, e ela afeta o que está à sua volta.",
-   "inicio": 26.65,
-   "fim": 43.53,
+   "corpo": "**Entradas** → **Transformação** → **Saídas**\n↑_________ retroação _________↓\n\n- Entradas: pessoas, capital, informação\n- Saídas: produtos, salários, impostos, resíduos",
+   "fala": "Nenhuma organização vive isolada. Recebe entradas do exterior: pessoas, capital, informação. Transforma-as. E devolve saídas: produtos, serviços, salários, impostos, mas também resíduos. A reação do mercado volta como retroação. Por isso é um sistema aberto: o que acontece lá fora afeta-a. A pandemia mostrou isto bem: restaurantes perderam quase tudo, e as empresas de entregas cresceram como nunca, sem mudarem nada por dentro.",
+   "inicio": 95.71,
+   "fim": 123.83,
    "frases": [
     [
-     26.65,
-     28.61
+     95.71,
+     97.64
     ],
     [
-     28.86,
-     34.37
+     97.89,
+     99.52
     ],
     [
-     34.62,
-     37.14
+     99.77,
+     101.98
     ],
     [
-     37.39,
-     39.07
+     102.23,
+     103.45
     ],
     [
-     39.32,
-     42.83
+     103.7,
+     105.14
+    ],
+    [
+     105.39,
+     108.86
+    ],
+    [
+     109.11,
+     111.56
+    ],
+    [
+     111.81,
+     113.4
+    ],
+    [
+     113.65,
+     115.49
+    ],
+    [
+     115.74,
+     117.49
+    ],
+    [
+     117.74,
+     123.13
     ]
    ]
   },
   {
    "titulo": "Ambiente interno",
-   "corpo": "O que a organização **controla**\n\n- Recursos: humanos, financeiros, tecnológicos\n- Estrutura e processos\n- Cultura\n\n→ **pontos fortes** e **pontos fracos**",
-   "fala": "O ambiente interno é tudo o que está dentro da organização e que ela controla: os recursos, a estrutura, os processos e a cultura. Analisá-lo revela os pontos fortes e os pontos fracos.",
-   "inicio": 43.53,
-   "fim": 55.1,
+   "corpo": "O que a organização **controla**:\n\n- Recursos: humanos, financeiros, tecnológicos\n- Estrutura e processos\n- Cultura\n- Reputação\n\n→ **pontos fortes** e **pontos fracos**",
+   "fala": "O ambiente interno é tudo o que está dentro da organização e que ela controla: os recursos, a estrutura e os processos, a cultura e a reputação. Analisá-lo revela pontos fortes e pontos fracos. Numa pequena empresa de Bragança, um ponto forte pode ser os custos baixos; um ponto fraco, a dificuldade em reter os melhores programadores.",
+   "inicio": 123.83,
+   "fim": 143.64,
    "frases": [
     [
-     43.53,
-     47.33
+     123.83,
+     127.6
     ],
     [
-     47.58,
-     51.12
+     127.85,
+     131.95
     ],
     [
-     51.37,
-     54.4
-    ]
-   ]
-  },
-  {
-   "titulo": "Ambiente contextual: PESTAL",
-   "corpo": "| | Exemplo |\n|---|---|\n| **P**olítico | apoios à digitalização |\n| **E**conómico | inflação, juros |\n| **S**ociocultural | teletrabalho |\n| **T**ecnológico | inteligência artificial |\n| **A**mbiental | energia dos centros de dados |\n| **L**egal | RGPD |",
-   "fala": "O ambiente externo tem dois níveis. O contextual afeta todas as organizações e analisa-se com o modelo PESTAL: fatores políticos, económicos, socioculturais, tecnológicos, ambientais e legais. Para uma empresa de software, a lei de proteção de dados, o RGPD, é um fator legal; a inteligência artificial é um fator tecnológico.",
-   "inicio": 55.1,
-   "fim": 76.19,
-   "frases": [
-    [
-     55.1,
-     57.4
+     132.2,
+     135.14
     ],
     [
-     57.65,
-     61.61
+     135.39,
+     139.15
     ],
     [
-     61.86,
-     67.2
-    ],
-    [
-     67.45,
-     72.64
-    ],
-    [
-     72.89,
-     75.49
+     139.4,
+     142.94
     ]
    ]
   },
   {
    "titulo": "Ambiente transacional",
-   "corpo": "Agentes com quem há **relação direta**\n\n- Clientes e fornecedores\n- Concorrentes e parceiros\n- Reguladores e comunidade\n\nTodos são **stakeholders**",
-   "fala": "O ambiente transacional são os agentes com quem a organização lida diretamente: clientes, fornecedores, concorrentes, parceiros, reguladores e a comunidade. A estes grupos, junto com trabalhadores e acionistas, chamamos stakeholders, ou partes interessadas. Do ambiente externo saem as oportunidades e as ameaças.",
-   "inicio": 76.19,
-   "fim": 94.1,
+   "corpo": "Agentes com quem se relaciona **diretamente**:\n\n- Clientes · Fornecedores\n- Concorrentes · Parceiros\n- Reguladores · Comunidade\n\nA organização tem **alguma** influência",
+   "fala": "O ambiente externo tem dois níveis. O transacional são os agentes com quem a organização se relaciona diretamente: clientes, fornecedores, concorrentes, parceiros, entidades reguladoras e a comunidade. A organização tem alguma influência sobre eles: pode negociar, fidelizar, fazer parcerias.",
+   "inicio": 143.64,
+   "fim": 161.43,
    "frases": [
     [
-     76.19,
-     80.15
+     143.64,
+     145.93
     ],
     [
-     80.4,
-     84.14
+     146.18,
+     150.06
     ],
     [
-     84.39,
-     89.88
+     150.31,
+     154.58
     ],
     [
-     90.13,
-     93.4
+     154.83,
+     157.48
+    ],
+    [
+     157.73,
+     160.73
+    ]
+   ]
+  },
+  {
+   "titulo": "Ambiente contextual: PESTAL",
+   "corpo": "- **P**olítico → apoios à digitalização\n- **E**conómico → juros, inflação\n- **S**ociocultural → teletrabalho\n- **T**ecnológico → inteligência artificial\n- **A**mbiental → consumo energético\n- **L**egal → RGPD",
+   "fala": "O ambiente contextual afeta todas as organizações, e nenhuma o controla sozinha. Analisa-se com o PESTAL. Político, como os apoios à digitalização. Económico, como os juros e a inflação. Sociocultural, como o teletrabalho. Tecnológico, como a inteligência artificial. Ambiental, como o consumo energético. E legal, como o regulamento de proteção de dados.",
+   "inicio": 161.43,
+   "fim": 184.2,
+   "frases": [
+    [
+     161.43,
+     165.72
+    ],
+    [
+     165.97,
+     167.49
+    ],
+    [
+     167.74,
+     169.98
+    ],
+    [
+     170.23,
+     172.68
+    ],
+    [
+     172.93,
+     175.19
+    ],
+    [
+     175.44,
+     177.96
+    ],
+    [
+     178.21,
+     180.59
+    ],
+    [
+     180.84,
+     183.5
+    ]
+   ]
+  },
+  {
+   "titulo": "Usar bem o PESTAL",
+   "corpo": "✗ \"A inflação está alta.\"\n\n✓ \"A inflação está alta, por isso os clientes vão **adiar** investimentos em software.\"\n\nO mesmo fator pode ser **oportunidade** ou **ameaça**",
+   "fala": "Duas dicas para usar bem o PESTAL. Primeiro: não basta listar fatores, tens de explicar o efeito na organização. A inflação está alta é uma observação. A inflação está alta, por isso os clientes vão adiar investimentos, já é análise. Segundo: o mesmo fator pode ser oportunidade para uns e ameaça para outros. O regulamento de proteção de dados foi um custo para muitas empresas, e um grande negócio para quem vendia consultoria.",
+   "inicio": 184.2,
+   "fim": 210.03,
+   "frases": [
+    [
+     184.2,
+     186.15
+    ],
+    [
+     186.4,
+     187.46
+    ],
+    [
+     187.71,
+     191.39
+    ],
+    [
+     191.64,
+     194.06
+    ],
+    [
+     194.31,
+     198.42
+    ],
+    [
+     198.67,
+     199.72
+    ],
+    [
+     199.97,
+     203.64
+    ],
+    [
+     203.89,
+     209.33
+    ]
+   ]
+  },
+  {
+   "titulo": "Os stakeholders",
+   "corpo": "Quem **afeta** ou **é afetado**:\n\nacionistas · trabalhadores · clientes · fornecedores · comunidade · Estado\n\nInteresses muitas vezes **em conflito**",
+   "fala": "Aos grupos que afetam ou são afetados pela organização chama-se stakeholders, ou partes interessadas. Acionistas, trabalhadores, clientes, fornecedores, comunidade, Estado. Os interesses entram muitas vezes em conflito: os acionistas querem lucro, os trabalhadores salários, os clientes preços baixos. Uma boa gestão procura equilibrá-los.",
+   "inicio": 210.03,
+   "fim": 229.94,
+   "frases": [
+    [
+     210.03,
+     215.14
+    ],
+    [
+     215.39,
+     219.51
+    ],
+    [
+     219.76,
+     222.14
+    ],
+    [
+     222.39,
+     226.85
+    ],
+    [
+     227.1,
+     229.24
+    ]
+   ]
+  },
+  {
+   "titulo": "Rumo à SWOT",
+   "corpo": "| | Positivo | Negativo |\n|---|---|---|\n| **Interno** | Forças | Fraquezas |\n| **Externo** | Oportunidades | Ameaças |\n\nPergunta: **depende da organização?**",
+   "fala": "Juntando as duas análises, obténs a matriz SWOT. Forças e fraquezas são internas. Oportunidades e ameaças são externas. O erro mais comum nos trabalhos é trocar os quadrantes. Pergunta sempre: isto depende da organização? Se sim, é interno. Se acontece lá fora, é externo.",
+   "inicio": 229.94,
+   "fim": 249.38,
+   "frases": [
+    [
+     229.94,
+     232.65
+    ],
+    [
+     232.9,
+     235.24
+    ],
+    [
+     235.49,
+     237.99
+    ],
+    [
+     238.24,
+     241.12
+    ],
+    [
+     241.37,
+     242.59
+    ],
+    [
+     242.84,
+     244.63
+    ],
+    [
+     244.88,
+     246.31
+    ],
+    [
+     246.56,
+     248.68
     ]
    ]
   },
   {
    "titulo": "Eficácia e eficiência",
-   "corpo": "- **Eficácia**: atingir o objetivo\n- **Eficiência**: usar bem os recursos\n\nProjeto a tempo, mas com o dobro do orçamento → eficaz, **não** eficiente",
-   "fala": "Para terminar, duas palavras que vais ouvir muitas vezes. Eficácia é atingir o objetivo. Eficiência é usar bem os recursos para lá chegar. Uma equipa que entrega a tempo mas gasta o dobro do orçamento foi eficaz, mas não foi eficiente. Agora lê o texto da aula e faz os exercícios. Até já!",
-   "inicio": 94.1,
-   "fim": 111.54,
+   "corpo": "- **Eficácia** → atingir os objetivos\n  *fazer as coisas certas*\n- **Eficiência** → usar bem os recursos\n  *fazer bem as coisas*\n\nA tempo, mas o dobro do orçamento → eficaz, **não** eficiente",
+   "fala": "Agora as duas palavras-chave. Eficácia é atingir os objetivos: fazer as coisas certas. Eficiência é usar bem os recursos: fazer bem as coisas. Um projeto entregue a tempo mas com o dobro do orçamento foi eficaz, mas não eficiente. E uma equipa rápida e barata, a fazer o produto que o cliente não pediu, é eficiente nas tarefas, mas não eficaz.",
+   "inicio": 249.38,
+   "fim": 271.11,
    "frases": [
     [
-     94.1,
-     97.19
+     249.38,
+     251.29
     ],
     [
-     97.44,
-     99.51
+     251.54,
+     253.65
     ],
     [
-     99.76,
-     102.3
+     253.9,
+     255.64
     ],
     [
-     102.55,
-     107.32
+     255.89,
+     257.87
     ],
     [
-     107.57,
-     110.25
+     258.12,
+     259.67
     ],
     [
-     110.5,
-     111.54
+     259.92,
+     264.1
+    ],
+    [
+     264.35,
+     270.41
+    ]
+   ]
+  },
+  {
+   "titulo": "Primeiro a eficácia",
+   "corpo": "> \"Não há nada tão inútil como fazer com grande eficiência aquilo que não devia ser feito de todo.\" *(Peter Drucker)*",
+   "fala": "Peter Drucker, um dos autores mais influentes da gestão, resumiu assim: não há nada tão inútil como fazer com grande eficiência aquilo que não devia ser feito de todo. Por isso, primeiro garante a eficácia: estás a trabalhar no objetivo certo? Só depois procura a eficiência.",
+   "inicio": 271.11,
+   "fim": 286.62,
+   "frases": [
+    [
+     271.11,
+     274.87
+    ],
+    [
+     275.12,
+     279.28
+    ],
+    [
+     279.53,
+     281.61
+    ],
+    [
+     281.86,
+     283.75
+    ],
+    [
+     284.0,
+     285.92
+    ]
+   ]
+  },
+  {
+   "titulo": "As escolas da gestão",
+   "corpo": "- **Clássica** → Taylor, Fayol (início séc. XX)\n- **Relações humanas** → Mayo (anos 30)\n- **Comportamental** → Maslow, Herzberg\n- **Sistémica** → o sistema aberto\n- **Contingencial** → \"depende da situação\"",
+   "fala": "As teorias que vais estudar nasceram em épocas diferentes. A escola clássica, com Taylor e Fayol, no início do século vinte, focada na eficiência. As relações humanas, nos anos trinta, a lembrar que as pessoas não são máquinas. A comportamental, com Maslow e Herzberg, sobre a motivação. A sistémica, de onde vem a ideia de sistema aberto. E a contingencial, que diz: não há uma melhor forma de gerir, depende da situação.",
+   "inicio": 286.62,
+   "fim": 312.09,
+   "frases": [
+    [
+     286.62,
+     289.61
+    ],
+    [
+     289.86,
+     294.91
+    ],
+    [
+     295.16,
+     299.28
+    ],
+    [
+     299.53,
+     303.06
+    ],
+    [
+     303.31,
+     306.1
+    ],
+    [
+     306.35,
+     308.53
+    ],
+    [
+     308.78,
+     311.39
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Organização: pessoas + objetivos + estrutura + recursos\n- Sistema **aberto**\n- Interno → forças e fraquezas\n- Externo (transacional + PESTAL) → oportunidades e ameaças\n- **Eficácia** ≠ **eficiência**",
+   "fala": "Resumindo. Uma organização junta pessoas, objetivos, estrutura e recursos. É um sistema aberto. O ambiente interno dá forças e fraquezas; o externo, transacional e contextual, dá oportunidades e ameaças. E eficácia não é o mesmo que eficiência. No texto da aula tens o caso da Serra Digital, uma empresa de Mirandela, para analisares com tudo isto. Até à próxima!",
+   "inicio": 312.09,
+   "fim": 336.22,
+   "frases": [
+    [
+     312.09,
+     313.17
+    ],
+    [
+     313.42,
+     317.31
+    ],
+    [
+     317.56,
+     318.98
+    ],
+    [
+     319.23,
+     321.98
+    ],
+    [
+     322.23,
+     326.48
+    ],
+    [
+     326.73,
+     329.17
+    ],
+    [
+     329.42,
+     334.67
+    ],
+    [
+     334.92,
+     336.22
     ]
    ]
   }
  ],
- "origem": "f6c8d6b969f202ea8c556dc4efd2ef8b2fb48588"
+ "origem": "7884fe256eb875fd85c9196d25a13299752875a9"
 }

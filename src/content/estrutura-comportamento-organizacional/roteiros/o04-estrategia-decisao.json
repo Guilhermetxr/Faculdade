@@ -2,38 +2,83 @@
  "cenas": [
   {
    "titulo": "Estratégia e tomada de decisão",
-   "corpo": "Módulo 2 · Aula 4\n\n- Análise SWOT\n- Estratégias de Porter\n- Modelo racional de decisão",
-   "fala": "Olá! Hoje vamos falar de estratégia: como uma organização escolhe o caminho para ganhar aos concorrentes. Vamos usar a análise SWOT, as estratégias de Porter e o modelo racional de decisão."
+   "corpo": "Módulo 2 · Aula 4\n\n- O que é a estratégia\n- SWOT e TOWS\n- As cinco forças de Porter\n- Estratégias genéricas\n- Decidir: o modelo e os seus limites",
+   "fala": "Olá! Hoje vemos como uma organização escolhe o caminho para os seus objetivos: a estratégia. Vamos analisar a organização e o setor, ver as estratégias genéricas de Porter, e aprender a tomar decisões, com as armadilhas que o nosso cérebro nos prega."
   },
   {
-   "titulo": "Análise SWOT",
-   "corpo": "| | Favorável | Desfavorável |\n|---|---|---|\n| **Interno** | Forças | Fraquezas |\n| **Externo** | Oportunidades | Ameaças |",
-   "fala": "A análise SWOT cruza o interno com o externo. Do lado interno temos forças e fraquezas. Do lado externo, oportunidades e ameaças. É talvez a ferramenta de gestão mais usada no mundo."
+   "titulo": "Estratégia é escolher",
+   "corpo": "> As grandes escolhas para atingir os objetivos e ganhar **vantagem**\n\n- Em que mercados?\n- Com que produtos?\n- Como nos distinguimos?\n- O que **não** vamos fazer?",
+   "fala": "A estratégia é o conjunto de grandes escolhas para atingir os objetivos e ganhar vantagem sobre os concorrentes. Em que mercados competimos? Com que produtos? Como nos distinguimos? E, muitas vezes a mais importante: o que não vamos fazer? Uma organização que tenta servir todos, com tudo, não tem estratégia."
   },
   {
-   "titulo": "SWOT de uma PME de informática",
-   "corpo": "- **Força**: proximidade com os clientes\n- **Fraqueza**: equipa pequena, pouco conhecida\n- **Oportunidade**: apoios à digitalização\n- **Ameaça**: gigantes da nuvem\n\nCruzar → **estratégias**",
-   "fala": "Imagina uma pequena empresa de informática no interior. Força: está perto dos clientes. Fraqueza: é pequena e pouco conhecida. Oportunidade: há apoios públicos à digitalização. Ameaça: os grandes serviços na nuvem. O valor da SWOT está em cruzar os quadrantes, por exemplo usar a proximidade para aproveitar os apoios."
+   "titulo": "Três níveis",
+   "corpo": "- **Corporativa** → em que negócios estar?\n- **De negócio** → como competir em cada um?\n- **Funcional** → como cada área apoia?",
+   "fala": "A estratégia define-se em três níveis. A corporativa decide em que negócios estar: entrar na cibersegurança, vender uma divisão. A de negócio decide como competir em cada negócio. E a funcional define como cada área, marketing, recursos humanos, informática, apoia a estratégia."
   },
   {
-   "titulo": "Estratégias genéricas de Porter",
-   "corpo": "1. **Liderança pelo custo**: o mais barato\n2. **Diferenciação**: algo único\n3. **Foco**: um segmento estreito\n\nFicar \"no meio\" é arriscado",
-   "fala": "Michael Porter diz que há três caminhos para ganhar vantagem. Ser o mais barato, que é a liderança pelo custo. Oferecer algo único, a diferenciação. Ou concentrar-se num segmento estreito, o foco, como um software só para clínicas veterinárias. Quem não escolhe nenhum fica no meio, e isso é perigoso."
+   "titulo": "SWOT",
+   "corpo": "| | Positivo | Negativo |\n|---|---|---|\n| Interno | **Forças** | **Fraquezas** |\n| Externo | **Oportunidades** | **Ameaças** |\n\nEx.: produto simples · sem app móvel · faturação eletrónica obrigatória · concorrentes estrangeiros",
+   "fala": "A SWOT cruza a análise interna e externa. Numa empresa de software para restaurantes: uma força é o produto simples e o suporte rápido. Uma fraqueza, não ter versão para telemóvel. Uma oportunidade, a faturação eletrónica obrigatória. E uma ameaça, os concorrentes estrangeiros com preços baixos."
   },
   {
-   "titulo": "Modelo racional de decisão",
-   "corpo": "1. Identificar o problema\n2. Definir critérios e pesos\n3. Gerar alternativas\n4. Avaliar\n5. Escolher e implementar\n6. Avaliar resultados",
-   "fala": "Decidir é escolher entre alternativas. O modelo racional tem seis etapas: identificar o problema, definir os critérios e o seu peso, gerar alternativas, avaliá-las, escolher e implementar, e no fim avaliar os resultados."
+   "titulo": "TOWS: da SWOT à ação",
+   "corpo": "| | Oportunidades | Ameaças |\n|---|---|---|\n| **Forças** | SO: ofensivas | ST: defensivas |\n| **Fraquezas** | WO: reorientação | WT: sobrevivência |",
+   "fala": "A SWOT é só um diagnóstico. O passo seguinte, muitas vezes esquecido, é cruzar os quadrantes. Forças com oportunidades dão estratégias ofensivas: campanha de faturação eletrónica sem complicações, com suporte em português. Fraquezas com oportunidades: usar os apoios públicos para financiar a app móvel. E assim por diante. Chama-se matriz TOWS."
   },
   {
-   "titulo": "Avaliar com pesos",
-   "corpo": "| | Preço ×3 | Desemp. ×2 | Suporte ×1 | Total |\n|---|---|---|---|---|\n| Local | 6 | 8 | 3 | **17** |\n| Nuvem | 12 | 6 | 4 | **22** |",
-   "fala": "Aqui está um exemplo: escolher entre um servidor local e um serviço na nuvem. Dá-se uma pontuação a cada alternativa em cada critério, multiplica-se pelo peso e soma-se. A nuvem ganha com vinte e dois pontos."
+   "titulo": "As cinco forças de Porter",
+   "corpo": "- **Rivalidade** entre concorrentes\n- Ameaça de **novos entrantes**\n- Ameaça de **substitutos**\n- Poder dos **fornecedores**\n- Poder dos **clientes**\n\n→ quão **atrativo** é o setor?",
+   "fala": "Antes de escolher como competir, convém perceber quão atrativo é o setor. Michael Porter propôs cinco forças: a rivalidade entre concorrentes, a ameaça de novos entrantes, a ameaça de produtos substitutos, o poder dos fornecedores e o poder dos clientes. Quanto mais fortes, mais difícil ter lucro."
+  },
+  {
+   "titulo": "Aplicar as cinco forças",
+   "corpo": "Software para restaurantes:\n\n- Rivalidade **alta**\n- Entrada **fácil** (certificação = alguma barreira)\n- Substitutos: plataformas, papel\n- Clientes: muitos, **sensíveis ao preço**\n\n→ setor difícil: é preciso **diferenciar**",
+   "fala": "No software para restaurantes: a rivalidade é alta, há muitas empresas com produtos parecidos. Entrar é relativamente fácil, embora a certificação fiscal crie alguma barreira. Há substitutos, como as plataformas de entregas e o papel. E os clientes são sensíveis ao preço. Conclusão: um setor difícil, onde é preciso diferenciar-se bem."
+  },
+  {
+   "titulo": "Estratégias genéricas",
+   "corpo": "| | Custo | Diferença |\n|---|---|---|\n| **Amplo** | Liderança pelo custo | Diferenciação |\n| **Nicho** | Foco | Foco |",
+   "fala": "Porter diz que só há duas formas de ter vantagem: ser mais barato, ou ser diferente. Combinando com o âmbito, todo o mercado ou um nicho, obtêm-se três estratégias. Liderança pelo custo, como as companhias aéreas low-cost. Diferenciação, como a Apple. E foco: servir um segmento melhor do que ninguém, como um software só para clínicas veterinárias."
+  },
+  {
+   "titulo": "Presos no meio",
+   "corpo": "Nem o mais **barato**, nem o **melhor**, nem o **especialista**\n\n→ sem clientes fiéis\n\nPara as PME: o **foco** é quase sempre o mais realista",
+   "fala": "E o alerta de Porter: quem não escolhe fica preso no meio. Não é o mais barato, nem o melhor, nem o especialista de ninguém. Os clientes sensíveis ao preço vão para o mais barato, os exigentes para o melhor, e a empresa fica sem clientes fiéis. Para as PME, o foco é quase sempre a estratégia mais realista: podem ser as melhores num nicho que conhecem bem."
+  },
+  {
+   "titulo": "Tipos de decisão",
+   "corpo": "| Programadas | Não programadas |\n|---|---|\n| rotineiras | novas, únicas |\n| regras, procedimentos | análise, julgamento |\n| repor stock | entrar num mercado |\n\nCerteza · Risco · Incerteza",
+   "fala": "Toda a gestão é feita de decisões. As programadas são rotineiras e resolvem-se com regras: repor o stock quando baixa de dez. As não programadas são novas e exigem análise: entrar num novo mercado. E decide-se em certeza, quando se conhecem os resultados, em risco, quando se conhecem as probabilidades, ou em incerteza, quando nem isso."
+  },
+  {
+   "titulo": "O modelo racional",
+   "corpo": "1. Definir o problema\n2. Critérios\n3. Pesos\n4. Alternativas\n5. Avaliar\n6. Escolher\n7. Implementar\n8. Avaliar resultados",
+   "fala": "O modelo racional descreve a decisão como uma sequência lógica. Definir bem o problema, porque um problema mal definido leva a uma boa solução para o problema errado. Definir os critérios e os seus pesos. Gerar alternativas, incluindo não fazer nada. Avaliá-las, escolher, implementar, e avaliar os resultados."
+  },
+  {
+   "titulo": "Matriz de decisão",
+   "corpo": "| | Peso | A | B | C |\n|---|---|---|---|---|\n| Custo | 0,40 | 2 | 3 | 5 |\n| Prazo | 0,25 | 2 | 4 | 5 |\n| Qualidade | 0,20 | 5 | 4 | 2 |\n| Controlo | 0,15 | 5 | 2 | 3 |\n| **Total** | | 3,05 | 3,30 | **4,10** |",
+   "fala": "Uma ferramenta prática é a matriz de decisão ponderada. Defines critérios com pesos que somam cem por cento, dás uma nota a cada alternativa, multiplicas e somas. Aqui, a alternativa C ganha. Mas atenção: a matriz não decide por ti. Obriga-te a tornar os critérios explícitos. E pergunta sempre: se mexer um pouco nos pesos, o resultado muda? Se mudar, a decisão é renhida."
   },
   {
    "titulo": "Racionalidade limitada",
-   "corpo": "Herbert Simon:\n\n- Pouco tempo, informação incompleta\n- Escolhe-se o **satisfatório**, não o ótimo\n\nDefinir critérios **antes** de ver as opções",
-   "fala": "Na prática, Herbert Simon notou que os gestores têm racionalidade limitada. Com pouco tempo e informação incompleta, escolhem a primeira solução satisfatória. A dica é definir os critérios antes de olhar para as alternativas. Assim decides melhor. Bom estudo!"
+   "corpo": "Herbert Simon (Nobel 1978):\n\n- Informação **incompleta**\n- **Tempo** limitado\n- Capacidade de processar limitada\n\n→ *satisficing*: a primeira **suficientemente boa**",
+   "fala": "Na prática, quase ninguém decide assim. Herbert Simon, Prémio Nobel, mostrou que a nossa racionalidade é limitada: não temos toda a informação, nem tempo, nem capacidade para analisar tudo. Por isso escolhemos a primeira alternativa suficientemente boa. Chamou-lhe satisficing. Não é preguiça: muitas vezes é a única forma realista de decidir."
+  },
+  {
+   "titulo": "Enviesamentos",
+   "corpo": "- **Confirmação** → só vemos o que concorda\n- **Ancoragem** → preso ao primeiro número\n- **Excesso de confiança** → \"duas semanas\"\n- **Custo afundado** → \"já gastámos tanto…\"\n- **Pensamento de grupo** → ninguém contraria",
+   "fala": "E há os enviesamentos, erros sistemáticos do nosso raciocínio. Confirmação: procurar só o que confirma o que já pensamos. Ancoragem: ficar preso ao primeiro número que ouvimos. Excesso de confiança: fazemos isto em duas semanas, e demora dois meses. Custo afundado: continuar porque já se gastou muito. E pensamento de grupo: numa reunião, ninguém contraria a opinião dominante."
+  },
+  {
+   "titulo": "Defesas",
+   "corpo": "- Procurar informação **contrária**\n- Um \"advogado do diabo\"\n- Critérios **antes** das alternativas\n- Olhar só para o **futuro**\n- Registar previsões e comparar",
+   "fala": "Como nos defendemos? Procurando ativamente informação contrária. Pedindo a alguém que faça de advogado do diabo. Definindo os critérios antes de ver as alternativas. Olhando só para custos e benefícios futuros, e não para o que já foi gasto. E registando as previsões, para comparar depois com o que aconteceu."
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Estratégia = escolher (e **renunciar**)\n- SWOT → **TOWS**\n- 5 forças: atratividade do setor\n- Custo · diferenciação · foco\n- Modelo racional + matriz\n- Racionalidade limitada e enviesamentos",
+   "fala": "Resumindo. Estratégia é escolher, e renunciar. A SWOT diagnostica, e a TOWS gera opções. As cinco forças medem a atratividade do setor. As estratégias genéricas são custo, diferenciação e foco. E decidir bem é usar o modelo racional sabendo os seus limites. No texto tens o desafio de uma empresa de informática de Mirandela presa no meio. Até à próxima!"
   }
  ]
 }

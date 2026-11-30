@@ -2,38 +2,73 @@
  "cenas": [
   {
    "titulo": "As funções do gestor",
-   "corpo": "Módulo 1 · Aula 2\n\n- Planear, organizar, dirigir, controlar\n- Níveis de gestão\n- Competências de Katz\n- Papéis de Mintzberg",
-   "fala": "Olá! Nesta aula vamos ver o que faz, afinal, um gestor. Vamos estudar as quatro funções da gestão, os níveis de gestão, as competências de Katz e os papéis de Mintzberg."
+   "corpo": "Módulo 1 · Aula 2\n\n- O que é gerir\n- Planear, organizar, dirigir, controlar\n- Níveis de gestão\n- Competências de Katz\n- Papéis de Mintzberg\n- Taylor e Fayol",
+   "fala": "Olá! Hoje vamos ver o que faz, afinal, um gestor. As quatro funções da gestão, os níveis hierárquicos, as competências que um gestor precisa, e o que acontece quando alguém foi realmente observar gestores a trabalhar."
   },
   {
-   "titulo": "Gerir",
-   "corpo": "Conseguir que as coisas sejam feitas **através de outras pessoas**\n\ncom eficácia **e** eficiência",
-   "fala": "Gerir é conseguir que as coisas sejam feitas através de outras pessoas, de forma eficaz e eficiente. E atenção: o gestor não é só o diretor-geral. O chefe da equipa de suporte informático também gere."
+   "titulo": "O que é gerir",
+   "corpo": "> Conseguir que as coisas sejam feitas **através de outras pessoas**, de forma **eficaz** e **eficiente**\n\nNão é só o diretor-geral: o chefe de uma equipa de três também gere",
+   "fala": "Gerir é conseguir que as coisas sejam feitas através de outras pessoas, usando os recursos de forma eficaz e eficiente. Repara em através de outras pessoas: o resultado do gestor é o resultado da equipa. E gestor não é só o diretor-geral. O chefe de uma equipa de três técnicos também gere."
   },
   {
-   "titulo": "O ciclo POCD",
-   "corpo": "| Função | Pergunta |\n|---|---|\n| **P**laneamento | Onde queremos chegar? |\n| **O**rganização | Quem faz o quê? |\n| **D**ireção | Como mobilizar as pessoas? |\n| **C**ontrolo | Estamos a conseguir? |",
-   "fala": "Desde Henri Fayol que a gestão se descreve como quatro funções. Planear: decidir onde queremos chegar. Organizar: dividir o trabalho e os recursos. Dirigir: motivar e comunicar. E controlar: verificar se estamos a conseguir. Se houver desvios, volta-se a planear, e o ciclo recomeça."
+   "titulo": "As quatro funções",
+   "corpo": "| | Pergunta |\n|---|---|\n| **Planeamento** | Onde queremos chegar e como? |\n| **Organização** | Quem faz o quê, com quê? |\n| **Direção** | Como pôr as pessoas a trabalhar para isso? |\n| **Controlo** | Estamos a conseguir? |",
+   "fala": "Desde Henri Fayol, a gestão descreve-se em quatro funções. Planeamento: onde queremos chegar, e como? Organização: quem faz o quê, com que recursos? Direção: como pôr as pessoas a trabalhar para o objetivo? E controlo: estamos a conseguir? Os próximos módulos desta cadeira estudam cada uma."
+  },
+  {
+   "titulo": "Numa equipa de software",
+   "corpo": "- **Planear** → a app sai em março, com X, Y, Z\n- **Organizar** → front-end, back-end, servidores\n- **Dirigir** → motivar, comunicar, resolver conflitos\n- **Controlar** → progresso semanal vs plano",
+   "fala": "Numa equipa de desenvolvimento: planear é decidir que a app sai em março com certas funcionalidades. Organizar é dividir o trabalho entre front-end e back-end, e garantir os servidores. Dirigir é motivar, comunicar e resolver conflitos. Controlar é comparar o progresso semanal com o plano."
+  },
+  {
+   "titulo": "Um ciclo",
+   "corpo": "Planear → Organizar → Dirigir → Controlar\n↑_____________________________________↓\n\nOs desvios do controlo **alimentam** o novo plano\n\n≈ os *sprints* dos métodos ágeis",
+   "fala": "As funções não se fazem uma vez e por ordem. Formam um ciclo: o controlo revela desvios, que obrigam a ajustar o plano, que exige reorganizar. É a mesma lógica dos métodos ágeis de software: planear um sprint curto, executar, rever, e planear o seguinte com essa informação."
   },
   {
    "titulo": "Níveis de gestão",
-   "corpo": "- **Topo**: estratégia, longo prazo\n- **Intermédio**: planos táticos\n- **Operacional**: o dia a dia das equipas",
-   "fala": "Há três níveis de gestão. A gestão de topo toma as decisões estratégicas, de longo prazo. A gestão intermédia traduz essa estratégia em planos para cada departamento. E a gestão operacional acompanha o trabalho do dia a dia."
+   "corpo": "| Nível | Decide | Prazo |\n|---|---|---|\n| **Topo** | rumo da organização | 3–5 anos |\n| **Intermédio** | contributo de cada área | 1 ano |\n| **Operacional** | trabalho do dia a dia | dias, semanas |",
+   "fala": "Os gestores distribuem-se por três níveis. O topo, a administração, decide o rumo da organização a longo prazo: entrar num novo mercado, apostar numa tecnologia. O intermédio, os diretores de departamento, decide como cada área contribui, num horizonte de um ano. E o operacional, os chefes de equipa, organiza o dia a dia. Numa microempresa, uma só pessoa acumula os três."
   },
   {
    "titulo": "Competências de Katz",
-   "corpo": "- **Técnicas**: saber fazer\n- **Humanas**: trabalhar com pessoas\n- **Conceptuais**: ver o todo\n\nQuanto mais alto o nível, mais pesam as **conceptuais**",
-   "fala": "Robert Katz identificou três competências. As técnicas: saber fazer o trabalho. As humanas: comunicar e motivar. E as conceptuais: ver a organização como um todo. Quanto mais alto o nível, mais pesam as conceptuais. É por isso que um ótimo programador, quando é promovido a chefe, tem de aprender muito mais do que programar."
+   "corpo": "- **Técnicas** → saber fazer o trabalho\n- **Humanas** → trabalhar com pessoas\n- **Conceptuais** → ver o todo\n\nTopo: + conceptuais · Base: + técnicas\nHumanas: **em todos os níveis**",
+   "fala": "Robert Katz identificou três tipos de competências. Técnicas: saber fazer o trabalho específico. Humanas: comunicar, motivar, gerir conflitos. Conceptuais: ver a organização como um todo. Quanto mais alto o nível, mais pesam as conceptuais. Quanto mais baixo, mais pesam as técnicas. E as humanas são importantes em todos os níveis."
   },
   {
-   "titulo": "Os papéis de Mintzberg",
-   "corpo": "| Família | Papéis |\n|---|---|\n| Interpessoais | figura de proa, líder, ligação |\n| Informacionais | monitor, disseminador, porta-voz |\n| Decisórios | empreendedor, perturbações, recursos, negociador |",
-   "fala": "Henry Mintzberg observou gestores reais e viu que passam o dia a saltar entre dez papéis, em três famílias. Interpessoais, como representar a empresa. Informacionais, como recolher e passar informação. E decisórios, como negociar ou resolver uma crise. Quando o servidor vai abaixo e o chefe reorganiza tudo para o repor, está no papel de gestor de perturbações."
+   "titulo": "O dilema do bom técnico",
+   "corpo": "O melhor programador é promovido a chefe… e corre mal\n\n- O cargo exige competências **humanas**\n- Princípio de Peter\n- Solução: **duas carreiras** (gestão · técnica)",
+   "fala": "Isto explica uma situação muito comum em informática. O melhor programador é promovido a chefe de equipa, e corre mal. Não por falta de competência técnica, mas porque o cargo exige sobretudo competências humanas, que ninguém lhe ensinou. Chama-se princípio de Peter. Por isso, muitas empresas de tecnologia têm duas carreiras paralelas: uma de gestão e outra técnica. Quando chegares a essa encruzilhada, pergunta qual queres."
+  },
+  {
+   "titulo": "Mintzberg foi ver",
+   "corpo": "Observou diretores durante semanas:\n\n- Atividades **curtas** e **fragmentadas**\n- Muitas com menos de 9 minutos\n- Constantes interrupções\n\n→ **10 papéis** em 3 famílias",
+   "fala": "Os autores clássicos diziam o que o gestor devia fazer. Henry Mintzberg foi ver o que eles realmente faziam. Acompanhou diretores durante semanas e concluiu que o dia de um gestor é uma sucessão de atividades curtas, fragmentadas e interrompidas. E identificou dez papéis, agrupados em três famílias."
+  },
+  {
+   "titulo": "Papéis interpessoais",
+   "corpo": "- **Figura de proa** → representa em atos simbólicos\n- **Líder** → motiva e orienta\n- **Elemento de ligação** → contactos fora da equipa",
+   "fala": "Os papéis interpessoais. Figura de proa, quando representa a organização num ato simbólico, como discursar numa cerimónia. Líder, quando motiva e orienta a equipa. E elemento de ligação, quando mantém contactos fora da sua equipa."
+  },
+  {
+   "titulo": "Papéis informacionais",
+   "corpo": "- **Monitor** → **recolhe** informação\n- **Disseminador** → passa **para dentro**\n- **Porta-voz** → passa **para fora**",
+   "fala": "Os informacionais. Monitor, quando recolhe informação, lendo relatórios ou notícias. Disseminador, quando passa informação para dentro, à equipa. E porta-voz, quando a transmite para fora, como apresentar resultados aos jornalistas. Recolhe, passa para dentro, passa para fora: é assim que os distingues."
+  },
+  {
+   "titulo": "Papéis decisórios",
+   "corpo": "- **Empreendedor** → inicia mudanças\n- **Gestor de perturbações** → reage a crises\n- **Distribuidor de recursos** → quem recebe o quê\n- **Negociador** → negoceia com outras partes",
+   "fala": "E os decisórios. Empreendedor, quando inicia uma mudança, como propor a migração para a nuvem. Gestor de perturbações, quando reage a uma crise, como um servidor que vai abaixo. Distribuidor de recursos, quando decide que projeto fica com os novos programadores. E negociador, quando negoceia um prazo com um cliente."
+  },
+  {
+   "titulo": "Taylor e Fayol",
+   "corpo": "**Taylor** → administração científica\n- Cronometrar tarefas, \"a melhor maneira\"\n- Linha de montagem de Ford\n\n**Fayol** → teoria administrativa\n- As funções do gestor + **14 princípios**",
+   "fala": "Estas ideias vêm da escola clássica. Frederick Taylor estudou cientificamente cada tarefa, cronometrando movimentos, para encontrar a melhor maneira de a fazer. Aumentou muito a produtividade, mas tratava as pessoas como peças de máquina. Henri Fayol olhou de cima para baixo e propôs as funções do gestor e catorze princípios, como a divisão do trabalho, a unidade de comando e o espírito de equipa."
   },
   {
    "titulo": "Resumo",
-   "corpo": "- Gestão = **POCD**\n- Topo · intermédio · operacional\n- Técnicas · humanas · conceptuais\n- 10 papéis em 3 famílias",
-   "fala": "Resumindo: a gestão são quatro funções em ciclo, exercidas em três níveis, com três tipos de competências e dez papéis. Lê o texto e testa-te com os exercícios. Até à próxima!"
+   "corpo": "- Gerir = resultados **através de pessoas**\n- POCD em **ciclo**\n- Topo · intermédio · operacional\n- Katz: técnicas · humanas · conceptuais\n- Mintzberg: interpessoais · informacionais · decisórios",
+   "fala": "Resumindo. Gerir é conseguir resultados através de pessoas. Planear, organizar, dirigir e controlar formam um ciclo. Há três níveis de gestão. Katz fala de competências técnicas, humanas e conceptuais. E Mintzberg, de dez papéis em três famílias. No texto tens o caso da Marta, a melhor programadora que foi promovida a chefe. Analisa-o. Até à próxima!"
   }
  ]
 }

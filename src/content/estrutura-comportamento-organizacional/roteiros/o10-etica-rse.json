@@ -2,33 +2,73 @@
  "cenas": [
   {
    "titulo": "Ética e responsabilidade social",
-   "corpo": "Módulo 7 · Aula 10\n\n- Ética na gestão\n- Pirâmide de Carroll\n- ESG e sustentabilidade",
-   "fala": "Olá! Esta é a última aula da cadeira. Vamos falar de ética na gestão e de responsabilidade social das empresas, temas que hoje fazem parte da estratégia."
+   "corpo": "Módulo 7 · Aula 10\n\n- Ética, moral e lei\n- Abordagens éticas\n- Porque pessoas boas decidem mal\n- Responsabilidade social: Carroll, Friedman, stakeholders\n- Ética na informática",
+   "fala": "Olá, e bem-vindo à última aula de Estrutura e Comportamento Organizacional. Hoje falamos de ética e de responsabilidade social: como decidir o que é certo quando há pressão para fazer o contrário, e que responsabilidades têm as empresas perante a sociedade. Com especial atenção aos dilemas da informática."
   },
   {
-   "titulo": "Dilemas reais",
-   "corpo": "- Vender dados de clientes?\n- Esconder uma falha de segurança?\n- Contratar um amigo?",
-   "fala": "A ética ajuda a distinguir o certo do errado, e na gestão aparece em decisões muito concretas. Vender os dados dos clientes? Esconder uma falha de segurança até à próxima versão? Contratar um amigo em vez do melhor candidato?"
+   "titulo": "Ética, moral e lei",
+   "corpo": "- **Moral** → normas aceites\n- **Ética** → reflexão sobre elas\n- **Lei** → o **mínimo** obrigatório\n\n**Legal ≠ ético**",
+   "fala": "A moral são as normas de comportamento aceites. A ética é a reflexão crítica sobre essas normas. E a lei é o mínimo que a sociedade tornou obrigatório. A ideia mais importante: legal não é o mesmo que ético. Desenhar uma app para criar dependência em crianças pode ser legal, e não é ético. E a tecnologia anda mais depressa do que a lei: nesse intervalo, só a ética orienta."
   },
   {
-   "titulo": "Três perspetivas",
-   "corpo": "- **Utilitarista**: maior bem para o maior número\n- **Direitos**: respeita os direitos de todos?\n- **Justiça**: custos e benefícios bem distribuídos?\n\nTeste do jornal",
-   "fala": "Há três perspetivas para analisar um dilema. A utilitarista procura o maior bem para o maior número. A dos direitos pergunta se a decisão respeita a privacidade, a liberdade e a segurança de todos. A da justiça vê se custos e benefícios são distribuídos de forma justa. E há o teste do jornal: ficarias confortável se a tua decisão saísse amanhã na primeira página?"
+   "titulo": "Abordagens éticas",
+   "corpo": "- **Utilitarista** → o maior bem para o maior número\n- **Direitos** → respeitar a dignidade de todos\n- **Justiça** → distribuir de forma justa\n- **Virtudes** → que pessoa quero ser?",
+   "fala": "Há várias formas de decidir o que é certo. A utilitarista olha para as consequências: o maior bem para o maior número. A dos direitos pergunta se a decisão respeita a dignidade e a privacidade de todos. A da justiça, se distribui custos e benefícios de forma justa. E a das virtudes pergunta: que tipo de pessoa quero ser? Usa várias, e desconfia quando dão respostas muito diferentes."
   },
   {
-   "titulo": "Pirâmide de Carroll",
-   "corpo": "4. **Filantrópicas**: contribuir para a comunidade\n3. **Éticas**: fazer o que é correto\n2. **Legais**: cumprir a lei\n1. **Económicas**: ser rentável",
-   "fala": "A responsabilidade social das empresas é integrar, de forma voluntária, preocupações sociais e ambientais. Archie Carroll organiza-a numa pirâmide. Na base, ser rentável. Depois, cumprir a lei. A seguir, fazer o que é correto mesmo sem obrigação. E no topo, contribuir para a comunidade."
+   "titulo": "O dilema do lançamento",
+   "corpo": "Erro raro pode **trocar registos de pacientes**\nCorrigir = 3 semanas de atraso + multa\n\n- Utilitarista → dano grave > multa\n- Direitos → segurança dos pacientes\n- Justiça → quem suporta o risco?\n\n→ **não lançar, informar, negociar**",
+   "fala": "Um dilema. Na véspera de lançar um software para clínicas, descobre-se um erro raro que pode trocar os registos de dois pacientes. Corrigir atrasa três semanas, com multa. Pela utilitarista, o dano possível é muito mais grave do que a multa. Pelos direitos, os pacientes têm direito à segurança. Pela justiça, não é justo que suportem o risco para a empresa poupar. As abordagens convergem: não lançar, informar o cliente, negociar o prazo."
   },
   {
-   "titulo": "ESG",
-   "corpo": "- **E**nvironmental: ambiente\n- **S**ocial\n- **G**overnance: governo da sociedade\n\nNa informática: energia, lixo eletrónico, acessibilidade",
-   "fala": "Hoje fala-se muito em critérios ESG: ambiente, social e governo da sociedade. Os bancos e os investidores usam-nos para avaliar empresas. Na informática, entram aqui o consumo de energia dos centros de dados, o lixo eletrónico e a acessibilidade digital."
+   "titulo": "Testar a decisão",
+   "corpo": "- **Publicidade** → e se fosse primeira página?\n- **Reciprocidade** → e se estivesse do outro lado?\n- **Mentor** → o que diria quem admiro?",
+   "fala": "Três testes simples para qualquer decisão. O teste da publicidade: ficarias confortável se a tua decisão aparecesse na primeira página do jornal? O da reciprocidade: aceitarias a decisão se estivesses do outro lado? E o do mentor: o que diria a pessoa que mais admiras?"
   },
   {
-   "titulo": "A favor e contra",
-   "corpo": "**A favor**: reputação, talento, menos riscos\n\n**Contra** (Friedman): a única responsabilidade é o lucro, dentro das regras",
-   "fala": "Há quem defenda e quem critique. A favor: melhora a reputação, atrai talento e reduz riscos. Contra, Milton Friedman dizia que a única responsabilidade da empresa é dar lucro, cumprindo as regras. Pensa em qual destas visões faz mais sentido para ti. E parabéns: terminaste as aulas da cadeira! Agora é rever e fazer o exame."
+   "titulo": "Pessoas boas, más decisões",
+   "corpo": "- Pressão para resultados\n- Obediência à autoridade\n- Ladeira escorregadia\n- \"Alguém já tinha dito\"\n- Eufemismos: \"ajustar os dados\"",
+   "fala": "A maior parte das falhas éticas não vem de pessoas más, mas de pessoas comuns em contextos que as empurram. Pressão para resultados irrealistas. Obediência: foi o chefe que mandou. A ladeira escorregadia, em que pequenas transgressões vão crescendo. A difusão da responsabilidade. E os eufemismos, como ajustar os dados em vez de falsificar. Por isso existem códigos de ética, canais de denúncia, e a proteção legal dos denunciantes."
+  },
+  {
+   "titulo": "Responsabilidade social",
+   "corpo": "> Integração **voluntária** de preocupações sociais e ambientais, **além** do que a lei obriga\n\n*(Comissão Europeia, 2001)*",
+   "fala": "A responsabilidade social das empresas é a integração voluntária de preocupações sociais e ambientais nas suas operações e na relação com as partes interessadas, para além do que a lei obriga. É a definição da Comissão Europeia."
+  },
+  {
+   "titulo": "A pirâmide de Carroll",
+   "corpo": "- **Filantrópica** → desejada\n- **Ética** → esperada\n- **Legal** → exigida\n- **Económica** → exigida\n\nComeça pela **base**",
+   "fala": "Archie Carroll propôs quatro níveis de responsabilidade. Na base, a económica: ser rentável, porque sem isso não há empresa nem empregos. Depois a legal: cumprir a lei. Depois a ética: fazer o que é certo, mesmo sem obrigação. E no topo, a filantrópica: contribuir para a comunidade. A ordem importa: uma empresa que dá donativos mas paga salários em atraso não é socialmente responsável."
+  },
+  {
+   "titulo": "Duas visões",
+   "corpo": "**Friedman** → \"a responsabilidade é aumentar os lucros\"\n\n**Freeman** → responsabilidade perante **todos** os stakeholders\n\n**Valor partilhado** → ganhar dinheiro **resolvendo** problemas sociais",
+   "fala": "Há duas visões opostas. Milton Friedman: a responsabilidade social das empresas é aumentar os lucros, dentro das regras; os problemas sociais são para o Estado. Edward Freeman: as empresas têm responsabilidades perante todas as partes interessadas. Hoje predomina uma ideia intermédia, de Porter e Kramer: criar valor partilhado, ou seja, ganhar dinheiro resolvendo problemas sociais."
+  },
+  {
+   "titulo": "Dimensões interna e externa",
+   "corpo": "**Interna**: salários justos, formação, saúde, ambiente\n\n**Externa**: comunidade, fornecedores, clientes, direitos humanos\n\nESG · *triple bottom line* · ODS",
+   "fala": "A RSE tem uma dimensão interna, com os próprios trabalhadores: salários justos, formação, saúde, incluindo a mental. E uma externa: comunidade, fornecedores, clientes, direitos humanos. Hoje fala-se de sustentabilidade em três dimensões, económica, social e ambiental, e os investidores avaliam as empresas pelos critérios ESG: ambiente, social e governo."
+  },
+  {
+   "titulo": "Greenwashing",
+   "corpo": "Parecer mais \"verde\" do que se é:\n\n- Destacar 200 árvores, esconder servidores a carvão\n- Termos vagos: \"eco\", \"natural\"\n\nRSE real: **integrada**, **mensurável**, **verificada**, **coerente**",
+   "fala": "Cuidado com o greenwashing: apresentar uma imagem ambiental melhor do que a realidade. Destacar as árvores plantadas, e esconder que os servidores funcionam a carvão. Usar termos vagos sem provas. A RSE real está integrada no negócio, é mensurável, verificada por terceiros, e coerente."
+  },
+  {
+   "titulo": "Ética na informática",
+   "corpo": "- **Privacidade** → só os dados necessários\n- **Dark patterns** → botões escondidos\n- **IA** → enviesamentos que discriminam\n- **Acessibilidade**\n- **Acesso privilegiado** → poder ≠ dever",
+   "fala": "E na informática? Vais ter poder sobre sistemas que afetam muita gente. Privacidade: recolher só o necessário. Dark patterns: interfaces desenhadas para enganar, como esconder o botão de cancelar. Inteligência artificial: sistemas de recrutamento que discriminam porque aprenderam com dados enviesados. Acessibilidade. E acesso privilegiado: o administrador que pode ler os emails de toda a gente. Só porque pode, deve?"
+  },
+  {
+   "titulo": "Códigos de ética",
+   "corpo": "ACM:\n- Contribuir para o bem-estar humano\n- **Evitar danos**\n- Ser honesto e digno de confiança\n- Respeitar a privacidade",
+   "fala": "As associações profissionais têm códigos de ética para estas situações. O da ACM, a maior associação mundial de informática, começa por princípios como contribuir para o bem-estar humano, evitar danos, ser honesto, e respeitar a privacidade. Vale a pena lê-lo: é curto e muito prático."
+  },
+  {
+   "titulo": "Resumo e despedida",
+   "corpo": "- Legal ≠ ético\n- Várias abordagens + testes\n- Carroll: económica → legal → ética → filantrópica\n- Friedman · stakeholders · valor partilhado\n- Cuidado com o greenwashing\n- O programador também decide",
+   "fala": "Resumindo. Legal não é o mesmo que ético. Analisa os dilemas com várias abordagens e testa as decisões. A pirâmide de Carroll começa pela base. Há a visão de Friedman, a dos stakeholders e a do valor partilhado. E cuidado com o greenwashing. Lembra-te: o programador que implementa um dark pattern também está a decidir. Com isto terminámos Estrutura e Comportamento Organizacional. Faz o caso da DataVinho, e bom trabalho prático!"
   }
  ]
 }

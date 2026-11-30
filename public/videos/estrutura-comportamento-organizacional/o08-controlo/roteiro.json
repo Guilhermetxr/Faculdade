@@ -1,164 +1,481 @@
 {
- "duracao": 89.65,
+ "duracao": 275.74,
  "cenas": [
   {
    "titulo": "Controlo de gestão",
-   "corpo": "Módulo 5 · Aula 8\n\n- O processo de controlo\n- Preventivo, concorrente, por retroação\n- Orçamento, KPI, Balanced Scorecard",
-   "fala": "Olá! Chegamos à última função da gestão: o controlo. Vamos ver o processo de controlo, os tipos de controlo e os principais instrumentos.",
+   "corpo": "Módulo 5 · Aula 8\n\n- O que é controlar\n- O processo de controlo\n- Tipos e níveis\n- Orçamentos, KPI e balanced scorecard\n- Os efeitos perversos",
+   "fala": "Olá! Chegamos à última função da gestão: controlar. Vamos ver o processo de controlo, os seus tipos, como se analisam desvios orçamentais, o que são indicadores de desempenho e o balanced scorecard. E vamos ver também como o controlo mal feito pode fazer mais mal do que bem.",
    "inicio": 0.0,
-   "fim": 9.67,
+   "fim": 16.42,
    "frases": [
     [
      0.0,
-     0.86
+     0.87
     ],
     [
-     1.11,
-     3.08
+     1.12,
+     3.05
     ],
     [
-     3.33,
-     4.34
+     3.3,
+     4.35
     ],
     [
-     4.59,
-     8.97
+     4.6,
+     12.24
+    ],
+    [
+     12.49,
+     15.72
     ]
    ]
   },
   {
-   "titulo": "O processo",
-   "corpo": "1. Definir **padrões**\n2. **Medir**\n3. **Comparar**\n4. **Agir**",
-   "fala": "Controlar é verificar se estamos a atingir os objetivos e corrigir os desvios. Tem quatro passos: definir o padrão, medir o desempenho real, comparar os dois, e agir. Por exemplo: o padrão é resolver noventa por cento dos pedidos de suporte em vinte e quatro horas. Em março mediram-se setenta e cinco. Descobriu-se que faltava um técnico, e redistribuíram-se os turnos.",
-   "inicio": 9.67,
-   "fim": 32.64,
+   "titulo": "Controlar é saber onde estamos",
+   "corpo": "- Objetivo = destino\n- Execução = percurso\n- Controlo = **o GPS**\n\nFecha o ciclo: alimenta o novo planeamento",
+   "fala": "Controlar é acompanhar o desempenho, compará-lo com os objetivos e corrigir os desvios. A palavra tem má fama, mas na gestão quer dizer sobretudo saber onde estamos. Pensa no GPS: verifica constantemente a tua posição e recalcula a rota quando te desvias. Sem ele, só descobres que estás perdido quando é tarde. E o controlo fecha o ciclo da gestão.",
+   "inicio": 16.42,
+   "fim": 37.47,
    "frases": [
     [
-     9.67,
-     13.9
+     16.42,
+     21.18
     ],
     [
-     14.15,
-     15.56
+     21.43,
+     25.56
     ],
     [
-     15.81,
-     19.57
+     25.81,
+     27.27
     ],
     [
-     19.82,
-     20.95
+     27.52,
+     31.41
     ],
     [
-     21.2,
-     25.8
+     31.66,
+     34.38
     ],
     [
-     26.05,
-     27.97
-    ],
-    [
-     28.22,
-     31.94
+     34.63,
+     36.77
     ]
    ]
   },
   {
-   "titulo": "Quando se controla",
-   "corpo": "| Tipo | Momento | Exemplo |\n|---|---|---|\n| **Preventivo** | antes | testar o código |\n| **Concorrente** | durante | monitorizar o servidor |\n| **Retroação** | depois | inquérito ao cliente |",
-   "fala": "O controlo pode acontecer em três momentos. Antes da atividade, o preventivo, como testar o código antes de publicar. Durante a atividade, o concorrente, como monitorizar um servidor em tempo real. E depois, por retroação, como um inquérito de satisfação.",
-   "inicio": 32.64,
-   "fim": 47.27,
+   "titulo": "As quatro etapas",
+   "corpo": "1. **Definir padrões** (vêm dos objetivos SMART)\n2. **Medir** o desempenho\n3. **Comparar** e analisar\n4. **Corrigir**",
+   "fala": "O processo tem quatro etapas. Definir padrões, que vêm dos objetivos SMART: sem objetivos claros, não há padrão. Medir o desempenho. Comparar com o padrão, e perceber a causa dos desvios. E corrigir.",
+   "inicio": 37.47,
+   "fim": 51.68,
    "frases": [
     [
-     32.64,
-     34.94
+     37.47,
+     39.55
     ],
     [
-     35.19,
-     39.0
+     39.8,
+     42.41
     ],
     [
-     39.25,
-     43.1
+     42.66,
+     44.83
     ],
     [
-     43.35,
-     46.57
+     45.08,
+     46.39
+    ],
+    [
+     46.64,
+     49.66
+    ],
+    [
+     49.91,
+     50.98
     ]
    ]
   },
   {
-   "titulo": "Instrumentos",
-   "corpo": "- **Orçamento**: previsto vs. realizado\n- **KPI**: indicadores numéricos\n- **Tableau de bord**: painel de indicadores",
-   "fala": "Os instrumentos mais usados são o orçamento, onde se compara o previsto com o realizado; os KPI, que são indicadores numéricos ligados aos objetivos; e o tableau de bord, um painel com os indicadores-chave de cada responsável. É o antepassado dos dashboards que vais construir como técnico de informática.",
-   "inicio": 47.27,
-   "fim": 64.41,
+   "titulo": "Comparar e corrigir",
+   "corpo": "- **Tolerância** e princípio da **exceção**\n- Corrigir a **execução**… ou o **padrão**\n- **Sintoma** (horas extra) vs **causa** (requisitos mal definidos)",
+   "fala": "Nem todos os desvios merecem atenção. Define-se uma margem de tolerância, e o gestor concentra-se nas exceções. Para corrigir, há três respostas: não fazer nada, corrigir a execução, ou rever o próprio padrão, se era irrealista. E distingue o sintoma da causa: pôr a equipa a fazer horas extra resolve esta semana. Perceber que os atrasos vêm de requisitos mal definidos evita que se repita.",
+   "inicio": 51.68,
+   "fim": 74.34,
    "frases": [
     [
-     47.27,
-     51.48
+     51.68,
+     53.83
     ],
     [
-     51.73,
-     55.55
+     54.08,
+     58.0
     ],
     [
-     55.8,
-     59.59
+     58.25,
+     60.19
     ],
     [
-     59.84,
-     63.71
+     60.44,
+     64.89
+    ],
+    [
+     65.14,
+     67.02
+    ],
+    [
+     67.27,
+     70.01
+    ],
+    [
+     70.26,
+     73.64
     ]
    ]
   },
   {
-   "titulo": "Balanced Scorecard",
-   "corpo": "| Perspetiva | Indicador |\n|---|---|\n| Financeira | margem de lucro |\n| Clientes | satisfação |\n| Processos | tempo de entrega |\n| Aprendizagem | horas de formação |",
-   "fala": "O Balanced Scorecard, de Kaplan e Norton, equilibra os números financeiros com outras três perspetivas: os clientes, os processos internos, e a aprendizagem e crescimento. Assim a empresa não olha só para o lucro de hoje.",
-   "inicio": 64.41,
-   "fim": 77.19,
+   "titulo": "Quanto ao momento",
+   "corpo": "| | Exemplo |\n|---|---|\n| **Preventivo** (antes) | rever requisitos antes de programar |\n| **Simultâneo** (durante) | monitorizar servidores em tempo real |\n| **Posterior** (depois) | relatório mensal; inquérito final |",
+   "fala": "Quanto ao momento, o controlo preventivo acontece antes: rever os requisitos com o cliente antes de programar. O simultâneo, durante: monitorizar os servidores em tempo real. E o posterior, depois: o relatório mensal. O preventivo evita o problema; o posterior chega tarde, mas serve para aprender. Um bom sistema combina os três.",
+   "inicio": 74.34,
+   "fim": 95.61,
    "frases": [
     [
-     64.41,
-     69.86
+     74.34,
+     77.17
     ],
     [
-     70.11,
-     73.77
+     77.42,
+     79.99
     ],
     [
-     74.02,
-     76.49
+     80.24,
+     81.99
+    ],
+    [
+     82.24,
+     84.29
+    ],
+    [
+     84.54,
+     86.3
+    ],
+    [
+     86.55,
+     87.86
+    ],
+    [
+     88.11,
+     89.95
+    ],
+    [
+     90.2,
+     92.75
+    ],
+    [
+     93.0,
+     94.91
     ]
    ]
   },
   {
-   "titulo": "Cuidado com o excesso",
-   "corpo": "Se o KPI é \"pedidos fechados\"…\n\n→ fecham-se pedidos **sem os resolver**\n\nPoucos indicadores, relevantes e conhecidos",
-   "fala": "Atenção ao controlo a mais. Se o indicador for o número de pedidos fechados, as pessoas começam a fechar pedidos sem os resolver. Os indicadores devem ser poucos, relevantes e conhecidos de todos. Até à próxima!",
-   "inicio": 77.19,
-   "fim": 89.65,
+   "titulo": "Controlo orçamental",
+   "corpo": "Desvio = **Real − Orçamentado**\n\n| | Orç. | Real | Desvio |\n|---|---|---|---|\n| Receitas | 60 000 | 54 000 | −10 % |\n| Nuvem | 4 000 | 6 200 | **+55 %** |\n| Formação | 3 000 | 1 000 | −67 % |",
+   "fala": "O orçamento é um plano em números, e o controlo orçamental compara o real com o orçamentado. Atenção ao sinal: nas receitas, um desvio negativo é mau; nos custos, o positivo é que é mau. Aqui, o alojamento na nuvem está cinquenta e cinco por cento acima: merece análise imediata. E a formação gastou muito menos. Parece bom, mas pode querer dizer que a equipa não se está a formar. Um desvio favorável não é necessariamente bom.",
+   "inicio": 95.61,
+   "fim": 122.5,
    "frases": [
     [
-     77.19,
-     79.0
+     95.61,
+     100.26
     ],
     [
-     79.25,
-     84.09
+     100.51,
+     101.9
     ],
     [
-     84.34,
-     88.16
+     102.15,
+     104.87
     ],
     [
-     88.41,
-     89.65
+     105.12,
+     107.66
+    ],
+    [
+     107.91,
+     111.55
+    ],
+    [
+     111.8,
+     113.43
+    ],
+    [
+     113.68,
+     115.74
+    ],
+    [
+     115.99,
+     119.31
+    ],
+    [
+     119.56,
+     121.8
+    ]
+   ]
+  },
+  {
+   "titulo": "Indicadores (KPI)",
+   "corpo": "- Tempo médio de resolução\n- Resolução ao primeiro contacto\n- Disponibilidade (*uptime*)\n- Erros em produção\n- Taxa de renovação\n- Rotatividade",
+   "fala": "Um KPI é uma medida que mostra se se está a atingir um objetivo importante. Em informática: o tempo médio de resolução de pedidos, a resolução ao primeiro contacto, a disponibilidade dos serviços, os erros em produção, a taxa de renovação de clientes, ou a rotatividade das pessoas.",
+   "inicio": 122.5,
+   "fim": 138.06,
+   "frases": [
+    [
+     122.5,
+     126.29
+    ],
+    [
+     126.54,
+     127.94
+    ],
+    [
+     128.19,
+     137.36
+    ]
+   ]
+  },
+  {
+   "titulo": "Os noves da disponibilidade",
+   "corpo": "| Disponibilidade | Em baixo por ano |\n|---|---|\n| 99 % | 3,65 dias |\n| 99,9 % | 8,8 horas |\n| 99,99 % | 53 minutos |\n\n→ especificado nos **SLA**",
+   "fala": "Repara na disponibilidade. Noventa e nove por cento parece muito, mas são mais de três dias e meio por ano com o serviço em baixo. Noventa e nove vírgula nove são quase nove horas. E noventa e nove vírgula noventa e nove, menos de uma hora. É por isso que os contratos de nível de serviço especificam estes números com tanto cuidado.",
+   "inicio": 138.06,
+   "fim": 156.55,
+   "frases": [
+    [
+     138.06,
+     139.82
+    ],
+    [
+     140.07,
+     145.33
+    ],
+    [
+     145.58,
+     148.31
+    ],
+    [
+     148.56,
+     151.56
+    ],
+    [
+     151.81,
+     155.85
+    ]
+   ]
+  },
+  {
+   "titulo": "Um bom indicador",
+   "corpo": "- **Relevante**\n- **Mensurável** de forma fiável\n- **Compreensível**\n- **Comparável** no tempo\n- **Acionável**",
+   "fala": "Um bom indicador é relevante, mede algo que importa. É mensurável de forma fiável, compreensível para quem o usa, comparável no tempo, e acionável: se piorar, sabe-se o que fazer.",
+   "inicio": 156.55,
+   "fim": 168.19,
+   "frases": [
+    [
+     156.55,
+     159.44
+    ],
+    [
+     159.69,
+     165.29
+    ],
+    [
+     165.54,
+     167.49
+    ]
+   ]
+  },
+  {
+   "titulo": "Balanced scorecard",
+   "corpo": "- **Financeira** → receitas, margem\n- **Clientes** → satisfação, renovação\n- **Processos** → prazos, erros, disponibilidade\n- **Aprendizagem** → formação, rotatividade",
+   "fala": "Kaplan e Norton criticaram quem controla a empresa só com números financeiros, porque chegam tarde. Propuseram o balanced scorecard, com quatro perspetivas: financeira, clientes, processos internos, e aprendizagem e crescimento. Cada uma com objetivos, indicadores e metas ligados à estratégia.",
+   "inicio": 168.19,
+   "fim": 185.35,
+   "frases": [
+    [
+     168.19,
+     173.07
+    ],
+    [
+     173.32,
+     176.58
+    ],
+    [
+     176.83,
+     180.65
+    ],
+    [
+     180.9,
+     184.65
+    ]
+   ]
+  },
+  {
+   "titulo": "Causa e efeito",
+   "corpo": "Pessoas competentes (aprendizagem)\n↓\nMenos erros, entregas a tempo (processos)\n↓\nClientes satisfeitos (clientes)\n↓\nMelhores resultados (financeira)",
+   "fala": "As quatro perspetivas ligam-se por causa e efeito. Pessoas mais competentes levam a processos melhores, que levam a clientes satisfeitos, que levam a melhores resultados financeiros. Por isso os indicadores de aprendizagem e de processos são sinais de aviso antecipado do que vai acontecer às finanças. Os dashboards dos sistemas de informação são a versão digital desta ideia.",
+   "inicio": 185.35,
+   "fim": 204.73,
+   "frases": [
+    [
+     185.35,
+     188.41
+    ],
+    [
+     188.66,
+     194.75
+    ],
+    [
+     195.0,
+     200.21
+    ],
+    [
+     200.46,
+     204.03
+    ]
+   ]
+  },
+  {
+   "titulo": "Um bom controlo",
+   "corpo": "- Focado no que **importa**\n- **Atempado** e fiável\n- **Económico**\n- Compreensível e **aceite**\n- Orientado para a **ação**",
+   "fala": "Um bom sistema de controlo é focado no que importa, com poucos indicadores. É atempado e fiável. Não custa mais do que vale. É compreensível e aceite pelas pessoas. E é orientado para a ação: diz o que corrigir, não só que algo está mal.",
+   "inicio": 204.73,
+   "fim": 220.23,
+   "frases": [
+    [
+     204.73,
+     208.46
+    ],
+    [
+     208.71,
+     210.26
+    ],
+    [
+     210.51,
+     212.18
+    ],
+    [
+     212.43,
+     214.96
+    ],
+    [
+     215.21,
+     216.87
+    ],
+    [
+     217.12,
+     219.53
+    ]
+   ]
+  },
+  {
+   "titulo": "Efeitos perversos",
+   "corpo": "\"O que é medido é o que é feito\"\n\n**Lei de Goodhart**: quando uma medida vira objetivo, deixa de ser boa medida\n\n- Tickets fechados sem resolver\n- Linhas de código",
+   "fala": "Mas atenção aos efeitos perversos. O que é medido é o que é feito. Pela lei de Goodhart, quando uma medida se torna objetivo, deixa de ser uma boa medida. Se o suporte for avaliado pelos tickets fechados, fecha-os sem os resolver. Se os programadores forem avaliados por linhas de código, escrevem código mais longo, não melhor.",
+   "inicio": 220.23,
+   "fim": 238.47,
+   "frases": [
+    [
+     220.23,
+     222.28
+    ],
+    [
+     222.53,
+     224.09
+    ],
+    [
+     224.34,
+     228.54
+    ],
+    [
+     228.79,
+     232.79
+    ],
+    [
+     233.04,
+     237.77
+    ]
+   ]
+  },
+  {
+   "titulo": "Defesas",
+   "corpo": "- Indicadores que se **equilibram**\n- **Envolver** as pessoas\n- Controlar para **aprender**, não castigar\n- **Rever** os indicadores",
+   "fala": "Como nos defendemos? Combinando indicadores que se equilibram, como rapidez e satisfação do cliente. Envolvendo as pessoas na escolha dos indicadores. Usando o controlo para aprender e melhorar, não para castigar. E revendo regularmente se os indicadores ainda medem o que interessa.",
+   "inicio": 238.47,
+   "fim": 254.65,
+   "frases": [
+    [
+     238.47,
+     239.98
+    ],
+    [
+     240.23,
+     244.45
+    ],
+    [
+     244.7,
+     247.35
+    ],
+    [
+     247.6,
+     250.58
+    ],
+    [
+     250.83,
+     253.95
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Padrões → medir → comparar → corrigir\n- Preventivo · simultâneo · posterior\n- Desvio = real − orçamentado\n- KPI · **balanced scorecard**\n- Cuidado com **Goodhart**",
+   "fala": "Resumindo. O controlo define padrões, mede, compara e corrige. Pode ser preventivo, simultâneo ou posterior. Os desvios orçamentais analisam-se com cuidado com o sinal. Os KPI e o balanced scorecard dão uma visão equilibrada. E cuidado com a lei de Goodhart. No texto tens o caso da CloudMinho, que só olhava para o lucro. Até à próxima!",
+   "inicio": 254.65,
+   "fim": 275.74,
+   "frases": [
+    [
+     254.65,
+     255.69
+    ],
+    [
+     255.94,
+     258.81
+    ],
+    [
+     259.06,
+     261.74
+    ],
+    [
+     261.99,
+     264.97
+    ],
+    [
+     265.22,
+     268.68
+    ],
+    [
+     268.93,
+     270.62
+    ],
+    [
+     270.87,
+     274.2
+    ],
+    [
+     274.45,
+     275.74
     ]
    ]
   }
  ],
- "origem": "c84379bfe9c11da97cbc35ecda82ce62e8036fcc"
+ "origem": "70979916963d031846c42a8b7f2f776bd676c4f5"
 }

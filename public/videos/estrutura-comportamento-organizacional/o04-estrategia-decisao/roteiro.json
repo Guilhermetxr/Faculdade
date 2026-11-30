@@ -1,209 +1,574 @@
 {
- "duracao": 105.54,
+ "duracao": 324.2,
  "cenas": [
   {
    "titulo": "Estratégia e tomada de decisão",
-   "corpo": "Módulo 2 · Aula 4\n\n- Análise SWOT\n- Estratégias de Porter\n- Modelo racional de decisão",
-   "fala": "Olá! Hoje vamos falar de estratégia: como uma organização escolhe o caminho para ganhar aos concorrentes. Vamos usar a análise SWOT, as estratégias de Porter e o modelo racional de decisão.",
+   "corpo": "Módulo 2 · Aula 4\n\n- O que é a estratégia\n- SWOT e TOWS\n- As cinco forças de Porter\n- Estratégias genéricas\n- Decidir: o modelo e os seus limites",
+   "fala": "Olá! Hoje vemos como uma organização escolhe o caminho para os seus objetivos: a estratégia. Vamos analisar a organização e o setor, ver as estratégias genéricas de Porter, e aprender a tomar decisões, com as armadilhas que o nosso cérebro nos prega.",
    "inicio": 0.0,
-   "fim": 11.07,
+   "fim": 14.71,
    "frases": [
     [
      0.0,
-     0.88
+     0.86
     ],
     [
-     1.13,
-     2.85
+     1.11,
+     4.35
     ],
     [
-     3.1,
-     6.21
+     4.6,
+     5.79
     ],
     [
-     6.46,
-     10.37
+     6.04,
+     14.01
     ]
    ]
   },
   {
-   "titulo": "Análise SWOT",
-   "corpo": "| | Favorável | Desfavorável |\n|---|---|---|\n| **Interno** | Forças | Fraquezas |\n| **Externo** | Oportunidades | Ameaças |",
-   "fala": "A análise SWOT cruza o interno com o externo. Do lado interno temos forças e fraquezas. Do lado externo, oportunidades e ameaças. É talvez a ferramenta de gestão mais usada no mundo.",
-   "inicio": 11.07,
-   "fim": 23.01,
+   "titulo": "Estratégia é escolher",
+   "corpo": "> As grandes escolhas para atingir os objetivos e ganhar **vantagem**\n\n- Em que mercados?\n- Com que produtos?\n- Como nos distinguimos?\n- O que **não** vamos fazer?",
+   "fala": "A estratégia é o conjunto de grandes escolhas para atingir os objetivos e ganhar vantagem sobre os concorrentes. Em que mercados competimos? Com que produtos? Como nos distinguimos? E, muitas vezes a mais importante: o que não vamos fazer? Uma organização que tenta servir todos, com tudo, não tem estratégia.",
+   "inicio": 14.71,
+   "fim": 33.7,
    "frases": [
     [
-     11.07,
-     13.43
+     14.71,
+     19.79
     ],
     [
-     13.68,
-     16.34
+     20.04,
+     21.72
     ],
     [
-     16.59,
-     19.41
+     21.97,
+     23.15
     ],
     [
-     19.66,
-     22.31
+     23.4,
+     24.89
+    ],
+    [
+     25.14,
+     27.19
+    ],
+    [
+     27.44,
+     28.92
+    ],
+    [
+     29.17,
+     33.0
     ]
    ]
   },
   {
-   "titulo": "SWOT de uma PME de informática",
-   "corpo": "- **Força**: proximidade com os clientes\n- **Fraqueza**: equipa pequena, pouco conhecida\n- **Oportunidade**: apoios à digitalização\n- **Ameaça**: gigantes da nuvem\n\nCruzar → **estratégias**",
-   "fala": "Imagina uma pequena empresa de informática no interior. Força: está perto dos clientes. Fraqueza: é pequena e pouco conhecida. Oportunidade: há apoios públicos à digitalização. Ameaça: os grandes serviços na nuvem. O valor da SWOT está em cruzar os quadrantes, por exemplo usar a proximidade para aproveitar os apoios.",
-   "inicio": 23.01,
-   "fim": 45.25,
+   "titulo": "Três níveis",
+   "corpo": "- **Corporativa** → em que negócios estar?\n- **De negócio** → como competir em cada um?\n- **Funcional** → como cada área apoia?",
+   "fala": "A estratégia define-se em três níveis. A corporativa decide em que negócios estar: entrar na cibersegurança, vender uma divisão. A de negócio decide como competir em cada negócio. E a funcional define como cada área, marketing, recursos humanos, informática, apoia a estratégia.",
+   "inicio": 33.7,
+   "fim": 50.73,
    "frases": [
     [
-     23.01,
-     25.82
+     33.7,
+     36.0
     ],
     [
-     26.07,
-     27.05
+     36.25,
+     38.63
     ],
     [
-     27.3,
-     28.88
+     38.88,
+     41.53
     ],
     [
-     29.13,
-     30.23
+     41.78,
+     44.37
     ],
     [
-     30.48,
-     32.17
-    ],
-    [
-     32.42,
-     33.66
-    ],
-    [
-     33.91,
-     36.01
-    ],
-    [
-     36.26,
-     37.34
-    ],
-    [
-     37.59,
-     39.42
-    ],
-    [
-     39.67,
-     44.55
+     44.62,
+     50.03
     ]
    ]
   },
   {
-   "titulo": "Estratégias genéricas de Porter",
-   "corpo": "1. **Liderança pelo custo**: o mais barato\n2. **Diferenciação**: algo único\n3. **Foco**: um segmento estreito\n\nFicar \"no meio\" é arriscado",
-   "fala": "Michael Porter diz que há três caminhos para ganhar vantagem. Ser o mais barato, que é a liderança pelo custo. Oferecer algo único, a diferenciação. Ou concentrar-se num segmento estreito, o foco, como um software só para clínicas veterinárias. Quem não escolhe nenhum fica no meio, e isso é perigoso.",
-   "inicio": 45.25,
-   "fim": 62.88,
+   "titulo": "SWOT",
+   "corpo": "| | Positivo | Negativo |\n|---|---|---|\n| Interno | **Forças** | **Fraquezas** |\n| Externo | **Oportunidades** | **Ameaças** |\n\nEx.: produto simples · sem app móvel · faturação eletrónica obrigatória · concorrentes estrangeiros",
+   "fala": "A SWOT cruza a análise interna e externa. Numa empresa de software para restaurantes: uma força é o produto simples e o suporte rápido. Uma fraqueza, não ter versão para telemóvel. Uma oportunidade, a faturação eletrónica obrigatória. E uma ameaça, os concorrentes estrangeiros com preços baixos.",
+   "inicio": 50.73,
+   "fim": 69.38,
    "frases": [
     [
-     45.25,
-     48.19
+     50.73,
+     53.02
     ],
     [
-     48.44,
-     51.11
+     53.27,
+     55.62
     ],
     [
-     51.36,
-     53.95
+     55.87,
+     58.91
     ],
     [
-     54.2,
-     59.12
+     59.16,
+     61.68
     ],
     [
-     59.37,
-     62.18
+     61.93,
+     65.04
+    ],
+    [
+     65.29,
+     68.68
     ]
    ]
   },
   {
-   "titulo": "Modelo racional de decisão",
-   "corpo": "1. Identificar o problema\n2. Definir critérios e pesos\n3. Gerar alternativas\n4. Avaliar\n5. Escolher e implementar\n6. Avaliar resultados",
-   "fala": "Decidir é escolher entre alternativas. O modelo racional tem seis etapas: identificar o problema, definir os critérios e o seu peso, gerar alternativas, avaliá-las, escolher e implementar, e no fim avaliar os resultados.",
-   "inicio": 62.88,
-   "fim": 77.17,
+   "titulo": "TOWS: da SWOT à ação",
+   "corpo": "| | Oportunidades | Ameaças |\n|---|---|---|\n| **Forças** | SO: ofensivas | ST: defensivas |\n| **Fraquezas** | WO: reorientação | WT: sobrevivência |",
+   "fala": "A SWOT é só um diagnóstico. O passo seguinte, muitas vezes esquecido, é cruzar os quadrantes. Forças com oportunidades dão estratégias ofensivas: campanha de faturação eletrónica sem complicações, com suporte em português. Fraquezas com oportunidades: usar os apoios públicos para financiar a app móvel. E assim por diante. Chama-se matriz TOWS.",
+   "inicio": 69.38,
+   "fim": 92.08,
    "frases": [
     [
-     62.88,
-     65.53
+     69.38,
+     71.18
     ],
     [
-     65.78,
-     68.14
+     71.43,
+     75.05
     ],
     [
-     68.39,
-     76.47
+     75.3,
+     78.26
+    ],
+    [
+     78.51,
+     82.57
+    ],
+    [
+     82.82,
+     84.69
+    ],
+    [
+     84.94,
+     87.76
+    ],
+    [
+     88.01,
+     89.44
+    ],
+    [
+     89.69,
+     91.38
     ]
    ]
   },
   {
-   "titulo": "Avaliar com pesos",
-   "corpo": "| | Preço ×3 | Desemp. ×2 | Suporte ×1 | Total |\n|---|---|---|---|---|\n| Local | 6 | 8 | 3 | **17** |\n| Nuvem | 12 | 6 | 4 | **22** |",
-   "fala": "Aqui está um exemplo: escolher entre um servidor local e um serviço na nuvem. Dá-se uma pontuação a cada alternativa em cada critério, multiplica-se pelo peso e soma-se. A nuvem ganha com vinte e dois pontos.",
-   "inicio": 77.17,
-   "fim": 90.18,
+   "titulo": "As cinco forças de Porter",
+   "corpo": "- **Rivalidade** entre concorrentes\n- Ameaça de **novos entrantes**\n- Ameaça de **substitutos**\n- Poder dos **fornecedores**\n- Poder dos **clientes**\n\n→ quão **atrativo** é o setor?",
+   "fala": "Antes de escolher como competir, convém perceber quão atrativo é o setor. Michael Porter propôs cinco forças: a rivalidade entre concorrentes, a ameaça de novos entrantes, a ameaça de produtos substitutos, o poder dos fornecedores e o poder dos clientes. Quanto mais fortes, mais difícil ter lucro.",
+   "inicio": 92.08,
+   "fim": 109.78,
    "frases": [
     [
-     77.17,
-     78.62
+     92.08,
+     96.07
     ],
     [
-     78.87,
-     81.66
+     96.32,
+     98.61
     ],
     [
-     81.91,
-     86.92
+     98.86,
+     106.22
     ],
     [
-     87.17,
-     89.48
+     106.47,
+     109.08
+    ]
+   ]
+  },
+  {
+   "titulo": "Aplicar as cinco forças",
+   "corpo": "Software para restaurantes:\n\n- Rivalidade **alta**\n- Entrada **fácil** (certificação = alguma barreira)\n- Substitutos: plataformas, papel\n- Clientes: muitos, **sensíveis ao preço**\n\n→ setor difícil: é preciso **diferenciar**",
+   "fala": "No software para restaurantes: a rivalidade é alta, há muitas empresas com produtos parecidos. Entrar é relativamente fácil, embora a certificação fiscal crie alguma barreira. Há substitutos, como as plataformas de entregas e o papel. E os clientes são sensíveis ao preço. Conclusão: um setor difícil, onde é preciso diferenciar-se bem.",
+   "inicio": 109.78,
+   "fim": 131.32,
+   "frases": [
+    [
+     109.78,
+     111.5
+    ],
+    [
+     111.75,
+     115.35
+    ],
+    [
+     115.6,
+     120.21
+    ],
+    [
+     120.46,
+     123.81
+    ],
+    [
+     124.06,
+     126.29
+    ],
+    [
+     126.54,
+     127.7
+    ],
+    [
+     127.95,
+     130.62
+    ]
+   ]
+  },
+  {
+   "titulo": "Estratégias genéricas",
+   "corpo": "| | Custo | Diferença |\n|---|---|---|\n| **Amplo** | Liderança pelo custo | Diferenciação |\n| **Nicho** | Foco | Foco |",
+   "fala": "Porter diz que só há duas formas de ter vantagem: ser mais barato, ou ser diferente. Combinando com o âmbito, todo o mercado ou um nicho, obtêm-se três estratégias. Liderança pelo custo, como as companhias aéreas low-cost. Diferenciação, como a Apple. E foco: servir um segmento melhor do que ninguém, como um software só para clínicas veterinárias.",
+   "inicio": 131.32,
+   "fim": 153.0,
+   "frases": [
+    [
+     131.32,
+     133.85
+    ],
+    [
+     134.1,
+     136.48
+    ],
+    [
+     136.73,
+     140.91
+    ],
+    [
+     141.16,
+     144.29
+    ],
+    [
+     144.54,
+     146.51
+    ],
+    [
+     146.76,
+     147.77
+    ],
+    [
+     148.02,
+     152.3
+    ]
+   ]
+  },
+  {
+   "titulo": "Presos no meio",
+   "corpo": "Nem o mais **barato**, nem o **melhor**, nem o **especialista**\n\n→ sem clientes fiéis\n\nPara as PME: o **foco** é quase sempre o mais realista",
+   "fala": "E o alerta de Porter: quem não escolhe fica preso no meio. Não é o mais barato, nem o melhor, nem o especialista de ninguém. Os clientes sensíveis ao preço vão para o mais barato, os exigentes para o melhor, e a empresa fica sem clientes fiéis. Para as PME, o foco é quase sempre a estratégia mais realista: podem ser as melhores num nicho que conhecem bem.",
+   "inicio": 153.0,
+   "fim": 173.0,
+   "frases": [
+    [
+     153.0,
+     154.52
+    ],
+    [
+     154.77,
+     156.63
+    ],
+    [
+     156.88,
+     160.04
+    ],
+    [
+     160.29,
+     166.03
+    ],
+    [
+     166.28,
+     169.79
+    ],
+    [
+     170.04,
+     172.3
+    ]
+   ]
+  },
+  {
+   "titulo": "Tipos de decisão",
+   "corpo": "| Programadas | Não programadas |\n|---|---|\n| rotineiras | novas, únicas |\n| regras, procedimentos | análise, julgamento |\n| repor stock | entrar num mercado |\n\nCerteza · Risco · Incerteza",
+   "fala": "Toda a gestão é feita de decisões. As programadas são rotineiras e resolvem-se com regras: repor o stock quando baixa de dez. As não programadas são novas e exigem análise: entrar num novo mercado. E decide-se em certeza, quando se conhecem os resultados, em risco, quando se conhecem as probabilidades, ou em incerteza, quando nem isso.",
+   "inicio": 173.0,
+   "fim": 193.25,
+   "frases": [
+    [
+     173.0,
+     175.03
+    ],
+    [
+     175.28,
+     178.27
+    ],
+    [
+     178.52,
+     180.4
+    ],
+    [
+     180.65,
+     183.42
+    ],
+    [
+     183.67,
+     185.29
+    ],
+    [
+     185.54,
+     192.55
+    ]
+   ]
+  },
+  {
+   "titulo": "O modelo racional",
+   "corpo": "1. Definir o problema\n2. Critérios\n3. Pesos\n4. Alternativas\n5. Avaliar\n6. Escolher\n7. Implementar\n8. Avaliar resultados",
+   "fala": "O modelo racional descreve a decisão como uma sequência lógica. Definir bem o problema, porque um problema mal definido leva a uma boa solução para o problema errado. Definir os critérios e os seus pesos. Gerar alternativas, incluindo não fazer nada. Avaliá-las, escolher, implementar, e avaliar os resultados.",
+   "inicio": 193.25,
+   "fim": 211.09,
+   "frases": [
+    [
+     193.25,
+     196.25
+    ],
+    [
+     196.5,
+     201.3
+    ],
+    [
+     201.55,
+     203.73
+    ],
+    [
+     203.98,
+     206.69
+    ],
+    [
+     206.94,
+     210.39
+    ]
+   ]
+  },
+  {
+   "titulo": "Matriz de decisão",
+   "corpo": "| | Peso | A | B | C |\n|---|---|---|---|---|\n| Custo | 0,40 | 2 | 3 | 5 |\n| Prazo | 0,25 | 2 | 4 | 5 |\n| Qualidade | 0,20 | 5 | 4 | 2 |\n| Controlo | 0,15 | 5 | 2 | 3 |\n| **Total** | | 3,05 | 3,30 | **4,10** |",
+   "fala": "Uma ferramenta prática é a matriz de decisão ponderada. Defines critérios com pesos que somam cem por cento, dás uma nota a cada alternativa, multiplicas e somas. Aqui, a alternativa C ganha. Mas atenção: a matriz não decide por ti. Obriga-te a tornar os critérios explícitos. E pergunta sempre: se mexer um pouco nos pesos, o resultado muda? Se mudar, a decisão é renhida.",
+   "inicio": 211.09,
+   "fim": 236.06,
+   "frases": [
+    [
+     211.09,
+     213.88
+    ],
+    [
+     214.13,
+     219.98
+    ],
+    [
+     220.23,
+     222.47
+    ],
+    [
+     222.72,
+     223.87
+    ],
+    [
+     224.12,
+     225.79
+    ],
+    [
+     226.04,
+     228.55
+    ],
+    [
+     228.8,
+     230.15
+    ],
+    [
+     230.4,
+     232.88
+    ],
+    [
+     233.13,
+     235.36
     ]
    ]
   },
   {
    "titulo": "Racionalidade limitada",
-   "corpo": "Herbert Simon:\n\n- Pouco tempo, informação incompleta\n- Escolhe-se o **satisfatório**, não o ótimo\n\nDefinir critérios **antes** de ver as opções",
-   "fala": "Na prática, Herbert Simon notou que os gestores têm racionalidade limitada. Com pouco tempo e informação incompleta, escolhem a primeira solução satisfatória. A dica é definir os critérios antes de olhar para as alternativas. Assim decides melhor. Bom estudo!",
-   "inicio": 90.18,
-   "fim": 105.54,
+   "corpo": "Herbert Simon (Nobel 1978):\n\n- Informação **incompleta**\n- **Tempo** limitado\n- Capacidade de processar limitada\n\n→ *satisficing*: a primeira **suficientemente boa**",
+   "fala": "Na prática, quase ninguém decide assim. Herbert Simon, Prémio Nobel, mostrou que a nossa racionalidade é limitada: não temos toda a informação, nem tempo, nem capacidade para analisar tudo. Por isso escolhemos a primeira alternativa suficientemente boa. Chamou-lhe satisficing. Não é preguiça: muitas vezes é a única forma realista de decidir.",
+   "inicio": 236.06,
+   "fim": 257.79,
    "frases": [
     [
-     90.18,
-     94.26
+     236.06,
+     238.56
     ],
     [
-     94.51,
-     98.85
+     238.81,
+     243.11
     ],
     [
-     99.1,
-     102.56
+     243.36,
+     247.66
     ],
     [
-     102.81,
-     104.22
+     247.91,
+     250.79
     ],
     [
-     104.47,
-     105.54
+     251.04,
+     252.63
+    ],
+    [
+     252.88,
+     254.11
+    ],
+    [
+     254.36,
+     257.09
+    ]
+   ]
+  },
+  {
+   "titulo": "Enviesamentos",
+   "corpo": "- **Confirmação** → só vemos o que concorda\n- **Ancoragem** → preso ao primeiro número\n- **Excesso de confiança** → \"duas semanas\"\n- **Custo afundado** → \"já gastámos tanto…\"\n- **Pensamento de grupo** → ninguém contraria",
+   "fala": "E há os enviesamentos, erros sistemáticos do nosso raciocínio. Confirmação: procurar só o que confirma o que já pensamos. Ancoragem: ficar preso ao primeiro número que ouvimos. Excesso de confiança: fazemos isto em duas semanas, e demora dois meses. Custo afundado: continuar porque já se gastou muito. E pensamento de grupo: numa reunião, ninguém contraria a opinião dominante.",
+   "inicio": 257.79,
+   "fim": 283.43,
+   "frases": [
+    [
+     257.79,
+     260.85
+    ],
+    [
+     261.1,
+     262.35
+    ],
+    [
+     262.6,
+     264.99
+    ],
+    [
+     265.24,
+     266.38
+    ],
+    [
+     266.63,
+     268.91
+    ],
+    [
+     269.16,
+     270.65
+    ],
+    [
+     270.9,
+     273.93
+    ],
+    [
+     274.18,
+     275.49
+    ],
+    [
+     275.74,
+     277.77
+    ],
+    [
+     278.02,
+     279.56
+    ],
+    [
+     279.81,
+     282.73
+    ]
+   ]
+  },
+  {
+   "titulo": "Defesas",
+   "corpo": "- Procurar informação **contrária**\n- Um \"advogado do diabo\"\n- Critérios **antes** das alternativas\n- Olhar só para o **futuro**\n- Registar previsões e comparar",
+   "fala": "Como nos defendemos? Procurando ativamente informação contrária. Pedindo a alguém que faça de advogado do diabo. Definindo os critérios antes de ver as alternativas. Olhando só para custos e benefícios futuros, e não para o que já foi gasto. E registando as previsões, para comparar depois com o que aconteceu.",
+   "inicio": 283.43,
+   "fim": 301.53,
+   "frases": [
+    [
+     283.43,
+     284.95
+    ],
+    [
+     285.2,
+     287.5
+    ],
+    [
+     287.75,
+     289.99
+    ],
+    [
+     290.24,
+     293.06
+    ],
+    [
+     293.31,
+     297.19
+    ],
+    [
+     297.44,
+     300.83
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Estratégia = escolher (e **renunciar**)\n- SWOT → **TOWS**\n- 5 forças: atratividade do setor\n- Custo · diferenciação · foco\n- Modelo racional + matriz\n- Racionalidade limitada e enviesamentos",
+   "fala": "Resumindo. Estratégia é escolher, e renunciar. A SWOT diagnostica, e a TOWS gera opções. As cinco forças medem a atratividade do setor. As estratégias genéricas são custo, diferenciação e foco. E decidir bem é usar o modelo racional sabendo os seus limites. No texto tens o desafio de uma empresa de informática de Mirandela presa no meio. Até à próxima!",
+   "inicio": 301.53,
+   "fim": 324.2,
+   "frases": [
+    [
+     301.53,
+     302.6
+    ],
+    [
+     302.85,
+     305.14
+    ],
+    [
+     305.39,
+     308.06
+    ],
+    [
+     308.31,
+     310.86
+    ],
+    [
+     311.11,
+     314.69
+    ],
+    [
+     314.94,
+     318.41
+    ],
+    [
+     318.66,
+     322.66
+    ],
+    [
+     322.91,
+     324.2
     ]
    ]
   }
  ],
- "origem": "f9d84184b032067a253907b5f6921e907bc55e51"
+ "origem": "1394253c85491221bb1af379d15b8b02ce48ab56"
 }

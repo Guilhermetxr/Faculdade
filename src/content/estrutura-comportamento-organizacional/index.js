@@ -2,16 +2,16 @@
 // Gerado a partir da ficha ECTS (conteúdo detalhado); rever com o material das aulas.
 
 const aulas = [
-  { id: 'o01-organizacao-ambiente', m: 1, titulo: 'A organização e o meio envolvente', min: 12, video: true },
-  { id: 'o02-funcoes-gestor', m: 1, titulo: 'As funções do gestor', min: 11, video: true },
-  { id: 'o03-planeamento', m: 2, titulo: 'Missão, visão, objetivos e planos', min: 11, video: true },
-  { id: 'o04-estrategia-decisao', m: 2, titulo: 'Estratégia e tomada de decisão', min: 12, video: true },
-  { id: 'o05-estruturas', m: 3, titulo: 'Estrutura, coordenação, poder e autoridade', min: 13, video: true },
-  { id: 'o06-lideranca', m: 4, titulo: 'Liderança e coaching', min: 12, video: true },
-  { id: 'o07-motivacao', m: 4, titulo: 'Teorias da motivação', min: 13, video: true },
-  { id: 'o08-controlo', m: 5, titulo: 'Controlo de gestão', min: 12, video: true },
-  { id: 'o09-cultura-mudanca', m: 6, titulo: 'Cultura organizacional e gestão da mudança', min: 13, video: true },
-  { id: 'o10-etica-rse', m: 7, titulo: 'Ética e responsabilidade social', min: 12, video: true },
+  { id: 'o01-organizacao-ambiente', m: 1, titulo: 'A organização e o meio envolvente', min: 55, video: true },
+  { id: 'o02-funcoes-gestor', m: 1, titulo: 'As funções do gestor', min: 50, video: true },
+  { id: 'o03-planeamento', m: 2, titulo: 'Missão, visão, objetivos e planos', min: 50, video: true },
+  { id: 'o04-estrategia-decisao', m: 2, titulo: 'Estratégia e tomada de decisão', min: 55, video: true },
+  { id: 'o05-estruturas', m: 3, titulo: 'Estrutura, coordenação, poder e autoridade', min: 55, video: true },
+  { id: 'o06-lideranca', m: 4, titulo: 'Liderança e coaching', min: 50, video: true },
+  { id: 'o07-motivacao', m: 4, titulo: 'Teorias da motivação', min: 55, video: true },
+  { id: 'o08-controlo', m: 5, titulo: 'Controlo de gestão', min: 50, video: true },
+  { id: 'o09-cultura-mudanca', m: 6, titulo: 'Cultura organizacional e gestão da mudança', min: 55, video: true },
+  { id: 'o10-etica-rse', m: 7, titulo: 'Ética e responsabilidade social', min: 55, video: true },
 ]
 
 const questoes = [

@@ -2,33 +2,78 @@
  "cenas": [
   {
    "titulo": "Teorias da motivação",
-   "corpo": "Módulo 4 · Aula 7\n\n- Teorias de conteúdo: Maslow, Herzberg, McClelland\n- Teorias de processo: Vroom, Adams, Locke",
-   "fala": "Olá! Hoje vamos perceber o que leva as pessoas a esforçar-se no trabalho. As teorias da motivação dividem-se em dois grupos: as de conteúdo, que explicam o que motiva, e as de processo, que explicam como se motiva."
+   "corpo": "Módulo 4 · Aula 7\n\n- O que é a motivação\n- Teorias de conteúdo: o que motiva\n- Teorias de processo: como se motiva\n- McGregor e o reforço\n- Motivar na prática",
+   "fala": "Olá! Hoje falamos de motivação: porque é que umas pessoas dão tudo e outras fazem o mínimo. Vamos ver as grandes teorias, as que explicam o que motiva e as que explicam como, e transformá-las em ferramentas para diagnosticar problemas reais numa equipa."
   },
   {
-   "titulo": "Pirâmide de Maslow",
-   "corpo": "5. Autorrealização\n4. Estima\n3. Sociais\n2. Segurança\n1. Fisiológicas",
-   "fala": "Abraham Maslow organizou as necessidades numa pirâmide. Na base, as fisiológicas, como um salário que chegue para viver. Depois a segurança, as necessidades sociais, a estima, e no topo a autorrealização. Só quando um nível está razoavelmente satisfeito é que o seguinte passa a motivar."
+   "titulo": "O que é a motivação",
+   "corpo": "Forças que determinam o esforço:\n\n- **Direção** → para onde\n- **Intensidade** → quanto\n- **Persistência** → durante quanto tempo\n\nDesempenho = capacidade × motivação × oportunidade",
+   "fala": "A motivação é o conjunto de forças que determinam o esforço de uma pessoa: a direção, a intensidade e a persistência. E atenção: o desempenho não depende só da motivação. Depende também da capacidade e da oportunidade. Antes de dizeres que alguém não está motivado, verifica se tem formação e meios para trabalhar."
   },
   {
-   "titulo": "Os dois fatores de Herzberg",
-   "corpo": "| Higiénicos | Motivadores |\n|---|---|\n| salário, condições, chefia | realização, reconhecimento |\n| se faltam → **insatisfação** | se existem → **satisfação** |",
-   "fala": "Frederick Herzberg separou dois tipos de fatores. Os higiénicos, como o salário e as condições, só evitam a insatisfação. Os motivadores, como o reconhecimento e a responsabilidade, é que criam satisfação. Ou seja: aumentar o salário reduz as queixas, mas não chega para motivar."
+   "titulo": "Intrínseca e extrínseca",
+   "corpo": "**Intrínseca** → a própria atividade: curiosidade, orgulho\n\n**Extrínseca** → de fora: salário, prémios, elogios\n\n⚠ Recompensas externas podem **reduzir** a intrínseca",
+   "fala": "A motivação intrínseca vem da própria atividade: o prazer de resolver um problema difícil. A extrínseca vem de fora: salário, prémios, elogios. E há um fenómeno curioso: quando se começa a pagar por algo que as pessoas faziam por gosto, a motivação intrínseca pode diminuir. Passa a ser só trabalho."
+  },
+  {
+   "titulo": "Maslow",
+   "corpo": "1. Fisiológicas → salário para viver\n2. Segurança → contrato estável\n3. Sociais → pertencer à equipa\n4. Estima → reconhecimento\n5. Autorrealização → crescer, desafios\n\nNecessidade satisfeita **deixa de motivar**",
+   "fala": "Maslow propôs cinco níveis de necessidades. Fisiológicas, segurança, sociais, estima e autorrealização. Satisfazem-se de baixo para cima, e uma necessidade satisfeita deixa de motivar. Ao estagiário com contrato precário, falar de autorrealização soa a piada. A um sénior estável, um projeto desafiante diz mais do que um pequeno aumento."
+  },
+  {
+   "titulo": "Alderfer: ERG",
+   "corpo": "- **E**xistência\n- **R**elacionamento\n- **C**rescimento (*Growth*)\n\nVárias ao mesmo tempo\n**Frustração-regressão**: sem crescimento → exige mais salário",
+   "fala": "Alderfer simplificou Maslow em três níveis: existência, relacionamento e crescimento. Com duas diferenças: várias necessidades podem estar ativas ao mesmo tempo, e há a frustração-regressão. Um programador sem perspetivas de crescimento pode passar a exigir mais salário, como compensação."
+  },
+  {
+   "titulo": "Herzberg: dois fatores",
+   "corpo": "| Higiénicos | Motivadores |\n|---|---|\n| salário | realização |\n| condições | reconhecimento |\n| segurança | trabalho interessante |\n| chefias | responsabilidade |\n| faltam → **insatisfação** | existem → **motivação** |",
+   "fala": "Herzberg descobriu que as causas da satisfação e da insatisfação são diferentes. Os fatores higiénicos, como o salário e as condições, quando faltam causam insatisfação, mas quando existem não motivam. Os motivadores, como o reconhecimento e o trabalho interessante, é que motivam. O contrário da insatisfação não é a satisfação: é a ausência de insatisfação."
+  },
+  {
+   "titulo": "Herzberg em informática",
+   "corpo": "Paga bem + manutenção de código antigo sem fim + sem reconhecimento\n\n→ **\"não insatisfeitos\"**, mas desmotivados\n\n→ saem à primeira proposta interessante",
+   "fala": "Na informática, uma empresa que paga bem mas põe os programadores a fazer manutenção de código antigo sem fim, sem reconhecimento nem aprendizagem, tem pessoas não insatisfeitas, mas desmotivadas. Saem à primeira proposta mais interessante."
   },
   {
    "titulo": "McClelland",
-   "corpo": "Três necessidades, em doses diferentes:\n\n- **Realização**\n- **Afiliação**\n- **Poder**",
-   "fala": "David McClelland diz que cada pessoa tem uma mistura de três necessidades: realização, que é a vontade de fazer melhor; afiliação, a vontade de ter boas relações; e poder, a vontade de influenciar. O bom gestor percebe qual pesa mais em cada pessoa."
+   "corpo": "- **Realização** → desafios, feedback, fazer melhor\n- **Poder** → influenciar, liderar\n- **Afiliação** → boas relações, cooperação\n\nAprendidas · pesos diferentes em cada pessoa",
+   "fala": "McClelland falou de três necessidades aprendidas. Realização: fazer melhor, superar desafios. Poder: influenciar os outros. Afiliação: ser aceite, ter boas relações. Cada pessoa tem pesos diferentes. Alguém com muita necessidade de realização é ótimo num desafio técnico, mas pode ser um mau chefe: quer fazer tudo sozinho."
   },
   {
-   "titulo": "Expectativa de Vroom",
-   "corpo": "**Motivação = E × I × V**\n\n- **E**xpectativa: consigo?\n- **I**nstrumentalidade: serei recompensado?\n- **V**alência: quero a recompensa?",
-   "fala": "Passamos às teorias de processo. Para Victor Vroom, a motivação é o produto de três crenças: consigo atingir o resultado? Se atingir, recebo a recompensa? E essa recompensa interessa-me? Como é uma multiplicação, se uma delas for zero, a motivação é zero. Um prémio impossível não motiva ninguém."
+   "titulo": "Vroom: expectativas",
+   "corpo": "**M = E × I × V**\n\n- **E**xpectativa → consigo atingir?\n- **I**nstrumentalidade → recebo mesmo?\n- **V**alência → quero isso?\n\nUm zero → motivação **zero**",
+   "fala": "Passamos às teorias de processo. Vroom propôs que a motivação é o produto de três perceções. Expectativa: se me esforçar, consigo? Instrumentalidade: se conseguir, recebo mesmo a recompensa? Valência: essa recompensa vale alguma coisa para mim? Como é uma multiplicação, basta um ser zero para a motivação ser zero. É a teoria mais útil para diagnosticar."
   },
   {
-   "titulo": "Equidade e objetivos",
-   "corpo": "- **Adams**: comparo o que dou e recebo com os outros\n- **Locke**: objetivos específicos e desafiantes + feedback",
-   "fala": "John Stacy Adams mostrou que as pessoas comparam o que dão e o que recebem com os colegas. Se sentirem injustiça, esforçam-se menos ou saem. E Edwin Locke provou que objetivos específicos e desafiantes, com feedback, motivam mais do que um simples faz o teu melhor. Lembra-te dos objetivos SMART. Bom estudo!"
+   "titulo": "Adams: equidade",
+   "corpo": "Os meus **resultados ÷ contribuições**\nvs\nos **dele**\n\nIniquidade → menos esforço, pedir aumento, **sair**\n\nConta a **perceção** de justiça",
+   "fala": "Adams mostrou que as pessoas comparam. Cada uma compara o que recebe face ao que dá, com o mesmo rácio de um colega. Se se sentir prejudicada, tenta repor o equilíbrio: reduz o esforço, pede aumento, ou sai. Um aumento de cem euros deixa alguém contente, até descobrir que o colega do lado recebeu duzentos. Por isso os critérios devem ser claros e transparentes."
+  },
+  {
+   "titulo": "Locke: objetivos",
+   "corpo": "Objetivos **específicos e difíceis** > \"faz o teu melhor\"\n\n- Mensuráveis (SMART)\n- Difíceis, mas alcançáveis\n- **Aceites**\n- Com **feedback**",
+   "fala": "Locke mostrou, em centenas de estudos, que objetivos específicos e difíceis levam a melhor desempenho do que faz o teu melhor. Com condições: devem ser mensuráveis, difíceis mas alcançáveis, aceites pela pessoa, e com feedback sobre o progresso."
+  },
+  {
+   "titulo": "Reforço e McGregor",
+   "corpo": "**Skinner**: consequências agradáveis → repete\nReforça **logo** e de forma **específica**\n\n**McGregor**: Teoria X (controlar) vs Teoria Y (confiar)\n→ profecia **autorrealizável**",
+   "fala": "Skinner mostrou que comportamentos seguidos de consequências agradáveis tendem a repetir-se. Reforça logo a seguir, e de forma específica. E McGregor mostrou que os pressupostos do gestor contam. O chefe da teoria X acha que as pessoas não gostam de trabalhar e controla tudo. As pessoas perdem a iniciativa, e confirmam a ideia dele. É uma profecia autorrealizável. O chefe da teoria Y confia, e as pessoas assumem responsabilidades."
+  },
+  {
+   "titulo": "Desenhar trabalho motivador",
+   "corpo": "Hackman e Oldham:\n\n- **Variedade**\n- **Identidade** → uma peça completa\n- **Significado** → impacto nos outros\n- **Autonomia**\n- **Feedback**",
+   "fala": "Como se desenha um trabalho motivador? Hackman e Oldham identificaram cinco características: variedade de competências, identidade, ou seja, fazer uma peça completa, significado, saber que tem impacto, autonomia para decidir como, e feedback sobre os resultados."
+  },
+  {
+   "titulo": "Autonomia, mestria, propósito",
+   "corpo": "Trabalho criativo e complexo (como programar):\n\n- **Autonomia**\n- **Mestria**\n- **Propósito**\n\n\"Paga bem para tirar o dinheiro da cabeça das pessoas\"",
+   "fala": "Daniel Pink resumiu a investigação sobre trabalho criativo, como programar, em três ingredientes: autonomia, mestria, ou seja, ficar cada vez melhor, e propósito. O conselho: paga bem e de forma justa, para tirar o dinheiro da cabeça das pessoas, e depois aposta nestes três."
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Conteúdo: Maslow · Alderfer · **Herzberg** · McClelland\n- Processo: **Vroom** · Adams · Locke\n- Reforço · Teorias X e Y\n- Variedade, identidade, significado, autonomia, feedback",
+   "fala": "Resumindo. As teorias de conteúdo dizem o que motiva: Maslow, Alderfer, Herzberg e McClelland. As de processo, como se motiva: Vroom, Adams e Locke. O reforço e as teorias X e Y completam o quadro. E na prática, desenha trabalho com autonomia, mestria e propósito. No texto tens o caso da TecnoServ, para aplicares as teorias todas. Até à próxima!"
   }
  ]
 }

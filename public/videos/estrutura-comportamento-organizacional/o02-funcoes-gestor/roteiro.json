@@ -1,12 +1,12 @@
 {
- "duracao": 113.69,
+ "duracao": 270.95,
  "cenas": [
   {
    "titulo": "As funções do gestor",
-   "corpo": "Módulo 1 · Aula 2\n\n- Planear, organizar, dirigir, controlar\n- Níveis de gestão\n- Competências de Katz\n- Papéis de Mintzberg",
-   "fala": "Olá! Nesta aula vamos ver o que faz, afinal, um gestor. Vamos estudar as quatro funções da gestão, os níveis de gestão, as competências de Katz e os papéis de Mintzberg.",
+   "corpo": "Módulo 1 · Aula 2\n\n- O que é gerir\n- Planear, organizar, dirigir, controlar\n- Níveis de gestão\n- Competências de Katz\n- Papéis de Mintzberg\n- Taylor e Fayol",
+   "fala": "Olá! Hoje vamos ver o que faz, afinal, um gestor. As quatro funções da gestão, os níveis hierárquicos, as competências que um gestor precisa, e o que acontece quando alguém foi realmente observar gestores a trabalhar.",
    "inicio": 0.0,
-   "fim": 10.65,
+   "fim": 12.68,
    "frases": [
     [
      0.0,
@@ -14,212 +14,451 @@
     ],
     [
      1.12,
-     4.14
+     3.81
     ],
     [
-     4.39,
-     9.95
+     4.06,
+     11.98
     ]
    ]
   },
   {
-   "titulo": "Gerir",
-   "corpo": "Conseguir que as coisas sejam feitas **através de outras pessoas**\n\ncom eficácia **e** eficiência",
-   "fala": "Gerir é conseguir que as coisas sejam feitas através de outras pessoas, de forma eficaz e eficiente. E atenção: o gestor não é só o diretor-geral. O chefe da equipa de suporte informático também gere.",
-   "inicio": 10.65,
-   "fim": 23.32,
+   "titulo": "O que é gerir",
+   "corpo": "> Conseguir que as coisas sejam feitas **através de outras pessoas**, de forma **eficaz** e **eficiente**\n\nNão é só o diretor-geral: o chefe de uma equipa de três também gere",
+   "fala": "Gerir é conseguir que as coisas sejam feitas através de outras pessoas, usando os recursos de forma eficaz e eficiente. Repara em através de outras pessoas: o resultado do gestor é o resultado da equipa. E gestor não é só o diretor-geral. O chefe de uma equipa de três técnicos também gere.",
+   "inicio": 12.68,
+   "fim": 29.61,
    "frases": [
     [
-     10.65,
-     16.21
+     12.68,
+     18.91
     ],
     [
-     16.46,
-     17.61
+     19.16,
+     21.15
     ],
     [
-     17.86,
-     19.64
+     21.4,
+     23.92
     ],
     [
-     19.89,
-     22.62
+     24.17,
+     25.98
+    ],
+    [
+     26.23,
+     28.91
     ]
    ]
   },
   {
-   "titulo": "O ciclo POCD",
-   "corpo": "| Função | Pergunta |\n|---|---|\n| **P**laneamento | Onde queremos chegar? |\n| **O**rganização | Quem faz o quê? |\n| **D**ireção | Como mobilizar as pessoas? |\n| **C**ontrolo | Estamos a conseguir? |",
-   "fala": "Desde Henri Fayol que a gestão se descreve como quatro funções. Planear: decidir onde queremos chegar. Organizar: dividir o trabalho e os recursos. Dirigir: motivar e comunicar. E controlar: verificar se estamos a conseguir. Se houver desvios, volta-se a planear, e o ciclo recomeça.",
-   "inicio": 23.32,
-   "fim": 45.34,
+   "titulo": "As quatro funções",
+   "corpo": "| | Pergunta |\n|---|---|\n| **Planeamento** | Onde queremos chegar e como? |\n| **Organização** | Quem faz o quê, com quê? |\n| **Direção** | Como pôr as pessoas a trabalhar para isso? |\n| **Controlo** | Estamos a conseguir? |",
+   "fala": "Desde Henri Fayol, a gestão descreve-se em quatro funções. Planeamento: onde queremos chegar, e como? Organização: quem faz o quê, com que recursos? Direção: como pôr as pessoas a trabalhar para o objetivo? E controlo: estamos a conseguir? Os próximos módulos desta cadeira estudam cada uma.",
+   "inicio": 29.61,
+   "fim": 51.23,
    "frases": [
     [
-     23.32,
-     26.67
+     29.61,
+     32.94
     ],
     [
-     26.92,
-     28.01
+     33.19,
+     34.35
     ],
     [
-     28.26,
-     29.93
+     34.6,
+     36.52
     ],
     [
-     30.18,
-     31.33
+     36.77,
+     38.1
     ],
     [
-     31.58,
-     33.8
+     38.35,
+     40.36
     ],
     [
-     34.05,
-     35.12
+     40.61,
+     41.63
     ],
     [
-     35.37,
-     36.89
+     41.88,
+     44.18
     ],
     [
-     37.14,
-     38.42
+     44.43,
+     45.62
     ],
     [
-     38.67,
-     40.58
+     45.87,
+     47.29
     ],
     [
-     40.83,
-     44.64
+     47.54,
+     50.53
+    ]
+   ]
+  },
+  {
+   "titulo": "Numa equipa de software",
+   "corpo": "- **Planear** → a app sai em março, com X, Y, Z\n- **Organizar** → front-end, back-end, servidores\n- **Dirigir** → motivar, comunicar, resolver conflitos\n- **Controlar** → progresso semanal vs plano",
+   "fala": "Numa equipa de desenvolvimento: planear é decidir que a app sai em março com certas funcionalidades. Organizar é dividir o trabalho entre front-end e back-end, e garantir os servidores. Dirigir é motivar, comunicar e resolver conflitos. Controlar é comparar o progresso semanal com o plano.",
+   "inicio": 51.23,
+   "fim": 67.92,
+   "frases": [
+    [
+     51.23,
+     53.03
+    ],
+    [
+     53.28,
+     56.79
+    ],
+    [
+     57.04,
+     61.14
+    ],
+    [
+     61.39,
+     64.38
+    ],
+    [
+     64.63,
+     67.22
+    ]
+   ]
+  },
+  {
+   "titulo": "Um ciclo",
+   "corpo": "Planear → Organizar → Dirigir → Controlar\n↑_____________________________________↓\n\nOs desvios do controlo **alimentam** o novo plano\n\n≈ os *sprints* dos métodos ágeis",
+   "fala": "As funções não se fazem uma vez e por ordem. Formam um ciclo: o controlo revela desvios, que obrigam a ajustar o plano, que exige reorganizar. É a mesma lógica dos métodos ágeis de software: planear um sprint curto, executar, rever, e planear o seguinte com essa informação.",
+   "inicio": 67.92,
+   "fim": 85.49,
+   "frases": [
+    [
+     67.92,
+     70.37
+    ],
+    [
+     70.62,
+     72.05
+    ],
+    [
+     72.3,
+     76.48
+    ],
+    [
+     76.73,
+     79.56
+    ],
+    [
+     79.81,
+     84.79
     ]
    ]
   },
   {
    "titulo": "Níveis de gestão",
-   "corpo": "- **Topo**: estratégia, longo prazo\n- **Intermédio**: planos táticos\n- **Operacional**: o dia a dia das equipas",
-   "fala": "Há três níveis de gestão. A gestão de topo toma as decisões estratégicas, de longo prazo. A gestão intermédia traduz essa estratégia em planos para cada departamento. E a gestão operacional acompanha o trabalho do dia a dia.",
-   "inicio": 45.34,
-   "fim": 58.42,
+   "corpo": "| Nível | Decide | Prazo |\n|---|---|---|\n| **Topo** | rumo da organização | 3–5 anos |\n| **Intermédio** | contributo de cada área | 1 ano |\n| **Operacional** | trabalho do dia a dia | dias, semanas |",
+   "fala": "Os gestores distribuem-se por três níveis. O topo, a administração, decide o rumo da organização a longo prazo: entrar num novo mercado, apostar numa tecnologia. O intermédio, os diretores de departamento, decide como cada área contribui, num horizonte de um ano. E o operacional, os chefes de equipa, organiza o dia a dia. Numa microempresa, uma só pessoa acumula os três.",
+   "inicio": 85.49,
+   "fim": 108.62,
    "frases": [
     [
-     45.34,
-     46.98
+     85.49,
+     88.02
     ],
     [
-     47.23,
-     50.69
+     88.27,
+     92.38
     ],
     [
-     50.94,
-     54.68
+     92.63,
+     95.55
     ],
     [
-     54.93,
-     57.72
+     95.8,
+     100.93
+    ],
+    [
+     101.18,
+     104.91
+    ],
+    [
+     105.16,
+     107.92
     ]
    ]
   },
   {
    "titulo": "Competências de Katz",
-   "corpo": "- **Técnicas**: saber fazer\n- **Humanas**: trabalhar com pessoas\n- **Conceptuais**: ver o todo\n\nQuanto mais alto o nível, mais pesam as **conceptuais**",
-   "fala": "Robert Katz identificou três competências. As técnicas: saber fazer o trabalho. As humanas: comunicar e motivar. E as conceptuais: ver a organização como um todo. Quanto mais alto o nível, mais pesam as conceptuais. É por isso que um ótimo programador, quando é promovido a chefe, tem de aprender muito mais do que programar.",
-   "inicio": 58.42,
-   "fim": 80.5,
+   "corpo": "- **Técnicas** → saber fazer o trabalho\n- **Humanas** → trabalhar com pessoas\n- **Conceptuais** → ver o todo\n\nTopo: + conceptuais · Base: + técnicas\nHumanas: **em todos os níveis**",
+   "fala": "Robert Katz identificou três tipos de competências. Técnicas: saber fazer o trabalho específico. Humanas: comunicar, motivar, gerir conflitos. Conceptuais: ver a organização como um todo. Quanto mais alto o nível, mais pesam as conceptuais. Quanto mais baixo, mais pesam as técnicas. E as humanas são importantes em todos os níveis.",
+   "inicio": 108.62,
+   "fim": 132.61,
    "frases": [
     [
-     58.42,
-     60.97
+     108.62,
+     111.46
     ],
     [
-     61.22,
-     62.46
+     111.71,
+     112.85
     ],
     [
-     62.71,
-     64.22
+     113.1,
+     115.12
     ],
     [
-     64.47,
-     65.7
+     115.37,
+     116.46
     ],
     [
-     65.95,
-     67.39
+     116.71,
+     119.46
     ],
     [
-     67.64,
-     69.07
+     119.71,
+     120.89
     ],
     [
-     69.32,
-     71.16
+     121.14,
+     122.97
     ],
     [
-     71.41,
-     74.33
+     123.22,
+     126.22
     ],
     [
-     74.58,
-     79.8
+     126.47,
+     129.04
+    ],
+    [
+     129.29,
+     131.91
     ]
    ]
   },
   {
-   "titulo": "Os papéis de Mintzberg",
-   "corpo": "| Família | Papéis |\n|---|---|\n| Interpessoais | figura de proa, líder, ligação |\n| Informacionais | monitor, disseminador, porta-voz |\n| Decisórios | empreendedor, perturbações, recursos, negociador |",
-   "fala": "Henry Mintzberg observou gestores reais e viu que passam o dia a saltar entre dez papéis, em três famílias. Interpessoais, como representar a empresa. Informacionais, como recolher e passar informação. E decisórios, como negociar ou resolver uma crise. Quando o servidor vai abaixo e o chefe reorganiza tudo para o repor, está no papel de gestor de perturbações.",
-   "inicio": 80.5,
-   "fim": 101.74,
+   "titulo": "O dilema do bom técnico",
+   "corpo": "O melhor programador é promovido a chefe… e corre mal\n\n- O cargo exige competências **humanas**\n- Princípio de Peter\n- Solução: **duas carreiras** (gestão · técnica)",
+   "fala": "Isto explica uma situação muito comum em informática. O melhor programador é promovido a chefe de equipa, e corre mal. Não por falta de competência técnica, mas porque o cargo exige sobretudo competências humanas, que ninguém lhe ensinou. Chama-se princípio de Peter. Por isso, muitas empresas de tecnologia têm duas carreiras paralelas: uma de gestão e outra técnica. Quando chegares a essa encruzilhada, pergunta qual queres.",
+   "inicio": 132.61,
+   "fim": 157.11,
    "frases": [
     [
-     80.5,
-     86.22
+     132.61,
+     135.5
     ],
     [
-     86.47,
-     88.91
+     135.75,
+     139.54
     ],
     [
-     89.16,
-     92.36
+     139.79,
+     145.31
     ],
     [
-     92.61,
-     95.57
+     145.56,
+     147.31
     ],
     [
-     95.82,
-     101.04
+     147.56,
+     151.4
+    ],
+    [
+     151.65,
+     153.36
+    ],
+    [
+     153.61,
+     156.41
+    ]
+   ]
+  },
+  {
+   "titulo": "Mintzberg foi ver",
+   "corpo": "Observou diretores durante semanas:\n\n- Atividades **curtas** e **fragmentadas**\n- Muitas com menos de 9 minutos\n- Constantes interrupções\n\n→ **10 papéis** em 3 famílias",
+   "fala": "Os autores clássicos diziam o que o gestor devia fazer. Henry Mintzberg foi ver o que eles realmente faziam. Acompanhou diretores durante semanas e concluiu que o dia de um gestor é uma sucessão de atividades curtas, fragmentadas e interrompidas. E identificou dez papéis, agrupados em três famílias.",
+   "inicio": 157.11,
+   "fim": 174.05,
+   "frases": [
+    [
+     157.11,
+     159.9
+    ],
+    [
+     160.15,
+     162.68
+    ],
+    [
+     162.93,
+     169.71
+    ],
+    [
+     169.96,
+     173.35
+    ]
+   ]
+  },
+  {
+   "titulo": "Papéis interpessoais",
+   "corpo": "- **Figura de proa** → representa em atos simbólicos\n- **Líder** → motiva e orienta\n- **Elemento de ligação** → contactos fora da equipa",
+   "fala": "Os papéis interpessoais. Figura de proa, quando representa a organização num ato simbólico, como discursar numa cerimónia. Líder, quando motiva e orienta a equipa. E elemento de ligação, quando mantém contactos fora da sua equipa.",
+   "inicio": 174.05,
+   "fim": 187.84,
+   "frases": [
+    [
+     174.05,
+     175.71
+    ],
+    [
+     175.96,
+     180.68
+    ],
+    [
+     180.93,
+     183.46
+    ],
+    [
+     183.71,
+     187.14
+    ]
+   ]
+  },
+  {
+   "titulo": "Papéis informacionais",
+   "corpo": "- **Monitor** → **recolhe** informação\n- **Disseminador** → passa **para dentro**\n- **Porta-voz** → passa **para fora**",
+   "fala": "Os informacionais. Monitor, quando recolhe informação, lendo relatórios ou notícias. Disseminador, quando passa informação para dentro, à equipa. E porta-voz, quando a transmite para fora, como apresentar resultados aos jornalistas. Recolhe, passa para dentro, passa para fora: é assim que os distingues.",
+   "inicio": 187.84,
+   "fim": 207.62,
+   "frases": [
+    [
+     187.84,
+     189.35
+    ],
+    [
+     189.6,
+     193.46
+    ],
+    [
+     193.71,
+     197.13
+    ],
+    [
+     197.38,
+     201.78
+    ],
+    [
+     202.03,
+     205.03
+    ],
+    [
+     205.28,
+     206.92
+    ]
+   ]
+  },
+  {
+   "titulo": "Papéis decisórios",
+   "corpo": "- **Empreendedor** → inicia mudanças\n- **Gestor de perturbações** → reage a crises\n- **Distribuidor de recursos** → quem recebe o quê\n- **Negociador** → negoceia com outras partes",
+   "fala": "E os decisórios. Empreendedor, quando inicia uma mudança, como propor a migração para a nuvem. Gestor de perturbações, quando reage a uma crise, como um servidor que vai abaixo. Distribuidor de recursos, quando decide que projeto fica com os novos programadores. E negociador, quando negoceia um prazo com um cliente.",
+   "inicio": 207.62,
+   "fim": 226.13,
+   "frases": [
+    [
+     207.62,
+     209.05
+    ],
+    [
+     209.3,
+     213.36
+    ],
+    [
+     213.61,
+     217.85
+    ],
+    [
+     218.1,
+     222.21
+    ],
+    [
+     222.46,
+     225.43
+    ]
+   ]
+  },
+  {
+   "titulo": "Taylor e Fayol",
+   "corpo": "**Taylor** → administração científica\n- Cronometrar tarefas, \"a melhor maneira\"\n- Linha de montagem de Ford\n\n**Fayol** → teoria administrativa\n- As funções do gestor + **14 princípios**",
+   "fala": "Estas ideias vêm da escola clássica. Frederick Taylor estudou cientificamente cada tarefa, cronometrando movimentos, para encontrar a melhor maneira de a fazer. Aumentou muito a produtividade, mas tratava as pessoas como peças de máquina. Henri Fayol olhou de cima para baixo e propôs as funções do gestor e catorze princípios, como a divisão do trabalho, a unidade de comando e o espírito de equipa.",
+   "inicio": 226.13,
+   "fim": 247.39,
+   "frases": [
+    [
+     226.13,
+     228.28
+    ],
+    [
+     228.53,
+     234.28
+    ],
+    [
+     234.53,
+     238.53
+    ],
+    [
+     238.78,
+     246.69
     ]
    ]
   },
   {
    "titulo": "Resumo",
-   "corpo": "- Gestão = **POCD**\n- Topo · intermédio · operacional\n- Técnicas · humanas · conceptuais\n- 10 papéis em 3 famílias",
-   "fala": "Resumindo: a gestão são quatro funções em ciclo, exercidas em três níveis, com três tipos de competências e dez papéis. Lê o texto e testa-te com os exercícios. Até à próxima!",
-   "inicio": 101.74,
-   "fim": 113.69,
+   "corpo": "- Gerir = resultados **através de pessoas**\n- POCD em **ciclo**\n- Topo · intermédio · operacional\n- Katz: técnicas · humanas · conceptuais\n- Mintzberg: interpessoais · informacionais · decisórios",
+   "fala": "Resumindo. Gerir é conseguir resultados através de pessoas. Planear, organizar, dirigir e controlar formam um ciclo. Há três níveis de gestão. Katz fala de competências técnicas, humanas e conceptuais. E Mintzberg, de dez papéis em três famílias. No texto tens o caso da Marta, a melhor programadora que foi promovida a chefe. Analisa-o. Até à próxima!",
+   "inicio": 247.39,
+   "fim": 270.95,
    "frases": [
     [
-     101.74,
-     102.83
+     247.39,
+     248.46
     ],
     [
-     103.08,
-     109.31
+     248.71,
+     251.4
     ],
     [
-     109.56,
-     112.14
+     251.65,
+     255.13
     ],
     [
-     112.39,
-     113.69
+     255.38,
+     257.0
+    ],
+    [
+     257.25,
+     260.45
+    ],
+    [
+     260.7,
+     263.78
+    ],
+    [
+     264.03,
+     268.08
+    ],
+    [
+     268.33,
+     269.39
+    ],
+    [
+     269.64,
+     270.95
     ]
    ]
   }
  ],
- "origem": "fde87cbb6a313d48ba00a52a9ba45c6dac7d319f"
+ "origem": "19c1cc4241d68c3398ed8d5842b33fef2c55300e"
 }

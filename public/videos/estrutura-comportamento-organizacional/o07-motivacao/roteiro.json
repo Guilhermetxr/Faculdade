@@ -1,12 +1,12 @@
 {
- "duracao": 97.63,
+ "duracao": 288.97,
  "cenas": [
   {
    "titulo": "Teorias da motivação",
-   "corpo": "Módulo 4 · Aula 7\n\n- Teorias de conteúdo: Maslow, Herzberg, McClelland\n- Teorias de processo: Vroom, Adams, Locke",
-   "fala": "Olá! Hoje vamos perceber o que leva as pessoas a esforçar-se no trabalho. As teorias da motivação dividem-se em dois grupos: as de conteúdo, que explicam o que motiva, e as de processo, que explicam como se motiva.",
+   "corpo": "Módulo 4 · Aula 7\n\n- O que é a motivação\n- Teorias de conteúdo: o que motiva\n- Teorias de processo: como se motiva\n- McGregor e o reforço\n- Motivar na prática",
+   "fala": "Olá! Hoje falamos de motivação: porque é que umas pessoas dão tudo e outras fazem o mínimo. Vamos ver as grandes teorias, as que explicam o que motiva e as que explicam como, e transformá-las em ferramentas para diagnosticar problemas reais numa equipa.",
    "inicio": 0.0,
-   "fim": 12.84,
+   "fim": 14.93,
    "frases": [
     [
      0.0,
@@ -14,167 +14,472 @@
     ],
     [
      1.1,
-     4.02
+     2.72
     ],
     [
-     4.27,
-     6.92
+     2.97,
+     5.67
     ],
     [
-     7.17,
-     12.14
+     5.92,
+     14.23
     ]
    ]
   },
   {
-   "titulo": "Pirâmide de Maslow",
-   "corpo": "5. Autorrealização\n4. Estima\n3. Sociais\n2. Segurança\n1. Fisiológicas",
-   "fala": "Abraham Maslow organizou as necessidades numa pirâmide. Na base, as fisiológicas, como um salário que chegue para viver. Depois a segurança, as necessidades sociais, a estima, e no topo a autorrealização. Só quando um nível está razoavelmente satisfeito é que o seguinte passa a motivar.",
-   "inicio": 12.84,
-   "fim": 29.23,
+   "titulo": "O que é a motivação",
+   "corpo": "Forças que determinam o esforço:\n\n- **Direção** → para onde\n- **Intensidade** → quanto\n- **Persistência** → durante quanto tempo\n\nDesempenho = capacidade × motivação × oportunidade",
+   "fala": "A motivação é o conjunto de forças que determinam o esforço de uma pessoa: a direção, a intensidade e a persistência. E atenção: o desempenho não depende só da motivação. Depende também da capacidade e da oportunidade. Antes de dizeres que alguém não está motivado, verifica se tem formação e meios para trabalhar.",
+   "inicio": 14.93,
+   "fim": 33.96,
    "frases": [
     [
-     12.84,
-     15.63
+     14.93,
+     18.45
     ],
     [
-     15.88,
-     19.29
+     18.7,
+     21.63
     ],
     [
-     19.54,
-     24.31
+     21.88,
+     23.01
     ],
     [
-     24.56,
-     28.53
+     23.26,
+     25.37
+    ],
+    [
+     25.62,
+     28.28
+    ],
+    [
+     28.53,
+     33.26
     ]
    ]
   },
   {
-   "titulo": "Os dois fatores de Herzberg",
-   "corpo": "| Higiénicos | Motivadores |\n|---|---|\n| salário, condições, chefia | realização, reconhecimento |\n| se faltam → **insatisfação** | se existem → **satisfação** |",
-   "fala": "Frederick Herzberg separou dois tipos de fatores. Os higiénicos, como o salário e as condições, só evitam a insatisfação. Os motivadores, como o reconhecimento e a responsabilidade, é que criam satisfação. Ou seja: aumentar o salário reduz as queixas, mas não chega para motivar.",
-   "inicio": 29.23,
-   "fim": 46.88,
+   "titulo": "Intrínseca e extrínseca",
+   "corpo": "**Intrínseca** → a própria atividade: curiosidade, orgulho\n\n**Extrínseca** → de fora: salário, prémios, elogios\n\n⚠ Recompensas externas podem **reduzir** a intrínseca",
+   "fala": "A motivação intrínseca vem da própria atividade: o prazer de resolver um problema difícil. A extrínseca vem de fora: salário, prémios, elogios. E há um fenómeno curioso: quando se começa a pagar por algo que as pessoas faziam por gosto, a motivação intrínseca pode diminuir. Passa a ser só trabalho.",
+   "inicio": 33.96,
+   "fim": 52.68,
    "frases": [
     [
-     29.23,
-     31.91
+     33.96,
+     36.77
     ],
     [
-     32.16,
-     36.31
+     37.02,
+     39.18
     ],
     [
-     36.56,
-     41.17
+     39.43,
+     41.03
     ],
     [
-     41.42,
-     42.51
+     41.28,
+     43.18
     ],
     [
-     42.76,
-     46.18
+     43.43,
+     45.07
+    ],
+    [
+     45.32,
+     50.22
+    ],
+    [
+     50.47,
+     51.98
+    ]
+   ]
+  },
+  {
+   "titulo": "Maslow",
+   "corpo": "1. Fisiológicas → salário para viver\n2. Segurança → contrato estável\n3. Sociais → pertencer à equipa\n4. Estima → reconhecimento\n5. Autorrealização → crescer, desafios\n\nNecessidade satisfeita **deixa de motivar**",
+   "fala": "Maslow propôs cinco níveis de necessidades. Fisiológicas, segurança, sociais, estima e autorrealização. Satisfazem-se de baixo para cima, e uma necessidade satisfeita deixa de motivar. Ao estagiário com contrato precário, falar de autorrealização soa a piada. A um sénior estável, um projeto desafiante diz mais do que um pequeno aumento.",
+   "inicio": 52.68,
+   "fim": 72.75,
+   "frases": [
+    [
+     52.68,
+     55.07
+    ],
+    [
+     55.32,
+     59.6
+    ],
+    [
+     59.85,
+     63.92
+    ],
+    [
+     64.17,
+     68.2
+    ],
+    [
+     68.45,
+     72.05
+    ]
+   ]
+  },
+  {
+   "titulo": "Alderfer: ERG",
+   "corpo": "- **E**xistência\n- **R**elacionamento\n- **C**rescimento (*Growth*)\n\nVárias ao mesmo tempo\n**Frustração-regressão**: sem crescimento → exige mais salário",
+   "fala": "Alderfer simplificou Maslow em três níveis: existência, relacionamento e crescimento. Com duas diferenças: várias necessidades podem estar ativas ao mesmo tempo, e há a frustração-regressão. Um programador sem perspetivas de crescimento pode passar a exigir mais salário, como compensação.",
+   "inicio": 72.75,
+   "fim": 90.05,
+   "frases": [
+    [
+     72.75,
+     75.45
+    ],
+    [
+     75.7,
+     77.94
+    ],
+    [
+     78.19,
+     79.76
+    ],
+    [
+     80.01,
+     84.25
+    ],
+    [
+     84.5,
+     89.35
+    ]
+   ]
+  },
+  {
+   "titulo": "Herzberg: dois fatores",
+   "corpo": "| Higiénicos | Motivadores |\n|---|---|\n| salário | realização |\n| condições | reconhecimento |\n| segurança | trabalho interessante |\n| chefias | responsabilidade |\n| faltam → **insatisfação** | existem → **motivação** |",
+   "fala": "Herzberg descobriu que as causas da satisfação e da insatisfação são diferentes. Os fatores higiénicos, como o salário e as condições, quando faltam causam insatisfação, mas quando existem não motivam. Os motivadores, como o reconhecimento e o trabalho interessante, é que motivam. O contrário da insatisfação não é a satisfação: é a ausência de insatisfação.",
+   "inicio": 90.05,
+   "fim": 110.34,
+   "frases": [
+    [
+     90.05,
+     94.1
+    ],
+    [
+     94.35,
+     100.47
+    ],
+    [
+     100.72,
+     104.86
+    ],
+    [
+     105.11,
+     107.54
+    ],
+    [
+     107.79,
+     109.64
+    ]
+   ]
+  },
+  {
+   "titulo": "Herzberg em informática",
+   "corpo": "Paga bem + manutenção de código antigo sem fim + sem reconhecimento\n\n→ **\"não insatisfeitos\"**, mas desmotivados\n\n→ saem à primeira proposta interessante",
+   "fala": "Na informática, uma empresa que paga bem mas põe os programadores a fazer manutenção de código antigo sem fim, sem reconhecimento nem aprendizagem, tem pessoas não insatisfeitas, mas desmotivadas. Saem à primeira proposta mais interessante.",
+   "inicio": 110.34,
+   "fim": 123.44,
+   "frases": [
+    [
+     110.34,
+     120.09
+    ],
+    [
+     120.34,
+     122.74
     ]
    ]
   },
   {
    "titulo": "McClelland",
-   "corpo": "Três necessidades, em doses diferentes:\n\n- **Realização**\n- **Afiliação**\n- **Poder**",
-   "fala": "David McClelland diz que cada pessoa tem uma mistura de três necessidades: realização, que é a vontade de fazer melhor; afiliação, a vontade de ter boas relações; e poder, a vontade de influenciar. O bom gestor percebe qual pesa mais em cada pessoa.",
-   "inicio": 46.88,
-   "fim": 62.31,
+   "corpo": "- **Realização** → desafios, feedback, fazer melhor\n- **Poder** → influenciar, liderar\n- **Afiliação** → boas relações, cooperação\n\nAprendidas · pesos diferentes em cada pessoa",
+   "fala": "McClelland falou de três necessidades aprendidas. Realização: fazer melhor, superar desafios. Poder: influenciar os outros. Afiliação: ser aceite, ter boas relações. Cada pessoa tem pesos diferentes. Alguém com muita necessidade de realização é ótimo num desafio técnico, mas pode ser um mau chefe: quer fazer tudo sozinho.",
+   "inicio": 123.44,
+   "fim": 146.68,
    "frases": [
     [
-     46.88,
-     50.38
+     123.44,
+     126.16
     ],
     [
-     50.63,
-     53.11
+     126.41,
+     127.66
     ],
     [
-     53.36,
-     56.22
+     127.91,
+     129.99
     ],
     [
-     56.47,
-     58.64
+     130.24,
+     131.2
     ],
     [
-     58.89,
-     61.61
+     131.45,
+     133.07
+    ],
+    [
+     133.32,
+     134.42
+    ],
+    [
+     134.67,
+     136.87
+    ],
+    [
+     137.12,
+     139.1
+    ],
+    [
+     139.35,
+     144.22
+    ],
+    [
+     144.47,
+     145.98
     ]
    ]
   },
   {
-   "titulo": "Expectativa de Vroom",
-   "corpo": "**Motivação = E × I × V**\n\n- **E**xpectativa: consigo?\n- **I**nstrumentalidade: serei recompensado?\n- **V**alência: quero a recompensa?",
-   "fala": "Passamos às teorias de processo. Para Victor Vroom, a motivação é o produto de três crenças: consigo atingir o resultado? Se atingir, recebo a recompensa? E essa recompensa interessa-me? Como é uma multiplicação, se uma delas for zero, a motivação é zero. Um prémio impossível não motiva ninguém.",
-   "inicio": 62.31,
-   "fim": 81.25,
+   "titulo": "Vroom: expectativas",
+   "corpo": "**M = E × I × V**\n\n- **E**xpectativa → consigo atingir?\n- **I**nstrumentalidade → recebo mesmo?\n- **V**alência → quero isso?\n\nUm zero → motivação **zero**",
+   "fala": "Passamos às teorias de processo. Vroom propôs que a motivação é o produto de três perceções. Expectativa: se me esforçar, consigo? Instrumentalidade: se conseguir, recebo mesmo a recompensa? Valência: essa recompensa vale alguma coisa para mim? Como é uma multiplicação, basta um ser zero para a motivação ser zero. É a teoria mais útil para diagnosticar.",
+   "inicio": 146.68,
+   "fim": 171.32,
    "frases": [
     [
-     62.31,
-     64.26
+     146.68,
+     148.65
     ],
     [
-     64.51,
-     67.84
+     148.9,
+     152.39
     ],
     [
-     68.09,
-     69.83
+     152.64,
+     153.82
     ],
     [
-     70.08,
-     72.08
+     154.07,
+     156.04
     ],
     [
-     72.33,
-     73.99
+     156.29,
+     157.76
     ],
     [
-     74.24,
-     78.15
+     158.01,
+     160.01
     ],
     [
-     78.4,
-     80.55
+     160.26,
+     161.42
+    ],
+    [
+     161.67,
+     164.01
+    ],
+    [
+     164.26,
+     167.96
+    ],
+    [
+     168.21,
+     170.62
     ]
    ]
   },
   {
-   "titulo": "Equidade e objetivos",
-   "corpo": "- **Adams**: comparo o que dou e recebo com os outros\n- **Locke**: objetivos específicos e desafiantes + feedback",
-   "fala": "John Stacy Adams mostrou que as pessoas comparam o que dão e o que recebem com os colegas. Se sentirem injustiça, esforçam-se menos ou saem. E Edwin Locke provou que objetivos específicos e desafiantes, com feedback, motivam mais do que um simples faz o teu melhor. Lembra-te dos objetivos SMART. Bom estudo!",
-   "inicio": 81.25,
-   "fim": 97.63,
+   "titulo": "Adams: equidade",
+   "corpo": "Os meus **resultados ÷ contribuições**\nvs\nos **dele**\n\nIniquidade → menos esforço, pedir aumento, **sair**\n\nConta a **perceção** de justiça",
+   "fala": "Adams mostrou que as pessoas comparam. Cada uma compara o que recebe face ao que dá, com o mesmo rácio de um colega. Se se sentir prejudicada, tenta repor o equilíbrio: reduz o esforço, pede aumento, ou sai. Um aumento de cem euros deixa alguém contente, até descobrir que o colega do lado recebeu duzentos. Por isso os critérios devem ser claros e transparentes.",
+   "inicio": 171.32,
+   "fim": 192.26,
    "frases": [
     [
-     81.25,
-     85.17
+     171.32,
+     173.32
     ],
     [
-     85.42,
-     88.36
+     173.57,
+     177.29
     ],
     [
-     88.61,
-     94.33
+     177.54,
+     180.55
     ],
     [
-     94.58,
-     96.35
+     180.8,
+     183.2
     ],
     [
-     96.6,
-     97.63
+     183.45,
+     188.25
+    ],
+    [
+     188.5,
+     191.56
+    ]
+   ]
+  },
+  {
+   "titulo": "Locke: objetivos",
+   "corpo": "Objetivos **específicos e difíceis** > \"faz o teu melhor\"\n\n- Mensuráveis (SMART)\n- Difíceis, mas alcançáveis\n- **Aceites**\n- Com **feedback**",
+   "fala": "Locke mostrou, em centenas de estudos, que objetivos específicos e difíceis levam a melhor desempenho do que faz o teu melhor. Com condições: devem ser mensuráveis, difíceis mas alcançáveis, aceites pela pessoa, e com feedback sobre o progresso.",
+   "inicio": 192.26,
+   "fim": 206.33,
+   "frases": [
+    [
+     192.26,
+     198.05
+    ],
+    [
+     198.3,
+     199.63
+    ],
+    [
+     199.88,
+     205.63
+    ]
+   ]
+  },
+  {
+   "titulo": "Reforço e McGregor",
+   "corpo": "**Skinner**: consequências agradáveis → repete\nReforça **logo** e de forma **específica**\n\n**McGregor**: Teoria X (controlar) vs Teoria Y (confiar)\n→ profecia **autorrealizável**",
+   "fala": "Skinner mostrou que comportamentos seguidos de consequências agradáveis tendem a repetir-se. Reforça logo a seguir, e de forma específica. E McGregor mostrou que os pressupostos do gestor contam. O chefe da teoria X acha que as pessoas não gostam de trabalhar e controla tudo. As pessoas perdem a iniciativa, e confirmam a ideia dele. É uma profecia autorrealizável. O chefe da teoria Y confia, e as pessoas assumem responsabilidades.",
+   "inicio": 206.33,
+   "fim": 231.46,
+   "frases": [
+    [
+     206.33,
+     210.44
+    ],
+    [
+     210.69,
+     213.5
+    ],
+    [
+     213.75,
+     216.68
+    ],
+    [
+     216.93,
+     221.0
+    ],
+    [
+     221.25,
+     224.49
+    ],
+    [
+     224.74,
+     226.66
+    ],
+    [
+     226.91,
+     230.76
+    ]
+   ]
+  },
+  {
+   "titulo": "Desenhar trabalho motivador",
+   "corpo": "Hackman e Oldham:\n\n- **Variedade**\n- **Identidade** → uma peça completa\n- **Significado** → impacto nos outros\n- **Autonomia**\n- **Feedback**",
+   "fala": "Como se desenha um trabalho motivador? Hackman e Oldham identificaram cinco características: variedade de competências, identidade, ou seja, fazer uma peça completa, significado, saber que tem impacto, autonomia para decidir como, e feedback sobre os resultados.",
+   "inicio": 231.46,
+   "fim": 247.13,
+   "frases": [
+    [
+     231.46,
+     233.35
+    ],
+    [
+     233.6,
+     236.43
+    ],
+    [
+     236.68,
+     246.43
+    ]
+   ]
+  },
+  {
+   "titulo": "Autonomia, mestria, propósito",
+   "corpo": "Trabalho criativo e complexo (como programar):\n\n- **Autonomia**\n- **Mestria**\n- **Propósito**\n\n\"Paga bem para tirar o dinheiro da cabeça das pessoas\"",
+   "fala": "Daniel Pink resumiu a investigação sobre trabalho criativo, como programar, em três ingredientes: autonomia, mestria, ou seja, ficar cada vez melhor, e propósito. O conselho: paga bem e de forma justa, para tirar o dinheiro da cabeça das pessoas, e depois aposta nestes três.",
+   "inicio": 247.13,
+   "fim": 264.46,
+   "frases": [
+    [
+     247.13,
+     252.1
+    ],
+    [
+     252.35,
+     256.69
+    ],
+    [
+     256.94,
+     258.16
+    ],
+    [
+     258.41,
+     263.76
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Conteúdo: Maslow · Alderfer · **Herzberg** · McClelland\n- Processo: **Vroom** · Adams · Locke\n- Reforço · Teorias X e Y\n- Variedade, identidade, significado, autonomia, feedback",
+   "fala": "Resumindo. As teorias de conteúdo dizem o que motiva: Maslow, Alderfer, Herzberg e McClelland. As de processo, como se motiva: Vroom, Adams e Locke. O reforço e as teorias X e Y completam o quadro. E na prática, desenha trabalho com autonomia, mestria e propósito. No texto tens o caso da TecnoServ, para aplicares as teorias todas. Até à próxima!",
+   "inicio": 264.46,
+   "fim": 288.97,
+   "frases": [
+    [
+     264.46,
+     265.54
+    ],
+    [
+     265.79,
+     268.14
+    ],
+    [
+     268.39,
+     271.33
+    ],
+    [
+     271.58,
+     273.8
+    ],
+    [
+     274.05,
+     275.77
+    ],
+    [
+     276.02,
+     279.21
+    ],
+    [
+     279.46,
+     283.21
+    ],
+    [
+     283.46,
+     287.42
+    ],
+    [
+     287.67,
+     288.97
     ]
    ]
   }
  ],
- "origem": "cd25c1aeb1a0abe78e653e531d4ec6383cdfbe22"
+ "origem": "4c0ac11e237120fc3c3eb988a59ccc61d1d035ef"
 }

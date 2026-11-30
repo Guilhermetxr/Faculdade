@@ -2,33 +2,78 @@
  "cenas": [
   {
    "titulo": "Controlo de gestão",
-   "corpo": "Módulo 5 · Aula 8\n\n- O processo de controlo\n- Preventivo, concorrente, por retroação\n- Orçamento, KPI, Balanced Scorecard",
-   "fala": "Olá! Chegamos à última função da gestão: o controlo. Vamos ver o processo de controlo, os tipos de controlo e os principais instrumentos."
+   "corpo": "Módulo 5 · Aula 8\n\n- O que é controlar\n- O processo de controlo\n- Tipos e níveis\n- Orçamentos, KPI e balanced scorecard\n- Os efeitos perversos",
+   "fala": "Olá! Chegamos à última função da gestão: controlar. Vamos ver o processo de controlo, os seus tipos, como se analisam desvios orçamentais, o que são indicadores de desempenho e o balanced scorecard. E vamos ver também como o controlo mal feito pode fazer mais mal do que bem."
   },
   {
-   "titulo": "O processo",
-   "corpo": "1. Definir **padrões**\n2. **Medir**\n3. **Comparar**\n4. **Agir**",
-   "fala": "Controlar é verificar se estamos a atingir os objetivos e corrigir os desvios. Tem quatro passos: definir o padrão, medir o desempenho real, comparar os dois, e agir. Por exemplo: o padrão é resolver noventa por cento dos pedidos de suporte em vinte e quatro horas. Em março mediram-se setenta e cinco. Descobriu-se que faltava um técnico, e redistribuíram-se os turnos."
+   "titulo": "Controlar é saber onde estamos",
+   "corpo": "- Objetivo = destino\n- Execução = percurso\n- Controlo = **o GPS**\n\nFecha o ciclo: alimenta o novo planeamento",
+   "fala": "Controlar é acompanhar o desempenho, compará-lo com os objetivos e corrigir os desvios. A palavra tem má fama, mas na gestão quer dizer sobretudo saber onde estamos. Pensa no GPS: verifica constantemente a tua posição e recalcula a rota quando te desvias. Sem ele, só descobres que estás perdido quando é tarde. E o controlo fecha o ciclo da gestão."
   },
   {
-   "titulo": "Quando se controla",
-   "corpo": "| Tipo | Momento | Exemplo |\n|---|---|---|\n| **Preventivo** | antes | testar o código |\n| **Concorrente** | durante | monitorizar o servidor |\n| **Retroação** | depois | inquérito ao cliente |",
-   "fala": "O controlo pode acontecer em três momentos. Antes da atividade, o preventivo, como testar o código antes de publicar. Durante a atividade, o concorrente, como monitorizar um servidor em tempo real. E depois, por retroação, como um inquérito de satisfação."
+   "titulo": "As quatro etapas",
+   "corpo": "1. **Definir padrões** (vêm dos objetivos SMART)\n2. **Medir** o desempenho\n3. **Comparar** e analisar\n4. **Corrigir**",
+   "fala": "O processo tem quatro etapas. Definir padrões, que vêm dos objetivos SMART: sem objetivos claros, não há padrão. Medir o desempenho. Comparar com o padrão, e perceber a causa dos desvios. E corrigir."
   },
   {
-   "titulo": "Instrumentos",
-   "corpo": "- **Orçamento**: previsto vs. realizado\n- **KPI**: indicadores numéricos\n- **Tableau de bord**: painel de indicadores",
-   "fala": "Os instrumentos mais usados são o orçamento, onde se compara o previsto com o realizado; os KPI, que são indicadores numéricos ligados aos objetivos; e o tableau de bord, um painel com os indicadores-chave de cada responsável. É o antepassado dos dashboards que vais construir como técnico de informática."
+   "titulo": "Comparar e corrigir",
+   "corpo": "- **Tolerância** e princípio da **exceção**\n- Corrigir a **execução**… ou o **padrão**\n- **Sintoma** (horas extra) vs **causa** (requisitos mal definidos)",
+   "fala": "Nem todos os desvios merecem atenção. Define-se uma margem de tolerância, e o gestor concentra-se nas exceções. Para corrigir, há três respostas: não fazer nada, corrigir a execução, ou rever o próprio padrão, se era irrealista. E distingue o sintoma da causa: pôr a equipa a fazer horas extra resolve esta semana. Perceber que os atrasos vêm de requisitos mal definidos evita que se repita."
   },
   {
-   "titulo": "Balanced Scorecard",
-   "corpo": "| Perspetiva | Indicador |\n|---|---|\n| Financeira | margem de lucro |\n| Clientes | satisfação |\n| Processos | tempo de entrega |\n| Aprendizagem | horas de formação |",
-   "fala": "O Balanced Scorecard, de Kaplan e Norton, equilibra os números financeiros com outras três perspetivas: os clientes, os processos internos, e a aprendizagem e crescimento. Assim a empresa não olha só para o lucro de hoje."
+   "titulo": "Quanto ao momento",
+   "corpo": "| | Exemplo |\n|---|---|\n| **Preventivo** (antes) | rever requisitos antes de programar |\n| **Simultâneo** (durante) | monitorizar servidores em tempo real |\n| **Posterior** (depois) | relatório mensal; inquérito final |",
+   "fala": "Quanto ao momento, o controlo preventivo acontece antes: rever os requisitos com o cliente antes de programar. O simultâneo, durante: monitorizar os servidores em tempo real. E o posterior, depois: o relatório mensal. O preventivo evita o problema; o posterior chega tarde, mas serve para aprender. Um bom sistema combina os três."
   },
   {
-   "titulo": "Cuidado com o excesso",
-   "corpo": "Se o KPI é \"pedidos fechados\"…\n\n→ fecham-se pedidos **sem os resolver**\n\nPoucos indicadores, relevantes e conhecidos",
-   "fala": "Atenção ao controlo a mais. Se o indicador for o número de pedidos fechados, as pessoas começam a fechar pedidos sem os resolver. Os indicadores devem ser poucos, relevantes e conhecidos de todos. Até à próxima!"
+   "titulo": "Controlo orçamental",
+   "corpo": "Desvio = **Real − Orçamentado**\n\n| | Orç. | Real | Desvio |\n|---|---|---|---|\n| Receitas | 60 000 | 54 000 | −10 % |\n| Nuvem | 4 000 | 6 200 | **+55 %** |\n| Formação | 3 000 | 1 000 | −67 % |",
+   "fala": "O orçamento é um plano em números, e o controlo orçamental compara o real com o orçamentado. Atenção ao sinal: nas receitas, um desvio negativo é mau; nos custos, o positivo é que é mau. Aqui, o alojamento na nuvem está cinquenta e cinco por cento acima: merece análise imediata. E a formação gastou muito menos. Parece bom, mas pode querer dizer que a equipa não se está a formar. Um desvio favorável não é necessariamente bom."
+  },
+  {
+   "titulo": "Indicadores (KPI)",
+   "corpo": "- Tempo médio de resolução\n- Resolução ao primeiro contacto\n- Disponibilidade (*uptime*)\n- Erros em produção\n- Taxa de renovação\n- Rotatividade",
+   "fala": "Um KPI é uma medida que mostra se se está a atingir um objetivo importante. Em informática: o tempo médio de resolução de pedidos, a resolução ao primeiro contacto, a disponibilidade dos serviços, os erros em produção, a taxa de renovação de clientes, ou a rotatividade das pessoas."
+  },
+  {
+   "titulo": "Os noves da disponibilidade",
+   "corpo": "| Disponibilidade | Em baixo por ano |\n|---|---|\n| 99 % | 3,65 dias |\n| 99,9 % | 8,8 horas |\n| 99,99 % | 53 minutos |\n\n→ especificado nos **SLA**",
+   "fala": "Repara na disponibilidade. Noventa e nove por cento parece muito, mas são mais de três dias e meio por ano com o serviço em baixo. Noventa e nove vírgula nove são quase nove horas. E noventa e nove vírgula noventa e nove, menos de uma hora. É por isso que os contratos de nível de serviço especificam estes números com tanto cuidado."
+  },
+  {
+   "titulo": "Um bom indicador",
+   "corpo": "- **Relevante**\n- **Mensurável** de forma fiável\n- **Compreensível**\n- **Comparável** no tempo\n- **Acionável**",
+   "fala": "Um bom indicador é relevante, mede algo que importa. É mensurável de forma fiável, compreensível para quem o usa, comparável no tempo, e acionável: se piorar, sabe-se o que fazer."
+  },
+  {
+   "titulo": "Balanced scorecard",
+   "corpo": "- **Financeira** → receitas, margem\n- **Clientes** → satisfação, renovação\n- **Processos** → prazos, erros, disponibilidade\n- **Aprendizagem** → formação, rotatividade",
+   "fala": "Kaplan e Norton criticaram quem controla a empresa só com números financeiros, porque chegam tarde. Propuseram o balanced scorecard, com quatro perspetivas: financeira, clientes, processos internos, e aprendizagem e crescimento. Cada uma com objetivos, indicadores e metas ligados à estratégia."
+  },
+  {
+   "titulo": "Causa e efeito",
+   "corpo": "Pessoas competentes (aprendizagem)\n↓\nMenos erros, entregas a tempo (processos)\n↓\nClientes satisfeitos (clientes)\n↓\nMelhores resultados (financeira)",
+   "fala": "As quatro perspetivas ligam-se por causa e efeito. Pessoas mais competentes levam a processos melhores, que levam a clientes satisfeitos, que levam a melhores resultados financeiros. Por isso os indicadores de aprendizagem e de processos são sinais de aviso antecipado do que vai acontecer às finanças. Os dashboards dos sistemas de informação são a versão digital desta ideia."
+  },
+  {
+   "titulo": "Um bom controlo",
+   "corpo": "- Focado no que **importa**\n- **Atempado** e fiável\n- **Económico**\n- Compreensível e **aceite**\n- Orientado para a **ação**",
+   "fala": "Um bom sistema de controlo é focado no que importa, com poucos indicadores. É atempado e fiável. Não custa mais do que vale. É compreensível e aceite pelas pessoas. E é orientado para a ação: diz o que corrigir, não só que algo está mal."
+  },
+  {
+   "titulo": "Efeitos perversos",
+   "corpo": "\"O que é medido é o que é feito\"\n\n**Lei de Goodhart**: quando uma medida vira objetivo, deixa de ser boa medida\n\n- Tickets fechados sem resolver\n- Linhas de código",
+   "fala": "Mas atenção aos efeitos perversos. O que é medido é o que é feito. Pela lei de Goodhart, quando uma medida se torna objetivo, deixa de ser uma boa medida. Se o suporte for avaliado pelos tickets fechados, fecha-os sem os resolver. Se os programadores forem avaliados por linhas de código, escrevem código mais longo, não melhor."
+  },
+  {
+   "titulo": "Defesas",
+   "corpo": "- Indicadores que se **equilibram**\n- **Envolver** as pessoas\n- Controlar para **aprender**, não castigar\n- **Rever** os indicadores",
+   "fala": "Como nos defendemos? Combinando indicadores que se equilibram, como rapidez e satisfação do cliente. Envolvendo as pessoas na escolha dos indicadores. Usando o controlo para aprender e melhorar, não para castigar. E revendo regularmente se os indicadores ainda medem o que interessa."
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Padrões → medir → comparar → corrigir\n- Preventivo · simultâneo · posterior\n- Desvio = real − orçamentado\n- KPI · **balanced scorecard**\n- Cuidado com **Goodhart**",
+   "fala": "Resumindo. O controlo define padrões, mede, compara e corrige. Pode ser preventivo, simultâneo ou posterior. Os desvios orçamentais analisam-se com cuidado com o sinal. Os KPI e o balanced scorecard dão uma visão equilibrada. E cuidado com a lei de Goodhart. No texto tens o caso da CloudMinho, que só olhava para o lucro. Até à próxima!"
   }
  ]
 }

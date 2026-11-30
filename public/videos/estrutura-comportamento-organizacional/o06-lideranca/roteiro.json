@@ -1,172 +1,585 @@
 {
- "duracao": 92.72,
+ "duracao": 313.4,
  "cenas": [
   {
    "titulo": "Liderança e coaching",
-   "corpo": "Módulo 4 · Aula 6\n\n- Gerir ≠ liderar\n- Estilos de Lewin\n- Liderança situacional\n- Novas lideranças e coaching",
-   "fala": "Olá! Começamos a função de direção com o tema da liderança. Vamos ver os estilos de liderança, porque o melhor estilo depende da situação, as novas lideranças e o coaching.",
+   "corpo": "Módulo 4 · Aula 6\n\n- Gerir e liderar\n- Traços, comportamentos, contingência\n- Liderança situacional\n- Novas lideranças\n- Coaching e o modelo GROW",
+   "fala": "Olá! Hoje chegamos à função de dirigir, e ao seu centro: a liderança. Vamos ver como as teorias evoluíram, o modelo situacional que se usa na formação de chefias, as novas lideranças, e o coaching, uma forma de liderar através de perguntas.",
    "inicio": 0.0,
-   "fim": 10.05,
+   "fim": 14.53,
    "frases": [
     [
      0.0,
-     0.85
+     0.86
     ],
     [
-     1.1,
-     3.71
+     1.11,
+     3.84
     ],
     [
-     3.96,
-     9.35
+     4.09,
+     5.25
+    ],
+    [
+     5.5,
+     13.83
     ]
    ]
   },
   {
-   "titulo": "Gerir e liderar",
-   "corpo": "- **Gestor**: planeia, organiza, controla\n- **Líder**: inspira e mobiliza\n\nOs melhores são as duas coisas",
-   "fala": "Liderar é influenciar pessoas para que contribuam de boa vontade para os objetivos do grupo. O gestor planeia, organiza e controla. O líder inspira e mobiliza. Os melhores gestores são também líderes.",
-   "inicio": 10.05,
-   "fim": 22.39,
+   "titulo": "O que é liderar",
+   "corpo": "> Influenciar pessoas a trabalhar, **voluntariamente**, para objetivos comuns\n\nMandar só pelo cargo = **chefia**, não liderança",
+   "fala": "Liderança é a capacidade de influenciar pessoas para que trabalhem, de forma voluntária e empenhada, para objetivos comuns. Repara na palavra voluntária. Mandar só com a autoridade do cargo é chefia, não liderança. A liderança acontece quando as pessoas querem seguir.",
+   "inicio": 14.53,
+   "fim": 30.2,
    "frases": [
     [
-     10.05,
-     14.44
+     14.53,
+     21.14
     ],
     [
-     14.69,
-     17.15
+     21.39,
+     23.17
     ],
     [
-     17.4,
-     19.37
+     23.42,
+     26.62
     ],
     [
-     19.62,
-     21.69
+     26.87,
+     29.5
     ]
    ]
   },
   {
-   "titulo": "Estilos de Lewin",
-   "corpo": "| Estilo | Decide | Funciona em |\n|---|---|---|\n| **Autocrático** | sozinho | crises |\n| **Democrático** | com a equipa | problemas complexos |\n| **Liberal** | a equipa decide | peritos autónomos |",
-   "fala": "As primeiras teorias procuravam traços de personalidade dos líderes, sem grande sucesso. Depois, Kurt Lewin passou a estudar comportamentos e distinguiu três estilos. O autocrático decide sozinho e funciona bem numa crise. O democrático decide com a equipa. E o liberal deixa a equipa decidir, o que só resulta com peritos muito autónomos.",
-   "inicio": 22.39,
-   "fim": 41.41,
+   "titulo": "Gerir e liderar (Kotter)",
+   "corpo": "| Gerir | Liderar |\n|---|---|\n| complexidade | mudança |\n| planear | dar uma visão |\n| organizar | alinhar pessoas |\n| controlar | motivar |\n| **ordem** | **movimento** |",
+   "fala": "John Kotter distinguiu: gerir lida com a complexidade, liderar lida com a mudança. Gerir é planear, organizar e controlar, e produz ordem. Liderar é dar uma visão, alinhar as pessoas e motivá-las, e produz movimento. Uma organização precisa das duas: gestão sem liderança fica parada, liderança sem gestão vira caos.",
+   "inicio": 30.2,
+   "fim": 50.59,
    "frases": [
     [
-     22.39,
-     26.76
+     30.2,
+     31.91
     ],
     [
-     27.01,
-     30.81
+     32.16,
+     35.4
     ],
     [
-     31.06,
-     34.14
+     35.65,
+     38.93
     ],
     [
-     34.39,
-     36.37
+     39.18,
+     43.46
     ],
     [
-     36.62,
-     40.71
+     43.71,
+     45.82
+    ],
+    [
+     46.07,
+     49.89
     ]
    ]
   },
   {
-   "titulo": "Hersey e Blanchard",
-   "corpo": "| Maturidade | Estilo |\n|---|---|\n| Baixa | **Dirigir** |\n| Moderada | **Treinar** |\n| Alta | **Apoiar** |\n| Muito alta | **Delegar** |",
-   "fala": "As teorias situacionais dizem que não há um estilo melhor para tudo. No modelo de Hersey e Blanchard, o líder ajusta-se à maturidade de cada colaborador. Um estagiário no primeiro dia precisa que lhe digam o que fazer. Um programador sénior precisa de autonomia, e aí o líder delega.",
-   "inicio": 41.41,
-   "fim": 56.57,
+   "titulo": "1. Teorias dos traços",
+   "corpo": "Os líderes **nascem** líderes?\n\n- Inteligência, autoconfiança, carisma…\n- Nunca se encontrou a lista que **garante** liderança\n- E se é inato, não se aprende",
+   "fala": "A primeira ideia foi que os líderes nascem feitos, com traços especiais: inteligência, autoconfiança, carisma. Mas os estudos nunca encontraram um conjunto de traços que garanta liderança. Há líderes eficazes introvertidos e extrovertidos. Os traços ajudam, mas não chegam. E se fosse inato, não se poderia aprender.",
+   "inicio": 50.59,
+   "fim": 69.91,
    "frases": [
     [
-     41.41,
-     44.5
+     50.59,
+     54.35
     ],
     [
-     44.75,
-     48.92
+     54.6,
+     57.19
     ],
     [
-     49.17,
-     52.09
+     57.44,
+     61.09
     ],
     [
-     52.34,
-     55.87
+     61.34,
+     64.29
+    ],
+    [
+     64.54,
+     66.71
+    ],
+    [
+     66.96,
+     69.21
     ]
    ]
   },
   {
-   "titulo": "Novas lideranças",
-   "corpo": "- **Transformacional**: inspira com uma visão\n- **Transacional**: troca resultados por prémios\n- **Servidora**: remove obstáculos à equipa\n- **Autêntica**: coerência e transparência",
-   "fala": "Hoje fala-se de novas lideranças. A transformacional inspira com uma visão e desenvolve as pessoas. A transacional baseia-se em trocas: cumpres o objetivo, recebes o prémio. A servidora põe o líder ao serviço da equipa, como o Scrum Master nas equipas ágeis. E a autêntica valoriza a coerência entre o que se diz e o que se faz.",
-   "inicio": 56.57,
-   "fim": 75.82,
+   "titulo": "2. Teorias comportamentais",
+   "corpo": "O que o líder **faz** (e pode aprender-se)\n\n- **Autocrático** → decide sozinho\n- **Democrático** → decide com o grupo\n- ***Laissez-faire*** → deixa andar\n\nTarefa · Pessoas",
+   "fala": "Então passou-se a estudar o que o líder faz. Os estudos de Lewin identificaram três estilos: o autocrático, que decide sozinho; o democrático, que decide com o grupo e costuma gerar mais empenho; e o laissez-faire, que quase não intervém e dá, em geral, os piores resultados. Outros estudos mostraram duas dimensões: a orientação para a tarefa e para as pessoas.",
+   "inicio": 69.91,
+   "fim": 92.74,
    "frases": [
     [
-     56.57,
-     58.73
+     69.91,
+     72.12
     ],
     [
-     58.98,
-     62.14
+     72.37,
+     74.97
     ],
     [
-     62.39,
-     64.48
+     75.22,
+     77.49
     ],
     [
-     64.73,
-     67.01
+     77.74,
+     81.47
     ],
     [
-     67.26,
-     71.63
+     81.72,
+     86.45
     ],
     [
-     71.88,
-     75.12
+     86.7,
+     89.17
+    ],
+    [
+     89.42,
+     92.04
     ]
    ]
   },
   {
-   "titulo": "Coaching: o modelo GROW",
-   "corpo": "1. **G**oal: qual é o objetivo?\n2. **R**eality: onde estás agora?\n3. **O**ptions: que opções tens?\n4. **W**ill: o que vais fazer, e quando?",
-   "fala": "O coaching é ajudar alguém a crescer fazendo perguntas em vez de dar respostas. O modelo mais usado é o GROW: objetivo, realidade, opções e plano de ação. Em vez de dizer faz um curso de redes, o líder pergunta: o que queres saber fazer daqui a seis meses? Até à próxima aula!",
-   "inicio": 75.82,
-   "fim": 92.72,
+   "titulo": "A grelha de Blake e Mouton",
+   "corpo": "Tarefa (1–9) × Pessoas (1–9)\n\n- **1,1** empobrecido\n- **1,9** clube de campo\n- **9,1** autoridade-obediência\n- **5,5** meio-termo\n- **9,9** equipa",
+   "fala": "Blake e Mouton cruzaram as duas dimensões numa grelha. Um, um, o empobrecido: pouco de tudo. Um, nove, o clube de campo: só o ambiente importa. Nove, um, a autoridade: só os resultados importam. Cinco, cinco, o meio-termo morno. E nove, nove, a equipa: resultados obtidos através do empenho das pessoas. Era o estilo que defendiam.",
+   "inicio": 92.74,
+   "fim": 117.6,
    "frases": [
     [
-     75.82,
-     79.59
+     92.74,
+     95.47
     ],
     [
-     79.84,
-     81.94
+     95.72,
+     97.93
     ],
     [
-     82.19,
-     85.05
+     98.18,
+     99.09
     ],
     [
-     85.3,
-     88.55
+     99.34,
+     101.4
     ],
     [
-     88.8,
-     90.96
+     101.65,
+     103.22
     ],
     [
-     91.21,
-     92.72
+     103.47,
+     105.68
+    ],
+    [
+     105.93,
+     107.61
+    ],
+    [
+     107.86,
+     110.0
+    ],
+    [
+     110.25,
+     112.34
+    ],
+    [
+     112.59,
+     115.08
+    ],
+    [
+     115.33,
+     116.9
+    ]
+   ]
+  },
+  {
+   "titulo": "3. Contingência",
+   "corpo": "Não há **um** melhor estilo\n\nO estilo eficaz **depende da situação**\n\n- Fiedler → pôr o líder na situação certa\n- Hersey e Blanchard → **adaptar** o estilo",
+   "fala": "Mas o mesmo estilo funcionava numa situação e falhava noutra. Daí as teorias contingenciais: o estilo eficaz depende da situação. Fiedler achava que o estilo de cada pessoa é fixo, e que o importante é pôr o líder na situação certa. Hersey e Blanchard defenderam o contrário: o líder deve adaptar o estilo.",
+   "inicio": 117.6,
+   "fim": 135.44,
+   "frases": [
+    [
+     117.6,
+     120.76
+    ],
+    [
+     121.01,
+     123.05
+    ],
+    [
+     123.3,
+     125.4
+    ],
+    [
+     125.65,
+     130.42
+    ],
+    [
+     130.67,
+     132.76
+    ],
+    [
+     133.01,
+     134.74
+    ]
+   ]
+  },
+  {
+   "titulo": "Liderança situacional",
+   "corpo": "| Colaborador | Estilo |\n|---|---|\n| M1: não sabe, inseguro | **Determinar** |\n| M2: sabe algo, oscila | **Persuadir** |\n| M3: sabe, desmotivado | **Participar** |\n| M4: sabe e quer | **Delegar** |",
+   "fala": "No modelo de Hersey e Blanchard, o estilo depende da maturidade do colaborador: competência e motivação. Ao estagiário, M1, dás instruções claras: determinar. Ao júnior, M2, explicas o porquê e apoias: persuadir. Ao competente desmotivado, M3, ouves e envolves: participar. E ao sénior empenhado, M4, dás autonomia: delegar.",
+   "inicio": 135.44,
+   "fim": 160.85,
+   "frases": [
+    [
+     135.44,
+     139.33
+    ],
+    [
+     139.58,
+     141.05
+    ],
+    [
+     141.3,
+     144.36
+    ],
+    [
+     144.61,
+     145.61
+    ],
+    [
+     145.86,
+     149.11
+    ],
+    [
+     149.36,
+     150.4
+    ],
+    [
+     150.65,
+     154.11
+    ],
+    [
+     154.36,
+     155.41
+    ],
+    [
+     155.66,
+     158.96
+    ],
+    [
+     159.21,
+     160.15
+    ]
+   ]
+  },
+  {
+   "titulo": "Por tarefa!",
+   "corpo": "O melhor programador:\n- a programar → **M4** → delegar\n- a apresentar ao cliente → **M1** → determinar\n\nE ajudar as pessoas a **progredir**",
+   "fala": "Um pormenor crucial: a maturidade é por tarefa. O teu melhor programador pode ser M4 a programar, e M1 a apresentar ao cliente. E o papel do líder é ajudar as pessoas a progredir. Delegar cedo demais deixa a pessoa perdida. Dar ordens a um sénior desmotiva-o.",
+   "inicio": 160.85,
+   "fim": 177.91,
+   "frases": [
+    [
+     160.85,
+     162.39
+    ],
+    [
+     162.64,
+     164.29
+    ],
+    [
+     164.54,
+     169.38
+    ],
+    [
+     169.63,
+     172.52
+    ],
+    [
+     172.77,
+     174.93
+    ],
+    [
+     175.18,
+     177.21
+    ]
+   ]
+  },
+  {
+   "titulo": "Transacional e transformacional",
+   "corpo": "**Transacional** → troca: cumpre, recebes\n\n**Transformacional** → os 4 I\n- Influência idealizada\n- Motivação inspiradora\n- Estimulação intelectual\n- Consideração individualizada",
+   "fala": "Nas novas lideranças, a liderança transacional baseia-se numa troca: cumpres os objetivos, recebes o prémio. Funciona, mas raramente vai além do combinado. A transformacional eleva as pessoas, com quatro componentes: ser um exemplo, inspirar com uma visão, desafiar a pensar de forma nova, e tratar cada pessoa como única. Os bons líderes combinam as duas.",
+   "inicio": 177.91,
+   "fim": 200.26,
+   "frases": [
+    [
+     177.91,
+     181.67
+    ],
+    [
+     181.92,
+     184.38
+    ],
+    [
+     184.63,
+     187.38
+    ],
+    [
+     187.63,
+     191.17
+    ],
+    [
+     191.42,
+     197.3
+    ],
+    [
+     197.55,
+     199.56
+    ]
+   ]
+  },
+  {
+   "titulo": "Outras lideranças",
+   "corpo": "- **Servidora** → \"trabalho para que a equipa possa trabalhar\" (Scrum Master)\n- **Autêntica** → coerência entre o que diz e faz\n- **Carismática** → mobiliza, mas cria dependência\n- **À distância** → objetivos claros, comunicação explícita",
+   "fala": "Há outras. A liderança servidora: o líder está ao serviço da equipa, remove obstáculos. É a filosofia do Scrum Master. A autêntica, baseada na coerência e na transparência. A carismática, que mobiliza, mas cria dependência. E a liderança à distância, que o teletrabalho tornou comum: exige objetivos muito claros e comunicação explícita.",
+   "inicio": 200.26,
+   "fim": 222.62,
+   "frases": [
+    [
+     200.26,
+     201.33
+    ],
+    [
+     201.58,
+     203.11
+    ],
+    [
+     203.36,
+     206.62
+    ],
+    [
+     206.87,
+     208.74
+    ],
+    [
+     208.99,
+     212.12
+    ],
+    [
+     212.37,
+     215.38
+    ],
+    [
+     215.63,
+     218.55
+    ],
+    [
+     218.8,
+     221.92
+    ]
+   ]
+  },
+  {
+   "titulo": "Coaching",
+   "corpo": "| | Quem tem as respostas |\n|---|---|\n| Formação | o formador |\n| Mentoria | o mentor |\n| **Coaching** | **a própria pessoa** |\n\nO coach **pergunta**, ouve, desafia",
+   "fala": "O coaching é um processo em que o coach ajuda a pessoa a encontrar as suas próprias soluções, sobretudo com perguntas. Na formação, quem tem as respostas é o formador. Na mentoria, o mentor, que aconselha. No coaching, é a própria pessoa. Para um gestor, é uma forma de liderar que desenvolve a equipa em vez de lhe resolver os problemas.",
+   "inicio": 222.62,
+   "fim": 241.69,
+   "frases": [
+    [
+     222.62,
+     227.92
+    ],
+    [
+     228.17,
+     231.07
+    ],
+    [
+     231.32,
+     233.86
+    ],
+    [
+     234.11,
+     236.06
+    ],
+    [
+     236.31,
+     240.99
+    ]
+   ]
+  },
+  {
+   "titulo": "O modelo GROW",
+   "corpo": "- **G**oal → o que queres alcançar?\n- **R**eality → onde estás agora?\n- **O**ptions → o que podes fazer?\n- **W**ill → o que vais fazer, e quando?",
+   "fala": "O modelo GROW estrutura uma conversa de coaching em quatro fases. Goal: o que queres alcançar? Reality: onde estás agora, o que já tentaste? Options: que alternativas tens? E Will: o que vais fazer, e quando? Usa perguntas abertas, e evita o porquê, que soa a acusação.",
+   "inicio": 241.69,
+   "fim": 262.32,
+   "frases": [
+    [
+     241.69,
+     244.76
+    ],
+    [
+     245.01,
+     245.86
+    ],
+    [
+     246.11,
+     247.6
+    ],
+    [
+     247.85,
+     248.94
+    ],
+    [
+     249.19,
+     251.29
+    ],
+    [
+     251.54,
+     252.54
+    ],
+    [
+     252.79,
+     254.43
+    ],
+    [
+     254.68,
+     255.69
+    ],
+    [
+     255.94,
+     257.82
+    ],
+    [
+     258.07,
+     261.62
+    ]
+   ]
+  },
+  {
+   "titulo": "Exemplo: o Tiago",
+   "corpo": "**G** → entregar no prazo\n**R** → 3 em 10; fica preso sem pedir ajuda\n**O** → pedir ajuda ao fim de 1 hora; dividir tarefas\n**W** → \"a regra de uma hora, a partir de amanhã\"",
+   "fala": "Um exemplo. O Tiago, júnior, nunca entrega a tempo. Objetivo: entregar no prazo. Realidade: só em três de dez tarefas, porque fica preso sem pedir ajuda. Opções: pedir ajuda ao fim de uma hora, dividir as tarefas antes de estimar. Vontade: começa amanhã com a regra de uma hora. Repara: o chefe não deu nenhuma solução. Todas vieram do Tiago, e por isso ele está empenhado.",
+   "inicio": 262.32,
+   "fim": 289.96,
+   "frases": [
+    [
+     262.32,
+     263.39
+    ],
+    [
+     263.64,
+     266.39
+    ],
+    [
+     266.64,
+     267.66
+    ],
+    [
+     267.91,
+     269.3
+    ],
+    [
+     269.55,
+     270.63
+    ],
+    [
+     270.88,
+     274.26
+    ],
+    [
+     274.51,
+     275.6
+    ],
+    [
+     275.85,
+     279.16
+    ],
+    [
+     279.41,
+     280.42
+    ],
+    [
+     280.67,
+     282.81
+    ],
+    [
+     283.06,
+     284.01
+    ],
+    [
+     284.26,
+     286.14
+    ],
+    [
+     286.39,
+     289.26
+    ]
+   ]
+  },
+  {
+   "titulo": "Resumo",
+   "corpo": "- Liderar ≠ gerir\n- Traços → comportamentos → contingência\n- Situacional: determinar, persuadir, participar, delegar\n- Transacional + **transformacional**\n- Coaching: **GROW**",
+   "fala": "Resumindo. Liderar não é o mesmo que gerir. As teorias evoluíram dos traços para os comportamentos e depois para a contingência. Na liderança situacional: determinar, persuadir, participar, delegar, por tarefa. A transformacional eleva as pessoas. E o coaching usa o GROW. No texto tens o caso da Sofia, com cinco pessoas muito diferentes na equipa. Até à próxima!",
+   "inicio": 289.96,
+   "fim": 313.4,
+   "frases": [
+    [
+     289.96,
+     290.99
+    ],
+    [
+     291.24,
+     293.1
+    ],
+    [
+     293.35,
+     297.14
+    ],
+    [
+     297.39,
+     299.14
+    ],
+    [
+     299.39,
+     303.1
+    ],
+    [
+     303.35,
+     305.59
+    ],
+    [
+     305.84,
+     307.5
+    ],
+    [
+     307.75,
+     311.85
+    ],
+    [
+     312.1,
+     313.4
     ]
    ]
   }
  ],
- "origem": "5c0495ba5d10b9b25ca42dc554c004302b9cca2a"
+ "origem": "2151e9853860430a4edf3b923bac77eea9ab7db4"
 }
