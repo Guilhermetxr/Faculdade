@@ -3,16 +3,16 @@
 // Gerado a partir da ficha ECTS (conteúdo detalhado); rever com o material das aulas.
 
 const aulas = [
-  { id: 'i01-reading-strategies', m: 1, titulo: 'Reading technical texts: estratégias de leitura', min: 12, video: true },
-  { id: 'i02-word-formation', m: 1, titulo: 'Building vocabulary: como se formam as palavras', min: 11, video: true },
-  { id: 'i03-hardware-software', m: 3, titulo: 'IT vocabulary: hardware and software', min: 10, video: true },
-  { id: 'i04-networks-web', m: 3, titulo: 'IT vocabulary: networks and the web', min: 10, video: true },
-  { id: 'i05-describing-instructions', m: 3, titulo: 'Describing products, processes and instructions', min: 12, video: true },
-  { id: 'i06-opinions-requests', m: 2, titulo: 'Opinions, preferences, requests and suggestions', min: 11, video: true },
-  { id: 'i07-past-narration', m: 2, titulo: 'Narrating past events: contar o que aconteceu', min: 11, video: true },
-  { id: 'i08-emails-reports', m: 4, titulo: 'Professional communication: emails, memos and reports', min: 13, video: true },
-  { id: 'i09-tenses-modals', m: 5, titulo: 'Grammar: verb tenses and modal verbs', min: 13, video: true },
-  { id: 'i10-grammar-connectors', m: 5, titulo: 'Grammar: determiners, relatives, comparatives, connectors', min: 14, video: true },
+  { id: 'i01-reading-strategies', m: 1, titulo: 'Reading technical texts: estratégias de leitura', min: 50, video: true },
+  { id: 'i02-word-formation', m: 1, titulo: 'Building vocabulary: como se formam as palavras', min: 50, video: true },
+  { id: 'i03-hardware-software', m: 3, titulo: 'IT vocabulary: hardware and software', min: 50, video: true },
+  { id: 'i04-networks-web', m: 3, titulo: 'IT vocabulary: networks and the web', min: 45, video: true },
+  { id: 'i05-describing-instructions', m: 3, titulo: 'Describing products, processes and instructions', min: 50, video: true },
+  { id: 'i06-opinions-requests', m: 2, titulo: 'Opinions, preferences, requests and suggestions', min: 50, video: true },
+  { id: 'i07-past-narration', m: 2, titulo: 'Narrating past events: contar o que aconteceu', min: 50, video: true },
+  { id: 'i08-emails-reports', m: 4, titulo: 'Professional communication: emails, memos and reports', min: 50, video: true },
+  { id: 'i09-tenses-modals', m: 5, titulo: 'Grammar: verb tenses and modal verbs', min: 50, video: true },
+  { id: 'i10-grammar-connectors', m: 5, titulo: 'Grammar: determiners, relatives, comparatives, connectors', min: 50, video: true },
 ]
 
 const questoes = [

@@ -1,222 +1,450 @@
 {
- "duracao": 97.45,
+ "duracao": 231.07,
  "cenas": [
   {
-   "titulo": "Narrating past events",
-   "corpo": "Module 2 · Lesson 7\n\n- Past simple\n- Irregular verbs\n- Past continuous\n- An incident report",
-   "fala": "Olá! Hoje vais aprender a contar o que aconteceu: no relatório de um problema técnico, num e-mail a um cliente, ou numa entrevista. Vamos ver o past simple e o past continuous.",
+   "titulo": "Talking about the past",
+   "corpo": "Module 2 · Lesson 7\n\n- Past simple · regular and irregular\n- Negatives and questions: **did**\n- Past continuous\n- Time expressions\n- An incident report",
+   "fala": "Olá! Hoje aprendemos a contar o que aconteceu. Em informática, isto é essencial: relatórios de incidentes, relatórios de erros, atas, e a tua experiência num currículo. Vamos ver os dois tempos principais do passado e escrever um relatório de incidente.",
    "inicio": 0.0,
-   "fim": 11.04,
+   "fim": 15.74,
    "frases": [
     [
      0.0,
-     0.86
+     0.88
     ],
     [
-     1.11,
-     3.43
+     1.13,
+     3.23
     ],
     [
-     3.68,
-     7.61
+     3.48,
+     5.96
     ],
     [
-     7.86,
-     10.34
+     6.21,
+     10.69
+    ],
+    [
+     10.94,
+     15.04
     ]
    ]
   },
   {
-   "titulo": "Past simple",
-   "corpo": "Regular: **+ed**\n\n- install → install**ed**\n- stop → stop**ped**\n- try → tri**ed**\n\nyesterday · last week · two days ago",
-   "fala": "We use the past simple for finished actions. Regular verbs add e, d. Install becomes installed. Stop becomes stopped. We use it with words like yesterday, last week, and two days ago.",
-   "legenda": "Usamos o past simple para ações terminadas. Os verbos regulares juntam ed. Install passa a installed. Stop passa a stopped. Usamo-lo com palavras como ontem, na semana passada e há dois dias.",
-   "inicio": 11.04,
-   "fim": 25.08,
+   "titulo": "Past simple: regular",
+   "corpo": "install → install**ed**\nsave → sav**ed**\ntry → tr**ied**\nstop → sto**pped**\n\n*I installed · she installed · they installed*",
+   "fala": "The past simple is for finished actions in the past. Regular verbs add e d. Install becomes installed, and save becomes saved. The good news is that the past simple is the same for every person. I installed, she installed, and they installed.",
+   "legenda": "O past simple é para ações terminadas no passado. Os verbos regulares acrescentam e d. Install passa a installed, e save passa a saved. A boa notícia é que o past simple é igual para todas as pessoas. Eu instalei, ela instalou, e eles instalaram.",
+   "inicio": 15.74,
+   "fim": 33.26,
    "frases": [
     [
-     11.04,
-     13.94
+     15.74,
+     18.85
     ],
     [
-     14.19,
-     16.28
+     19.1,
+     21.12
     ],
     [
-     16.53,
-     18.42
+     21.37,
+     24.87
     ],
     [
-     18.67,
-     19.94
+     25.12,
+     29.15
     ],
     [
-     20.19,
-     24.38
+     29.4,
+     32.56
     ]
    ]
   },
   {
-   "titulo": "Irregular verbs",
-   "corpo": "| | |\n|---|---|\n| send → **sent** | write → **wrote** |\n| find → **found** | lose → **lost** |\n| make → **made** | take → **took** |\n| go → **went** | build → **built** |",
-   "fala": "Many common verbs are irregular. You need to learn them. Send, sent. Find, found. Make, made. Go, went. Write, wrote. Lose, lost. Take, took. Build, built.",
-   "legenda": "Muitos verbos comuns são irregulares. Tens de os decorar. Enviar, enviei. Encontrar, encontrei. Fazer, fiz. Ir, fui. Escrever, escrevi. Perder, perdi. Levar, levei. Construir, construí.",
-   "inicio": 25.08,
-   "fim": 40.37,
+   "titulo": "Past simple: irregular",
+   "corpo": "| | |\n|---|---|\n| go → **went** | find → **found** |\n| send → **sent** | write → **wrote** |\n| break → **broke** | buy → **bought** |\n| take → **took** | freeze → **froze** |",
+   "fala": "Many common verbs are irregular. Go becomes went, and find becomes found. Send becomes sent, and write becomes wrote. Break becomes broke, and freeze becomes froze. You need to learn them by heart.",
+   "legenda": "Muitos verbos comuns são irregulares. Go passa a went, e find passa a found. Send passa a sent, e write passa a wrote. Break passa a broke, e freeze passa a froze. Tens de os aprender de cor.",
+   "inicio": 33.26,
+   "fim": 47.35,
    "frases": [
     [
-     25.08,
-     27.33
+     33.26,
+     35.54
     ],
     [
-     27.58,
-     28.79
+     35.79,
+     38.54
     ],
     [
-     29.04,
-     30.24
+     38.79,
+     41.45
     ],
     [
-     30.49,
-     31.71
+     41.7,
+     44.73
     ],
     [
-     31.96,
-     32.99
-    ],
-    [
-     33.24,
-     34.04
-    ],
-    [
-     34.29,
-     35.34
-    ],
-    [
-     35.59,
-     37.04
-    ],
-    [
-     37.29,
-     38.33
-    ],
-    [
-     38.58,
-     39.67
+     44.98,
+     46.65
     ]
    ]
   },
   {
    "titulo": "Negatives and questions",
-   "corpo": "The backup **didn't work**.\n\n**Did** you **restart** the server?\n\n✗ didn't worked · ✗ did you found",
-   "fala": "For negatives and questions, use did. After did, the verb goes back to its base form. The backup didn't work. Did you restart the server? Yes, I did.",
-   "legenda": "Para negativas e perguntas, usa did. Depois de did, o verbo volta à forma base. A cópia de segurança não funcionou. Reiniciaste o servidor? Sim, reiniciei.",
-   "inicio": 40.37,
-   "fim": 51.99,
+   "corpo": "*The update **didn't fail**.*\n***Did** the update **fail**?*\n***When did** the problem **start**?*\n\n✗ *didn't failed* · ✗ *Did it failed?*",
+   "fala": "For negatives and questions, use did. The update didn't fail. Did the update fail? When did the problem start? After did, the verb goes back to the infinitive.",
+   "legenda": "Para a negativa e as perguntas, usa did. A atualização não falhou. A atualização falhou? Quando começou o problema? Depois de did, o verbo volta ao infinitivo.",
+   "inicio": 47.35,
+   "fim": 59.64,
    "frases": [
     [
-     40.37,
-     42.81
+     47.35,
+     49.95
     ],
     [
-     43.06,
-     46.32
+     50.2,
+     51.98
     ],
     [
-     46.57,
-     47.98
+     52.23,
+     53.63
     ],
     [
-     48.23,
-     49.74
+     53.88,
+     55.35
     ],
     [
-     49.99,
-     51.29
+     55.6,
+     58.94
+    ]
+   ]
+  },
+  {
+   "titulo": "A regra do did",
+   "corpo": "✗ *I didn't worked.*\n✓ *I didn't **work**.*\n\n✗ *Did you saw the error?*\n✓ *Did you **see** the error?*\n\nExceção: **be** → *It wasn't down. Was it down?*",
+   "fala": "Uma nota em português, porque este é o erro mais comum de todos. O did já tem a marca do passado. Por isso, o verbo principal fica no infinitivo, sem e d e sem a forma irregular. Diz I didn't work, e nunca I didn't worked. Diz did you see, e nunca did you saw. A única exceção é o verbo to be, que não usa did: it wasn't down, was it down?",
+   "inicio": 59.64,
+   "fim": 82.55,
+   "frases": [
+    [
+     59.64,
+     63.09
+    ],
+    [
+     63.34,
+     65.23
+    ],
+    [
+     65.48,
+     70.69
+    ],
+    [
+     70.94,
+     73.52
+    ],
+    [
+     73.77,
+     76.28
+    ],
+    [
+     76.53,
+     79.59
+    ],
+    [
+     79.84,
+     81.85
     ]
    ]
   },
   {
    "titulo": "Past continuous",
-   "corpo": "I **was updating** the system\n\nwhen the power **went** off.",
-   "fala": "The past continuous is was or were, plus a verb with i, n, g. It describes an action in progress in the past. Often, another action interrupts it. I was updating the system when the power went off.",
-   "legenda": "O past continuous é was ou were, mais um verbo com ing. Descreve uma ação a decorrer no passado. Muitas vezes, outra ação interrompe-a. Estava a atualizar o sistema quando a luz foi abaixo.",
-   "inicio": 51.99,
-   "fim": 65.91,
+   "corpo": "**was / were** + verb**-ing**\n\n*I **was working** on the report.*\n*The servers **were running** normally.*",
+   "fala": "The past continuous is for actions in progress in the past. We use was or were, and the verb with i n g. I was working on the report. The servers were running normally. It describes the background of a story.",
+   "legenda": "O past continuous é para ações a decorrer no passado. Usamos was ou were, e o verbo com i n g. Eu estava a trabalhar no relatório. Os servidores estavam a funcionar normalmente. Descreve o pano de fundo de uma história.",
+   "inicio": 82.55,
+   "fim": 96.57,
    "frases": [
     [
-     51.99,
-     56.39
+     82.55,
+     86.01
     ],
     [
-     56.64,
-     59.39
+     86.26,
+     89.43
     ],
     [
-     59.64,
-     61.97
+     89.68,
+     91.11
     ],
     [
-     62.22,
-     65.21
+     91.36,
+     93.23
+    ],
+    [
+     93.48,
+     95.87
     ]
    ]
   },
   {
-   "titulo": "An incident report",
-   "corpo": "**Monday, 9:15** · users **reported** a problem\n\n**While** the technician **was checking**…\n\nhe **found** the disk **was** full.\n\n**10:00** · the problem **was** solved",
-   "fala": "Listen to this incident report. On Monday at nine fifteen, users reported that they could not send emails. While the technician was checking the server, he found that the disk was full. He deleted old files and restarted the service. The problem was solved at ten.",
-   "legenda": "Ouve este relatório de incidente. Na segunda-feira às nove e quinze, os utilizadores comunicaram que não conseguiam enviar e-mails. Enquanto o técnico verificava o servidor, descobriu que o disco estava cheio. Apagou ficheiros antigos e reiniciou o serviço. O problema ficou resolvido às dez.",
-   "inicio": 65.91,
-   "fim": 83.23,
+   "titulo": "Interrupted actions",
+   "corpo": "*I **was installing** the update **when** the power **went** off.*\n\n***While** the technician **was checking** the cables, the server **restarted**.*\n\n**while** + long · **when** + short",
+   "fala": "We often use the two tenses together. A long action is interrupted by a short action. I was installing the update when the power went off. While the technician was checking the cables, the server restarted. Use while with the long action, and when with the short action.",
+   "legenda": "Usamos muitas vezes os dois tempos juntos. Uma ação longa é interrompida por uma ação curta. Eu estava a instalar a atualização quando a luz foi abaixo. Enquanto o técnico verificava os cabos, o servidor reiniciou-se. Usa while com a ação longa, e when com a ação curta.",
+   "inicio": 96.57,
+   "fim": 113.66,
    "frases": [
     [
-     65.91,
-     67.85
+     96.57,
+     98.88
     ],
     [
-     68.1,
-     72.9
+     99.13,
+     102.08
     ],
     [
-     73.15,
-     77.37
+     102.33,
+     105.17
     ],
     [
-     77.62,
-     80.47
+     105.42,
+     109.04
     ],
     [
-     80.72,
-     82.53
+     109.29,
+     112.96
     ]
    ]
   },
   {
-   "titulo": "Dica",
-   "corpo": "Escreve um relatório de 5 frases:\n\no que aconteceu, quando, o que fizeste, como ficou",
-   "fala": "Para treinar, pensa num problema que tiveste com um computador ou telemóvel e escreve um pequeno relatório em inglês, com cinco frases: o que aconteceu, quando, o que fizeste e como ficou. Usa a tabela de verbos irregulares do texto da aula. Bom trabalho!",
-   "inicio": 83.23,
-   "fim": 97.45,
+   "titulo": "Time expressions",
+   "corpo": "- **yesterday** · ontem\n- **last** night / week / year\n- two days **ago** · há dois dias\n- **at** 3 p.m. · **on** Monday · **in** March",
+   "fala": "To say when something happened, use time expressions. Yesterday, last week, and last year. Two days ago means há dois dias. Use at for times, on for days, and in for months and years.",
+   "legenda": "Para dizer quando algo aconteceu, usa expressões de tempo. Ontem, a semana passada, e o ano passado. Two days ago quer dizer há dois dias. Usa at para as horas, on para os dias, e in para os meses e os anos.",
+   "inicio": 113.66,
+   "fim": 128.07,
    "frases": [
     [
-     83.23,
-     89.65
+     113.66,
+     117.18
     ],
     [
-     89.9,
-     93.15
+     117.43,
+     120.19
     ],
     [
-     93.4,
-     96.02
+     120.44,
+     122.99
     ],
     [
-     96.27,
-     97.45
+     123.24,
+     127.37
+    ]
+   ]
+  },
+  {
+   "titulo": "Ago, não before",
+   "corpo": "✗ *before two days*\n✓ *two days **ago***\n\n**ago** vem **depois** do tempo\n\n*I sent the email ten minutes ago.*",
+   "fala": "Em português dizemos há dois dias, e muita gente traduz por before two days. Está errado. Em inglês diz-se two days ago, e o ago vem sempre depois do tempo. I sent the email ten minutes ago: enviei o email há dez minutos.",
+   "inicio": 128.07,
+   "fim": 141.95,
+   "frases": [
+    [
+     128.07,
+     132.16
+    ],
+    [
+     132.41,
+     133.39
+    ],
+    [
+     133.64,
+     137.0
+    ],
+    [
+     137.25,
+     139.16
+    ],
+    [
+     139.41,
+     141.25
+    ]
+   ]
+  },
+  {
+   "titulo": "Connecting events",
+   "corpo": "- **suddenly** · de repente\n- **because** / **because of** · porque / por causa de\n- **so** / **as a result** · por isso / como resultado\n- **however** · no entanto",
+   "fala": "To connect events, use linking words. Suddenly, the screen went black. The server went down because of a power failure. As a result, nobody could access their email. However, no data was lost.",
+   "legenda": "Para ligar acontecimentos, usa palavras de ligação. De repente, o ecrã ficou preto. O servidor foi abaixo por causa de uma falha de energia. Como resultado, ninguém conseguiu aceder ao email. No entanto, não se perderam dados.",
+   "inicio": 141.95,
+   "fim": 156.27,
+   "frases": [
+    [
+     141.95,
+     144.72
+    ],
+    [
+     144.97,
+     146.99
+    ],
+    [
+     147.24,
+     150.11
+    ],
+    [
+     150.36,
+     153.29
+    ],
+    [
+     153.54,
+     155.57
+    ]
+   ]
+  },
+  {
+   "titulo": "Incident report (1)",
+   "corpo": "**What happened**\n\n*Several students **reported** that they **couldn't** access their email.*\n*The technicians **found** that the disk **was** full.*\n*A backup process **was running**.*",
+   "fala": "Let's read an incident report. Here is what happened. In the morning, several students reported that they couldn't access their email. The technicians checked the server, and they found that the disk was full. A backup process was running, and it had created very large files.",
+   "legenda": "Vamos ler um relatório de incidente. Eis o que aconteceu. De manhã, vários estudantes comunicaram que não conseguiam aceder ao email. Os técnicos verificaram o servidor, e descobriram que o disco estava cheio. Estava a decorrer um processo de cópia de segurança, e tinha criado ficheiros muito grandes.",
+   "inicio": 156.27,
+   "fim": 174.2,
+   "frases": [
+    [
+     156.27,
+     158.16
+    ],
+    [
+     158.41,
+     159.68
+    ],
+    [
+     159.93,
+     164.31
+    ],
+    [
+     164.56,
+     168.86
+    ],
+    [
+     169.11,
+     173.5
+    ]
+   ]
+  },
+  {
+   "titulo": "Incident report (2)",
+   "corpo": "**Actions taken**\n*First, the team **stopped** the backup.*\n*Then, they **deleted** the files and **restarted** the service.*\n\n**Cause** · **Next steps**",
+   "fala": "These are the actions taken. First, the team stopped the backup process. Then, they deleted the temporary files and restarted the service. The cause was a wrong configuration after an update. As a next step, they set up an alert.",
+   "legenda": "Estas são as medidas tomadas. Primeiro, a equipa parou o processo de cópia de segurança. Depois, apagou os ficheiros temporários e reiniciou o serviço. A causa foi uma configuração errada depois de uma atualização. Como próximo passo, criaram um alerta.",
+   "inicio": 174.2,
+   "fim": 189.41,
+   "frases": [
+    [
+     174.2,
+     175.78
+    ],
+    [
+     176.03,
+     178.71
+    ],
+    [
+     178.96,
+     182.9
+    ],
+    [
+     183.15,
+     186.18
+    ],
+    [
+     186.43,
+     188.71
+    ]
+   ]
+  },
+  {
+   "titulo": "Pronunciar o -ed",
+   "corpo": "/t/ → stopp**ed** · check**ed** · fix**ed**\n/d/ → sav**ed** · open**ed** · install**ed**\n/id/ → updat**ed** · start**ed** · add**ed**\n\nSó **depois de t ou d** é uma sílaba nova",
+   "fala": "Uma nota de pronúncia, em português. O e d do passado tem três sons. Depois de sons como p, k ou s, soa como t: stopped, checked. Na maioria dos verbos, soa como d: saved, opened. E só depois de t ou de d forma uma sílaba nova, id: updated, started. Nunca digas chék-éd, à portuguesa.",
+   "inicio": 189.41,
+   "fim": 212.37,
+   "frases": [
+    [
+     189.41,
+     191.56
+    ],
+    [
+     191.81,
+     194.06
+    ],
+    [
+     194.31,
+     197.78
+    ],
+    [
+     198.03,
+     199.45
+    ],
+    [
+     199.7,
+     201.96
+    ],
+    [
+     202.21,
+     203.68
+    ],
+    [
+     203.93,
+     207.4
+    ],
+    [
+     207.65,
+     209.04
+    ],
+    [
+     209.29,
+     211.67
+    ]
+   ]
+  },
+  {
+   "titulo": "Summary",
+   "corpo": "- Past simple: **-ed** or irregular\n- **didn't** + verb · **Did** + subject + verb?\n- Past continuous: **was / were + -ing**\n- **while** + long · **when** + short\n- **ago** · **at** / **on** / **in**",
+   "fala": "Let's review. Use the past simple for finished actions, and learn the irregular verbs. Use did for negatives and questions. Use the past continuous for actions in progress. Use while for long actions and when for short ones. Now write your own incident report. Goodbye!",
+   "legenda": "Vamos rever. Usa o past simple para ações terminadas, e aprende os verbos irregulares. Usa did para a negativa e as perguntas. Usa o past continuous para ações a decorrer. Usa while para as ações longas e when para as curtas. Agora escreve o teu próprio relatório de incidente. Adeus!",
+   "inicio": 212.37,
+   "fim": 231.07,
+   "frases": [
+    [
+     212.37,
+     213.39
+    ],
+    [
+     213.64,
+     218.4
+    ],
+    [
+     218.65,
+     221.12
+    ],
+    [
+     221.37,
+     224.44
+    ],
+    [
+     224.69,
+     227.87
+    ],
+    [
+     228.12,
+     230.06
+    ],
+    [
+     230.31,
+     231.07
     ]
    ]
   }
  ],
- "origem": "ff2d84821b37247c3ee447b8f01a12955c42e303"
+ "origem": "cd339f143446e76c270914c9b7304f4addf07126"
 }

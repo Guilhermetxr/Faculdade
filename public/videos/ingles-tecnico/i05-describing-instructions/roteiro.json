@@ -1,12 +1,12 @@
 {
- "duracao": 98.75,
+ "duracao": 247.6,
  "cenas": [
   {
-   "titulo": "Describing and instructing",
-   "corpo": "Module 3 · Lesson 5\n\n- Describing a product\n- Describing a process\n- Giving instructions",
-   "fala": "Olá! Nesta aula vais aprender três coisas muito úteis: descrever um produto, explicar como funciona um processo, e dar instruções. Vais usar estas frases nos manuais, nas apresentações e no apoio técnico.",
+   "titulo": "Describing and giving instructions",
+   "corpo": "Module 2 · Lesson 5\n\n- Describing a product\n- Adjectives · adjetivos\n- The passive voice · voz passiva\n- Sequencers\n- Instructions · o imperativo",
+   "fala": "Olá! Hoje aprendemos três coisas muito úteis: descrever um produto, descrever um processo e dar instruções. São as estruturas que encontras em todos os manuais, e que vais usar na tua apresentação oral.",
    "inicio": 0.0,
-   "fim": 13.21,
+   "fim": 12.87,
    "frases": [
     [
      0.0,
@@ -14,205 +14,486 @@
     ],
     [
      1.11,
-     3.97
+     3.64
     ],
     [
-     4.22,
-     8.41
+     3.89,
+     7.32
     ],
     [
-     8.66,
-     12.51
+     7.57,
+     12.17
     ]
    ]
   },
   {
-   "titulo": "Describing a product",
-   "corpo": "- It **is** a portable SSD.\n- It **is used for** storing files.\n- It **has** two USB-C ports.\n- It **weighs** 50 grams.\n- It **allows you to** back up your phone.",
-   "fala": "Here is how to describe a product. It is a portable SSD. It is used for storing files. It has two USB C ports. It weighs fifty grams. It allows you to back up your phone.",
-   "legenda": "Eis como descrever um produto. É um SSD portátil. Serve para guardar ficheiros. Tem duas portas USB C. Pesa cinquenta gramas. Permite-te fazer cópias de segurança do telemóvel.",
-   "inicio": 13.21,
-   "fim": 26.84,
+   "titulo": "What is it?",
+   "corpo": "*It **is** a wireless mouse.*\n*It **is used for** controlling the cursor.*\n*It **is used to** control the cursor.*",
+   "fala": "To describe a product, start with what it is. It is a wireless mouse. Then say what it is used for. It is used for controlling the cursor. You can also say: it is used to control the cursor.",
+   "legenda": "Para descrever um produto, começa pelo que é. É um rato sem fios. Depois diz para que serve. Serve para controlar o cursor. Também podes dizer: serve para controlar o cursor.",
+   "inicio": 12.87,
+   "fim": 26.83,
    "frases": [
     [
-     13.21,
-     15.08
+     12.87,
+     15.81
     ],
     [
-     15.33,
-     17.08
+     16.06,
+     17.52
     ],
     [
-     17.33,
-     19.47
+     17.77,
+     19.78
     ],
     [
-     19.72,
-     21.82
+     20.03,
+     22.3
     ],
     [
-     22.07,
-     23.82
+     22.55,
+     24.02
     ],
     [
-     24.07,
-     26.14
+     24.27,
+     26.13
+    ]
+   ]
+  },
+  {
+   "titulo": "What does it have?",
+   "corpo": "*It **has** three buttons.*\n*It **comes with** a USB receiver.*\n*It **is made of** plastic.*\n*It **runs on** one AA battery.*",
+   "fala": "Then describe its features. It has three buttons. It comes with a USB receiver. It is made of plastic, and it runs on one battery.",
+   "legenda": "Depois descreve as suas características. Tem três botões. Vem com um recetor USB. É feito de plástico, e funciona com uma pilha.",
+   "inicio": 26.83,
+   "fim": 37.03,
+   "frases": [
+    [
+     26.83,
+     28.72
+    ],
+    [
+     28.97,
+     30.33
+    ],
+    [
+     30.58,
+     32.84
+    ],
+    [
+     33.09,
+     36.33
+    ]
+   ]
+  },
+  {
+   "titulo": "Size and weight",
+   "corpo": "*It is 11 cm **long** and 6 cm **wide**.*\n*It **weighs** 85 grams.*\n\nlong · wide · high · thick\nheavy · **light**",
+   "fala": "Now give the size and the weight. It is eleven centimetres long and six centimetres wide. It weighs eighty-five grams. It is light and easy to carry.",
+   "legenda": "Agora dá o tamanho e o peso. Tem onze centímetros de comprimento e seis de largura. Pesa oitenta e cinco gramas. É leve e fácil de transportar.",
+   "inicio": 37.03,
+   "fim": 47.63,
+   "frases": [
+    [
+     37.03,
+     39.09
+    ],
+    [
+     39.34,
+     42.84
+    ],
+    [
+     43.09,
+     44.94
+    ],
+    [
+     45.19,
+     46.93
     ]
    ]
   },
   {
    "titulo": "Adjectives",
-   "corpo": "a **fast** laptop · um portátil rápido\n\na **reliable** server · um servidor fiável\n\n**user-friendly** · fácil de usar",
-   "fala": "In English, the adjective comes before the noun. We say a fast laptop, not a laptop fast. Other useful adjectives are reliable, powerful, lightweight, and user friendly.",
-   "legenda": "Em inglês, o adjetivo vem antes do nome. Dizemos a fast laptop, e não a laptop fast. Outros adjetivos úteis são fiável, potente, leve e fácil de usar.",
-   "inicio": 26.84,
-   "fim": 39.66,
+   "corpo": "✓ a **small** device · ✗ a device small\n✓ two **black** cables · ✗ two blacks cables\n\nopinion → size → age → colour → material → purpose\n*a **nice small black plastic** case*",
+   "fala": "Remember two rules about adjectives. Adjectives come before the noun. And adjectives have no plural. Say a small device, and two black cables. With many adjectives, opinion comes first, and colour comes later.",
+   "legenda": "Lembra-te de duas regras sobre os adjetivos. Os adjetivos vêm antes do nome. E os adjetivos não têm plural. Diz a small device, e two black cables. Com vários adjetivos, a opinião vem primeiro, e a cor vem depois.",
+   "inicio": 47.63,
+   "fim": 62.73,
    "frases": [
     [
-     26.84,
-     29.87
+     47.63,
+     50.1
     ],
     [
-     30.12,
-     33.64
+     50.35,
+     52.46
     ],
     [
-     33.89,
-     38.96
+     52.71,
+     54.61
+    ],
+    [
+     54.86,
+     57.59
+    ],
+    [
+     57.84,
+     62.03
+    ]
+   ]
+  },
+  {
+   "titulo": "A product description",
+   "corpo": "**The NovaCam HD**\n- compact webcam\n- Full HD video\n- **built-in** microphone\n- 9 cm wide · 75 grams\n- works with Windows, macOS and Linux",
+   "fala": "Listen to a full description. The NovaCam HD is a compact webcam for video calls. It is used to record video in Full HD, and it has a built-in microphone. It is nine centimetres wide, and it weighs only seventy-five grams. It works with Windows, macOS and Linux.",
+   "legenda": "Ouve uma descrição completa. A NovaCam HD é uma webcam compacta para videochamadas. Serve para gravar vídeo em Full HD, e tem um microfone integrado. Tem nove centímetros de largura, e pesa apenas setenta e cinco gramas. Funciona com Windows, macOS e Linux.",
+   "inicio": 62.73,
+   "fim": 81.75,
+   "frases": [
+    [
+     62.73,
+     64.6
+    ],
+    [
+     64.85,
+     68.51
+    ],
+    [
+     68.76,
+     73.42
+    ],
+    [
+     73.67,
+     77.91
+    ],
+    [
+     78.16,
+     81.05
     ]
    ]
   },
   {
    "titulo": "The passive voice",
-   "corpo": "The system encrypts the data.\n\n→ The data **is encrypted**.\n\nThe files **are sent** to the user.",
-   "fala": "To describe a process, we often use the passive voice. We say what happens, not who does it. The system encrypts the data becomes the data is encrypted. The form is is or are, plus the past participle.",
-   "legenda": "Para descrever um processo, usamos muitas vezes a voz passiva. Dizemos o que acontece, e não quem o faz. O sistema cifra os dados passa a os dados são cifrados. A forma é is ou are, mais o particípio passado.",
-   "inicio": 39.66,
-   "fim": 53.49,
+   "corpo": "**Active**: *The system **encrypts** the data.*\n**Passive**: *The data **is encrypted**.*\n\nbe + **past participle**",
+   "fala": "To describe a process, we often use the passive voice. In the active voice, the system encrypts the data. In the passive voice, the data is encrypted. We use the passive when the action is more important than the person.",
+   "legenda": "Para descrever um processo, usamos muitas vezes a voz passiva. Na voz ativa, o sistema cifra os dados. Na voz passiva, os dados são cifrados. Usamos a passiva quando a ação é mais importante do que quem a faz.",
+   "inicio": 81.75,
+   "fim": 96.54,
    "frases": [
     [
-     39.66,
-     43.16
+     81.75,
+     85.39
     ],
     [
-     43.41,
-     45.79
+     85.64,
+     88.91
     ],
     [
-     46.04,
-     49.46
+     89.16,
+     91.93
     ],
     [
-     49.71,
-     52.79
+     92.18,
+     95.84
     ]
    ]
   },
   {
-   "titulo": "An online payment",
-   "corpo": "1. **First**, the card details are entered.\n2. **Then**, the data is encrypted.\n3. **Next**, the bank checks the account.\n4. **Finally**, a confirmation is displayed.",
-   "fala": "Listen to this process. First, the customer enters the card details. Then, the data is encrypted and sent to the bank. Next, the bank checks the account. Finally, a confirmation is displayed on the screen.",
-   "legenda": "Ouve este processo. Primeiro, o cliente introduz os dados do cartão. Depois, os dados são cifrados e enviados para o banco. A seguir, o banco verifica a conta. Por fim, aparece uma confirmação no ecrã.",
-   "inicio": 53.49,
-   "fim": 67.91,
+   "titulo": "Passive: tenses",
+   "corpo": "| | |\n|---|---|\n| present | the files **are saved** |\n| past | the server **was updated** |\n| future | you **will be notified** |\n| modal | it **must be changed** |",
+   "fala": "The passive works in every tense. The files are saved automatically. The server was updated last night. You will be notified by email. The password must be changed every six months.",
+   "legenda": "A passiva funciona em todos os tempos. Os ficheiros são guardados automaticamente. O servidor foi atualizado ontem à noite. Vais ser notificado por email. A palavra-passe tem de ser mudada a cada seis meses.",
+   "inicio": 96.54,
+   "fim": 109.15,
    "frases": [
     [
-     53.49,
-     55.1
+     96.54,
+     98.43
     ],
     [
-     55.35,
-     58.25
+     98.68,
+     100.85
     ],
     [
-     58.5,
-     61.16
+     101.1,
+     103.28
     ],
     [
-     61.41,
-     63.76
+     103.53,
+     105.33
     ],
     [
-     64.01,
-     67.21
+     105.58,
+     108.45
     ]
    ]
   },
   {
-   "titulo": "Giving instructions",
-   "corpo": "1. **Open** the Wi-Fi settings.\n2. **Select** the network.\n3. **Type** your password.\n4. **Click** Connect.\n5. **Don't share** your password.",
-   "fala": "For instructions, use the imperative. It is just the verb, with no subject. Open the settings. Select the network. Type your password. Click connect. To say no, use do not: don't share your password.",
-   "legenda": "Para instruções, usa o imperativo. É só o verbo, sem sujeito. Abre as definições. Seleciona a rede. Escreve a tua palavra-passe. Clica em ligar. Para proibir, usa do not: não partilhes a tua palavra-passe.",
-   "inicio": 67.91,
-   "fim": 83.33,
+   "titulo": "O particípio passado",
+   "corpo": "Regulares: **-ed** → saved · updated · encrypted\n\nIrregulares:\nsend → **sent** · write → **written**\nbuild → **built** · steal → **stolen**\nchoose → **chosen** · find → **found**",
+   "fala": "Uma nota em português sobre o particípio passado, a peça principal da passiva. Nos verbos regulares, termina em e d: saved, updated, encrypted. Mas os irregulares têm de se aprender. Send dá sent, write dá written, build dá built, steal dá stolen. No texto da aula tens a lista dos mais usados em informática. E atenção à pronúncia: o e d nunca se lê éd, à portuguesa.",
+   "inicio": 109.15,
+   "fim": 133.61,
    "frases": [
     [
-     67.91,
-     70.69
+     109.15,
+     113.33
     ],
     [
-     70.94,
-     73.49
+     113.58,
+     115.76
     ],
     [
-     73.74,
-     74.98
+     116.01,
+     118.46
     ],
     [
-     75.23,
-     76.4
+     118.71,
+     120.77
     ],
     [
-     76.65,
-     77.88
+     121.02,
+     124.81
     ],
     [
-     78.13,
-     79.02
+     125.06,
+     128.24
     ],
     [
-     79.27,
-     81.01
+     128.49,
+     130.01
     ],
     [
-     81.26,
-     82.63
+     130.26,
+     132.91
     ]
    ]
   },
   {
-   "titulo": "Resumo",
-   "corpo": "- **It is used for + -ing**\n- Passiva: **is / are + particípio**\n- **First · Then · Next · Finally**\n- Imperativo: só o verbo",
-   "fala": "Resumindo: para descrever um produto, usa it is used for. Para processos, a voz passiva e as palavras first, then, next e finally. Para instruções, o imperativo. Experimenta descrever o teu telemóvel em três frases. Até já!",
-   "inicio": 83.33,
-   "fim": 98.75,
+   "titulo": "A process",
+   "corpo": "1. The card details **are entered**\n2. The data **is encrypted** and **sent**\n3. The details **are checked** by the bank\n4. A message **is shown**\n5. A receipt **is sent** by email",
+   "fala": "Here is how an online payment is processed. First, the card details are entered by the customer. Then, the data is encrypted and sent to the payment provider. After that, the details are checked by the bank. Finally, a receipt is sent to the customer by email.",
+   "legenda": "Eis como é processado um pagamento online. Primeiro, os dados do cartão são introduzidos pelo cliente. Depois, os dados são cifrados e enviados para o fornecedor de pagamentos. A seguir, os dados são verificados pelo banco. Por fim, é enviado um recibo ao cliente por email.",
+   "inicio": 133.61,
+   "fim": 150.82,
    "frases": [
     [
-     83.33,
-     84.45
+     133.61,
+     136.15
     ],
     [
-     84.7,
-     87.52
+     136.4,
+     139.8
     ],
     [
-     87.77,
-     92.28
+     140.05,
+     143.73
     ],
     [
-     92.53,
-     94.4
+     143.98,
+     146.78
     ],
     [
-     94.65,
-     97.43
+     147.03,
+     150.12
+    ]
+   ]
+  },
+  {
+   "titulo": "Sequencers",
+   "corpo": "**First** → **Then** → **Next** → **After that** → **Finally**\n\n**When** · **after** · **before** · **as soon as** · **until**",
+   "fala": "Sequencers put the steps in order. First, then, next, after that, and finally. You can also use when, after, before and until. Before you open the case, unplug the computer.",
+   "legenda": "Os sequencers põem os passos por ordem. Primeiro, depois, a seguir, depois disso, e por fim. Também podes usar quando, depois de, antes de e até. Antes de abrires a caixa, desliga o computador da tomada.",
+   "inicio": 150.82,
+   "fim": 164.46,
+   "frases": [
+    [
+     150.82,
+     152.79
     ],
     [
-     97.68,
-     98.75
+     153.04,
+     156.67
+    ],
+    [
+     156.92,
+     160.67
+    ],
+    [
+     160.92,
+     163.76
+    ]
+   ]
+  },
+  {
+   "titulo": "Instructions: the imperative",
+   "corpo": "**Press** the power button.\n**Do not** turn off the computer.\n**Please** restart your computer.\n**Make sure** the cable is connected.",
+   "fala": "To give instructions, use the imperative. It is the verb, with no subject. Press the power button. For negative instructions, use do not. Do not turn off the computer. The imperative is not rude, and you find it in every manual.",
+   "legenda": "Para dar instruções, usa o imperativo. É o verbo, sem sujeito. Carrega no botão de ligar. Para instruções negativas, usa do not. Não desligues o computador. O imperativo não é rude, e encontra-lo em todos os manuais.",
+   "inicio": 164.46,
+   "fim": 180.47,
+   "frases": [
+    [
+     164.46,
+     167.06
+    ],
+    [
+     167.31,
+     169.7
+    ],
+    [
+     169.95,
+     171.48
+    ],
+    [
+     171.73,
+     174.15
+    ],
+    [
+     174.4,
+     176.15
+    ],
+    [
+     176.4,
+     179.77
+    ]
+   ]
+  },
+  {
+   "titulo": "Warnings and conditions",
+   "corpo": "**Warning:** *Do not open the cover.*\n**Be careful not to** delete system files.\n**If** the screen is black, **check** the cable.",
+   "fala": "Manuals also have warnings and conditions. Warning: do not open the cover. Be careful not to delete the system files. If the screen is black, check the cable.",
+   "legenda": "Os manuais também têm avisos e condições. Aviso: não abras a tampa. Tem cuidado para não apagar os ficheiros do sistema. Se o ecrã estiver preto, verifica o cabo.",
+   "inicio": 180.47,
+   "fim": 192.21,
+   "frases": [
+    [
+     180.47,
+     183.44
+    ],
+    [
+     183.69,
+     184.34
+    ],
+    [
+     184.59,
+     185.98
+    ],
+    [
+     186.23,
+     188.81
+    ],
+    [
+     189.06,
+     191.51
+    ]
+   ]
+  },
+  {
+   "titulo": "Depois de if e when: presente",
+   "corpo": "✓ *If the printer **does not appear**, restart the router.*\n✗ *If the printer will not appear…*\n\n✓ *When the setup **is** complete, print a test page.*",
+   "fala": "Uma armadilha para quem fala português. Em português dizemos se a impressora não aparecer, ou quando a instalação estiver concluída, com o futuro do conjuntivo. Em inglês, depois de if e de when, usa-se o presente simples: if the printer does not appear, when the setup is complete. Nunca uses will depois de if.",
+   "inicio": 192.21,
+   "fim": 210.48,
+   "frases": [
+    [
+     192.21,
+     194.46
+    ],
+    [
+     194.71,
+     200.25
+    ],
+    [
+     200.5,
+     204.12
+    ],
+    [
+     204.37,
+     207.74
+    ],
+    [
+     207.99,
+     209.78
+    ]
+   ]
+  },
+  {
+   "titulo": "Setting up a printer",
+   "corpo": "1. **Plug in** the power cable\n2. **Make sure** your computer is on the same Wi-Fi\n3. **Download** the app and **open** it\n4. **Select** your printer and **follow** the instructions\n5. **Print** a test page",
+   "fala": "Let's read a manual. Plug in the power cable, and press the power button. Make sure your computer is on the same Wi-Fi network. Download the printer app and open it. Select your printer and follow the instructions. When the setup is complete, print a test page.",
+   "legenda": "Vamos ler um manual. Liga o cabo de alimentação, e carrega no botão de ligar. Certifica-te de que o teu computador está na mesma rede Wi-Fi. Descarrega a aplicação da impressora e abre-a. Seleciona a tua impressora e segue as instruções. Quando a configuração estiver concluída, imprime uma página de teste.",
+   "inicio": 210.48,
+   "fim": 227.43,
+   "frases": [
+    [
+     210.48,
+     211.92
+    ],
+    [
+     212.17,
+     215.35
+    ],
+    [
+     215.6,
+     218.67
+    ],
+    [
+     218.92,
+     220.81
+    ],
+    [
+     221.06,
+     223.56
+    ],
+    [
+     223.81,
+     226.73
+    ]
+   ]
+  },
+  {
+   "titulo": "Summary",
+   "corpo": "- *It is used for… · It has… · It weighs…*\n- Adjectives **before** the noun, **no plural**\n- Passive: **be + participle**\n- **First, then, finally**\n- Imperative: **Press… · Do not… · Make sure…**",
+   "fala": "Let's review. To describe a product, say what it is, what it is used for, and what it has. Put adjectives before the noun. Use the passive voice for processes. Use sequencers for the steps. And use the imperative for instructions. Now write your own short manual. Goodbye!",
+   "legenda": "Vamos rever. Para descrever um produto, diz o que é, para que serve, e o que tem. Põe os adjetivos antes do nome. Usa a voz passiva para os processos. Usa os sequencers para os passos. E usa o imperativo para as instruções. Agora escreve o teu próprio pequeno manual. Adeus!",
+   "inicio": 227.43,
+   "fim": 247.6,
+   "frases": [
+    [
+     227.43,
+     228.54
+    ],
+    [
+     228.79,
+     234.24
+    ],
+    [
+     234.49,
+     236.58
+    ],
+    [
+     236.83,
+     239.3
+    ],
+    [
+     239.55,
+     241.64
+    ],
+    [
+     241.89,
+     244.48
+    ],
+    [
+     244.73,
+     246.48
+    ],
+    [
+     246.73,
+     247.6
     ]
    ]
   }
  ],
- "origem": "ccf587cf8440d28aef62fecb1497b084bde10a95"
+ "origem": "38e898e6689883c5463be8c7c6b4e52dd0b9e617"
 }

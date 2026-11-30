@@ -1,230 +1,484 @@
 {
- "duracao": 99.86,
+ "duracao": 255.44,
  "cenas": [
   {
-   "titulo": "Professional communication",
-   "corpo": "Module 4 · Lesson 8\n\n- Formal and informal\n- A professional email\n- Memos and reports",
-   "fala": "Olá! Esta aula é das mais úteis para o teu futuro: escrever e-mails profissionais em inglês. Vais precisar disto para pedir um estágio, falar com clientes ou pedir apoio técnico.",
+   "titulo": "E-mails, memos and reports",
+   "corpo": "Module 4 · Lesson 8\n\n- Formal and informal · registo\n- E-mail structure\n- Useful phrases · frases úteis\n- Memos · memorandos\n- Reports · relatórios",
+   "fala": "Olá! Hoje aprendemos a escrever em inglês no trabalho: e-mails formais e informais, memorandos e relatórios. A boa notícia é que a escrita profissional usa muitas frases feitas. Se as aprenderes, escreves e-mails corretos mesmo com pouco inglês. E isto vale muito na Prova 2.",
    "inicio": 0.0,
-   "fim": 11.14,
+   "fim": 17.86,
    "frases": [
     [
      0.0,
-     0.84
+     0.85
     ],
     [
-     1.09,
-     3.57
+     1.1,
+     3.49
     ],
     [
-     3.82,
-     6.07
+     3.74,
+     6.8
     ],
     [
-     6.32,
-     10.44
+     7.05,
+     10.84
+    ],
+    [
+     11.09,
+     14.69
+    ],
+    [
+     14.94,
+     17.16
     ]
    ]
   },
   {
    "titulo": "Formal or informal?",
-   "corpo": "| Formal | Informal |\n|---|---|\n| Dear Ms Costa, | Hi Ana, |\n| I am writing to… | Just a quick note… |\n| Kind regards, | Cheers, |\n| I am · I would | I'm · I'd |",
-   "fala": "First, choose the register. A formal email starts with dear, and the person's name. An informal email starts with hi. Formal emails end with kind regards. In formal writing, we don't use contractions: we write I am, not I'm.",
-   "legenda": "Primeiro, escolhe o registo. Um e-mail formal começa com dear e o nome da pessoa. Um e-mail informal começa com hi. Os e-mails formais terminam com kind regards. Na escrita formal não usamos contrações: escrevemos I am, e não I'm.",
-   "inicio": 11.14,
-   "fim": 28.09,
+   "corpo": "| Formal | Informal |\n|---|---|\n| I am · I would | I'm · I'd |\n| Dear Ms Taylor, | Hi Ana, |\n| Kind regards, | Thanks, |\n| request · assist | ask · help |",
+   "fala": "Choose the right register. Formal English has no contractions, and it uses longer words. Informal English has contractions, like I'm and I'd. Write formally to clients, teachers and companies. Write informally to colleagues and friends.",
+   "legenda": "Escolhe o registo certo. O inglês formal não tem contrações, e usa palavras mais longas. O inglês informal tem contrações, como I'm e I'd. Escreve de forma formal a clientes, professores e empresas. Escreve de forma informal a colegas e amigos.",
+   "inicio": 17.86,
+   "fim": 33.8,
    "frases": [
     [
-     11.14,
-     13.26
+     17.86,
+     19.45
     ],
     [
-     13.51,
-     17.09
+     19.7,
+     23.84
     ],
     [
-     17.34,
-     19.53
+     24.09,
+     27.09
     ],
     [
-     19.78,
-     22.18
+     27.34,
+     30.44
     ],
     [
-     22.43,
-     25.21
-    ],
-    [
-     25.46,
-     27.39
+     30.69,
+     33.1
     ]
    ]
   },
   {
-   "titulo": "The structure",
-   "corpo": "1. **Subject** · assunto claro\n2. **Greeting** · saudação\n3. **Reason** · I am writing to…\n4. **Details**\n5. **Action** · Could you…?\n6. **Closing** · Kind regards,",
-   "fala": "A professional email has six parts. A clear subject. A greeting. The reason for writing, in the first sentence. The details, in short paragraphs. The action you want. And a closing, with your name.",
-   "legenda": "Um e-mail profissional tem seis partes. Um assunto claro. Uma saudação. O motivo, logo na primeira frase. Os detalhes, em parágrafos curtos. A ação que pedes. E uma despedida, com o teu nome.",
-   "inicio": 28.09,
-   "fim": 42.14,
+   "titulo": "Formal = palavras latinas",
+   "corpo": "| informal | formal | |\n|---|---|---|\n| ask | request | pedir |\n| need | require | requerer |\n| help | assist | assistir, ajudar |\n| buy | purchase | comprar |\n| tell | inform | informar |",
+   "fala": "Uma curiosidade que te ajuda, em português. Em inglês, as palavras formais vêm muitas vezes do latim, e por isso são parecidas com o português. Request, require, assist, inform. Para ti, o registo formal pode até ser mais fácil do que o informal, que usa muitos phrasal verbs.",
+   "inicio": 33.8,
+   "fim": 50.85,
    "frases": [
     [
-     28.09,
-     30.4
+     33.8,
+     36.2
     ],
     [
-     30.65,
-     31.9
+     36.45,
+     41.7
     ],
     [
-     32.15,
-     32.99
+     41.95,
+     44.7
     ],
     [
-     33.24,
-     35.58
-    ],
-    [
-     35.83,
-     38.15
-    ],
-    [
-     38.4,
-     39.54
-    ],
-    [
-     39.79,
-     41.44
+     44.95,
+     50.15
     ]
    ]
   },
   {
-   "titulo": "An internship email",
-   "corpo": "Dear Ms Taylor,\n\n**I am writing to apply for** the IT support internship…\n\n**Please find attached** my CV.\n\n**I look forward to hearing from you.**",
-   "fala": "Listen to this example. Dear Ms Taylor. I am writing to apply for the IT support internship on your website. I am a student at the Polytechnic Institute of Bragança. Please find attached my CV. I look forward to hearing from you. Kind regards.",
-   "legenda": "Ouve este exemplo. Cara senhora Taylor. Escrevo para me candidatar ao estágio de apoio informático do vosso site. Sou estudante no Instituto Politécnico de Bragança. Envio em anexo o meu currículo. Aguardo a sua resposta. Com os melhores cumprimentos.",
-   "inicio": 42.14,
-   "fim": 59.84,
+   "titulo": "E-mail structure",
+   "corpo": "1. **Subject** · assunto\n2. **Greeting** · saudação\n3. **Opening** · o motivo\n4. **Body** · os detalhes\n5. **Action** · o pedido\n6. **Closing** · fecho\n7. **Sign-off** · despedida",
+   "fala": "A professional e-mail has a clear structure. Start with a short and clear subject. Then write a greeting. In the first sentence, give the reason for writing. Then give the details, and say what you need. Finally, write a closing sentence and sign off.",
+   "legenda": "Um e-mail profissional tem uma estrutura clara. Começa com um assunto curto e claro. Depois escreve uma saudação. Na primeira frase, dá o motivo por que escreves. Depois dá os detalhes, e diz o que precisas. Por fim, escreve uma frase de fecho e despede-te.",
+   "inicio": 50.85,
+   "fim": 67.42,
    "frases": [
     [
-     42.14,
-     43.7
+     50.85,
+     53.53
     ],
     [
-     43.95,
-     45.21
+     53.78,
+     56.07
     ],
     [
-     45.46,
-     49.6
+     56.32,
+     57.48
     ],
     [
-     49.85,
-     53.35
+     57.73,
+     60.66
     ],
     [
-     53.6,
-     55.54
+     60.91,
+     63.57
     ],
     [
-     55.79,
-     57.75
-    ],
-    [
-     58.0,
-     59.14
+     63.82,
+     66.72
     ]
    ]
   },
   {
-   "titulo": "Useful phrases",
-   "corpo": "- **Thank you for** your quick reply.\n- **Sorry for the delay** in replying.\n- **Could you please** confirm…?\n- **Please let me know** if you have any questions.",
-   "fala": "Here are more useful phrases. Thank you for your quick reply. Sorry for the delay in replying. Could you please confirm the date? Please let me know if you have any questions.",
-   "legenda": "Aqui tens mais frases úteis. Obrigado pela resposta rápida. Desculpe a demora na resposta. Pode confirmar a data, por favor? Diga-me se tiver alguma pergunta.",
-   "inicio": 59.84,
-   "fim": 71.27,
+   "titulo": "Greetings and sign-offs",
+   "corpo": "| | Greeting | Sign-off |\n|---|---|---|\n| no name | Dear Sir or Madam, | Yours faithfully, |\n| formal | Dear **Ms Taylor**, | Kind regards, |\n| neutral | Dear Ana, | Best regards, |\n| informal | Hi Ana, | Thanks, |",
+   "fala": "If you don't know the name, write Dear Sir or Madam. If you know the name, write Dear Ms Taylor, with the surname. With colleagues, write Hi Ana. Sign off with kind regards or best regards.",
+   "legenda": "Se não sabes o nome, escreve Dear Sir or Madam. Se sabes o nome, escreve Dear Ms Taylor, com o apelido. Com colegas, escreve Hi Ana. Despede-te com kind regards ou best regards.",
+   "inicio": 67.42,
+   "fim": 80.1,
    "frases": [
     [
-     59.84,
-     61.74
+     67.42,
+     70.25
     ],
     [
-     61.99,
-     63.85
+     70.5,
+     74.29
     ],
     [
-     64.1,
-     65.94
+     74.54,
+     76.57
     ],
     [
-     66.19,
-     68.02
-    ],
-    [
-     68.27,
-     70.57
+     76.82,
+     79.4
     ]
    ]
   },
   {
-   "titulo": "Memos and reports",
-   "corpo": "**MEMO** · To · From · Date · Subject\n\n**REPORT**\n1. Introduction\n2. Findings\n3. Conclusions\n4. Recommendations",
-   "fala": "A memo is a short internal message for people in the same company. It has four headings: to, from, date, and subject. A report is longer. It has an introduction, findings, conclusions, and recommendations.",
-   "legenda": "Um memo é uma mensagem interna curta para pessoas da mesma empresa. Tem quatro cabeçalhos: para, de, data e assunto. Um relatório é mais longo. Tem introdução, resultados, conclusões e recomendações.",
-   "inicio": 71.27,
-   "fim": 87.01,
+   "titulo": "Títulos e apelidos",
+   "corpo": "✓ *Dear **Ms Taylor***\n✗ *Dear Ms Sarah*\n\n**Ms** · **Mr** + **apelido**\nSem \"Senhor Engenheiro\" · \"Doutor\" só para doutorados",
+   "fala": "Duas notas culturais em português. Primeiro, Ms e Mr usam-se com o apelido, e não com o nome próprio. Dear Ms Taylor, e nunca Dear Ms Sarah. Ms usa-se para todas as mulheres. Segundo, em inglês não se usam títulos como Senhor Engenheiro, nem Doutor para licenciados. Doctor é só para doutorados e médicos.",
+   "inicio": 80.1,
+   "fim": 101.34,
    "frases": [
     [
-     71.27,
-     75.05
+     80.1,
+     82.25
     ],
     [
-     75.3,
-     76.72
+     82.5,
+     86.48
     ],
     [
-     76.97,
-     79.54
+     86.73,
+     90.14
     ],
     [
-     79.79,
-     81.29
+     90.39,
+     92.9
     ],
     [
-     81.54,
-     86.31
+     93.15,
+     97.96
+    ],
+    [
+     98.21,
+     100.64
     ]
    ]
   },
   {
-   "titulo": "Dica",
-   "corpo": "Guarda um modelo de e-mail formal\n\ne muda só os detalhes.",
-   "fala": "A minha dica: guarda o modelo de e-mail formal do texto da aula num ficheiro, e usa-o sempre que precisares. Mudas só o nome, o motivo e o pedido. Em pouco tempo vais escrever estes e-mails sem pensar. Até à próxima!",
-   "inicio": 87.01,
-   "fim": 99.86,
+   "titulo": "Opening and asking",
+   "corpo": "- **I am writing to** ask about…\n- **I am writing regarding**…\n- **Could you please** send me…?\n- **I would be grateful if you could**…\n- **Would it be possible to**…?",
+   "fala": "Start with the reason. I am writing to ask about the internship. I am writing regarding my order. To ask for something, say could you please send me the file? Or, more formally, I would be grateful if you could help me.",
+   "legenda": "Começa pelo motivo. Escrevo para perguntar sobre o estágio. Escrevo relativamente à minha encomenda. Para pedir algo, diz pode enviar-me o ficheiro, por favor? Ou, de forma mais formal, ficaria grato se me pudesse ajudar.",
+   "inicio": 101.34,
+   "fim": 115.56,
    "frases": [
     [
-     87.01,
-     88.23
+     101.34,
+     102.48
     ],
     [
-     88.48,
-     92.73
+     102.73,
+     105.1
     ],
     [
-     92.98,
-     95.41
+     105.35,
+     107.29
     ],
     [
-     95.66,
-     98.29
+     107.54,
+     110.87
     ],
     [
-     98.54,
-     99.86
+     111.12,
+     114.86
+    ]
+   ]
+  },
+  {
+   "titulo": "Attaching and apologising",
+   "corpo": "- **Please find attached** my CV.\n- **As requested**, I am sending…\n- **Sorry for the delay** in replying.\n- **I apologise for** any inconvenience.\n- **Unfortunately**, I will not be able to…",
+   "fala": "To send a file, say please find attached my CV. To apologise, say sorry for the delay in replying. In formal e-mails, say I apologise for any inconvenience. To give bad news, start with unfortunately.",
+   "legenda": "Para enviar um ficheiro, diz envio em anexo o meu CV. Para pedir desculpa, diz desculpe a demora na resposta. Em e-mails formais, diz peço desculpa por qualquer incómodo. Para dar uma má notícia, começa com infelizmente.",
+   "inicio": 115.56,
+   "fim": 130.41,
+   "frases": [
+    [
+     115.56,
+     118.64
+    ],
+    [
+     118.89,
+     122.07
+    ],
+    [
+     122.32,
+     126.58
+    ],
+    [
+     126.83,
+     129.71
+    ]
+   ]
+  },
+  {
+   "titulo": "Closing",
+   "corpo": "- **I look forward to hearing from you.**\n- Please do not hesitate to contact me.\n- Thank you in advance.\n\n✗ *look forward to hear*\n✓ *look forward to hear**ing***",
+   "fala": "To close a formal e-mail, say I look forward to hearing from you. Be careful: after look forward to, use the i n g form. You can also say please do not hesitate to contact me. Or thank you in advance.",
+   "legenda": "Para fechar um e-mail formal, diz aguardo a sua resposta. Cuidado: depois de look forward to, usa a forma em i n g. Também podes dizer não hesite em contactar-me. Ou obrigado desde já.",
+   "inicio": 130.41,
+   "fim": 145.37,
+   "frases": [
+    [
+     130.41,
+     134.02
+    ],
+    [
+     134.27,
+     135.42
+    ],
+    [
+     135.67,
+     139.12
+    ],
+    [
+     139.37,
+     142.7
+    ],
+    [
+     142.95,
+     144.67
+    ]
+   ]
+  },
+  {
+   "titulo": "A formal e-mail",
+   "corpo": "*Dear Ms Taylor,*\n*I am writing to apply for the IT support internship…*\n*During my course, I have learned to…*\n*Please find attached my CV.*\n*I look forward to hearing from you.*",
+   "fala": "Listen to a formal e-mail. Dear Ms Taylor, I am writing to apply for the IT support internship. I am a student at the Polytechnic Institute of Bragança. During my course, I have learned to install operating systems and set up networks. Please find attached my CV. I look forward to hearing from you.",
+   "legenda": "Ouve um e-mail formal. Cara Senhora Taylor, escrevo para me candidatar ao estágio de apoio informático. Sou estudante do Instituto Politécnico de Bragança. Durante o curso, aprendi a instalar sistemas operativos e a montar redes. Envio em anexo o meu CV. Aguardo a sua resposta.",
+   "inicio": 145.37,
+   "fim": 166.55,
+   "frases": [
+    [
+     145.37,
+     147.21
+    ],
+    [
+     147.46,
+     152.01
+    ],
+    [
+     152.26,
+     156.15
+    ],
+    [
+     156.4,
+     161.5
+    ],
+    [
+     161.75,
+     163.68
+    ],
+    [
+     163.93,
+     165.85
+    ]
+   ]
+  },
+  {
+   "titulo": "An informal e-mail",
+   "corpo": "*Hi Rui,*\n*Just a quick note about Friday's meeting.*\n*Can we move it to 3 p.m.?*\n*I've got a class in the morning.*\n*Thanks! Ana*",
+   "fala": "Now compare it with an informal e-mail. Hi Rui, just a quick note about Friday's meeting. Can we move it to three in the afternoon? I've got a class in the morning. Thanks, Ana.",
+   "legenda": "Agora compara com um e-mail informal. Olá Rui, só uma nota rápida sobre a reunião de sexta. Podemos passá-la para as três da tarde? Tenho uma aula de manhã. Obrigada, Ana.",
+   "inicio": 166.55,
+   "fim": 179.4,
+   "frases": [
+    [
+     166.55,
+     169.04
+    ],
+    [
+     169.29,
+     172.63
+    ],
+    [
+     172.88,
+     175.3
+    ],
+    [
+     175.55,
+     177.11
+    ],
+    [
+     177.36,
+     178.7
+    ]
+   ]
+  },
+  {
+   "titulo": "Memos",
+   "corpo": "**To:** All IT staff\n**From:** Carla Mendes\n**Date:** 15 April\n**Subject:** New password policy\n\nNo greeting · direct · **must**",
+   "fala": "A memo is an internal message for many people. It has four lines at the top: to, from, date and subject. It has no greeting, and it goes straight to the point. From the first of May, all staff must change their passwords every ninety days.",
+   "legenda": "Um memorando é uma mensagem interna para muitas pessoas. Tem quatro linhas no topo: para, de, data e assunto. Não tem saudação, e vai direto ao assunto. A partir de um de maio, todo o pessoal tem de mudar a palavra-passe a cada noventa dias.",
+   "inicio": 179.4,
+   "fim": 195.95,
+   "frases": [
+    [
+     179.4,
+     182.14
+    ],
+    [
+     182.39,
+     184.12
+    ],
+    [
+     184.37,
+     186.99
+    ],
+    [
+     187.24,
+     190.11
+    ],
+    [
+     190.36,
+     195.25
+    ]
+   ]
+  },
+  {
+   "titulo": "Reports",
+   "corpo": "1. **Introduction** · *The aim of this report is to…*\n2. **Method** · *A survey was carried out…*\n3. **Findings** · *Most students (75%)…*\n4. **Conclusions** · *Overall,…*\n5. **Recommendations** · *We recommend…*",
+   "fala": "A report helps someone make a decision. It starts with an introduction: the aim of this report is to describe the computer labs. Then it gives the method and the findings, with numbers. Finally, it gives conclusions and recommendations. We recommend upgrading the computers.",
+   "legenda": "Um relatório ajuda alguém a tomar uma decisão. Começa com uma introdução: o objetivo deste relatório é descrever os laboratórios de informática. Depois apresenta o método e os resultados, com números. Por fim, dá as conclusões e as recomendações. Recomendamos melhorar os computadores.",
+   "inicio": 195.95,
+   "fim": 214.81,
+   "frases": [
+    [
+     195.95,
+     198.24
+    ],
+    [
+     198.49,
+     200.56
+    ],
+    [
+     200.81,
+     204.04
+    ],
+    [
+     204.29,
+     207.74
+    ],
+    [
+     207.99,
+     211.36
+    ],
+    [
+     211.61,
+     214.11
+    ]
+   ]
+  },
+  {
+   "titulo": "Erros a evitar",
+   "corpo": "✗ *I send in attach my CV.* → ✓ *Please find attached my CV.*\n✗ *I'm writing for ask.* → ✓ *I'm writing **to** ask.*\n✗ *Waiting your answer.* → ✓ *I look forward to hearing from you.*",
+   "fala": "Três erros típicos de quem escreve a partir do português. I send in attach é uma tradução literal: diz please find attached. I'm writing for ask está errado: para indicar finalidade, usa to, I'm writing to ask. E aguardo a sua resposta não se traduz por waiting your answer, mas por I look forward to hearing from you. Aprende estas frases como blocos.",
+   "inicio": 214.81,
+   "fim": 235.93,
+   "frases": [
+    [
+     214.81,
+     217.75
+    ],
+    [
+     218.0,
+     220.21
+    ],
+    [
+     220.46,
+     222.18
+    ],
+    [
+     222.43,
+     224.26
+    ],
+    [
+     224.51,
+     227.91
+    ],
+    [
+     228.16,
+     232.95
+    ],
+    [
+     233.2,
+     235.23
+    ]
+   ]
+  },
+  {
+   "titulo": "Summary",
+   "corpo": "- Formal: **no contractions** · Dear Ms…\n- Subject → reason → details → request → closing\n- **I am writing to…** · **Please find attached…**\n- **I look forward to hearing from you.**\n- Memo: To / From / Date / Subject\n- Report: Introduction → Findings → Recommendations",
+   "fala": "Let's review. Choose the right register. Follow the e-mail structure. Use the useful phrases: I am writing to, please find attached, and I look forward to hearing from you. A memo goes straight to the point. A report has findings and recommendations. Now write your own e-mail. Kind regards!",
+   "legenda": "Vamos rever. Escolhe o registo certo. Segue a estrutura do e-mail. Usa as frases úteis: escrevo para, envio em anexo, e aguardo a sua resposta. Um memorando vai direto ao assunto. Um relatório tem resultados e recomendações. Agora escreve o teu próprio e-mail. Com os melhores cumprimentos!",
+   "inicio": 235.93,
+   "fim": 255.44,
+   "frases": [
+    [
+     235.93,
+     237.01
+    ],
+    [
+     237.26,
+     238.79
+    ],
+    [
+     239.04,
+     240.84
+    ],
+    [
+     241.09,
+     242.75
+    ],
+    [
+     243.0,
+     247.56
+    ],
+    [
+     247.81,
+     249.38
+    ],
+    [
+     249.63,
+     252.14
+    ],
+    [
+     252.39,
+     254.04
+    ],
+    [
+     254.29,
+     255.44
     ]
    ]
   }
  ],
- "origem": "0dbfa843df102bb2063549f3e23037089c961dc6"
+ "origem": "da253352f27560b167384b962e79a373c00414c8"
 }

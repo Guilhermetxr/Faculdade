@@ -3,48 +3,103 @@
  "ritmo": 1.15,
  "cenas": [
   {
-   "titulo": "Describing and instructing",
-   "corpo": "Module 3 · Lesson 5\n\n- Describing a product\n- Describing a process\n- Giving instructions",
-   "fala": "Olá! Nesta aula vais aprender três coisas muito úteis: descrever um produto, explicar como funciona um processo, e dar instruções. Vais usar estas frases nos manuais, nas apresentações e no apoio técnico.",
+   "titulo": "Describing and giving instructions",
+   "corpo": "Module 2 · Lesson 5\n\n- Describing a product\n- Adjectives · adjetivos\n- The passive voice · voz passiva\n- Sequencers\n- Instructions · o imperativo",
+   "fala": "Olá! Hoje aprendemos três coisas muito úteis: descrever um produto, descrever um processo e dar instruções. São as estruturas que encontras em todos os manuais, e que vais usar na tua apresentação oral.",
    "voz": "pt_PT-tugao-medium",
    "ritmo": 1.0
   },
   {
-   "titulo": "Describing a product",
-   "corpo": "- It **is** a portable SSD.\n- It **is used for** storing files.\n- It **has** two USB-C ports.\n- It **weighs** 50 grams.\n- It **allows you to** back up your phone.",
-   "fala": "Here is how to describe a product. It is a portable SSD. It is used for storing files. It has two USB C ports. It weighs fifty grams. It allows you to back up your phone.",
-   "legenda": "Eis como descrever um produto. É um SSD portátil. Serve para guardar ficheiros. Tem duas portas USB C. Pesa cinquenta gramas. Permite-te fazer cópias de segurança do telemóvel."
+   "titulo": "What is it?",
+   "corpo": "*It **is** a wireless mouse.*\n*It **is used for** controlling the cursor.*\n*It **is used to** control the cursor.*",
+   "fala": "To describe a product, start with what it is. It is a wireless mouse. Then say what it is used for. It is used for controlling the cursor. You can also say: it is used to control the cursor.",
+   "legenda": "Para descrever um produto, começa pelo que é. É um rato sem fios. Depois diz para que serve. Serve para controlar o cursor. Também podes dizer: serve para controlar o cursor."
+  },
+  {
+   "titulo": "What does it have?",
+   "corpo": "*It **has** three buttons.*\n*It **comes with** a USB receiver.*\n*It **is made of** plastic.*\n*It **runs on** one AA battery.*",
+   "fala": "Then describe its features. It has three buttons. It comes with a USB receiver. It is made of plastic, and it runs on one battery.",
+   "legenda": "Depois descreve as suas características. Tem três botões. Vem com um recetor USB. É feito de plástico, e funciona com uma pilha."
+  },
+  {
+   "titulo": "Size and weight",
+   "corpo": "*It is 11 cm **long** and 6 cm **wide**.*\n*It **weighs** 85 grams.*\n\nlong · wide · high · thick\nheavy · **light**",
+   "fala": "Now give the size and the weight. It is eleven centimetres long and six centimetres wide. It weighs eighty-five grams. It is light and easy to carry.",
+   "legenda": "Agora dá o tamanho e o peso. Tem onze centímetros de comprimento e seis de largura. Pesa oitenta e cinco gramas. É leve e fácil de transportar."
   },
   {
    "titulo": "Adjectives",
-   "corpo": "a **fast** laptop · um portátil rápido\n\na **reliable** server · um servidor fiável\n\n**user-friendly** · fácil de usar",
-   "fala": "In English, the adjective comes before the noun. We say a fast laptop, not a laptop fast. Other useful adjectives are reliable, powerful, lightweight, and user friendly.",
-   "legenda": "Em inglês, o adjetivo vem antes do nome. Dizemos a fast laptop, e não a laptop fast. Outros adjetivos úteis são fiável, potente, leve e fácil de usar."
+   "corpo": "✓ a **small** device · ✗ a device small\n✓ two **black** cables · ✗ two blacks cables\n\nopinion → size → age → colour → material → purpose\n*a **nice small black plastic** case*",
+   "fala": "Remember two rules about adjectives. Adjectives come before the noun. And adjectives have no plural. Say a small device, and two black cables. With many adjectives, opinion comes first, and colour comes later.",
+   "legenda": "Lembra-te de duas regras sobre os adjetivos. Os adjetivos vêm antes do nome. E os adjetivos não têm plural. Diz a small device, e two black cables. Com vários adjetivos, a opinião vem primeiro, e a cor vem depois."
+  },
+  {
+   "titulo": "A product description",
+   "corpo": "**The NovaCam HD**\n- compact webcam\n- Full HD video\n- **built-in** microphone\n- 9 cm wide · 75 grams\n- works with Windows, macOS and Linux",
+   "fala": "Listen to a full description. The NovaCam HD is a compact webcam for video calls. It is used to record video in Full HD, and it has a built-in microphone. It is nine centimetres wide, and it weighs only seventy-five grams. It works with Windows, macOS and Linux.",
+   "legenda": "Ouve uma descrição completa. A NovaCam HD é uma webcam compacta para videochamadas. Serve para gravar vídeo em Full HD, e tem um microfone integrado. Tem nove centímetros de largura, e pesa apenas setenta e cinco gramas. Funciona com Windows, macOS e Linux."
   },
   {
    "titulo": "The passive voice",
-   "corpo": "The system encrypts the data.\n\n→ The data **is encrypted**.\n\nThe files **are sent** to the user.",
-   "fala": "To describe a process, we often use the passive voice. We say what happens, not who does it. The system encrypts the data becomes the data is encrypted. The form is is or are, plus the past participle.",
-   "legenda": "Para descrever um processo, usamos muitas vezes a voz passiva. Dizemos o que acontece, e não quem o faz. O sistema cifra os dados passa a os dados são cifrados. A forma é is ou are, mais o particípio passado."
+   "corpo": "**Active**: *The system **encrypts** the data.*\n**Passive**: *The data **is encrypted**.*\n\nbe + **past participle**",
+   "fala": "To describe a process, we often use the passive voice. In the active voice, the system encrypts the data. In the passive voice, the data is encrypted. We use the passive when the action is more important than the person.",
+   "legenda": "Para descrever um processo, usamos muitas vezes a voz passiva. Na voz ativa, o sistema cifra os dados. Na voz passiva, os dados são cifrados. Usamos a passiva quando a ação é mais importante do que quem a faz."
   },
   {
-   "titulo": "An online payment",
-   "corpo": "1. **First**, the card details are entered.\n2. **Then**, the data is encrypted.\n3. **Next**, the bank checks the account.\n4. **Finally**, a confirmation is displayed.",
-   "fala": "Listen to this process. First, the customer enters the card details. Then, the data is encrypted and sent to the bank. Next, the bank checks the account. Finally, a confirmation is displayed on the screen.",
-   "legenda": "Ouve este processo. Primeiro, o cliente introduz os dados do cartão. Depois, os dados são cifrados e enviados para o banco. A seguir, o banco verifica a conta. Por fim, aparece uma confirmação no ecrã."
+   "titulo": "Passive: tenses",
+   "corpo": "| | |\n|---|---|\n| present | the files **are saved** |\n| past | the server **was updated** |\n| future | you **will be notified** |\n| modal | it **must be changed** |",
+   "fala": "The passive works in every tense. The files are saved automatically. The server was updated last night. You will be notified by email. The password must be changed every six months.",
+   "legenda": "A passiva funciona em todos os tempos. Os ficheiros são guardados automaticamente. O servidor foi atualizado ontem à noite. Vais ser notificado por email. A palavra-passe tem de ser mudada a cada seis meses."
   },
   {
-   "titulo": "Giving instructions",
-   "corpo": "1. **Open** the Wi-Fi settings.\n2. **Select** the network.\n3. **Type** your password.\n4. **Click** Connect.\n5. **Don't share** your password.",
-   "fala": "For instructions, use the imperative. It is just the verb, with no subject. Open the settings. Select the network. Type your password. Click connect. To say no, use do not: don't share your password.",
-   "legenda": "Para instruções, usa o imperativo. É só o verbo, sem sujeito. Abre as definições. Seleciona a rede. Escreve a tua palavra-passe. Clica em ligar. Para proibir, usa do not: não partilhes a tua palavra-passe."
-  },
-  {
-   "titulo": "Resumo",
-   "corpo": "- **It is used for + -ing**\n- Passiva: **is / are + particípio**\n- **First · Then · Next · Finally**\n- Imperativo: só o verbo",
-   "fala": "Resumindo: para descrever um produto, usa it is used for. Para processos, a voz passiva e as palavras first, then, next e finally. Para instruções, o imperativo. Experimenta descrever o teu telemóvel em três frases. Até já!",
+   "titulo": "O particípio passado",
+   "corpo": "Regulares: **-ed** → saved · updated · encrypted\n\nIrregulares:\nsend → **sent** · write → **written**\nbuild → **built** · steal → **stolen**\nchoose → **chosen** · find → **found**",
+   "fala": "Uma nota em português sobre o particípio passado, a peça principal da passiva. Nos verbos regulares, termina em e d: saved, updated, encrypted. Mas os irregulares têm de se aprender. Send dá sent, write dá written, build dá built, steal dá stolen. No texto da aula tens a lista dos mais usados em informática. E atenção à pronúncia: o e d nunca se lê éd, à portuguesa.",
    "voz": "pt_PT-tugao-medium",
    "ritmo": 1.0
+  },
+  {
+   "titulo": "A process",
+   "corpo": "1. The card details **are entered**\n2. The data **is encrypted** and **sent**\n3. The details **are checked** by the bank\n4. A message **is shown**\n5. A receipt **is sent** by email",
+   "fala": "Here is how an online payment is processed. First, the card details are entered by the customer. Then, the data is encrypted and sent to the payment provider. After that, the details are checked by the bank. Finally, a receipt is sent to the customer by email.",
+   "legenda": "Eis como é processado um pagamento online. Primeiro, os dados do cartão são introduzidos pelo cliente. Depois, os dados são cifrados e enviados para o fornecedor de pagamentos. A seguir, os dados são verificados pelo banco. Por fim, é enviado um recibo ao cliente por email."
+  },
+  {
+   "titulo": "Sequencers",
+   "corpo": "**First** → **Then** → **Next** → **After that** → **Finally**\n\n**When** · **after** · **before** · **as soon as** · **until**",
+   "fala": "Sequencers put the steps in order. First, then, next, after that, and finally. You can also use when, after, before and until. Before you open the case, unplug the computer.",
+   "legenda": "Os sequencers põem os passos por ordem. Primeiro, depois, a seguir, depois disso, e por fim. Também podes usar quando, depois de, antes de e até. Antes de abrires a caixa, desliga o computador da tomada."
+  },
+  {
+   "titulo": "Instructions: the imperative",
+   "corpo": "**Press** the power button.\n**Do not** turn off the computer.\n**Please** restart your computer.\n**Make sure** the cable is connected.",
+   "fala": "To give instructions, use the imperative. It is the verb, with no subject. Press the power button. For negative instructions, use do not. Do not turn off the computer. The imperative is not rude, and you find it in every manual.",
+   "legenda": "Para dar instruções, usa o imperativo. É o verbo, sem sujeito. Carrega no botão de ligar. Para instruções negativas, usa do not. Não desligues o computador. O imperativo não é rude, e encontra-lo em todos os manuais."
+  },
+  {
+   "titulo": "Warnings and conditions",
+   "corpo": "**Warning:** *Do not open the cover.*\n**Be careful not to** delete system files.\n**If** the screen is black, **check** the cable.",
+   "fala": "Manuals also have warnings and conditions. Warning: do not open the cover. Be careful not to delete the system files. If the screen is black, check the cable.",
+   "legenda": "Os manuais também têm avisos e condições. Aviso: não abras a tampa. Tem cuidado para não apagar os ficheiros do sistema. Se o ecrã estiver preto, verifica o cabo."
+  },
+  {
+   "titulo": "Depois de if e when: presente",
+   "corpo": "✓ *If the printer **does not appear**, restart the router.*\n✗ *If the printer will not appear…*\n\n✓ *When the setup **is** complete, print a test page.*",
+   "fala": "Uma armadilha para quem fala português. Em português dizemos se a impressora não aparecer, ou quando a instalação estiver concluída, com o futuro do conjuntivo. Em inglês, depois de if e de when, usa-se o presente simples: if the printer does not appear, when the setup is complete. Nunca uses will depois de if.",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  },
+  {
+   "titulo": "Setting up a printer",
+   "corpo": "1. **Plug in** the power cable\n2. **Make sure** your computer is on the same Wi-Fi\n3. **Download** the app and **open** it\n4. **Select** your printer and **follow** the instructions\n5. **Print** a test page",
+   "fala": "Let's read a manual. Plug in the power cable, and press the power button. Make sure your computer is on the same Wi-Fi network. Download the printer app and open it. Select your printer and follow the instructions. When the setup is complete, print a test page.",
+   "legenda": "Vamos ler um manual. Liga o cabo de alimentação, e carrega no botão de ligar. Certifica-te de que o teu computador está na mesma rede Wi-Fi. Descarrega a aplicação da impressora e abre-a. Seleciona a tua impressora e segue as instruções. Quando a configuração estiver concluída, imprime uma página de teste."
+  },
+  {
+   "titulo": "Summary",
+   "corpo": "- *It is used for… · It has… · It weighs…*\n- Adjectives **before** the noun, **no plural**\n- Passive: **be + participle**\n- **First, then, finally**\n- Imperative: **Press… · Do not… · Make sure…**",
+   "fala": "Let's review. To describe a product, say what it is, what it is used for, and what it has. Put adjectives before the noun. Use the passive voice for processes. Use sequencers for the steps. And use the imperative for instructions. Now write your own short manual. Goodbye!",
+   "legenda": "Vamos rever. Para descrever um produto, diz o que é, para que serve, e o que tem. Põe os adjetivos antes do nome. Usa a voz passiva para os processos. Usa os sequencers para os passos. E usa o imperativo para as instruções. Agora escreve o teu próprio pequeno manual. Adeus!"
   }
  ]
 }

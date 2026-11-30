@@ -3,42 +3,103 @@
  "ritmo": 1.15,
  "cenas": [
   {
-   "titulo": "Networks and the web",
-   "corpo": "Module 3 · Lesson 4\n\n- Networks · redes\n- The web\n- Security · segurança",
-   "fala": "Olá! Hoje continuamos com vocabulário: redes, a web e segurança informática. Ouve, repete, e usa a tradução em baixo sempre que precisares.",
+   "titulo": "Networks, the web and security",
+   "corpo": "Module 3 · Lesson 4\n\n- Networks · redes\n- The web · a web\n- How the internet works\n- Security · segurança\n- A security alert",
+   "fala": "Olá! Hoje aprendemos o vocabulário das redes, da web e da segurança informática. Vamos ler um texto técnico sobre como uma página chega ao teu ecrã, e um alerta de segurança, como os que vais receber na escola.",
    "voz": "pt_PT-tugao-medium",
    "ritmo": 1.0
   },
   {
-   "titulo": "Networks",
-   "corpo": "- **network** · rede\n- **router** · router\n- **wireless** · sem fios\n- **wired** · por cabo\n- **bandwidth** · largura de banda\n- **outage** · falha de serviço",
-   "fala": "A network connects computers. At home, a router connects your devices to the internet. The connection can be wireless or wired. Bandwidth is how much data can pass per second. An outage is when the service stops working.",
-   "legenda": "Uma rede liga computadores. Em casa, um router liga os teus dispositivos à internet. A ligação pode ser sem fios ou por cabo. A largura de banda é a quantidade de dados que pode passar por segundo. Uma falha de serviço é quando o serviço deixa de funcionar."
+   "titulo": "What is a network?",
+   "corpo": "**network** · rede\n- **LAN** · rede local\n- **WAN** · rede alargada\n- **wired** · com fios\n- **wireless** · sem fios",
+   "fala": "A network is a group of devices that share data. A LAN is a local network, at home or at school. A WAN is a wide network, and the internet is the biggest WAN. A network can be wired or wireless.",
+   "legenda": "Uma rede é um grupo de dispositivos que partilham dados. Uma LAN é uma rede local, em casa ou na escola. Uma WAN é uma rede alargada, e a internet é a maior WAN. Uma rede pode ser com fios ou sem fios."
+  },
+  {
+   "titulo": "Network devices",
+   "corpo": "- **router** · encaminha entre redes\n- **switch** · liga dispositivos na mesma rede\n- **modem** · liga ao fornecedor\n- **access point** · dá Wi-Fi",
+   "fala": "A router sends data between networks. A switch connects devices in the same network. A modem connects you to your internet provider. And an access point gives you Wi-Fi.",
+   "legenda": "Um router envia dados entre redes. Um switch liga dispositivos na mesma rede. Um modem liga-te ao teu fornecedor de internet. E um ponto de acesso dá-te Wi-Fi."
+  },
+  {
+   "titulo": "Speed",
+   "corpo": "- **bandwidth** · largura de banda\n- **speed** · velocidade\n- **latency** / **lag** · atraso\n- **IP address** · endereço IP\n- **server** · **client**",
+   "fala": "Bandwidth is how much data can pass every second. Latency, or lag, is the delay. Low latency is important for video calls and games. Every device on the internet has an IP address.",
+   "legenda": "A largura de banda é quantos dados podem passar por segundo. A latência, ou lag, é o atraso. Uma latência baixa é importante para as videochamadas e os jogos. Todos os dispositivos na internet têm um endereço IP."
+  },
+  {
+   "titulo": "Useful sentences",
+   "corpo": "*The Wi-Fi is very slow today.*\n*I can't connect to the network.*\n*The server is **down**.*\n*It is **up and running** again.*",
+   "fala": "Here are some useful sentences. The Wi-Fi is very slow today. I can't connect to the network. The server is down. Now it is up and running again.",
+   "legenda": "Aqui estão algumas frases úteis. O Wi-Fi está muito lento hoje. Não consigo ligar-me à rede. O servidor está em baixo. Agora já está a funcionar outra vez."
   },
   {
    "titulo": "The web",
-   "corpo": "- **browser** · navegador\n- **search engine** · motor de pesquisa\n- **to browse** · navegar\n- **to sign up** · registar-se\n- **to sign in** · entrar\n- **hosting** · alojamento",
-   "fala": "You use a browser to visit websites. You use a search engine to find information. To create a new account, you sign up. Next time, you just sign in. A website needs hosting, which is a server where it lives.",
-   "legenda": "Usas um navegador para visitar sites. Usas um motor de pesquisa para encontrar informação. Para criar uma conta nova, registas-te. Da próxima vez, só precisas de entrar. Um site precisa de alojamento, que é um servidor onde ele vive."
+   "corpo": "- **website** · **web page** · **homepage**\n- **link** · ligação\n- **browser** · navegador\n- **search engine** · motor de pesquisa\n- **bookmark** · favorito",
+   "fala": "The web is a service on the internet. A website has many web pages, and the first one is the homepage. You click on links to go to other pages. You use a browser and a search engine. And you bookmark the pages that you like.",
+   "legenda": "A web é um serviço na internet. Um site tem muitas páginas, e a primeira é a página inicial. Clicas em ligações para ir para outras páginas. Usas um navegador e um motor de pesquisa. E guardas nos favoritos as páginas de que gostas."
   },
   {
-   "titulo": "Security",
-   "corpo": "- **threat** · ameaça\n- **malware** · software malicioso\n- **phishing** · fraude por e-mail\n- **to encrypt** · cifrar\n- **data breach** · fuga de dados",
-   "fala": "The internet has many threats. Malware is software that damages your computer. Phishing is a fake email that steals your password. Companies encrypt data to protect it. A data breach is when private data is stolen.",
-   "legenda": "A internet tem muitas ameaças. O malware é software que danifica o teu computador. O phishing é um e-mail falso que rouba a tua palavra-passe. As empresas cifram os dados para os proteger. Uma fuga de dados é quando dados privados são roubados."
+   "titulo": "Web verbs",
+   "corpo": "- **browse** · navegar\n- **search for** · pesquisar\n- **refresh** · atualizar a página\n- **sign up** · registar-se\n- **sign in** · iniciar sessão\n- **post** · publicar",
+   "fala": "We browse the web, and we search for information. If a page doesn't load, refresh it. Sign up to create an account. Sign in to use your account.",
+   "legenda": "Navegamos na web, e pesquisamos informação. Se uma página não carrega, atualiza-a. Faz sign up para criar uma conta. Faz sign in para usar a tua conta."
   },
   {
-   "titulo": "How Wi-Fi works",
-   "corpo": "A **router** → radio **signals** → your **devices**\n\nThe signal is **weaker** with walls.\n\nUse a **strong password** and **WPA3**.",
-   "fala": "Let's read a short technical text. A wireless router receives data through a cable. It converts the data into radio signals. Your laptop and smartphone receive these signals. The signal is weaker when there are walls. To protect the network, use a strong password.",
-   "legenda": "Vamos ler um pequeno texto técnico. Um router sem fios recebe os dados através de um cabo. Converte os dados em sinais de rádio. O teu portátil e o teu smartphone recebem esses sinais. O sinal é mais fraco quando há paredes. Para proteger a rede, usa uma palavra-passe forte."
+   "titulo": "How a page reaches you (1)",
+   "corpo": "1. You type a **web address**\n2. **DNS**: name → **IP address**\n   like a **phone book**",
+   "fala": "How does a web page reach your screen? First, you type a web address in your browser. Computers don't understand names, they use numbers. So a DNS server translates the name into an IP address. It works like a phone book.",
+   "legenda": "Como é que uma página web chega ao teu ecrã? Primeiro, escreves um endereço web no teu navegador. Os computadores não percebem nomes, usam números. Por isso, um servidor DNS traduz o nome para um endereço IP. Funciona como uma lista telefónica."
   },
   {
-   "titulo": "Pratica",
-   "corpo": "Completa em voz alta:\n\n*To protect your account, enable two-factor ______.*",
-   "fala": "Para praticar, tenta completar a frase do ecrã em voz alta. A resposta está nos exercícios da aula. Repara que muitas destas palavras, como router, firewall ou cookies, usam-se em português sem tradução. Até à próxima!",
+   "titulo": "How a page reaches you (2)",
+   "corpo": "3. The browser sends a **request**\n4. **Routers** direct it across networks\n5. The server **sends back** the files\n6. The browser **displays** the page",
+   "fala": "Next, your browser sends a request to the server. The request travels through many routers. Then, the server sends back the files of the page. Finally, your browser puts the pieces together and displays the page. All of this happens in less than a second.",
+   "legenda": "A seguir, o teu navegador envia um pedido ao servidor. O pedido viaja através de muitos routers. Depois, o servidor envia de volta os ficheiros da página. Por fim, o teu navegador junta as peças e mostra a página. Tudo isto acontece em menos de um segundo."
+  },
+  {
+   "titulo": "Sequencers",
+   "corpo": "**First** · primeiro\n**Next** · a seguir\n**Then** · depois\n**Finally** · por fim\n\n→ organizam os passos de um processo",
+   "fala": "Uma nota em português sobre o texto que acabámos de ler. Repara nas palavras first, next, then e finally. Chamam-se sequencers, e organizam os passos de um processo: primeiro, a seguir, depois, por fim. Aparecem em quase todos os textos técnicos e instruções. Na próxima aula vamos usá-los para descrever processos.",
    "voz": "pt_PT-tugao-medium",
    "ritmo": 1.0
+  },
+  {
+   "titulo": "Security words",
+   "corpo": "- **threat** · ameaça\n- **attack** · ataque\n- **malware** · software malicioso\n- **ransomware** · pede resgate\n- **phishing** · pescar dados\n- **scam** · burla",
+   "fala": "Now let's talk about security. A threat is something that can cause harm. Malware is malicious software. Ransomware encrypts your files and asks for money. Phishing is a fake message that tries to steal your password.",
+   "legenda": "Agora vamos falar de segurança. Uma ameaça é algo que pode causar dano. Malware é software malicioso. O ransomware cifra os teus ficheiros e pede dinheiro. O phishing é uma mensagem falsa que tenta roubar a tua palavra-passe."
+  },
+  {
+   "titulo": "Protection words",
+   "corpo": "- **firewall** · barreira de proteção\n- **encryption** · cifra\n- **backup** · cópia de segurança\n- **two-factor authentication**\n- **suspicious** · suspeito\n- **breach** · violação, fuga de dados",
+   "fala": "To protect a system, we use a firewall and encryption. We make backups of our data. We turn on two-factor authentication. And we report suspicious emails. A data breach is when someone steals data from a company.",
+   "legenda": "Para proteger um sistema, usamos uma firewall e cifra. Fazemos cópias de segurança dos nossos dados. Ativamos a autenticação de dois fatores. E reportamos emails suspeitos. Uma data breach é quando alguém rouba dados de uma empresa."
+  },
+  {
+   "titulo": "A security alert",
+   "corpo": "*These messages ask you to \"verify your account\".*\n***Do not click on the link.***\n*The university will **never** ask for your password by email.*",
+   "fala": "Let's read a security alert from a university. Students are receiving phishing emails. These messages ask you to verify your account. Do not click on the link. The university will never ask for your password by email.",
+   "legenda": "Vamos ler um alerta de segurança de uma universidade. Os estudantes estão a receber emails de phishing. Estas mensagens pedem-te que verifiques a tua conta. Não cliques na ligação. A universidade nunca te vai pedir a palavra-passe por email."
+  },
+  {
+   "titulo": "What to do",
+   "corpo": "1. **Do not open** attachments\n2. **Check** the sender\n3. **Report** the email\n4. **Delete** it",
+   "fala": "If you receive a suspicious email, follow these steps. Do not open any attachments. Check the sender's address carefully. Report the email to the helpdesk, and delete it.",
+   "legenda": "Se receberes um email suspeito, segue estes passos. Não abras nenhum anexo. Verifica com atenção o endereço do remetente. Reporta o email ao serviço de apoio, e apaga-o."
+  },
+  {
+   "titulo": "Falso amigo e imperativo",
+   "corpo": "**to notice** = reparar, detetar (≠ noticiar)\n\nInstruções → **imperativo**, sem sujeito:\n*Check · Report · Delete · Do not click*",
+   "fala": "Duas notas em português. No alerta aparece o verbo to notice, um falso amigo: não quer dizer noticiar, quer dizer reparar ou detetar. E repara como as instruções são dadas: check, report, delete, do not click. É o imperativo, sem sujeito, a forma normal de dar instruções em inglês. É o tema da próxima aula.",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  },
+  {
+   "titulo": "Summary",
+   "corpo": "- Networks: router · switch · bandwidth · IP address\n- The web: website · link · browser · bookmark\n- Security: malware · phishing · firewall · encryption\n- *The server is down.*\n- *Do not click on the link.*",
+   "fala": "Let's review. You learned the words for networks, like router and bandwidth. You learned the words for the web, like website and browser. And you learned the words for security, like phishing and encryption. Now read the texts in the lesson and do the exercises. Stay safe online!",
+   "legenda": "Vamos rever. Aprendeste as palavras das redes, como router e largura de banda. Aprendeste as palavras da web, como site e navegador. E aprendeste as palavras da segurança, como phishing e cifra. Agora lê os textos da aula e faz os exercícios. Mantém-te seguro online!"
   }
  ]
 }

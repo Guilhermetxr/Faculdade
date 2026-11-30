@@ -1,218 +1,506 @@
 {
- "duracao": 103.73,
+ "duracao": 252.25,
  "cenas": [
   {
-   "titulo": "Determiners, relatives, comparatives",
-   "corpo": "Module 5 · Lesson 10\n\n- some · any · much · many\n- who · which · where\n- faster · the fastest\n- however · therefore",
-   "fala": "Olá! Esta é a última aula de Inglês Técnico. Vamos ver as palavras pequenas que fazem muita diferença: determinantes, pronomes relativos, comparativos e conectores.",
+   "titulo": "Grammar for better writing",
+   "corpo": "Module 5 · Lesson 10\n\n- Articles · artigos\n- Countable and uncountable\n- Pronouns · pronomes\n- Relative clauses · relativas\n- Comparatives · Connectors",
+   "fala": "Olá, e bem-vindo à última aula de Inglês Técnico! Hoje juntamos as peças de gramática que fazem a diferença na escrita: artigos, quantidades, pronomes, orações relativas, comparativos e conectores. No fim, vais conseguir escrever um parágrafo de comparação bem organizado.",
    "inicio": 0.0,
-   "fim": 11.13,
+   "fim": 16.02,
    "frases": [
     [
      0.0,
-     0.84
+     2.94
     ],
     [
-     1.09,
-     3.41
+     3.19,
+     6.65
     ],
     [
-     3.66,
-     6.73
+     6.9,
+     11.26
     ],
     [
-     6.98,
-     10.43
+     11.51,
+     15.32
     ]
    ]
   },
   {
-   "titulo": "Some, any, much, many",
-   "corpo": "- I have **some** files.\n- Are there **any** errors?\n- **much** memory · **many** users\n- **some information** ✗ an information",
-   "fala": "Use some in positive sentences, and any in negatives and questions. Use much with things you can't count, like memory. Use many with things you can count, like users. Information and data are uncountable, so we never say an information.",
-   "legenda": "Usa some em frases afirmativas, e any em negativas e perguntas. Usa much com coisas que não se contam, como memória. Usa many com coisas que se contam, como utilizadores. Information e data são incontáveis, por isso nunca dizemos an information.",
-   "inicio": 11.13,
-   "fim": 27.01,
+   "titulo": "A or an?",
+   "corpo": "**a** + consonant sound · **an** + vowel sound\n\n- **a** laptop · **a** USB cable\n- **an** app · **an** error · **an** SSD\n- **an** hour · **a** university",
+   "fala": "Use a before a consonant sound, and an before a vowel sound. A laptop, but an app. The sound is what matters, not the letter. So we say an hour, and a university.",
+   "legenda": "Usa a antes de um som de consoante, e an antes de um som de vogal. A laptop, mas an app. O que conta é o som, não a letra. Por isso dizemos an hour, e a university.",
+   "inicio": 16.02,
+   "fim": 27.23,
    "frases": [
     [
-     11.13,
-     15.27
+     16.02,
+     19.72
     ],
     [
-     15.52,
-     18.42
+     19.97,
+     21.67
     ],
     [
-     18.67,
-     21.44
+     21.92,
+     24.21
     ],
     [
-     21.69,
-     26.31
+     24.46,
+     26.53
+    ]
+   ]
+  },
+  {
+   "titulo": "Sem artigo no sentido geral",
+   "corpo": "Português: **Os** computadores são úteis.\nInglês: ***Computers** are useful.*\n\n✗ *The security is important.*\n✓ ***Security** is important.*",
+   "fala": "Uma diferença importante em português. Quando falamos em geral, dizemos os computadores são úteis, ou a segurança é importante, com artigo. Em inglês, no sentido geral, não se usa artigo: computers are useful, security is important. The usa-se só para coisas específicas, como the laptop que comprei ontem.",
+   "inicio": 27.23,
+   "fim": 45.58,
+   "frases": [
+    [
+     27.23,
+     29.37
+    ],
+    [
+     29.62,
+     34.59
+    ],
+    [
+     34.84,
+     37.95
+    ],
+    [
+     38.2,
+     40.8
+    ],
+    [
+     41.05,
+     44.88
+    ]
+   ]
+  },
+  {
+   "titulo": "Uncountable nouns",
+   "corpo": "✗ informations · softwares · equipments · advices\n\n✓ **some information**\n✓ **a lot of software**\n✓ **a piece of advice**",
+   "fala": "Some important IT words are uncountable. Information, software, equipment and advice have no plural. Say some information, not informations. To count them, say a piece of information.",
+   "legenda": "Algumas palavras importantes da informática são incontáveis. Information, software, equipment e advice não têm plural. Diz some information, e não informations. Para as contar, diz a piece of information.",
+   "inicio": 45.58,
+   "fim": 58.92,
+   "frases": [
+    [
+     45.58,
+     48.0
+    ],
+    [
+     48.25,
+     52.32
+    ],
+    [
+     52.57,
+     55.43
+    ],
+    [
+     55.68,
+     58.22
+    ]
+   ]
+  },
+  {
+   "titulo": "Quantities",
+   "corpo": "| | countable | uncountable |\n|---|---|---|\n| how… | **many** users | **much** memory |\n| | **a few** bugs | **a little** time |\n| both | **a lot of** · **some** · **any** | |",
+   "fala": "Use many with countable nouns. How many users are there? Use much with uncountable nouns. How much memory does it have? A lot of works with both. Use some in positive sentences, and any in questions and negatives.",
+   "legenda": "Usa many com nomes contáveis. Quantos utilizadores há? Usa much com nomes incontáveis. Quanta memória tem? A lot of funciona com os dois. Usa some em frases afirmativas, e any nas perguntas e negativas.",
+   "inicio": 58.92,
+   "fim": 74.17,
+   "frases": [
+    [
+     58.92,
+     60.93
+    ],
+    [
+     61.18,
+     62.96
+    ],
+    [
+     63.21,
+     65.32
+    ],
+    [
+     65.57,
+     67.24
+    ],
+    [
+     67.49,
+     69.05
+    ],
+    [
+     69.3,
+     73.47
+    ]
+   ]
+  },
+  {
+   "titulo": "Pronouns: it and its",
+   "corpo": "Things are **it** / **they**\n*The laptop is new. **It** is fast.*\n\n**its** = possessive · **it's** = it is\n*The app updates **its** data.*\n***It's** a good app.*",
+   "fala": "In English, things are it, never he or she. The laptop is new. It is fast. Be careful with its and it's. Its, without an apostrophe, is possessive. It's, with an apostrophe, means it is.",
+   "legenda": "Em inglês, as coisas são it, nunca he nem she. O portátil é novo. É rápido. Cuidado com its e it's. Its, sem apóstrofo, é possessivo. It's, com apóstrofo, quer dizer it is.",
+   "inicio": 74.17,
+   "fim": 88.65,
+   "frases": [
+    [
+     74.17,
+     77.02
+    ],
+    [
+     77.27,
+     78.73
+    ],
+    [
+     78.98,
+     79.91
+    ],
+    [
+     80.16,
+     81.72
+    ],
+    [
+     81.97,
+     84.89
+    ],
+    [
+     85.14,
+     87.95
+    ]
+   ]
+  },
+  {
+   "titulo": "O sujeito é obrigatório",
+   "corpo": "Português: **É** muito rápido.\nInglês: ***It** is very fast.*\n\n✗ *Is very fast.*\n✗ *The laptop is new. He is fast.*",
+   "fala": "Mais duas notas em português. Em português podemos omitir o sujeito: é muito rápido. Em inglês, o sujeito é obrigatório: it is very fast. E em português o portátil é ele, mas em inglês é sempre it. Dizer he is fast para um portátil soa muito estranho.",
+   "inicio": 88.65,
+   "fim": 106.24,
+   "frases": [
+    [
+     88.65,
+     90.59
+    ],
+    [
+     90.84,
+     93.07
+    ],
+    [
+     93.32,
+     94.67
+    ],
+    [
+     94.92,
+     97.3
+    ],
+    [
+     97.55,
+     99.01
+    ],
+    [
+     99.26,
+     102.61
+    ],
+    [
+     102.86,
+     105.54
     ]
    ]
   },
   {
    "titulo": "Relative clauses",
-   "corpo": "- the technician **who** fixed it\n- the laptop **which** I bought\n- the office **where** I work\n- the user **whose** password expired",
-   "fala": "Relative clauses join two ideas. Use who for people: the technician who fixed the network. Use which for things: the laptop which I bought. Use where for places: the office where I work.",
-   "legenda": "As orações relativas juntam duas ideias. Usa who para pessoas: o técnico que arranjou a rede. Usa which para coisas: o portátil que comprei. Usa where para lugares: o escritório onde trabalho.",
-   "inicio": 27.01,
-   "fim": 41.61,
+   "corpo": "- **who** → people\n- **which** → things\n- **that** → people or things\n- **where** → places\n- **whose** → possession",
+   "fala": "Relative clauses join two sentences. A developer is a person who writes software. This is the app which I told you about. The lab where we have classes is on the second floor. The student whose laptop was stolen called the police.",
+   "legenda": "As orações relativas juntam duas frases. Um programador é uma pessoa que escreve software. Esta é a aplicação de que te falei. O laboratório onde temos aulas fica no segundo andar. O estudante cujo portátil foi roubado chamou a polícia.",
+   "inicio": 106.24,
+   "fim": 121.6,
    "frases": [
     [
-     27.01,
-     29.66
+     106.24,
+     108.84
     ],
     [
-     29.91,
-     31.32
+     109.09,
+     111.85
     ],
     [
-     31.57,
-     33.52
+     112.1,
+     114.35
     ],
     [
-     33.77,
-     35.37
+     114.6,
+     117.63
     ],
     [
-     35.62,
-     37.3
+     117.88,
+     120.9
+    ]
+   ]
+  },
+  {
+   "titulo": "The hidden that",
+   "corpo": "*The app **(that)** I use is free.*\n\nnoun + noun + verb → a hidden **that**\n\n*The files **(that)** you sent are corrupted.*",
+   "fala": "Sometimes the relative pronoun is hidden. The app I use is free means the app that I use is free. When you see a noun, another noun, and a verb, there is often a hidden that. The files you sent are corrupted.",
+   "legenda": "Às vezes o pronome relativo está escondido. The app I use is free quer dizer a aplicação que eu uso é gratuita. Quando vês um nome, outro nome, e um verbo, há muitas vezes um that escondido. Os ficheiros que enviaste estão corrompidos.",
+   "inicio": 121.6,
+   "fim": 135.67,
+   "frases": [
+    [
+     121.6,
+     124.01
     ],
     [
-     37.55,
-     39.18
+     124.26,
+     127.75
     ],
     [
-     39.43,
-     40.91
+     128.0,
+     132.88
+    ],
+    [
+     133.13,
+     134.97
     ]
    ]
   },
   {
    "titulo": "Comparatives",
-   "corpo": "| | | |\n|---|---|---|\n| fast | fast**er than** | **the** fast**est** |\n| expensive | **more** expensive | **the most** expensive |\n| good | **better** | **the best** |\n| bad | **worse** | **the worst** |",
-   "fala": "To compare short adjectives, add e, r, and use than. An SSD is faster than a hard drive. For long adjectives, use more. And remember the irregular ones: good, better, the best.",
-   "legenda": "Para comparar adjetivos curtos, junta er e usa than. Um SSD é mais rápido do que um disco rígido. Para adjetivos longos, usa more. E lembra-te dos irregulares: bom, melhor, o melhor.",
-   "inicio": 41.61,
-   "fim": 56.22,
+   "corpo": "- fast → fast**er** → the fast**est**\n- expensive → **more** expensive → **the most** expensive\n- good → **better** → **the best**\n- bad → **worse** → **the worst**",
+   "fala": "To compare, add e r to short adjectives. An SSD is faster than an HDD. With long adjectives, use more. This laptop is more expensive than that one. Good and bad are irregular. Good, better, the best.",
+   "legenda": "Para comparar, junta e r aos adjetivos curtos. Um SSD é mais rápido do que um HDD. Com os adjetivos longos, usa more. Este portátil é mais caro do que aquele. Good e bad são irregulares. Bom, melhor, o melhor.",
+   "inicio": 135.67,
+   "fim": 151.91,
    "frases": [
     [
-     41.61,
-     45.99
+     135.67,
+     138.88
     ],
     [
-     46.24,
-     48.81
+     139.13,
+     141.63
     ],
     [
-     49.06,
-     51.09
+     141.88,
+     144.18
     ],
     [
-     51.34,
-     53.44
+     144.43,
+     147.2
     ],
     [
-     53.69,
-     55.52
+     147.45,
+     149.23
+    ],
+    [
+     149.48,
+     151.21
     ]
    ]
   },
   {
-   "titulo": "Connectors",
-   "corpo": "| | |\n|---|---|\n| **and, also, moreover** | acrescentar |\n| **but, however, although** | contrastar |\n| **because, since** | causa |\n| **so, therefore** | consequência |",
-   "fala": "Connectors link your ideas. To add, use and, also, or moreover. To contrast, use but, however, or although. For a cause, use because. For a result, use so or therefore. The cloud is flexible. However, it depends on the internet.",
-   "legenda": "Os conectores ligam as ideias. Para acrescentar, usa and, also ou moreover. Para contrastar, usa but, however ou although. Para uma causa, usa because. Para um resultado, usa so ou therefore. A nuvem é flexível. No entanto, depende da internet.",
-   "inicio": 56.22,
-   "fim": 74.67,
+   "titulo": "More comparisons",
+   "corpo": "- **as** secure **as** · tão seguro como\n- **not as** practical **as** · não tão prático como\n- **less** expensive **than** · menos caro do que\n- **much** faster · muito mais rápido",
+   "fala": "There are other useful structures. Linux is as secure as macOS. A tablet is not as practical as a laptop. This model is less expensive than that one. An SSD is much faster than an HDD.",
+   "legenda": "Há outras estruturas úteis. O Linux é tão seguro como o macOS. Um tablet não é tão prático como um portátil. Este modelo é menos caro do que aquele. Um SSD é muito mais rápido do que um HDD.",
+   "inicio": 151.91,
+   "fim": 166.15,
    "frases": [
     [
-     56.22,
-     58.1
+     151.91,
+     154.09
     ],
     [
-     58.35,
-     61.35
+     154.34,
+     156.72
     ],
     [
-     61.6,
-     64.83
+     156.97,
+     159.69
     ],
     [
-     65.08,
-     66.94
+     159.94,
+     162.3
     ],
     [
-     67.19,
-     69.53
-    ],
-    [
-     69.78,
-     71.36
-    ],
-    [
-     71.61,
-     73.97
+     162.55,
+     165.45
     ]
    ]
   },
   {
-   "titulo": "Goodbye",
-   "corpo": "**Well done!** Muito bem!\n\nKeep practising · Continua a praticar",
-   "fala": "Well done! You have finished the lessons of Technical English. Keep reading, keep listening, and keep practising every day. Good luck with your presentation!",
-   "legenda": "Muito bem! Terminaste as aulas de Inglês Técnico. Continua a ler, a ouvir e a praticar todos os dias. Boa sorte com a tua apresentação!",
-   "inicio": 74.67,
-   "fim": 85.25,
+   "titulo": "Connectors (1)",
+   "corpo": "- **Addition** · in addition · moreover\n- **Contrast** · however · although · on the other hand\n- **Cause** · because · because of · due to",
+   "fala": "Connectors link your ideas. To add an idea, use in addition. The laptop is light. In addition, it has a long battery life. To show contrast, use however or although. Although it is expensive, it is very reliable.",
+   "legenda": "Os conectores ligam as tuas ideias. Para acrescentar uma ideia, usa in addition. O portátil é leve. Além disso, tem uma bateria duradoura. Para mostrar contraste, usa however ou although. Embora seja caro, é muito fiável.",
+   "inicio": 166.15,
+   "fim": 182.33,
    "frases": [
     [
-     74.67,
-     75.46
+     166.15,
+     167.91
     ],
     [
-     75.71,
-     78.53
+     168.16,
+     171.0
     ],
     [
-     78.78,
-     82.54
+     171.25,
+     172.47
     ],
     [
-     82.79,
-     84.55
+     172.72,
+     175.2
+    ],
+    [
+     175.45,
+     178.34
+    ],
+    [
+     178.59,
+     181.63
     ]
    ]
   },
   {
-   "titulo": "Próximos passos",
-   "corpo": "- Prova 1: leitura, gramática, vocabulário\n- Apresentação oral\n- Prova 2: compreensão e escrita",
-   "fala": "Para terminar, em português: agora tens a primeira prova, sobre leitura, gramática e vocabulário, a apresentação oral, e a segunda prova, sobre funções da linguagem e escrita profissional. Revê as aulas e vê de novo os vídeos com a velocidade mais baixa. Cada vez vais perceber mais. Força!",
-   "inicio": 85.25,
-   "fim": 103.73,
+   "titulo": "Connectors (2)",
+   "corpo": "- **Result** · so · therefore · as a result\n- **Purpose** · to · in order to\n- **Example** · for example · such as\n- **Conclusion** · to sum up · overall",
+   "fala": "To show a result, use therefore. The disk was full. Therefore, the backup failed. To show purpose, use in order to. We use encryption in order to protect the data. And to finish, use to sum up.",
+   "legenda": "Para mostrar uma consequência, usa therefore. O disco estava cheio. Portanto, a cópia de segurança falhou. Para mostrar uma finalidade, usa in order to. Usamos cifra para proteger os dados. E para terminar, usa to sum up.",
+   "inicio": 182.33,
+   "fim": 197.0,
    "frases": [
     [
-     85.25,
-     87.06
+     182.33,
+     184.53
     ],
     [
-     87.31,
-     96.4
+     184.78,
+     186.09
     ],
     [
-     96.65,
-     100.29
+     186.34,
+     188.19
     ],
     [
-     100.54,
-     102.48
+     188.44,
+     191.05
     ],
     [
-     102.73,
-     103.73
+     191.3,
+     194.15
+    ],
+    [
+     194.4,
+     196.3
+    ]
+   ]
+  },
+  {
+   "titulo": "A gramática dos conectores",
+   "corpo": "**because** + frase · **because of** + nome\n**although** + frase · **despite** + nome\n\n✗ *It is fast, however it is expensive.*\n✓ *It is fast. **However,** it is expensive.*",
+   "fala": "Três regras que contam nos testes, em português. Because leva uma frase completa, e because of leva só um nome: because it was full, ou because of the full disk. Although leva uma frase, e despite leva um nome. E however começa normalmente uma frase nova, seguido de vírgula.",
+   "inicio": 197.0,
+   "fim": 214.04,
+   "frases": [
+    [
+     197.0,
+     199.76
+    ],
+    [
+     200.01,
+     203.6
+    ],
+    [
+     203.85,
+     206.72
+    ],
+    [
+     206.97,
+     209.46
+    ],
+    [
+     209.71,
+     213.34
+    ]
+   ]
+  },
+  {
+   "titulo": "Laptop or tablet?",
+   "corpo": "*Tablets are **lighter and cheaper than** most laptops.*\n***However**, they are **not as good as** laptops for typing.*\n*Laptops, **on the other hand**, are **more powerful**.*\n***Therefore**, a laptop is **the best** option.*",
+   "fala": "Let's read a comparison. Tablets are lighter and cheaper than most laptops. However, they are not as good as laptops for typing long documents. Laptops, on the other hand, are more powerful. Therefore, for a computing student, a laptop is the best option.",
+   "legenda": "Vamos ler uma comparação. Os tablets são mais leves e mais baratos do que a maioria dos portáteis. No entanto, não são tão bons como os portáteis para escrever documentos longos. Os portáteis, por outro lado, são mais potentes. Portanto, para um estudante de informática, um portátil é a melhor opção.",
+   "inicio": 214.04,
+   "fim": 231.77,
+   "frases": [
+    [
+     214.04,
+     215.59
+    ],
+    [
+     215.84,
+     218.81
+    ],
+    [
+     219.06,
+     223.09
+    ],
+    [
+     223.34,
+     226.45
+    ],
+    [
+     226.7,
+     231.07
+    ]
+   ]
+  },
+  {
+   "titulo": "Summary and goodbye",
+   "corpo": "- **a / an** by sound · no article in general\n- information · software → **uncountable**\n- things are **it** · **its** ≠ **it's**\n- who · which · that · where · whose\n- faster · more · the best\n- however · although · therefore",
+   "fala": "Let's review. Use a and an by sound, and no article in general statements. Remember the uncountable nouns. Things are it. Use relative clauses, comparatives and connectors to write better. This is the end of Technical English. Good luck with your oral presentation. Goodbye, and well done!",
+   "legenda": "Vamos rever. Usa a e an pelo som, e nenhum artigo nas afirmações gerais. Lembra-te dos nomes incontáveis. As coisas são it. Usa relativas, comparativos e conectores para escrever melhor. Este é o fim de Inglês Técnico. Boa sorte na tua apresentação oral. Adeus, e parabéns!",
+   "inicio": 231.77,
+   "fim": 252.25,
+   "frases": [
+    [
+     231.77,
+     232.8
+    ],
+    [
+     233.05,
+     237.26
+    ],
+    [
+     237.51,
+     239.63
+    ],
+    [
+     239.88,
+     240.8
+    ],
+    [
+     241.05,
+     245.13
+    ],
+    [
+     245.38,
+     247.58
+    ],
+    [
+     247.83,
+     250.05
+    ],
+    [
+     250.3,
+     252.25
     ]
    ]
   }
  ],
- "origem": "849d09114d27ef43632213c0fa0934370968704f"
+ "origem": "e9cd8b530881b2c8dff319d97ffc23e5b031f346"
 }

@@ -1,12 +1,12 @@
 {
- "duracao": 88.51,
+ "duracao": 206.81,
  "cenas": [
   {
    "titulo": "Building vocabulary",
-   "corpo": "Module 1 · Lesson 2\n\n- Prefixes · prefixos\n- Suffixes · sufixos\n- Compound words · palavras compostas\n- Acronyms · siglas",
-   "fala": "Olá! Nesta aula vais aprender a desmontar palavras inglesas em peças. Se conheceres as peças, consegues adivinhar o significado de centenas de palavras novas.",
+   "corpo": "Module 1 · Lesson 2\n\n- Prefixes · prefixos\n- Suffixes · sufixos\n- Word families · famílias\n- Compounds · compostos\n- Phrasal verbs · siglas",
+   "fala": "Olá! Hoje vamos aprender como se constroem as palavras em inglês. O inglês é uma língua de peças: com uma raiz, um prefixo e um sufixo, criam-se palavras novas. Se conheces as peças, adivinhas o significado de centenas de palavras que nunca viste.",
    "inicio": 0.0,
-   "fim": 10.2,
+   "fim": 16.18,
    "frases": [
     [
      0.0,
@@ -14,193 +14,431 @@
     ],
     [
      1.11,
-     4.55
+     4.15
     ],
     [
-     4.8,
-     9.5
+     4.4,
+     6.5
+    ],
+    [
+     6.75,
+     10.75
+    ],
+    [
+     11.0,
+     15.48
     ]
    ]
   },
   {
-   "titulo": "Prefixes",
-   "corpo": "| | | |\n|---|---|---|\n| **un-** | não | unlock, uninstall |\n| **re-** | outra vez | restart, reboot |\n| **dis-** | não | disable, disconnect |\n| **en-** | tornar | encrypt, enable |",
-   "fala": "A prefix goes at the beginning of a word. Un means not, like uninstall. Re means again, like restart. Dis also means not, like disconnect. En means to make, like encrypt.",
-   "legenda": "Um prefixo vai no início da palavra. Un significa não, como em desinstalar. Re significa outra vez, como em reiniciar. Dis também significa não, como em desligar. En significa tornar, como em cifrar.",
-   "inicio": 10.2,
-   "fim": 23.31,
+   "titulo": "Words are built",
+   "corpo": "**un** + **read** + **able**\nnão + ler + que se pode\n= **unreadable** · ilegível",
+   "fala": "English words are built from parts. Look at the word unreadable. Un means not. Read is the verb. And able means that you can. So unreadable means ilegível. You never saw the word, but you understood it.",
+   "legenda": "As palavras inglesas são construídas a partir de partes. Olha para a palavra unreadable. Un quer dizer não. Read é o verbo. E able quer dizer que se pode. Por isso unreadable quer dizer ilegível. Nunca tinhas visto a palavra, mas percebeste-a.",
+   "inicio": 16.18,
+   "fim": 31.25,
    "frases": [
     [
-     10.2,
-     12.53
+     16.18,
+     18.45
     ],
     [
-     12.78,
-     15.09
+     18.7,
+     20.25
     ],
     [
-     15.34,
-     17.35
+     20.5,
+     21.82
     ],
     [
-     17.6,
-     20.36
+     22.07,
+     23.19
     ],
     [
-     20.61,
-     22.61
+     23.44,
+     25.28
+    ],
+    [
+     25.53,
+     27.45
+    ],
+    [
+     27.7,
+     30.55
+    ]
+   ]
+  },
+  {
+   "titulo": "Prefixes: not",
+   "corpo": "- **un**lock · desbloquear\n- **in**valid · inválido\n- **dis**able · desativar\n- **de**crypt · decifrar\n- **mis**configure · configurar mal",
+   "fala": "A prefix comes at the beginning of a word. Many prefixes mean not, or the opposite. Unlock, invalid and disable are examples. Decrypt is the opposite of encrypt. And mis means wrong, like misconfigure.",
+   "legenda": "Um prefixo vem no início da palavra. Muitos prefixos querem dizer não, ou o contrário. Unlock, invalid e disable são exemplos. Decrypt é o contrário de encrypt. E mis quer dizer errado, como em misconfigure.",
+   "inicio": 31.25,
+   "fim": 46.61,
+   "frases": [
+    [
+     31.25,
+     33.55
+    ],
+    [
+     33.8,
+     36.59
+    ],
+    [
+     36.84,
+     40.05
+    ],
+    [
+     40.3,
+     42.68
+    ],
+    [
+     42.93,
+     45.91
+    ]
+   ]
+  },
+  {
+   "titulo": "More prefixes",
+   "corpo": "- **re**start · reiniciar\n- **pre**view · pré-visualização\n- **over**heat · aquecer demais\n- **multi**tasking · várias tarefas\n- **sub**folder · subpasta\n- **auto**save · guardar automaticamente",
+   "fala": "Re means again, like restart. Pre means before, like preview. Over means too much, like overheat. Multi means many, sub means below, and auto means by itself.",
+   "legenda": "Re quer dizer outra vez, como em restart. Pre quer dizer antes, como em preview. Over quer dizer demais, como em overheat. Multi quer dizer muitos, sub quer dizer abaixo, e auto quer dizer por si próprio.",
+   "inicio": 46.61,
+   "fim": 59.09,
+   "frases": [
+    [
+     46.61,
+     48.53
+    ],
+    [
+     48.78,
+     50.77
+    ],
+    [
+     51.02,
+     53.47
+    ],
+    [
+     53.72,
+     58.39
+    ]
+   ]
+  },
+  {
+   "titulo": "Opposites in menus",
+   "corpo": "| ✓ | ✗ |\n|---|---|\n| enable | disable |\n| encrypt | decrypt |\n| install | uninstall |\n| connect | disconnect |\n| upload | download |",
+   "fala": "In menus and settings, you see many opposites. Enable and disable. Encrypt and decrypt. Install and uninstall. Learn them in pairs.",
+   "legenda": "Nos menus e nas definições, vês muitos opostos. Ativar e desativar. Cifrar e decifrar. Instalar e desinstalar. Aprende-os aos pares.",
+   "inicio": 59.09,
+   "fim": 69.83,
+   "frases": [
+    [
+     59.09,
+     62.24
+    ],
+    [
+     62.49,
+     63.9
+    ],
+    [
+     64.15,
+     65.57
+    ],
+    [
+     65.82,
+     67.41
+    ],
+    [
+     67.66,
+     69.13
     ]
    ]
   },
   {
    "titulo": "Suffixes",
-   "corpo": "| | | |\n|---|---|---|\n| **-er** | quem faz | user, printer |\n| **-tion** | ação | installation |\n| **-able** | que pode ser | readable |\n| **-less** | sem | wireless |",
-   "fala": "A suffix goes at the end of a word. E, r means a person or a machine that does something: a user, a printer. Able means that something can be done: readable. Less means without: wireless.",
-   "legenda": "Um sufixo vai no fim da palavra. Er indica uma pessoa ou máquina que faz algo: um utilizador, uma impressora. Able indica que algo pode ser feito: legível. Less significa sem: sem fios.",
-   "inicio": 23.31,
-   "fim": 38.42,
+   "corpo": "**Nouns** · nomes\nuser · install**ation** · develop**ment** · secur**ity** · mal**ware**\n\n**Adjectives** · adjetivos\nport**able** · wire**less** · use**ful** · interact**ive**",
+   "fala": "A suffix comes at the end of a word. It often changes the type of word. Er, tion, ment and ity make nouns. Able, less, ful and ive make adjectives. Ly makes adverbs, like automatically.",
+   "legenda": "Um sufixo vem no fim da palavra. Muitas vezes muda o tipo de palavra. Er, tion, ment e ity formam nomes. Able, less, ful e ive formam adjetivos. Ly forma advérbios, como automatically.",
+   "inicio": 69.83,
+   "fim": 84.92,
    "frases": [
     [
-     23.31,
-     25.48
+     69.83,
+     71.93
     ],
     [
-     25.73,
-     29.47
+     72.18,
+     74.53
     ],
     [
-     29.72,
-     31.44
+     74.78,
+     77.51
     ],
     [
-     31.69,
-     34.11
+     77.76,
+     81.35
     ],
     [
-     34.36,
-     35.04
-    ],
-    [
-     35.29,
-     36.65
-    ],
-    [
-     36.9,
-     37.72
+     81.6,
+     84.22
     ]
    ]
   },
   {
-   "titulo": "A word family",
-   "corpo": "to **program**\n→ program**mer**\n→ program**ming**\n→ program**mable**",
-   "fala": "Look at this word family. To program is the verb. A programmer is the person. Programming is the activity. Programmable means that it can be programmed.",
-   "legenda": "Repara nesta família de palavras. Program é o verbo. Programmer é a pessoa. Programming é a atividade. Programmable significa que pode ser programado.",
-   "inicio": 38.42,
-   "fim": 49.2,
+   "titulo": "Less and ful",
+   "corpo": "- use**less** · inútil — use**ful** · útil\n- care**less** · descuidado — care**ful** · cuidadoso\n- harm**less** · inofensivo — harm**ful** · prejudicial\n- wire**less** · sem fios",
+   "fala": "Less means without, and ful means with. Useless means inútil, and useful means útil. Wireless means without wires. So a wireless mouse has no cable.",
+   "legenda": "Less quer dizer sem, e ful quer dizer com. Useless quer dizer inútil, e useful quer dizer útil. Wireless quer dizer sem fios. Por isso, um rato wireless não tem cabo.",
+   "inicio": 84.92,
+   "fim": 96.51,
    "frases": [
     [
-     38.42,
-     39.88
+     84.92,
+     87.74
     ],
     [
-     40.13,
-     41.56
+     87.99,
+     91.1
     ],
     [
-     41.81,
-     43.43
+     91.35,
+     93.45
     ],
     [
-     43.68,
-     45.56
-    ],
-    [
-     45.81,
-     48.5
+     93.7,
+     95.81
     ]
    ]
   },
   {
-   "titulo": "Compound words",
-   "corpo": "**keyboard** · **password** · **database**\n\nuser account **settings**\n→ definições da conta de utilizador\n\nLê **de trás para a frente**",
-   "fala": "English joins words together. Keyboard, password, database. The most important word is the last one. So, user account settings are the settings of the user account.",
-   "legenda": "O inglês junta palavras. Teclado, palavra-passe, base de dados. A palavra mais importante é a última. Por isso, user account settings são as definições da conta do utilizador.",
-   "inicio": 49.2,
-   "fim": 61.03,
+   "titulo": "Word families",
+   "corpo": "| verb | noun | adjective | adverb |\n|---|---|---|---|\n| secure | security | secure | securely |\n| rely | reliability | reliable | reliably |\n| develop | development | | |\n\n✗ very security → ✓ very **secure**",
+   "fala": "Words live in families. Secure, security and securely are one family. Use the right form for the position in the sentence. Don't say the system is very security. Say the system is very secure.",
+   "legenda": "As palavras vivem em famílias. Secure, security e securely são uma família. Usa a forma certa para a posição na frase. Não digas the system is very security. Diz the system is very secure.",
+   "inicio": 96.51,
+   "fim": 110.17,
    "frases": [
     [
-     49.2,
-     51.45
+     96.51,
+     98.06
     ],
     [
-     51.7,
-     54.09
+     98.31,
+     101.41
     ],
     [
-     54.34,
-     56.68
+     101.66,
+     104.44
     ],
     [
-     56.93,
-     60.33
+     104.69,
+     107.21
+    ],
+    [
+     107.46,
+     109.47
+    ]
+   ]
+  },
+  {
+   "titulo": "Compounds",
+   "corpo": "Uma só palavra: **keyboard · password · database · firewall**\n\nCom hífen: **user-friendly · open-source · built-in**\n\nSeparadas: **web browser · operating system · error message**",
+   "fala": "English joins words easily. Keyboard, password and database are one word. User-friendly and open-source have a hyphen. And web browser and operating system are two separate words.",
+   "legenda": "O inglês junta palavras com facilidade. Keyboard, password e database são uma só palavra. User-friendly e open-source têm hífen. E web browser e operating system são duas palavras separadas.",
+   "inicio": 110.17,
+   "fim": 123.32,
+   "frases": [
+    [
+     110.17,
+     112.23
+    ],
+    [
+     112.48,
+     115.79
+    ],
+    [
+     116.04,
+     118.67
+    ],
+    [
+     118.92,
+     122.62
+    ]
+   ]
+  },
+  {
+   "titulo": "A regra de ouro",
+   "corpo": "A palavra principal é a **última**\n\n- error **message** → mensagem de erro\n- server **room** → sala dos servidores\n- room **server** → servidor da sala\n\nLê da **direita** para a **esquerda**",
+   "fala": "Agora a regra mais importante desta aula, em português. Nos compostos de nomes, a palavra principal é a última. As anteriores descrevem-na. Em português é ao contrário, por isso lê-se da direita para a esquerda. Error message é uma mensagem de erro. E repara: server room é a sala dos servidores, mas room server é o servidor da sala. As mesmas palavras, coisas diferentes.",
+   "inicio": 123.32,
+   "fim": 147.14,
+   "frases": [
+    [
+     123.32,
+     126.39
+    ],
+    [
+     126.64,
+     130.03
+    ],
+    [
+     130.28,
+     131.86
+    ],
+    [
+     132.11,
+     135.71
+    ],
+    [
+     135.96,
+     137.95
+    ],
+    [
+     138.2,
+     139.37
+    ],
+    [
+     139.62,
+     143.76
+    ],
+    [
+     144.01,
+     146.44
+    ]
+   ]
+  },
+  {
+   "titulo": "Phrasal verbs",
+   "corpo": "- **log in** · iniciar sessão\n- **set up** · configurar\n- **back up** · fazer cópia de segurança\n- **shut down** · encerrar\n- **turn on / off** · ligar / desligar\n- **look up** · procurar",
+   "fala": "A phrasal verb is a verb with a small word, like up, in or off. Together, they have a new meaning. Log in means iniciar sessão. Set up means configurar. Back up means fazer cópia de segurança. Look up a word in the dictionary.",
+   "legenda": "Um phrasal verb é um verbo com uma palavra pequena, como up, in ou off. Juntos, têm um significado novo. Log in quer dizer iniciar sessão. Set up quer dizer configurar. Back up quer dizer fazer cópia de segurança. Look up a word in the dictionary quer dizer procura uma palavra no dicionário.",
+   "inicio": 147.14,
+   "fim": 163.53,
+   "frases": [
+    [
+     147.14,
+     151.15
+    ],
+    [
+     151.4,
+     153.2
+    ],
+    [
+     153.45,
+     155.47
+    ],
+    [
+     155.72,
+     157.52
+    ],
+    [
+     157.77,
+     160.7
+    ],
+    [
+     160.95,
+     162.83
+    ]
+   ]
+  },
+  {
+   "titulo": "Verb or noun?",
+   "corpo": "- to **log in** (verb) → the **login** (noun)\n- to **back up** → a **backup**\n- to **set up** → the **setup**",
+   "fala": "Be careful with verbs and nouns. Log in, with a space, is the verb. Login, as one word, is the noun. Back up is the verb, and a backup is the noun.",
+   "legenda": "Cuidado com os verbos e os nomes. Log in, com espaço, é o verbo. Login, numa só palavra, é o nome. Back up é o verbo, e a backup é o nome.",
+   "inicio": 163.53,
+   "fim": 174.86,
+   "frases": [
+    [
+     163.53,
+     165.71
+    ],
+    [
+     165.96,
+     168.64
+    ],
+    [
+     168.89,
+     171.25
+    ],
+    [
+     171.5,
+     174.16
     ]
    ]
   },
   {
    "titulo": "Acronyms",
-   "corpo": "| | |\n|---|---|\n| **CPU** | Central Processing Unit |\n| **RAM** | Random Access Memory |\n| **LAN** | Local Area Network |\n| **ASAP** | As Soon As Possible |",
-   "fala": "Finally, acronyms. C P U is the central processing unit. R A M is random access memory. L A N is a local area network. And in emails, ASAP means as soon as possible.",
-   "legenda": "Por fim, as siglas. CPU é a unidade central de processamento. RAM é a memória de acesso aleatório. LAN é uma rede local. E nos e-mails, ASAP significa o mais depressa possível.",
-   "inicio": 61.03,
-   "fim": 74.84,
+   "corpo": "Letra a letra: **CPU · USB · SSD · URL · API**\nComo palavra: **RAM · ROM · LAN**\n\nA = \"ei\" · E = \"i\" · I = \"ai\" · U = \"iú\"",
+   "fala": "IT is full of acronyms. We say some letter by letter, like CPU and USB. We say others as a word, like RAM. Remember the English names of the vowels. A is ei, E is i, and I is ai.",
+   "legenda": "A informática está cheia de siglas. Algumas dizem-se letra a letra, como CPU e USB. Outras dizem-se como uma palavra, como RAM. Lembra-te dos nomes ingleses das vogais. A é ei, E é i, e I é ai.",
+   "inicio": 174.86,
+   "fim": 189.69,
    "frases": [
     [
-     61.03,
-     62.46
+     174.86,
+     176.74
     ],
     [
-     62.71,
-     65.19
+     176.99,
+     180.45
     ],
     [
-     65.44,
-     67.67
+     180.7,
+     183.25
     ],
     [
-     67.92,
-     70.34
+     183.5,
+     186.08
     ],
     [
-     70.59,
-     74.14
+     186.33,
+     188.99
     ]
    ]
   },
   {
-   "titulo": "Resumo",
-   "corpo": "- Prefixo **+** raiz **+** sufixo\n- Compostas: a última palavra manda\n- un·read·able = **ilegível**",
-   "fala": "Resumindo em português: uma palavra inglesa é muitas vezes um prefixo, mais uma raiz, mais um sufixo. Nas palavras compostas, a última palavra é a principal, por isso lê-se de trás para a frente. Faz agora os exercícios da aula.",
-   "inicio": 74.84,
-   "fim": 88.51,
+   "titulo": "Summary",
+   "corpo": "- **Prefixes** change the meaning\n- **Suffixes** change the type\n- Families: secure · security · securely\n- Compounds: read **right to left**\n- Phrasal verbs: log in · set up · back up",
+   "fala": "Let's review. Prefixes change the meaning of a word. Suffixes change the type of word. Use the right word from the family. Read compounds from right to left. And learn the phrasal verbs of IT. Now do the exercises in the lesson. See you next time!",
+   "legenda": "Vamos rever. Os prefixos mudam o significado de uma palavra. Os sufixos mudam o tipo de palavra. Usa a palavra certa da família. Lê os compostos da direita para a esquerda. E aprende os phrasal verbs da informática. Agora faz os exercícios da aula. Até à próxima!",
+   "inicio": 189.69,
+   "fim": 206.81,
    "frases": [
     [
-     74.84,
-     76.35
+     189.69,
+     190.55
     ],
     [
-     76.6,
-     80.9
+     190.8,
+     193.09
     ],
     [
-     81.15,
-     86.34
+     193.34,
+     195.48
     ],
     [
-     86.59,
-     88.51
+     195.73,
+     197.95
+    ],
+    [
+     198.2,
+     200.29
+    ],
+    [
+     200.54,
+     202.82
+    ],
+    [
+     203.07,
+     205.39
+    ],
+    [
+     205.64,
+     206.81
     ]
    ]
   }
  ],
- "origem": "f41510c9792ad3ba4084502dda0507ceb849df07"
+ "origem": "cbe873f58f521d439e92da616e146735d9c31232"
 }

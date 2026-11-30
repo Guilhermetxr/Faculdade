@@ -1,12 +1,12 @@
 {
- "duracao": 93.31,
+ "duracao": 227.95,
  "cenas": [
   {
    "titulo": "Opinions and requests",
-   "corpo": "Module 2 · Lesson 6\n\n- Giving opinions\n- Preferences\n- Requests · pedidos\n- Suggestions · sugestões",
-   "fala": "Olá! Nesta aula aprendes as frases feitas para reuniões, aulas e entrevistas: dar opinião, dizer o que preferes, pedir coisas com educação e fazer sugestões. Decora-as como blocos.",
+   "corpo": "Module 2 · Lesson 6\n\n- Opinions · opiniões\n- Agreeing and disagreeing\n- Preferences · preferências\n- Requests · pedidos\n- Suggestions and offers",
+   "fala": "Olá! Hoje aprendemos a falar numa reunião de equipa em inglês: dar opinião, concordar e discordar, pedir, sugerir e oferecer ajuda. São expressões feitas, que se aprendem como blocos. E vamos ver porque é que, em inglês, ser indireto é ser educado.",
    "inicio": 0.0,
-   "fim": 12.35,
+   "fim": 16.46,
    "frases": [
     [
      0.0,
@@ -14,209 +14,460 @@
     ],
     [
      1.13,
-     4.89
+     4.05
     ],
     [
-     5.14,
-     9.89
+     4.3,
+     8.73
     ],
     [
-     10.14,
-     11.65
+     8.98,
+     11.77
+    ],
+    [
+     12.02,
+     15.76
     ]
    ]
   },
   {
-   "titulo": "Opinions",
-   "corpo": "- **I think** we should…\n- **In my opinion,** …\n- **I agree.** · Concordo.\n- **I see your point, but…**\n\n✗ I am agree",
-   "fala": "To give your opinion, say I think, or in my opinion. To agree, say I agree. Never say I am agree. To disagree politely, say I see your point, but.",
-   "legenda": "Para dar a tua opinião, diz I think, ou in my opinion. Para concordar, diz I agree. Nunca digas I am agree. Para discordar com educação, diz I see your point, but.",
-   "inicio": 12.35,
-   "fim": 23.77,
+   "titulo": "Ser indireto é ser educado",
+   "corpo": "✗ *Send me the report.*\n✓ *Could you send me the report, please?*\n\n✗ *You're wrong.*\n✓ *I'm not sure I agree.*",
+   "fala": "Antes de começar, uma nota cultural em português. Em inglês, sobretudo no trabalho, os pedidos e os desacordos são mais indiretos do que em português. Uma frase correta mas muito direta pode soar rude, sem quereres. Send me the report soa a ordem. Could you send me the report, please, soa educado. Por isso, aprende as expressões desta aula como blocos prontos a usar.",
+   "inicio": 16.46,
+   "fim": 37.47,
    "frases": [
     [
-     12.35,
-     15.74
+     16.46,
+     19.35
     ],
     [
-     15.99,
-     17.71
+     19.6,
+     24.48
     ],
     [
-     17.96,
-     19.52
+     24.73,
+     28.21
     ],
     [
-     19.77,
-     23.07
+     28.46,
+     30.22
+    ],
+    [
+     30.47,
+     32.9
+    ],
+    [
+     33.15,
+     36.77
+    ]
+   ]
+  },
+  {
+   "titulo": "Giving opinions",
+   "corpo": "- **I think** (that)…\n- **In my opinion**,…\n- **From my point of view**,…\n- **It seems to me** that…\n\n**What do you think?**",
+   "fala": "To give your opinion, say I think. I think we should use Python for this project. You can also say in my opinion, or it seems to me. To ask for an opinion, say what do you think?",
+   "legenda": "Para dar a tua opinião, diz I think. Acho que devíamos usar Python neste projeto. Também podes dizer na minha opinião, ou parece-me. Para pedir uma opinião, diz o que achas?",
+   "inicio": 37.47,
+   "fim": 49.45,
+   "frases": [
+    [
+     37.47,
+     39.48
+    ],
+    [
+     39.73,
+     42.61
+    ],
+    [
+     42.86,
+     45.92
+    ],
+    [
+     46.17,
+     48.75
+    ]
+   ]
+  },
+  {
+   "titulo": "Agreeing",
+   "corpo": "- **I agree** (with you).\n- **Exactly!** · **Absolutely!**\n- **That's true.**\n- **Good point.**\n\n✗ *I am agree*",
+   "fala": "To agree, say I agree with you. You can also say exactly, that's true, or good point. Be careful. Never say I am agree. The correct sentence is I agree.",
+   "legenda": "Para concordar, diz I agree with you. Também podes dizer exatamente, é verdade, ou bem visto. Cuidado. Nunca digas I am agree. A frase correta é I agree.",
+   "inicio": 49.45,
+   "fim": 61.82,
+   "frases": [
+    [
+     49.45,
+     51.62
+    ],
+    [
+     51.87,
+     55.96
+    ],
+    [
+     56.21,
+     57.14
+    ],
+    [
+     57.39,
+     58.81
+    ],
+    [
+     59.06,
+     61.12
+    ]
+   ]
+  },
+  {
+   "titulo": "Disagreeing politely",
+   "corpo": "- **I see your point, but**…\n- **I'm not sure I agree.**\n- **I'm afraid I disagree.**\n- **I don't think that's the best option.**",
+   "fala": "To disagree, be polite. First, show that you understand. Say I see your point, but I think the cloud is more secure. You can also say I'm not sure I agree, or I'm afraid I disagree.",
+   "legenda": "Para discordar, sê educado. Primeiro, mostra que percebes. Diz percebo o teu ponto de vista, mas acho que a nuvem é mais segura. Também podes dizer não tenho a certeza de que concordo, ou receio discordar.",
+   "inicio": 61.82,
+   "fim": 74.9,
+   "frases": [
+    [
+     61.82,
+     63.7
+    ],
+    [
+     63.95,
+     65.99
+    ],
+    [
+     66.24,
+     69.83
+    ],
+    [
+     70.08,
+     74.2
     ]
    ]
   },
   {
    "titulo": "Preferences",
-   "corpo": "- I **like** working in a team.\n- I **prefer** Linux **to** Windows.\n- I**'d rather** work from home.\n- I**'d like** more memory.",
-   "fala": "I like talks about things you enjoy in general. I prefer Linux to Windows compares two things. I would rather work from home is a preference for a situation. I would like is a polite way to say I want.",
-   "legenda": "I like fala de coisas de que gostas em geral. I prefer Linux to Windows compara duas coisas. I would rather work from home é uma preferência numa situação. I would like é uma forma educada de dizer quero.",
-   "inicio": 23.77,
-   "fim": 36.51,
+   "corpo": "- I **prefer** Linux **to** Windows.\n- I **prefer** work**ing** from home.\n- I**'d rather** work alone.\n- I**'d rather** use a laptop **than** a tablet.",
+   "fala": "To talk about preferences, use prefer. I prefer Linux to Windows. I prefer working from home. You can also say I'd rather. I'd rather use a laptop than a tablet. Remember: prefer goes with to, and rather goes with than.",
+   "legenda": "Para falar de preferências, usa prefer. Prefiro Linux a Windows. Prefiro trabalhar de casa. Também podes dizer I'd rather. Prefiro usar um portátil a um tablet. Lembra-te: prefer vai com to, e rather vai com than.",
+   "inicio": 74.9,
+   "fim": 91.27,
    "frases": [
     [
-     23.77,
-     26.49
+     74.9,
+     77.27
     ],
     [
-     26.74,
-     29.83
+     77.52,
+     79.38
     ],
     [
-     30.08,
-     33.26
+     79.63,
+     81.32
     ],
     [
-     33.51,
-     35.81
+     81.57,
+     83.39
+    ],
+    [
+     83.64,
+     86.08
+    ],
+    [
+     86.33,
+     87.23
+    ],
+    [
+     87.48,
+     90.57
     ]
    ]
   },
   {
    "titulo": "Requests",
-   "corpo": "1. **Can you** send me the file?\n2. **Could you** send me the file, please?\n3. **Would you mind** send**ing**…?\n4. **I would be grateful if you could**…",
-   "fala": "Requests go from direct to very formal. Can you send me the file? Could you send me the file, please? Would you mind sending me the file? And in a formal email: I would be grateful if you could send me the file.",
-   "legenda": "Os pedidos vão do mais direto ao muito formal. Podes enviar-me o ficheiro? Podia enviar-me o ficheiro, por favor? Importa-se de me enviar o ficheiro? E num e-mail formal: ficaria grato se me pudesse enviar o ficheiro.",
-   "inicio": 36.51,
-   "fim": 50.57,
+   "corpo": "| | |\n|---|---|\n| informal | **Can you** help me? |\n| polite | **Could you** send me the file, **please**? |\n| very polite | **Would you mind** check**ing** my code? |\n| formal | **Would it be possible to** extend the deadline? |",
+   "fala": "Requests in English are questions. With friends, say can you help me? At work, say could you send me the file, please? To be very polite, say would you mind checking my code? And in a formal email, say would it be possible to extend the deadline?",
+   "legenda": "Os pedidos em inglês são perguntas. Com amigos, diz podes ajudar-me? No trabalho, diz podes enviar-me o ficheiro, por favor? Para seres muito educado, diz importas-te de ver o meu código? E num email formal, diz seria possível alargar o prazo?",
+   "inicio": 91.27,
+   "fim": 108.05,
    "frases": [
     [
-     36.51,
-     38.81
+     91.27,
+     93.5
     ],
     [
-     39.06,
-     40.74
+     93.75,
+     95.95
     ],
     [
-     40.99,
-     43.12
+     96.2,
+     99.28
     ],
     [
-     43.37,
-     45.28
+     99.53,
+     102.74
     ],
     [
-     45.53,
-     47.01
+     102.99,
+     107.35
+    ]
+   ]
+  },
+  {
+   "titulo": "Would you mind…?",
+   "corpo": "*Would you mind check**ing** my code?*\n→ **mind + -ing**\n\n✓ \"**No, not at all.**\" = sim, faço!\n✗ \"Yes.\" = importo-me, não quero",
+   "fala": "Uma armadilha em português. Would you mind quer dizer importas-te de, e é seguido de um verbo em i n g: would you mind checking. E atenção à resposta. Se queres dizer que sim, que ajudas, responde no, not at all: não, não me importo nada. Se responderes yes, estás a dizer que te importas, ou seja, que não queres!",
+   "inicio": 108.05,
+   "fim": 127.98,
+   "frases": [
+    [
+     108.05,
+     109.7
     ],
     [
-     47.26,
-     49.87
+     109.95,
+     113.93
+    ],
+    [
+     114.18,
+     115.62
+    ],
+    [
+     115.87,
+     117.38
+    ],
+    [
+     117.63,
+     121.24
+    ],
+    [
+     121.49,
+     123.35
+    ],
+    [
+     123.6,
+     127.28
+    ]
+   ]
+  },
+  {
+   "titulo": "Asking permission",
+   "corpo": "- **Can I**…? · informal\n- **Could I**…?\n- **May I**…? · formal\n- **Do you mind if I**…?\n\n*Could I leave ten minutes early today?*",
+   "fala": "To ask for permission, say can I, could I, or may I. May I is the most formal. Could I leave ten minutes early today? Do you mind if I open the window?",
+   "legenda": "Para pedir permissão, diz can I, could I, ou may I. May I é o mais formal. Podia sair dez minutos mais cedo hoje? Importas-te que eu abra a janela?",
+   "inicio": 127.98,
+   "fim": 139.3,
+   "frases": [
+    [
+     127.98,
+     131.87
+    ],
+    [
+     132.12,
+     133.99
+    ],
+    [
+     134.24,
+     136.44
+    ],
+    [
+     136.69,
+     138.6
+    ]
+   ]
+  },
+  {
+   "titulo": "Saying yes and no",
+   "corpo": "✓ *Sure.* · *Of course.* · *No problem.*\n✓ *I'll do it right away.*\n\n✗ *I'm sorry, but I can't.*\n✗ *I'm afraid I'm busy right now.*",
+   "fala": "To say yes, say sure, of course, or no problem. I'll do it right away. To say no, be polite. I'm sorry, but I can't. I'm afraid I'm busy right now.",
+   "legenda": "Para dizer que sim, diz claro, com certeza, ou sem problema. Faço já. Para dizer que não, sê educado. Desculpa, mas não posso. Receio estar ocupado neste momento.",
+   "inicio": 139.3,
+   "fim": 150.68,
+   "frases": [
+    [
+     139.3,
+     142.43
+    ],
+    [
+     142.68,
+     144.22
+    ],
+    [
+     144.47,
+     146.02
+    ],
+    [
+     146.27,
+     147.8
+    ],
+    [
+     148.05,
+     149.98
     ]
    ]
   },
   {
    "titulo": "Suggestions",
-   "corpo": "- **Let's** restart the server.\n- **Why don't we** use the cloud?\n- **How about** test**ing** it first?\n- **You should** back up your files.",
-   "fala": "To make a suggestion, say let's. Let's restart the server. You can also ask: why don't we use the cloud? Or: how about testing it first? To give advice, use should.",
-   "legenda": "Para fazer uma sugestão, diz let's. Vamos reiniciar o servidor. Também podes perguntar: porque não usamos a nuvem? Ou: e se o testássemos primeiro? Para dar um conselho, usa should.",
-   "inicio": 50.57,
-   "fim": 64.26,
+   "corpo": "- **Let's** take a break.\n- **Why don't we** use Git?\n- **How about** meet**ing** online?\n- **We could** ask the teacher.\n- **You should** restart the server.",
+   "fala": "To make suggestions, say let's. Let's take a break. You can also say why don't we use Git? Or how about meeting online? And to give advice, say you should restart the server.",
+   "legenda": "Para fazer sugestões, diz let's. Vamos fazer uma pausa. Também podes dizer porque não usamos o Git? Ou e se nos reuníssemos online? E para dar conselhos, diz devias reiniciar o servidor.",
+   "inicio": 150.68,
+   "fim": 163.51,
    "frases": [
     [
-     50.57,
-     52.87
+     150.68,
+     153.03
     ],
     [
-     53.12,
-     54.73
+     153.28,
+     154.54
     ],
     [
-     54.98,
-     56.3
+     154.79,
+     157.19
     ],
     [
-     56.55,
-     58.45
+     157.44,
+     159.33
     ],
     [
-     58.7,
-     59.38
-    ],
-    [
-     59.63,
-     61.36
-    ],
-    [
-     61.61,
-     63.56
+     159.58,
+     162.81
     ]
    ]
   },
   {
-   "titulo": "A team dialogue",
-   "corpo": "**Ana:** I think we should move to the cloud.\n**Rui:** I see your point, but… privacy?\n**Ana:** Why don't we use an encrypted service?\n**Rui:** Good idea. Could you find some options?\n**Ana:** Sure!",
-   "fala": "Listen to Ana and Rui. I think we should move our files to the cloud. I see your point, but I'm worried about privacy. Why don't we use an encrypted service? That's a good idea. Could you find some options? Sure, no problem.",
-   "legenda": "Ouve a Ana e o Rui. Acho que devíamos passar os ficheiros para a nuvem. Percebo, mas estou preocupado com a privacidade. Porque não usamos um serviço cifrado? É uma boa ideia. Podes procurar algumas opções? Claro, sem problema.",
-   "inicio": 64.26,
-   "fim": 80.14,
+   "titulo": "Offers",
+   "corpo": "- **Shall I** send the invitation?\n- **I'll** call the client.\n- **Do you want me to** fix it?\n- **Let me** help you.\n\n*Yes, please.* · *No, thanks.*",
+   "fala": "To offer help, say shall I. Shall I send the invitation? Or say I'll, for a decision you make now. I'll call the client. Let me help you. To answer, say yes, please, or no, thanks.",
+   "legenda": "Para oferecer ajuda, diz shall I. Queres que eu envie o convite? Ou diz I'll, para uma decisão que tomas agora. Eu ligo ao cliente. Deixa-me ajudar-te. Para responder, diz sim, por favor, ou não, obrigado.",
+   "inicio": 163.51,
+   "fim": 178.55,
    "frases": [
     [
-     64.26,
-     65.83
+     163.51,
+     165.58
     ],
     [
-     66.08,
-     68.83
+     165.83,
+     167.71
     ],
     [
-     69.08,
-     71.82
+     167.96,
+     170.39
     ],
     [
-     72.07,
-     74.45
+     170.64,
+     171.98
     ],
     [
-     74.7,
-     76.05
+     172.23,
+     173.5
     ],
     [
-     76.3,
-     78.12
-    ],
-    [
-     78.37,
-     79.44
+     173.75,
+     177.85
     ]
    ]
   },
   {
-   "titulo": "Dica",
-   "corpo": "Repara:\n\n- **mind** + verbo em **-ing**\n- **how about** + verbo em **-ing**\n- **let's** + verbo",
-   "fala": "Uma dica de gramática: depois de would you mind e de how about, o verbo vai com i n g. Depois de let's, vai na forma simples. Repete o diálogo em voz alta, fazendo as duas personagens. Até à próxima!",
-   "inicio": 80.14,
-   "fim": 93.31,
+   "titulo": "A team meeting (1)",
+   "corpo": "**Ana:** What do you think?\n**Rui:** I think we should move everything to the cloud.\n**Ana:** I agree.\n**Tiago:** I see your point, but I'm worried about privacy.",
+   "fala": "Now listen to a team meeting. Ana asks, what do you think? Rui says, I think we should move everything to the cloud. Ana says, I agree. But Tiago says, I see your point, but I'm worried about privacy.",
+   "legenda": "Agora ouve uma reunião de equipa. A Ana pergunta, o que acham? O Rui diz, acho que devíamos passar tudo para a nuvem. A Ana diz, concordo. Mas o Tiago diz, percebo, mas estou preocupado com a privacidade.",
+   "inicio": 178.55,
+   "fim": 193.19,
    "frases": [
     [
-     80.14,
-     81.8
+     178.55,
+     180.11
     ],
     [
-     82.05,
-     85.51
+     180.36,
+     182.29
     ],
     [
-     85.76,
-     88.28
+     182.54,
+     185.87
     ],
     [
-     88.53,
-     91.79
+     186.12,
+     187.81
     ],
     [
-     92.04,
-     93.31
+     188.06,
+     192.49
+    ]
+   ]
+  },
+  {
+   "titulo": "A team meeting (2)",
+   "corpo": "**Rui:** Why don't we use an encrypted service?\n**Tiago:** Good idea. But I'd rather test it first.\n**Ana:** Could you find some options by Friday?\n**Tiago:** Sure. Shall I send them to everyone?",
+   "fala": "Rui suggests, why don't we use an encrypted service? Tiago answers, good idea, but I'd rather test it first. Ana asks, could you find some options by Friday? Tiago says, sure, shall I send them to everyone?",
+   "legenda": "O Rui sugere, porque não usamos um serviço cifrado? O Tiago responde, boa ideia, mas preferia testá-lo primeiro. A Ana pergunta, podias encontrar algumas opções até sexta-feira? O Tiago diz, claro, queres que as envie a toda a gente?",
+   "inicio": 193.19,
+   "fim": 209.65,
+   "frases": [
+    [
+     193.19,
+     196.95
+    ],
+    [
+     197.2,
+     201.3
+    ],
+    [
+     201.55,
+     204.91
+    ],
+    [
+     205.16,
+     208.95
+    ]
+   ]
+  },
+  {
+   "titulo": "Summary",
+   "corpo": "- Opinion: **I think…**\n- Agree: **I agree** · Disagree: **I see your point, but…**\n- Prefer: **prefer… to** · **rather… than**\n- Request: **Could you…, please?**\n- Suggest: **Let's… · Why don't we…?**\n- Offer: **Shall I…?**",
+   "fala": "Let's review. Give your opinion with I think. Agree with I agree, and disagree with I see your point, but. Make polite requests with could you. Make suggestions with let's or why don't we. And offer help with shall I. Now practise the dialogue in the lesson. See you soon!",
+   "legenda": "Vamos rever. Dá a tua opinião com I think. Concorda com I agree, e discorda com I see your point, but. Faz pedidos educados com could you. Faz sugestões com let's ou why don't we. E oferece ajuda com shall I. Agora pratica o diálogo da aula. Até breve!",
+   "inicio": 209.65,
+   "fim": 227.95,
+   "frases": [
+    [
+     209.65,
+     210.79
+    ],
+    [
+     211.04,
+     212.56
+    ],
+    [
+     212.81,
+     216.57
+    ],
+    [
+     216.82,
+     218.99
+    ],
+    [
+     219.24,
+     222.12
+    ],
+    [
+     222.37,
+     224.05
+    ],
+    [
+     224.3,
+     226.75
+    ],
+    [
+     227.0,
+     227.95
     ]
    ]
   }
  ],
- "origem": "e00d0bcc964dc48c6635076cd8108af36936be34"
+ "origem": "bde07b33b50ca38569c6350f456abcfed2071aef"
 }

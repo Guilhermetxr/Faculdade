@@ -4,47 +4,89 @@
  "cenas": [
   {
    "titulo": "Reading technical texts",
-   "corpo": "Module 1 · Lesson 1\n\n- Skimming · Scanning\n- Cognates · palavras transparentes\n- False friends · falsos amigos",
-   "fala": "Olá! Bem-vindo a Inglês Técnico. Nestas videoaulas a narração é em inglês, falada devagar, e a tradução aparece sempre em baixo, frase a frase. Não te preocupes se não perceberes tudo à primeira. Podes pausar, voltar atrás e baixar a velocidade no controlo do vídeo. Vamos começar!",
+   "corpo": "Module 1 · Lesson 1\n\n- Skimming · Scanning · Detailed reading\n- Visual clues · pistas visuais\n- Cognates · palavras transparentes\n- False friends · falsos amigos\n- Context · contexto",
+   "fala": "Olá! Bem-vindo a Inglês Técnico. Nestas videoaulas, a narração é em inglês, falada devagar, e a tradução aparece sempre em baixo, frase a frase. Algumas partes, como esta, são em português, para te ajudar. Hoje vamos aprender a ler textos técnicos, mesmo sem conhecer todas as palavras.",
    "voz": "pt_PT-tugao-medium",
    "ritmo": 1.0
   },
   {
    "titulo": "Welcome",
-   "corpo": "**Hello!** Olá!\n\nYou don't need to understand every word.\n\nNão precisas de perceber todas as palavras.",
-   "fala": "Hello, and welcome to Technical English. In this lesson, you will learn how to read technical texts. You don't need to understand every word. You only need the right strategy.",
-   "legenda": "Olá, e bem-vindo ao Inglês Técnico. Nesta aula vais aprender a ler textos técnicos. Não precisas de perceber todas as palavras. Só precisas da estratégia certa."
+   "corpo": "**Hello!** Olá!\n\nEnglish is the language of IT.\nO inglês é a língua da informática.\n\nYou don't need to understand every word.\nNão precisas de perceber todas as palavras.",
+   "fala": "Hello, and welcome to Technical English. English is the language of information technology. Documentation, error messages and manuals are in English. The good news is that technical English is simple. The sentences are short, and many words look like Portuguese. You don't need to understand every word.",
+   "legenda": "Olá, e bem-vindo a Inglês Técnico. O inglês é a língua das tecnologias de informação. A documentação, as mensagens de erro e os manuais estão em inglês. A boa notícia é que o inglês técnico é simples. As frases são curtas, e muitas palavras parecem português. Não precisas de perceber todas as palavras."
   },
   {
    "titulo": "Skimming",
-   "corpo": "**Skimming** = ler na diagonal\n\n- title · título\n- headings · subtítulos\n- first sentences · primeiras frases\n- pictures · imagens",
-   "fala": "The first strategy is skimming. You read the title, the headings, and the first sentence of each paragraph. You also look at the pictures. In ten seconds, you know what the text is about.",
-   "legenda": "A primeira estratégia é o skimming. Lês o título, os subtítulos e a primeira frase de cada parágrafo. Também olhas para as imagens. Em dez segundos, sabes de que trata o texto."
+   "corpo": "**Skimming** = ler na diagonal\n\n- title · título\n- headings · subtítulos\n- first sentences · primeiras frases\n- pictures · imagens\n\n→ What is the text about?",
+   "fala": "The first strategy is skimming. You read the title, the headings, and the first sentence of each paragraph. You also look at the pictures. In ten seconds, you know what the text is about. Always start with skimming.",
+   "legenda": "A primeira estratégia é o skimming. Lês o título, os subtítulos e a primeira frase de cada parágrafo. Também olhas para as imagens. Em dez segundos, sabes de que trata o texto. Começa sempre pelo skimming."
   },
   {
    "titulo": "Scanning",
-   "corpo": "**Scanning** = procurar uma informação\n\n- a number · um número\n- a name · um nome\n- a keyword · uma palavra-chave",
-   "fala": "The second strategy is scanning. You look for one piece of information, like a number or a name. Your eyes move quickly over the text. You stop only when you find it.",
-   "legenda": "A segunda estratégia é o scanning. Procuras uma informação concreta, como um número ou um nome. Os teus olhos passam rapidamente pelo texto. Só paras quando a encontras."
+   "corpo": "**Scanning** = procurar um dado\n\n- a number · um número\n- a name · um nome\n- a keyword · uma palavra-chave\n\n**Ctrl + F**",
+   "fala": "The second strategy is scanning. You look for one piece of information, like a number or a name. You don't read the rest of the text. On a computer, press control F to find a word. It is very fast.",
+   "legenda": "A segunda estratégia é o scanning. Procuras uma informação concreta, como um número ou um nome. Não lês o resto do texto. No computador, carrega em control F para encontrar uma palavra. É muito rápido."
+  },
+  {
+   "titulo": "Detailed reading",
+   "corpo": "**Detailed reading** = leitura detalhada\n\n- every sentence · cada frase\n- go back · voltar atrás\n- follow instructions · seguir instruções",
+   "fala": "The third strategy is detailed reading. You read every sentence carefully. You go back when you need to. Use it when you must follow instructions, or understand everything.",
+   "legenda": "A terceira estratégia é a leitura detalhada. Lês cada frase com atenção. Voltas atrás quando precisas. Usa-a quando tens de seguir instruções, ou perceber tudo."
+  },
+  {
+   "titulo": "Visual clues",
+   "corpo": "| Clue | Tells you |\n|---|---|\n| numbered list | steps · passos |\n| **bold** | keywords |\n| Warning · Note · Tip | aviso · nota · dica |\n| `code` | commands · comandos |",
+   "fala": "Technical texts have visual clues. A numbered list shows steps. Bold words are keywords. Boxes with warning, note or tip are important. And code is a command that you type.",
+   "legenda": "Os textos técnicos têm pistas visuais. Uma lista numerada mostra passos. As palavras a negrito são palavras-chave. As caixas com aviso, nota ou dica são importantes. E o código é um comando que escreves."
+  },
+  {
+   "titulo": "Documentation sections",
+   "corpo": "- **Getting started** · primeiros passos\n- **Requirements** · requisitos\n- **Installation** · instalação\n- **Settings** · definições\n- **Troubleshooting** · resolução de problemas\n- **FAQ** · perguntas frequentes",
+   "fala": "Documentation always has similar sections. Getting started, requirements, and installation. Settings, troubleshooting, and FAQ. FAQ means frequently asked questions. Learn these names, and you can use almost any manual.",
+   "legenda": "A documentação tem sempre secções parecidas. Primeiros passos, requisitos e instalação. Definições, resolução de problemas e FAQ. FAQ quer dizer perguntas frequentes. Aprende estes nomes, e consegues usar quase qualquer manual."
   },
   {
    "titulo": "Cognates",
-   "corpo": "| English | Português |\n|---|---|\n| computer | computador |\n| information | informação |\n| security | segurança |\n| automatically | automaticamente |",
-   "fala": "Many technical words are similar in Portuguese. Computer, information, system, memory. Words ending in t, i, o, n are often words ending in ção. Words ending in l, y are often words ending in mente. These are called cognates.",
-   "legenda": "Muitas palavras técnicas são parecidas em português. Computer, information, system, memory. Palavras terminadas em tion são muitas vezes palavras terminadas em ção. Palavras terminadas em ly são muitas vezes palavras terminadas em mente. Chamam-se palavras transparentes."
+   "corpo": "| English | Português |\n|---|---|\n| computer | computador |\n| system | sistema |\n| memory | memória |\n| application | aplicação |\n| to install | instalar |",
+   "fala": "Many technical words are cognates. They look like Portuguese words, and they mean the same. Computer, system, memory and application are cognates. To install and to configure are cognates too.",
+   "legenda": "Muitas palavras técnicas são cognatas. Parecem palavras portuguesas, e significam o mesmo. Computer, system, memory e application são cognatas. To install e to configure também são."
+  },
+  {
+   "titulo": "Ending rules",
+   "corpo": "- **-tion** → -ção · installation\n- **-ty** → -dade · capacity\n- **-ly** → -mente · automatically\n- **-ous** → -oso · dangerous\n- **-ive** → -ivo · interactive",
+   "fala": "Some endings help you a lot. The ending tion becomes ção, like installation. The ending ty becomes dade, like capacity. The ending ly becomes mente, like automatically. With these rules, you know hundreds of words.",
+   "legenda": "Algumas terminações ajudam muito. A terminação tion passa a ção, como em instalação. A terminação ty passa a dade, como em capacidade. A terminação ly passa a mente, como em automaticamente. Com estas regras, conheces centenas de palavras."
   },
   {
    "titulo": "False friends",
    "corpo": "| English | ≠ | = |\n|---|---|---|\n| actually | atualmente | **na verdade** |\n| library | livraria | **biblioteca** |\n| data | data | **dados** |\n| to realize | realizar | **perceber** |",
-   "fala": "But be careful with false friends. These words look Portuguese, but they mean something different. Actually, library, data, and to realize are good examples. Look at the table to see the real meaning. In programming, a library is a collection of code.",
-   "legenda": "Mas cuidado com os falsos amigos. Estas palavras parecem portuguesas, mas significam outra coisa. Actually, library, data e to realize são bons exemplos. Olha para a tabela para veres o significado real. Em programação, uma library é uma coleção de código."
+   "fala": "But be careful with false friends. These words look Portuguese, but they mean something different. Actually means na verdade. A library is a collection, also of code. And data means dados, not a date in the calendar.",
+   "legenda": "Mas cuidado com os falsos amigos. Estas palavras parecem portuguesas, mas significam outra coisa. Actually quer dizer na verdade. Uma library é uma coleção, também de código. E data quer dizer dados, não uma data do calendário."
   },
   {
-   "titulo": "Dica final",
-   "corpo": "Palavra desconhecida?\n\n1. Que tipo de palavra é?\n2. O que diz o contexto?\n3. Tem partes que conheces?\n4. Só depois, o dicionário",
-   "fala": "Uma dica final, em português. Quando encontrares uma palavra que não conheces, não vás logo ao dicionário. Primeiro, vê se é um verbo ou um nome. Depois, lê as frases à volta. E procura partes que já conheces. Muitas vezes, adivinhas o significado. Agora lê o texto da aula sobre a computação na nuvem e faz os exercícios.",
+   "titulo": "More false friends",
+   "corpo": "| English | = |\n|---|---|\n| to pretend | fingir |\n| to assist | ajudar |\n| exit | saída |\n| push | empurrar |\n| sensible | sensato |",
+   "fala": "Here are more false friends. To pretend means fingir. To assist means ajudar. Exit means saída, and push means empurrar. Sensible means sensato, and sensitive means sensível.",
+   "legenda": "Aqui estão mais falsos amigos. To pretend quer dizer fingir. To assist quer dizer ajudar. Exit quer dizer saída, e push quer dizer empurrar. Sensible quer dizer sensato, e sensitive quer dizer sensível."
+  },
+  {
+   "titulo": "Guess from context",
+   "corpo": "*If your laptop **overheats**, make sure the air vents are not **blocked**.*\n\n- overheats → **over** + **heat** → aquece demais\n- blocked → bloqueadas, tapadas",
+   "fala": "Read this sentence. If your laptop overheats, make sure the air vents are not blocked. Overheats is a verb, because it comes after your laptop. It has two parts: over and heat. So it means aquece demasiado. You understood the sentence without a dictionary.",
+   "legenda": "Lê esta frase. Se o teu portátil aquecer demasiado, certifica-te de que as entradas de ar não estão tapadas. Overheats é um verbo, porque vem depois de your laptop. Tem duas partes: over e heat. Por isso quer dizer aquece demasiado. Percebeste a frase sem dicionário."
+  },
+  {
+   "titulo": "Dica: o método",
+   "corpo": "Palavra desconhecida?\n\n1. Que **tipo** de palavra é?\n2. O que diz o **contexto**?\n3. Tem **partes** que conheces?\n4. Faz uma **hipótese**\n5. Só depois, o **dicionário**",
+   "fala": "Uma dica em português. Quando encontrares uma palavra que não conheces, não vás logo ao dicionário. Primeiro, vê se é um verbo ou um nome: depois de the é um nome, depois de to ou can é um verbo. Depois, lê as frases à volta, e procura partes que já conheces. Faz uma hipótese, e continua a ler. Só no fim, se a palavra for mesmo importante, vais ao dicionário. E ouve lá a pronúncia.",
    "voz": "pt_PT-tugao-medium",
    "ritmo": 1.0
+  },
+  {
+   "titulo": "Summary",
+   "corpo": "- **Skim** first · primeiro na diagonal\n- **Scan** for data · procurar o dado\n- **Cognates** help · as cognatas ajudam\n- **False friends** trick you · os falsos amigos enganam\n- **Context** first · primeiro o contexto",
+   "fala": "Let's review. First, skim the text. Then, scan for the information you need. Cognates help you, and false friends trick you. Use the context before the dictionary. Now read the text about cloud computing in the lesson, and do the exercises. Goodbye!",
+   "legenda": "Vamos rever. Primeiro, lê o texto na diagonal. Depois, procura a informação de que precisas. As cognatas ajudam-te, e os falsos amigos enganam-te. Usa o contexto antes do dicionário. Agora lê o texto sobre a computação na nuvem na aula, e faz os exercícios. Adeus!"
   }
  ]
 }

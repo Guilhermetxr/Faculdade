@@ -1,222 +1,439 @@
 {
- "duracao": 88.04,
+ "duracao": 222.56,
  "cenas": [
   {
    "titulo": "Hardware and software",
-   "corpo": "Module 3 · Lesson 3\n\n- Hardware vocabulary\n- Software vocabulary\n- Phrasal verbs",
-   "fala": "Olá! Hoje é dia de vocabulário: as palavras de hardware e software que vais ver todos os dias. Ouve com atenção a pronúncia de cada palavra.",
+   "corpo": "Module 3 · Lesson 3\n\n- Inside the computer · componentes\n- Peripherals and ports · periféricos e portas\n- Specifications · especificações\n- Software and interfaces\n- Action verbs · verbos de ação",
+   "fala": "Olá! Hoje aprendemos o vocabulário do dia a dia de quem trabalha com computadores: as peças, os periféricos, as especificações, as palavras das interfaces e os verbos de ação. No fim, vamos ler um pedido de apoio técnico real.",
    "inicio": 0.0,
-   "fim": 9.99,
+   "fim": 14.62,
    "frases": [
     [
      0.0,
-     0.87
+     0.82
     ],
     [
-     1.12,
-     2.82
+     1.07,
+     4.81
     ],
     [
-     3.07,
-     6.82
+     5.06,
+     10.81
     ],
     [
-     7.07,
-     9.29
+     11.06,
+     13.92
     ]
    ]
   },
   {
    "titulo": "Inside the computer",
-   "corpo": "- **motherboard** · placa-mãe\n- **processor** · processador\n- **memory** · memória\n- **graphics card** · placa gráfica\n- **power supply** · fonte de alimentação\n- **fan** · ventoinha",
-   "fala": "Let's open a computer. The motherboard connects everything. The processor runs the programs. The memory stores data while you work. The graphics card creates the image. The power supply gives energy, and the fan keeps it cool.",
-   "legenda": "Vamos abrir um computador. A placa-mãe liga tudo. O processador executa os programas. A memória guarda os dados enquanto trabalhas. A placa gráfica cria a imagem. A fonte de alimentação dá energia, e a ventoinha mantém-no fresco.",
-   "inicio": 9.99,
-   "fim": 26.12,
+   "corpo": "- **motherboard** · placa principal\n- **processor** / **CPU** · processador\n- **memory** / **RAM** · memória\n- **hard drive** / **SSD** · disco\n- **graphics card** · placa gráfica\n- **power supply** · fonte de alimentação\n- **fan** · ventoinha",
+   "fala": "Let's open the computer. The motherboard connects all the parts. The processor runs the programs. The memory, or RAM, stores the programs that are running. The hard drive or the SSD stores your files. The power supply gives energy, and the fan keeps the computer cool.",
+   "legenda": "Vamos abrir o computador. A placa principal liga todas as peças. O processador executa os programas. A memória, ou RAM, guarda os programas que estão a correr. O disco rígido ou o SSD guarda os teus ficheiros. A fonte de alimentação dá energia, e a ventoinha mantém o computador fresco.",
+   "inicio": 14.62,
+   "fim": 33.37,
    "frases": [
     [
-     9.99,
-     11.42
+     14.62,
+     16.24
     ],
     [
-     11.67,
-     13.65
+     16.49,
+     18.78
     ],
     [
-     13.9,
-     15.8
+     19.03,
+     21.0
     ],
     [
-     16.05,
-     18.69
+     21.25,
+     24.76
     ],
     [
-     18.94,
-     21.15
+     25.01,
+     28.33
     ],
     [
-     21.4,
-     25.42
+     28.58,
+     32.67
     ]
    ]
   },
   {
    "titulo": "Peripherals",
-   "corpo": "- **keyboard** · teclado\n- **mouse** · rato\n- **screen** · ecrã\n- **printer** · impressora\n- **speakers** · colunas\n- **charger** · carregador",
-   "fala": "Now the peripherals. You type on the keyboard. You click with the mouse. You see the screen. You print on the printer. You hear the sound from the speakers. And you charge a laptop with the charger.",
-   "legenda": "Agora os periféricos. Escreves no teclado. Clicas com o rato. Vês o ecrã. Imprimes na impressora. Ouves o som nas colunas. E carregas o portátil com o carregador.",
-   "inicio": 26.12,
-   "fim": 39.36,
+   "corpo": "| Input | Output |\n|---|---|\n| keyboard · teclado | screen · ecrã |\n| mouse · rato | printer · impressora |\n| webcam · câmara | speakers · colunas |\n| microphone | headphones |",
+   "fala": "Peripherals connect the computer to the world. Input devices send data to the computer, like the keyboard and the mouse. Output devices receive data, like the screen and the printer. A touchscreen is input and output.",
+   "legenda": "Os periféricos ligam o computador ao mundo. Os dispositivos de entrada enviam dados para o computador, como o teclado e o rato. Os dispositivos de saída recebem dados, como o ecrã e a impressora. Um ecrã tátil é de entrada e de saída.",
+   "inicio": 33.37,
+   "fim": 48.43,
    "frases": [
     [
-     26.12,
-     27.5
+     33.37,
+     36.07
     ],
     [
-     27.75,
-     29.17
+     36.32,
+     40.77
     ],
     [
-     29.42,
-     30.88
+     41.02,
+     44.99
     ],
     [
-     31.13,
-     32.23
-    ],
-    [
-     32.48,
-     33.89
-    ],
-    [
-     34.14,
-     36.04
-    ],
-    [
-     36.29,
-     38.66
+     45.24,
+     47.73
     ]
    ]
   },
   {
-   "titulo": "Software actions",
-   "corpo": "- **download** · descarregar\n- **upload** · carregar, enviar\n- **install** · instalar\n- **update** · atualizar\n- **save** · guardar\n- **delete** · eliminar",
-   "fala": "These are common software actions. You download a file from the internet. You upload a file to the cloud. You install a program. You update the system. You save your work. And you delete what you don't need.",
-   "legenda": "Estas são ações comuns de software. Descarregas um ficheiro da internet. Carregas um ficheiro para a nuvem. Instalas um programa. Atualizas o sistema. Guardas o teu trabalho. E eliminas o que não precisas.",
-   "inicio": 39.36,
-   "fim": 53.81,
+   "titulo": "Ports",
+   "corpo": "- **port** · porta\n- **plug** · ficha\n- **socket** · tomada\n- **charger** · carregador\n- **adapter** · adaptador\n\nUSB-C · HDMI · Ethernet",
+   "fala": "Ports are the connections on the computer. You plug a cable into a port. You plug the charger into the socket. If the plug doesn't fit, you need an adapter.",
+   "legenda": "As portas são as ligações do computador. Ligas um cabo a uma porta. Ligas o carregador à tomada. Se a ficha não encaixa, precisas de um adaptador.",
+   "inicio": 48.43,
+   "fim": 58.87,
    "frases": [
     [
-     39.36,
-     41.49
+     48.43,
+     50.35
     ],
     [
-     41.74,
-     44.19
+     50.6,
+     52.49
     ],
     [
-     44.44,
-     46.42
+     52.74,
+     55.04
     ],
     [
-     46.67,
-     48.02
-    ],
-    [
-     48.27,
-     49.65
-    ],
-    [
-     49.9,
-     50.91
-    ],
-    [
-     51.16,
-     53.11
+     55.29,
+     58.17
     ]
    ]
   },
   {
-   "titulo": "Problems",
-   "corpo": "- **bug** · erro no programa\n- **to crash** · ir abaixo\n- **to freeze** · bloquear\n- **backup** · cópia de segurança",
-   "fala": "Sometimes there are problems. A bug is an error in a program. When a program crashes, it closes suddenly. When it freezes, it stops and does not respond. That's why you need a backup.",
-   "legenda": "Às vezes há problemas. Um bug é um erro num programa. Quando um programa vai abaixo, fecha de repente. Quando bloqueia, para e não responde. É por isso que precisas de uma cópia de segurança.",
-   "inicio": 53.81,
-   "fim": 67.27,
+   "titulo": "Reading numbers",
+   "corpo": "| Escrito | Diz-se |\n|---|---|\n| 2.4 GHz | two **point** four gigahertz |\n| 16 GB | sixteen gigabytes |\n| 15.6\" | fifteen point six inches |\n| 1920 × 1080 | nineteen twenty **by** ten eighty |",
+   "fala": "Specifications have many numbers. In English, we use a point for decimals. Two point four gigahertz. Sixteen gigabytes of RAM. And we say by in screen resolutions.",
+   "legenda": "As especificações têm muitos números. Em inglês, usamos um ponto para as décimas. Dois vírgula quatro gigahertz. Dezasseis gigabytes de RAM. E dizemos by nas resoluções de ecrã.",
+   "inicio": 58.87,
+   "fim": 71.39,
    "frases": [
     [
-     53.81,
-     55.59
+     58.87,
+     61.04
     ],
     [
-     55.84,
-     57.76
+     61.29,
+     63.85
     ],
     [
-     58.01,
-     61.03
+     64.1,
+     65.73
     ],
     [
-     61.28,
-     64.51
+     65.98,
+     67.97
     ],
     [
-     64.76,
-     66.57
+     68.22,
+     70.69
     ]
    ]
   },
   {
-   "titulo": "Phrasal verbs",
-   "corpo": "- **turn on** · ligar\n- **turn off** · desligar\n- **log in** · iniciar sessão\n- **log out** · terminar sessão\n- **set up** · configurar",
-   "fala": "Phrasal verbs are a verb and a small word. Turn on the computer. Log in with your password. Set up the printer. When you finish, log out and turn off the computer.",
-   "legenda": "Os phrasal verbs são um verbo mais uma palavra pequena. Liga o computador. Inicia sessão com a tua palavra-passe. Configura a impressora. Quando terminares, termina a sessão e desliga o computador.",
-   "inicio": 67.27,
-   "fim": 78.6,
+   "titulo": "Atenção aos números",
+   "corpo": "Inglês: **2.4** = 2,4 · **1,000** = mil\nPortuguês: 2**,**4 · 1**.**000\n\n**up to** 12 hours = **até** 12 horas (no máximo)",
+   "fala": "Uma nota importante, em português. Em inglês, o ponto e a vírgula dos números trocam de papel. Dois ponto quatro é dois vírgula quatro, e um vírgula zero zero zero é mil. Isto engana muita gente a ler preços e especificações. E a expressão up to, que aparece em todas as fichas técnicas, quer dizer até, ou seja, o valor máximo em condições ideais.",
+   "inicio": 71.39,
+   "fim": 93.35,
    "frases": [
     [
-     67.27,
-     69.79
+     71.39,
+     73.61
     ],
     [
-     70.04,
-     71.17
+     73.86,
+     77.21
     ],
     [
-     71.42,
-     72.96
+     77.46,
+     81.64
     ],
     [
-     73.21,
-     74.35
+     81.89,
+     85.1
     ],
     [
-     74.6,
-     77.9
+     85.35,
+     92.65
     ]
    ]
   },
   {
-   "titulo": "Pratica",
-   "corpo": "Diz em voz alta:\n\n*My laptop **freezes** when I open the editor.*\n\n*I **restarted** it and **installed** the updates.*",
-   "fala": "Para praticar, repete em voz alta as frases do ecrã. Depois lê o pedido de apoio técnico no texto da aula, e tenta perceber tudo antes de olhares para a tradução. Até à próxima!",
-   "inicio": 78.6,
-   "fim": 88.04,
+   "titulo": "A spec sheet",
+   "corpo": "**NovaBook 14**\n- Memory: 16 GB (**not upgradeable**)\n- Storage: 512 GB SSD\n- Display: 14\" OLED **touchscreen**\n- Battery: **up to** 12 hours\n- Weight: 1.3 kg",
+   "fala": "Let's read a spec sheet. This laptop has sixteen gigabytes of memory. The memory is not upgradeable, so you can't add more later. The screen is a touchscreen. The battery lasts up to twelve hours, and the laptop weighs one point three kilograms.",
+   "legenda": "Vamos ler uma ficha técnica. Este portátil tem dezasseis gigabytes de memória. A memória não pode ser aumentada, por isso não podes acrescentar mais depois. O ecrã é tátil. A bateria dura até doze horas, e o portátil pesa um vírgula três quilos.",
+   "inicio": 93.35,
+   "fim": 110.58,
    "frases": [
     [
-     78.6,
-     81.44
+     93.35,
+     94.91
     ],
     [
-     81.69,
-     86.53
+     95.16,
+     98.14
     ],
     [
-     86.78,
-     88.04
+     98.39,
+     102.33
+    ],
+    [
+     102.58,
+     104.32
+    ],
+    [
+     104.57,
+     109.88
+    ]
+   ]
+  },
+  {
+   "titulo": "Update or upgrade?",
+   "corpo": "- **update** → corrige, mesma versão\n  *Windows update*\n- **upgrade** → versão ou peça **superior**\n  *upgrade the RAM*\n\nbug · patch · feature",
+   "fala": "Update and upgrade are different. An update fixes problems in the same version. An upgrade moves to a better version, or a better part. A bug is an error, and a patch fixes it. A feature is something the program can do.",
+   "legenda": "Update e upgrade são diferentes. Um update corrige problemas na mesma versão. Um upgrade passa para uma versão melhor, ou uma peça melhor. Um bug é um erro, e um patch corrige-o. Uma feature é algo que o programa consegue fazer.",
+   "inicio": 110.58,
+   "fim": 125.32,
+   "frases": [
+    [
+     110.58,
+     112.58
+    ],
+    [
+     112.83,
+     115.76
+    ],
+    [
+     116.01,
+     119.05
+    ],
+    [
+     119.3,
+     121.89
+    ],
+    [
+     122.14,
+     124.62
+    ]
+   ]
+  },
+  {
+   "titulo": "The interface",
+   "corpo": "- **window** · janela\n- **tab** · separador\n- **button** · botão\n- **checkbox** · caixa de verificação\n- **drop-down list** · lista pendente\n- **wizard** · assistente",
+   "fala": "Every app has the same words. A window has tabs and buttons. You tick a checkbox. You choose an option from a drop-down list. And a wizard helps you install or configure a program step by step.",
+   "legenda": "Todas as aplicações têm as mesmas palavras. Uma janela tem separadores e botões. Marcas uma caixa de verificação. Escolhes uma opção numa lista pendente. E um assistente ajuda-te a instalar ou configurar um programa passo a passo.",
+   "inicio": 125.32,
+   "fim": 139.79,
+   "frases": [
+    [
+     125.32,
+     127.53
+    ],
+    [
+     127.78,
+     130.17
+    ],
+    [
+     130.42,
+     131.73
+    ],
+    [
+     131.98,
+     134.84
+    ],
+    [
+     135.09,
+     139.09
+    ]
+   ]
+  },
+  {
+   "titulo": "Action verbs",
+   "corpo": "- **click** · **double-click** · **right-click**\n- **drag and drop** · arrastar e largar\n- **scroll** · deslocar\n- **type** · escrever · **press** · carregar\n- **save** · guardar\n- **download** ↓ · **upload** ↑",
+   "fala": "Now the verbs. Click, double-click and right-click. Drag the file and drop it in the folder. Scroll down the page. Type your password and press Enter. Download means from the internet to you. Upload means from you to the internet.",
+   "legenda": "Agora os verbos. Clicar, fazer duplo clique e clique direito. Arrasta o ficheiro e larga-o na pasta. Desloca a página para baixo. Escreve a palavra-passe e carrega em Enter. Download quer dizer da internet para ti. Upload quer dizer de ti para a internet.",
+   "inicio": 139.79,
+   "fim": 155.17,
+   "frases": [
+    [
+     139.79,
+     140.71
+    ],
+    [
+     140.96,
+     143.17
+    ],
+    [
+     143.42,
+     145.69
+    ],
+    [
+     145.94,
+     147.25
+    ],
+    [
+     147.5,
+     149.55
+    ],
+    [
+     149.8,
+     152.04
+    ],
+    [
+     152.29,
+     154.47
+    ]
+   ]
+  },
+  {
+   "titulo": "When things go wrong",
+   "corpo": "- **crash** → falha e fecha\n- **freeze** / **hang** → bloqueia\n- **overheat** → aquece demais\n- **error message**\n- **troubleshoot** → diagnosticar e resolver",
+   "fala": "Sometimes things go wrong. When an app crashes, it closes suddenly. When a computer freezes, it stops responding. When it overheats, it gets too hot. Troubleshooting means finding and fixing the problem.",
+   "legenda": "Às vezes as coisas correm mal. Quando uma aplicação dá crash, fecha de repente. Quando um computador bloqueia, deixa de responder. Quando aquece demais, fica demasiado quente. Troubleshooting quer dizer encontrar e resolver o problema.",
+   "inicio": 155.17,
+   "fim": 170.09,
+   "frases": [
+    [
+     155.17,
+     156.95
+    ],
+    [
+     157.2,
+     159.98
+    ],
+    [
+     160.23,
+     163.25
+    ],
+    [
+     163.5,
+     166.02
+    ],
+    [
+     166.27,
+     169.39
+    ]
+   ]
+  },
+  {
+   "titulo": "A support request",
+   "corpo": "*My laptop **freezes** every time I open the video editor.*\n*I have already **restarted** it.*\n*The **fan** is very noisy.*\n*It is still **under warranty**.*",
+   "fala": "Let's read a support request. My laptop freezes every time I open the video editor. I have already restarted it and installed the latest updates. The fan is very noisy. It is still under warranty. Can you help me?",
+   "legenda": "Vamos ler um pedido de apoio técnico. O meu portátil bloqueia sempre que abro o editor de vídeo. Já o reiniciei e instalei as atualizações mais recentes. A ventoinha faz muito barulho. Ainda está dentro da garantia. Podem ajudar-me?",
+   "inicio": 170.09,
+   "fim": 185.35,
+   "frases": [
+    [
+     170.09,
+     172.07
+    ],
+    [
+     172.32,
+     175.86
+    ],
+    [
+     176.11,
+     179.65
+    ],
+    [
+     179.9,
+     181.61
+    ],
+    [
+     181.86,
+     183.23
+    ],
+    [
+     183.48,
+     184.65
+    ]
+   ]
+  },
+  {
+   "titulo": "Um bom pedido de ajuda",
+   "corpo": "1. **O quê** acontece\n2. **Quando** acontece\n3. O que **já tentaste**\n4. **Que equipamento**\n5. **Pedir** ajuda claramente",
+   "fala": "Repara como este pedido está bem feito, e usa esta estrutura sempre que pedires ajuda, em inglês ou em português. Diz o que acontece, e quando. Diz o que já tentaste, para não te sugerirem o mesmo. Diz que equipamento é. E pede ajuda de forma clara. Vais voltar a esta estrutura na aula dos emails.",
+   "inicio": 185.35,
+   "fim": 203.84,
+   "frases": [
+    [
+     185.35,
+     191.17
+    ],
+    [
+     191.42,
+     193.49
+    ],
+    [
+     193.74,
+     196.48
+    ],
+    [
+     196.73,
+     198.24
+    ],
+    [
+     198.49,
+     200.28
+    ],
+    [
+     200.53,
+     203.14
+    ]
+   ]
+  },
+  {
+   "titulo": "Summary",
+   "corpo": "- Parts: motherboard · CPU · RAM · SSD · fan\n- Numbers: **point** · **by** · **up to**\n- **update** ≠ **upgrade**\n- Interface: tab · button · checkbox\n- Verbs: drag · scroll · download · crash · freeze",
+   "fala": "Let's review. You learned the parts of a computer and the peripherals. You can read numbers in specifications. You know the difference between update and upgrade. And you learned the verbs for using a computer, and for problems. Now read the lesson and write your own support request. Goodbye!",
+   "legenda": "Vamos rever. Aprendeste as peças de um computador e os periféricos. Consegues ler os números das especificações. Sabes a diferença entre update e upgrade. E aprendeste os verbos para usar um computador, e para os problemas. Agora lê a aula e escreve o teu próprio pedido de apoio técnico. Adeus!",
+   "inicio": 203.84,
+   "fim": 222.56,
+   "frases": [
+    [
+     203.84,
+     204.91
+    ],
+    [
+     205.16,
+     208.03
+    ],
+    [
+     208.28,
+     210.8
+    ],
+    [
+     211.05,
+     214.07
+    ],
+    [
+     214.32,
+     217.79
+    ],
+    [
+     218.04,
+     221.41
+    ],
+    [
+     221.66,
+     222.56
     ]
    ]
   }
  ],
- "origem": "ecf81448429f92a414256c97edc33e55ad6948ae"
+ "origem": "5a18d77996c1b9a0e0d052d0094c281e8750898f"
 }

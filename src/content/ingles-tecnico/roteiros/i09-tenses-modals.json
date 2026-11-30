@@ -3,48 +3,97 @@
  "ritmo": 1.15,
  "cenas": [
   {
-   "titulo": "Verb tenses and modals",
-   "corpo": "Module 5 · Lesson 9\n\n- Present simple and continuous\n- Past simple and present perfect\n- Future\n- Modal verbs",
-   "fala": "Olá! Hoje é dia de gramática: os tempos verbais que mais aparecem em textos de informática, e os verbos modais. Calma, vamos com muitos exemplos.",
+   "titulo": "Verb tenses and modal verbs",
+   "corpo": "Module 5 · Lesson 9\n\n- Present simple and continuous\n- Present perfect\n- The future · o futuro\n- Modal verbs · modais\n- mustn't ≠ don't have to",
+   "fala": "Olá! Hoje fazemos uma revisão organizada dos tempos verbais que mais aparecem nos textos técnicos, e dos verbos modais, que exprimem obrigação, possibilidade e conselho. É uma aula de gramática, mas cheia de exemplos de informática.",
    "voz": "pt_PT-tugao-medium",
    "ritmo": 1.0
   },
   {
-   "titulo": "Present simple and continuous",
-   "corpo": "The CPU **processes** instructions.\n\nIt **doesn't** work. · **Does** it work?\n\nThe system **is updating** now.",
-   "fala": "The present simple describes facts and how things work. The CPU processes instructions. With he, she, or it, add an s. The present continuous describes what is happening now. The system is updating.",
-   "legenda": "O present simple descreve factos e como as coisas funcionam. O processador processa instruções. Com he, she ou it, junta um s. O present continuous descreve o que está a acontecer agora. O sistema está a atualizar."
+   "titulo": "Present simple",
+   "corpo": "*A router **connects** networks.*\n*The backup **runs** every night.*\n*This laptop **has** 16 GB of RAM.*\n\nhe / she / it → **-s**",
+   "fala": "The present simple is the most common tense in technical texts. It describes facts, and how things work. A router connects networks. The backup runs every night. With he, she and it, add s to the verb.",
+   "legenda": "O present simple é o tempo mais comum nos textos técnicos. Descreve factos, e como as coisas funcionam. Um router liga redes. A cópia de segurança corre todas as noites. Com he, she e it, junta um s ao verbo."
   },
   {
-   "titulo": "Past simple or present perfect?",
-   "corpo": "I **installed** it **yesterday**.\n\nI **have installed** it. (já está)\n\nalready · yet · just · ever · never",
-   "fala": "If you say when, use the past simple. I installed it yesterday. If the time is not important, use the present perfect. I have installed the update. It is installed now.",
-   "legenda": "Se dizes quando, usa o past simple. Instalei-o ontem. Se o momento não é importante, usa o present perfect. Já instalei a atualização. Agora está instalada."
+   "titulo": "Negatives and questions",
+   "corpo": "*It **doesn't** work.*\n***Does** it work?*\n\n✗ *It don't work* · ✗ *It doesn't works*",
+   "fala": "For negatives and questions, use do or does. It doesn't work. Does it work? After does, the verb has no s.",
+   "legenda": "Para a negativa e as perguntas, usa do ou does. Não funciona. Funciona? Depois de does, o verbo não leva s."
+  },
+  {
+   "titulo": "Present continuous",
+   "corpo": "*The system **is installing** updates.*\n*I**'m working** from home this week.*\n\n**am / is / are + -ing** → now, temporary",
+   "fala": "The present continuous is for things happening now. The system is installing updates, please wait. It is also for temporary situations. I'm working from home this week.",
+   "legenda": "O present continuous é para coisas que estão a acontecer agora. O sistema está a instalar atualizações, por favor aguarde. Também é para situações temporárias. Estou a trabalhar de casa esta semana."
+  },
+  {
+   "titulo": "Simple or continuous?",
+   "corpo": "*The server **runs** Linux.* → sempre\n*The server **is running** a backup.* → agora\n\n✗ *I'm understanding* → ✓ *I **understand***",
+   "fala": "Compare these two sentences. The server runs Linux: that is always true. The server is running a backup: that is happening now. Some verbs, like know, understand and want, are never in the continuous.",
+   "legenda": "Compara estas duas frases. O servidor usa Linux: isso é sempre verdade. O servidor está a fazer uma cópia de segurança: isso está a acontecer agora. Alguns verbos, como know, understand e want, nunca vão no continuous."
+  },
+  {
+   "titulo": "Present perfect",
+   "corpo": "**have / has + past participle**\n\n*I **have installed** the antivirus.*\n***Have** you **ever used** Linux?*\n*The update **has just finished**.*",
+   "fala": "The present perfect connects the past with the present. I have installed the antivirus, and it is installed now. Have you ever used Linux? The update has just finished.",
+   "legenda": "O present perfect liga o passado ao presente. Instalei o antivírus, e agora está instalado. Alguma vez usaste Linux? A atualização acabou agora mesmo."
+  },
+  {
+   "titulo": "Já, ainda não, desde",
+   "corpo": "*I've **already** sent the e-mail.*\n*She **hasn't** replied **yet**.*\n*I**'ve worked** here **for** two years.*\n*… **since** 2025.*",
+   "fala": "We use the present perfect with already, yet, for and since. I've already sent the e-mail. She hasn't replied yet. I've worked here for two years. For is a period, and since is a starting point.",
+   "legenda": "Usamos o present perfect com already, yet, for e since. Já enviei o e-mail. Ela ainda não respondeu. Trabalho aqui há dois anos. For é um período, e since é um ponto de partida."
+  },
+  {
+   "titulo": "Trabalho aqui há dois anos",
+   "corpo": "Português: **trabalho** (presente) aqui há dois anos\nInglês: *I **have worked** here for two years.*\n\n✗ *I work here for two years.*",
+   "fala": "Uma armadilha em português. Dizemos trabalho aqui há dois anos, no presente. Em inglês, isto exige o present perfect: I have worked here for two years. Dizer I work here for two years é um dos erros mais comuns de quem fala português. Sempre que tiveres for ou since com uma situação que continua, usa o present perfect.",
+   "voz": "pt_PT-tugao-medium",
+   "ritmo": 1.0
+  },
+  {
+   "titulo": "Perfect or past simple?",
+   "corpo": "When? → **past simple**\n*I **installed** it **yesterday**.*\n\nNo time → **present perfect**\n*I **have installed** it.*",
+   "fala": "Here is the simplest rule. If you say when, use the past simple. I installed it yesterday. If you don't say when, use the present perfect. I have installed it.",
+   "legenda": "Aqui está a regra mais simples. Se dizes quando, usa o past simple. Instalei-o ontem. Se não dizes quando, usa o present perfect. Já o instalei."
   },
   {
    "titulo": "The future",
-   "corpo": "The new version **will be** faster.\n\nWe **are going to** buy new laptops.",
-   "fala": "For predictions, use will. The new version will be faster. For plans, use going to. We are going to buy new laptops next month.",
-   "legenda": "Para previsões, usa will. A nova versão vai ser mais rápida. Para planos, usa going to. Vamos comprar portáteis novos no próximo mês."
+   "corpo": "- **will** → prediction, decision now\n  *AI **will** change many jobs.* · *I**'ll** call him.*\n- **going to** → plan\n  *We**'re going to** migrate to the cloud.*\n- **present continuous** → arrangement\n  *I**'m meeting** the client at 10.*",
+   "fala": "English has several futures. Use will for predictions and for decisions you make now. I'll call him. Use going to for plans. We're going to migrate to the cloud next year. And use the present continuous for arrangements. I'm meeting the client at ten.",
+   "legenda": "O inglês tem vários futuros. Usa will para previsões e para decisões que tomas no momento. Eu ligo-lhe. Usa going to para planos. Vamos migrar para a nuvem no próximo ano. E usa o present continuous para combinações marcadas. Vou reunir-me com o cliente às dez."
   },
   {
-   "titulo": "Modal verbs",
-   "corpo": "| | |\n|---|---|\n| **can** | conseguir, poder |\n| **must** | ter de (forte) |\n| **should** | dever (conselho) |\n| **may · might** | talvez |",
-   "fala": "Modal verbs go with another verb, with no to and no s. She can code in Python. You must change your password. You should back up your files. The update may take ten minutes.",
-   "legenda": "Os verbos modais vão com outro verbo, sem to e sem s. Ela sabe programar em Python. Tens de mudar a tua palavra-passe. Devias fazer cópias dos teus ficheiros. A atualização pode demorar dez minutos."
+   "titulo": "Modal verbs: rules",
+   "corpo": "modal + **verb** (no to, no -s)\n\n✓ *You **must change** your password.*\n✗ *You must to change* · ✗ *She cans*",
+   "fala": "Modal verbs are special. After a modal, use the base verb, without to. Modals have no s, so she can, not she cans. You must change your password.",
+   "legenda": "Os verbos modais são especiais. Depois de um modal, usa o verbo na forma base, sem to. Os modais não têm s, por isso she can, e não she cans. Tens de mudar a tua palavra-passe."
   },
   {
-   "titulo": "Mustn't or don't have to?",
-   "corpo": "You **mustn't** share it. → é **proibido**\n\nYou **don't have to** restart. → **não é preciso**",
-   "fala": "Be careful with these two. You mustn't share your password means it is forbidden. You don't have to restart means it is not necessary.",
-   "legenda": "Cuidado com estes dois. You mustn't share your password significa que é proibido. You don't have to restart significa que não é necessário."
+   "titulo": "Ability and possibility",
+   "corpo": "- **can** → *This printer **can** print in colour.*\n- **could** → *Could you help me?*\n- **may** → *The update **may** take ten minutes.*\n- **might** → *It **might** be a driver problem.*",
+   "fala": "Can is for ability. This printer can print in colour. Could is for polite requests. May and might are for possibility. The update may take ten minutes. It might be a driver problem.",
+   "legenda": "Can é para capacidade. Esta impressora consegue imprimir a cores. Could é para pedidos educados. May e might são para possibilidade. A atualização pode demorar dez minutos. Talvez seja um problema de controlador."
   },
   {
-   "titulo": "Resumo",
-   "corpo": "- Factos → **present simple**\n- Agora → **present continuous**\n- Com data → **past simple**\n- Sem data → **present perfect**\n- Modais: sem *to*, sem *-s*",
-   "fala": "Resumindo: para factos, present simple. Para o que acontece agora, present continuous. Com uma data no passado, past simple. Sem data, present perfect. E os modais nunca levam to nem s. Faz os exercícios da aula. Até já!",
+   "titulo": "Obligation and advice",
+   "corpo": "- **must** → *You **must** change your password every 90 days.*\n- **have to** → *I **have to** finish the report today.*\n- **should** → *You **should** back up your files.*",
+   "fala": "Must and have to are for obligation. You must change your password every ninety days. I have to finish the report today. Should is for advice. You should back up your files.",
+   "legenda": "Must e have to são para obrigação. Tens de mudar a tua palavra-passe a cada noventa dias. Tenho de acabar o relatório hoje. Should é para conselhos. Devias fazer cópias de segurança dos teus ficheiros."
+  },
+  {
+   "titulo": "mustn't ≠ don't have to",
+   "corpo": "*You **mustn't** turn off the computer.*\n→ **proibido**\n\n*You **don't have to** turn off the computer.*\n→ **não é preciso** (mas podes)",
+   "fala": "A armadilha mais importante dos modais, em português. You mustn't turn off the computer quer dizer é proibido desligar, por exemplo durante uma atualização. You don't have to turn off the computer quer dizer não é preciso desligar, mas podes se quiseres. As duas frases parecem negativas parecidas, mas o significado é muito diferente.",
    "voz": "pt_PT-tugao-medium",
    "ritmo": 1.0
+  },
+  {
+   "titulo": "Summary",
+   "corpo": "- Present simple: facts · **-s** · **does**\n- Continuous: now · **-ing**\n- Present perfect: no time · **for / since**\n- Future: **will · going to**\n- Modals + verb · **mustn't ≠ don't have to**",
+   "fala": "Let's review. Use the present simple for facts, and the continuous for now. Use the present perfect when you don't say when, and with for and since. Use will and going to for the future. And remember: mustn't means it is forbidden. Now read the licence agreement in the lesson. Goodbye!",
+   "legenda": "Vamos rever. Usa o present simple para factos, e o continuous para o agora. Usa o present perfect quando não dizes quando, e com for e since. Usa will e going to para o futuro. E lembra-te: mustn't quer dizer que é proibido. Agora lê o contrato de licença da aula. Adeus!"
   }
  ]
 }
